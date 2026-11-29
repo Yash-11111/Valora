@@ -1,12 +1,14 @@
 'use client';
 
 import { useCallback, useState } from 'react';
+import Link from 'next/link';
 import { useRouter } from 'next/navigation';
 import { RotateCcw } from 'lucide-react';
 import { randomConcept, type SearchEntry } from '@/data/seeds';
 import { useValora } from '@/lib/store/valora-context';
 import { STREAMS } from '@/lib/types';
 import type { Mode, Stream } from '@/lib/types';
+import { ValoraLogo } from '@/components/brand/valora-logo';
 import { ModeModal } from './mode-modal';
 import { SearchBar } from './search-bar';
 import { StreamCard } from './stream-card';
@@ -52,10 +54,19 @@ export function Dashboard() {
       <div className="pointer-events-none absolute inset-0 bg-[radial-gradient(ellipse_at_50%_-10%,rgba(167,139,250,0.12),transparent_55%)]" />
 
       <header className="relative flex items-center justify-between gap-3 px-4 py-4 sm:px-6 sm:py-6 md:px-10">
-        <div className="flex min-w-0 items-baseline gap-3">
-          <span className="shrink-0 text-lg font-bold tracking-[0.2em] sm:text-xl">VALORA</span>
-          <span className="text-muted hidden text-xs tracking-wide sm:inline">Knowledge, as a living map.</span>
-        </div>
+        <Link
+          href="/"
+          aria-label="VALORA home"
+          className="flex min-h-[44px] min-w-0 items-center gap-3 rounded-lg -ml-2 px-2"
+        >
+          <ValoraLogo size={30} decorative />
+          <div className="flex min-w-0 items-baseline gap-3">
+            <span className="shrink-0 text-lg font-bold tracking-[0.2em] sm:text-xl">VALORA</span>
+            <span className="text-muted hidden text-xs tracking-wide sm:inline">
+              Knowledge, as a living map.
+            </span>
+          </div>
+        </Link>
         <button
           type="button"
           onClick={resetJourney}
@@ -67,6 +78,10 @@ export function Dashboard() {
       </header>
 
       <section className="relative mx-auto flex max-w-4xl flex-col items-center px-4 pb-12 pt-12 text-center sm:px-6 sm:pb-16 sm:pt-16 md:pt-24">
+        <div className="mb-5 flex items-center justify-center gap-2.5 sm:mb-6">
+          <ValoraLogo size={30} decorative />
+          <span className="text-sm font-bold tracking-[0.22em]">VALORA</span>
+        </div>
         <span className="border-line text-muted rounded-full border px-3 py-1 text-[10px] uppercase tracking-[0.18em] sm:text-[11px] sm:tracking-[0.2em]">
           Local-first · Deterministic · Yours
         </span>

@@ -15,10 +15,36 @@ const newsreader = Newsreader({
   variable: '--font-newsreader',
 });
 
+const siteUrl = process.env.NEXT_PUBLIC_SITE_URL ?? 'http://localhost:3000';
+const title = 'VALORA — Explore knowledge visually';
+const description =
+  'A local-first, interactive knowledge graph for adaptive learning across psychology, history, science and technology.';
+
 export const metadata: Metadata = {
-  title: 'VALORA — Explore knowledge visually',
-  description:
-    'A local-first, interactive knowledge graph for adaptive learning across psychology, history, science and technology.',
+  metadataBase: new URL(siteUrl),
+  title,
+  description,
+  applicationName: 'VALORA',
+  openGraph: {
+    type: 'website',
+    siteName: 'VALORA',
+    title,
+    description,
+    images: [
+      {
+        url: '/valora-logo.png',
+        width: 1024,
+        height: 1024,
+        alt: 'VALORA V-constellation logo',
+      },
+    ],
+  },
+  twitter: {
+    card: 'summary',
+    title,
+    description,
+    images: [{ url: '/valora-logo.png', alt: 'VALORA V-constellation logo' }],
+  },
 };
 
 export default function RootLayout({

@@ -3,7 +3,7 @@
 import { useCallback, useEffect, useMemo, useRef, useState } from 'react';
 import Link from 'next/link';
 import { useRouter, useSearchParams } from 'next/navigation';
-import { ArrowLeft, Compass, Layers, RotateCcw } from 'lucide-react';
+import { Compass, Layers, RotateCcw } from 'lucide-react';
 import { canonicalizeId, getSeedPack, normalizeTitle, resolveTopic } from '@/data/seeds';
 import { BufferManager } from '@/lib/engine/buffer-manager';
 import { ExploreTree, type ExploreNavigation } from '@/lib/engine/explore-tree';
@@ -18,6 +18,7 @@ import {
   type LearnerState,
 } from '@/lib/types';
 import type { DisplayEdge, DisplayNode, Mode, Stream } from '@/lib/types';
+import { ValoraLogo } from '@/components/brand/valora-logo';
 import { DeepDiveReader } from './deep-dive-reader';
 import { ExploreReader } from './explore-reader';
 import { KnowledgeGraph } from './knowledge-graph';
@@ -350,10 +351,11 @@ export function WorkspaceView() {
         <div className="flex min-w-0 items-center gap-2">
           <Link
             href="/"
-            aria-label="Back to dashboard"
-            className="text-muted hover:text-ink flex h-10 w-10 shrink-0 items-center justify-center rounded-lg"
+            aria-label="VALORA home"
+            className="text-muted hover:text-ink -ml-1 flex min-h-[44px] shrink-0 items-center gap-2 rounded-lg px-1"
           >
-            <ArrowLeft className="h-5 w-5" />
+            <ValoraLogo size={30} decorative />
+            <span className="hidden text-sm font-bold tracking-[0.18em] sm:inline">VALORA</span>
           </Link>
           <div className="min-w-0">
             <div className="flex min-w-0 items-center gap-2">
