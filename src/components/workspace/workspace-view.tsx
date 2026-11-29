@@ -3,10 +3,17 @@
 import { useCallback, useEffect, useMemo, useRef, useState } from 'react';
 import Link from 'next/link';
 import { useRouter, useSearchParams } from 'next/navigation';
-import { ArrowLeft, Compass, Layers, RotateCcw } from 'lucide-react';
-import { canonicalizeId, getSeedPack, normalizeTitle, resolveTopic } from '@/data/seeds';
+import { Compass, Layers, RotateCcw } from 'lucide-react';
+import { getSeedPack } from '@/data/seeds';
 import { BufferManager } from '@/lib/engine/buffer-manager';
 import { ExploreTree, type ExploreNavigation } from '@/lib/engine/explore-tree';
+import {
+  journeyNavigationKey,
+  planJourney,
+  resolveTopicRequest,
+  workspaceHref,
+} from '@/lib/engine/journey';
+import { recommendedIdsFor, recommendationReasonsFor } from '@/lib/engine/recommendation-view';
 import { computeLayout } from '@/lib/engine/layout';
 import { recommendNext } from '@/lib/engine/recommender';
 import { useValora } from '@/lib/store/valora-context';
@@ -18,6 +25,7 @@ import {
   type LearnerState,
 } from '@/lib/types';
 import type { DisplayEdge, DisplayNode, Mode, Stream } from '@/lib/types';
+import { ValoraLogo } from '@/components/brand/valora-logo';
 import { DeepDiveReader } from './deep-dive-reader';
 import { ExploreReader } from './explore-reader';
 import { KnowledgeGraph } from './knowledge-graph';
@@ -38,46 +46,6 @@ interface DerivedView {
 
 const DEFAULT_STREAM: Stream = 'psychology';
 const DEFAULT_MODE: Mode = 'explore';
-const EMPTY_LEARNER: LearnerState = {
-  version: 1,
-  visitedNodeIds: [],
-  bookmarkedNodeIds: [],
-  familiarity: {},
-  paperMode: false,
-};
-
-function workspaceHref(stream: Stream, mode: Mode, topic?: string | null): string {
-  const params = new URLSearchParams({ stream, mode });
-  if (topic) params.set('topic', topic);
-  return `/workspace?${params.toString()}`;
-}
-
-function resolveTopicRequest(
-  topic: string | null,
-  stream: Stream,
-  mode: Mode,
-): string | null {
-  if (!topic) return null;
-  const pack = getSeedPack(stream, mode);
-
-  if (mode === 'explore') {
-    const tree = new ExploreTree(pack, EMPTY_LEARNER);
-    if (tree.isStreamRoot(topic) || tree.isCluster(topic)) return topic;
-  }
-
-  const scoped = canonicalizeId(topic, { stream, mode });
-  if (scoped && pack.nodes.some((node) => node.id === scoped)) return scoped;
-
-  const normalized = normalizeTitle(topic);
-  const byTitle = pack.nodes.find((node) => normalizeTitle(node.title) === normalized);
-  if (byTitle) return byTitle.id;
-
-  // A canonical ID from another mode is an explicit cross-mode navigation request.
-  if (scoped && canonicalizeId(scoped) === scoped) {
-    return resolveTopic(scoped, stream, mode)?.id ?? null;
-  }
-  return null;
-}
 
 export function WorkspaceView() {
   const router = useRouter();
@@ -119,31 +87,19 @@ export function WorkspaceView() {
     () => resolveTopicRequest(topicParam, stream, mode),
     [topicParam, stream, mode],
   );
-  const needsJourney = !graph.stream || graph.stream !== stream || graph.mode !== mode;
-  const navigationKey = `${stream}|${mode}|${topicRequest ?? ''}`;
+  const navigationKey = journeyNavigationKey(stream, mode, topicRequest);
+  const journeyAction = planJourney(graph, stream, mode, topicRequest);
 
   useEffect(() => {
     if (!hydrated || appliedNavigationRef.current === navigationKey) return;
     appliedNavigationRef.current = navigationKey;
 
-    if (needsJourney) {
-      startJourney(stream, mode, topicRequest);
-      return;
+    if (journeyAction.type === 'start') {
+      startJourney(journeyAction.stream, journeyAction.mode, journeyAction.topic);
+    } else if (journeyAction.type === 'focus') {
+      focusNode(journeyAction.nodeId);
     }
-    if (topicRequest && topicRequest !== graph.activeNodeId) {
-      focusNode(topicRequest);
-    }
-  }, [
-    hydrated,
-    navigationKey,
-    needsJourney,
-    stream,
-    mode,
-    topicRequest,
-    graph.activeNodeId,
-    startJourney,
-    focusNode,
-  ]);
+  }, [hydrated, navigationKey, journeyAction, startJourney, focusNode]);
 
   // Only the fields used by layout/scoring belong here; paper/bookmark toggles
   // must not invalidate the 260-tick layout or trigger another fitView.
@@ -282,21 +238,14 @@ export function WorkspaceView() {
       })),
     [derived?.recommendations, derived?.pack],
   );
-  const recommendationReasons = useMemo(() => {
-    if (!derived) return {};
-    if (derived.explore) {
-      const { topPickId, topPickReason } = derived.explore;
-      return topPickId && topPickReason ? { [topPickId]: topPickReason } : {};
-    }
-    return Object.fromEntries(
-      derived.recommendations.map((rec) => [rec.nodeId, rec.reason]),
-    );
-  }, [derived]);
-  const recommendedIds = useMemo(() => {
-    if (!derived) return [];
-    if (derived.explore) return derived.explore.topPickId ? [derived.explore.topPickId] : [];
-    return derived.recommendations.map((rec) => rec.nodeId);
-  }, [derived]);
+  const recommendationReasons = useMemo(
+    () => recommendationReasonsFor(derived?.explore ?? null, derived?.recommendations ?? []),
+    [derived],
+  );
+  const recommendedIds = useMemo(
+    () => recommendedIdsFor(derived?.explore ?? null, derived?.recommendations ?? []),
+    [derived],
+  );
 
   if (!derived) {
     return (
@@ -350,10 +299,11 @@ export function WorkspaceView() {
         <div className="flex min-w-0 items-center gap-2">
           <Link
             href="/"
-            aria-label="Back to dashboard"
-            className="text-muted hover:text-ink flex h-10 w-10 shrink-0 items-center justify-center rounded-lg"
+            aria-label="VALORA home"
+            className="text-muted hover:text-ink -ml-1 flex min-h-[44px] shrink-0 items-center gap-2 rounded-lg px-1"
           >
-            <ArrowLeft className="h-5 w-5" />
+            <ValoraLogo size={30} decorative />
+            <span className="hidden text-sm font-bold tracking-[0.18em] sm:inline">VALORA</span>
           </Link>
           <div className="min-w-0">
             <div className="flex min-w-0 items-center gap-2">

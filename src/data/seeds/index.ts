@@ -78,6 +78,16 @@ for (const pack of allSeedPacks()) {
   }
 }
 
+/** Canonical seed IDs are the only IDs allowed in learner progress records. */
+export function isCanonicalNodeId(value: string): boolean {
+  return canonicalIds.has(value);
+}
+
+/** Graph state may also hold Explore's virtual stream/cluster nodes. */
+export function isGraphNodeId(value: string): boolean {
+  return canonicalIds.has(value) || value.startsWith('stream:') || value.startsWith('cluster:');
+}
+
 /** Resolves a canonical id, or a scoped slug/title alias, to a canonical id. */
 export function canonicalizeId(
   value: string | null | undefined,

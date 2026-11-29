@@ -25,7 +25,7 @@ No account, backend, database, analytics, or live AI API is required.
 - `dagre` and `d3-force` for deterministic layouts
 - `zod` for seed and state validation
 - `lucide-react` for icons
-- Vitest for engine tests
+- Vitest + jsdom and Testing Library for engine, storage, and accessibility component tests
 - `tsx` for seed generation/validation scripts
 
 UI type uses Plus Jakarta Sans; long-form reading uses Newsreader.
@@ -54,7 +54,7 @@ npm start
 | `npm run build` | Create an optimized production build. |
 | `npm start` | Serve a production build. |
 | `npm run typecheck` | Run TypeScript with no emit. |
-| `npm test` | Run the deterministic engine Vitest suite. |
+| `npm test` | Run the Vitest suite (engine, seed aliases, journey reconciliation, top-pick, storage hardening, keyboard accessibility). |
 | `npm run validate:seeds` | Validate all generated seed packs against schema and integrity rules. |
 | `npx tsx scripts/generate-seeds.ts` | Regenerate committed JSON packs from the compact authoring modules. |
 | `npm run lint` | Run ESLint. |
@@ -74,9 +74,9 @@ src/
   data/seeds/                  Generated JSON packs and registry/search index
   lib/
     types.ts                   Zod schemas, shared types, theme constants
-    engine/                    Recommender, layouts, buffer manager, tests
+    engine/                    Recommender, layouts, buffer manager, pure journey/top-pick helpers, tests
     expansion/                 Provider boundary and local deterministic implementation
-    store/                     localStorage-backed React context
+    store/                     Hardened localStorage layer and React context
 scripts/
   generate-seeds.ts            Seed pack generator
   validate-seeds.ts            Seed pack validator
@@ -132,6 +132,18 @@ interface ExpansionProvider {
 
 The current `LocalSeedProvider` returns nodes and edges from the bundled packs. A future remote or LLM-backed provider can be registered with `setExpansionProvider()`; callers continue to use `expandSubgraph()`.
 
+## Journey, aliases, and recommendations
+
+URL state is reconciled by pure helpers in `src/lib/engine/journey.ts`: a `?topic=` on the same stream/mode is a focus change (preserving revealed nodes), while a different stream or mode starts a new journey. Unknown topics are canonicalized back to a known target instead of jumping to an unrelated node.
+
+`src/data/seeds/index.ts` exposes scoped alias resolution and known-ID checks. A shared title such as “Quantum Computing” resolves to `science:quantum-computing` or `technology:quantum-computing` depending on the requested pack; unscoped lookups never guess. The same checks prune invalid IDs from persisted state.
+
+`src/lib/engine/recommendation-view.ts` keeps one rule for highlighting: Explore marks exactly one child as **Top Pick** (matching the engine's highest-ranked visible child), while Deep Dive highlights its full ranked set. The graph and both readers read from this single mapping.
+
+## Accessibility
+
+Graph concepts are semantic buttons with descriptive `aria-label`s and visible focus rings; recommendation badges are independently focusable buttons whose tooltips render in a body portal so they are never clipped by the graph canvas. Edges are removed from the tab order; hover/focus highlighting toggles data attributes on the rendered SVG elements instead of rebuilding the edge array. The mode modal is a labelled `dialog` with a focus trap and focus restoration, and search timers are cleared on focus, selection, and unmount. Readers keep a sane heading hierarchy, expose the correct `aria-expanded` state, preserve focus when the field-notes sheet toggles, provide ≥44px targets, and honor reduced-motion preferences throughout. Paper mode sets `color-scheme: light` and uses a muted token that meets 4.5:1 contrast on the paper background.
+
 ## Local persistence
 
 VALORA writes only two browser keys:
@@ -140,6 +152,8 @@ VALORA writes only two browser keys:
 | --- | --- |
 | `valora:graph:v1` | Active stream, mode, active node, revealed node IDs |
 | `valora:learner:v1` | Visited/understood/bookmarked nodes, familiarity, paper preference |
+
+Both keys are parsed with `safeParse`: corrupt JSON or schema mismatches are removed so a bad record cannot wedge the app, while valid records have unknown/duplicate IDs pruned (canonical IDs for learner state; canonical plus virtual stream/cluster IDs for graph state) and the cleaned value is written back. Writes and cross-tab `storage` events notify subscribers only when the snapshot actually changes, avoiding redundant renders.
 
 **Reset journey** and **New journey** clear both keys and return to the dashboard. If storage is unavailable, the app continues with in-memory state.
 
@@ -163,10 +177,11 @@ The reader supports Paper/Dark mode (`#F7F5F0` / `#1E1D1A`) and constrains long-
 The completed MVP 1 verification suite is:
 
 ```bash
-npm run build
-npx tsc --noEmit
 npm run validate:seeds
 npm test
+npm run lint
+npx tsc --noEmit
+npm run build
 ```
 
-The `/workspace` route wraps its `useSearchParams()` view in `<Suspense>`, every React Flow wrapper has explicit parent dimensions, and `@xyflow/react/dist/style.css` is imported by the graph component.
+Vitest discovers `src/**/*.test.{ts,tsx}` in a jsdom environment, so the suite covers pure engine helpers as well as component-level keyboard/storage behavior. The `/workspace` route wraps its `useSearchParams()` view in `<Suspense>`, every React Flow wrapper has explicit parent dimensions, and `@xyflow/react/dist/style.css` is imported by the graph component.
