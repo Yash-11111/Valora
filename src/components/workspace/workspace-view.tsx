@@ -1,16 +1,22 @@
 'use client';
 
-import { useCallback, useEffect, useMemo, useState } from 'react';
+import { useCallback, useEffect, useMemo, useRef, useState } from 'react';
 import Link from 'next/link';
 import { useRouter, useSearchParams } from 'next/navigation';
 import { ArrowLeft, Compass, Layers, RotateCcw } from 'lucide-react';
-import { getSeedPack, resolveTopic } from '@/data/seeds';
+import { canonicalizeId, getSeedPack, normalizeTitle, resolveTopic } from '@/data/seeds';
 import { BufferManager } from '@/lib/engine/buffer-manager';
 import { ExploreTree, type ExploreNavigation } from '@/lib/engine/explore-tree';
 import { computeLayout } from '@/lib/engine/layout';
 import { recommendNext } from '@/lib/engine/recommender';
 import { useValora } from '@/lib/store/valora-context';
-import { isMode, isStream, STREAM_ACCENTS } from '@/lib/types';
+import {
+  modeSchema,
+  STREAM_ACCENTS,
+  streamSchema,
+  workspaceParamsSchema,
+  type LearnerState,
+} from '@/lib/types';
 import type { DisplayEdge, DisplayNode, Mode, Stream } from '@/lib/types';
 import { DeepDiveReader } from './deep-dive-reader';
 import { ExploreReader } from './explore-reader';
@@ -28,6 +34,49 @@ interface DerivedView {
   recommendations: Array<{ nodeId: string; score: number; reason: string }>;
   visitedCount: number;
   explore: ExploreNavigation | null;
+}
+
+const DEFAULT_STREAM: Stream = 'psychology';
+const DEFAULT_MODE: Mode = 'explore';
+const EMPTY_LEARNER: LearnerState = {
+  version: 1,
+  visitedNodeIds: [],
+  bookmarkedNodeIds: [],
+  familiarity: {},
+  paperMode: false,
+};
+
+function workspaceHref(stream: Stream, mode: Mode, topic?: string | null): string {
+  const params = new URLSearchParams({ stream, mode });
+  if (topic) params.set('topic', topic);
+  return `/workspace?${params.toString()}`;
+}
+
+function resolveTopicRequest(
+  topic: string | null,
+  stream: Stream,
+  mode: Mode,
+): string | null {
+  if (!topic) return null;
+  const pack = getSeedPack(stream, mode);
+
+  if (mode === 'explore') {
+    const tree = new ExploreTree(pack, EMPTY_LEARNER);
+    if (tree.isStreamRoot(topic) || tree.isCluster(topic)) return topic;
+  }
+
+  const scoped = canonicalizeId(topic, { stream, mode });
+  if (scoped && pack.nodes.some((node) => node.id === scoped)) return scoped;
+
+  const normalized = normalizeTitle(topic);
+  const byTitle = pack.nodes.find((node) => normalizeTitle(node.title) === normalized);
+  if (byTitle) return byTitle.id;
+
+  // A canonical ID from another mode is an explicit cross-mode navigation request.
+  if (scoped && canonicalizeId(scoped) === scoped) {
+    return resolveTopic(scoped, stream, mode)?.id ?? null;
+  }
+  return null;
 }
 
 export function WorkspaceView() {
@@ -49,24 +98,74 @@ export function WorkspaceView() {
     resetJourney,
   } = useValora();
   const [deepDiveView, setDeepDiveView] = useState<DeepDiveView>('graph');
+  const appliedNavigationRef = useRef<string | null>(null);
 
-  const paramsKey = `${streamParam ?? ''}|${modeParam ?? ''}|${topicParam ?? ''}`;
+  const paramsValid = useMemo(
+    () =>
+      workspaceParamsSchema.safeParse({
+        stream: streamParam ?? undefined,
+        mode: modeParam ?? undefined,
+        topic: topicParam ?? undefined,
+      }).success,
+    [streamParam, modeParam, topicParam],
+  );
+  const requestedStream = streamSchema.safeParse(streamParam ?? undefined);
+  const requestedMode = modeSchema.safeParse(modeParam ?? undefined);
+  const stream: Stream = requestedStream.success
+    ? requestedStream.data
+    : (graph.stream ?? DEFAULT_STREAM);
+  const mode: Mode = requestedMode.success ? requestedMode.data : (graph.mode ?? DEFAULT_MODE);
+  const topicRequest = useMemo(
+    () => resolveTopicRequest(topicParam, stream, mode),
+    [topicParam, stream, mode],
+  );
+  const needsJourney = !graph.stream || graph.stream !== stream || graph.mode !== mode;
+  const navigationKey = `${stream}|${mode}|${topicRequest ?? ''}`;
 
   useEffect(() => {
-    if (!hydrated || !isStream(streamParam) || !isMode(modeParam)) return;
-    startJourney(streamParam, modeParam, topicParam);
-  }, [hydrated, paramsKey, streamParam, modeParam, topicParam, startJourney]);
+    if (!hydrated || appliedNavigationRef.current === navigationKey) return;
+    appliedNavigationRef.current = navigationKey;
 
-  const stream: Stream | null = isStream(streamParam) ? streamParam : graph.stream;
-  const mode: Mode = isMode(modeParam) ? modeParam : graph.mode;
+    if (needsJourney) {
+      startJourney(stream, mode, topicRequest);
+      return;
+    }
+    if (topicRequest && topicRequest !== graph.activeNodeId) {
+      focusNode(topicRequest);
+    }
+  }, [
+    hydrated,
+    navigationKey,
+    needsJourney,
+    stream,
+    mode,
+    topicRequest,
+    graph.activeNodeId,
+    startJourney,
+    focusNode,
+  ]);
+
+  // Only the fields used by layout/scoring belong here; paper/bookmark toggles
+  // must not invalidate the 260-tick layout or trigger another fitView.
+  const learningState = useMemo<LearnerState>(
+    () => ({
+      version: 1,
+      visitedNodeIds: learner.visitedNodeIds,
+      bookmarkedNodeIds: [],
+      familiarity: learner.familiarity,
+      paperMode: false,
+    }),
+    [learner.visitedNodeIds, learner.familiarity],
+  );
 
   const derived = useMemo<DerivedView | null>(() => {
-    if (!stream) return null;
     const pack = getSeedPack(stream, mode);
-    const visitedCount = pack.nodes.filter((node) => learner.visitedNodeIds.includes(node.id)).length;
+    const visitedCount = pack.nodes.filter((node) =>
+      learningState.visitedNodeIds.includes(node.id),
+    ).length;
 
     if (mode === 'explore') {
-      const tree = new ExploreTree(pack, learner);
+      const tree = new ExploreTree(pack, learningState);
       const explore = tree.navigate(graph.activeNodeId);
       const activeNode = pack.nodes.find((node) => node.id === explore.centerId) ?? null;
       const layout = computeLayout(mode, explore.nodes, explore.edges, explore.centerId);
@@ -78,27 +177,26 @@ export function WorkspaceView() {
         activeNode,
         activeNodeId: explore.centerId,
         recommendations: activeNode
-          ? recommendNext(pack, activeNode.id, learner, { limit: 3 })
+          ? recommendNext(pack, activeNode.id, learningState, { limit: 3 })
           : [],
         visitedCount,
         explore,
       };
     }
 
-    const topicNode = resolveTopic(topicParam, stream, mode);
     const manager = new BufferManager(pack);
     const useStored =
       graph.stream === stream && graph.mode === mode && graph.revealedNodeIds.length > 0;
-    const revealedIds = useStored ? graph.revealedNodeIds : manager.hydrate(topicNode?.id);
+    const revealedIds = useStored
+      ? graph.revealedNodeIds
+      : manager.hydrate(graph.activeNodeId ?? undefined);
     const allowed = new Set(revealedIds);
     const nodes = pack.nodes.filter((node) => allowed.has(node.id));
     const edges = pack.edges.filter((edge) => allowed.has(edge.source) && allowed.has(edge.target));
     const selectedId =
       (graph.stream === stream && graph.activeNodeId && allowed.has(graph.activeNodeId)
         ? graph.activeNodeId
-        : null) ??
-      topicNode?.id ??
-      pack.entryNodeId;
+        : null) ?? pack.entryNodeId;
     const activeNode = pack.nodes.find((node) => node.id === selectedId) ?? pack.nodes[0];
     const activeNodeId = activeNode?.id ?? pack.entryNodeId;
     const displayNodes: DisplayNode[] = nodes.map((node) => ({
@@ -121,7 +219,7 @@ export function WorkspaceView() {
       activeNode: activeNode ?? null,
       activeNodeId,
       recommendations: activeNode
-        ? recommendNext(pack, activeNode.id, learner, { limit: 3 })
+        ? recommendNext(pack, activeNode.id, learningState, { limit: 3 })
         : [],
       visitedCount,
       explore: null,
@@ -129,36 +227,78 @@ export function WorkspaceView() {
   }, [
     stream,
     mode,
-    topicParam,
+    learningState,
     graph.stream,
     graph.mode,
     graph.revealedNodeIds,
     graph.activeNodeId,
-    learner,
   ]);
 
   const handleStudy = useCallback(() => {
-    if (!derived || !stream) return;
+    if (!derived) return;
     const topicId = derived.activeNode?.id ?? packEntryId(derived);
-    const params = new URLSearchParams({ stream, mode: 'deep-dive', topic: topicId });
-    router.push(`/workspace?${params.toString()}`);
+    router.push(workspaceHref(stream, 'deep-dive', topicId));
   }, [derived, router, stream]);
 
   const handleModeChange = useCallback(
     (nextMode: Mode) => {
-      if (!stream || !derived || nextMode === mode) return;
+      if (!derived || nextMode === mode) return;
       const topicId = derived.activeNode?.id ?? packEntryId(derived);
-      const params = new URLSearchParams({
-        stream,
-        mode: nextMode,
-        topic: mode === 'explore' ? '' : topicId,
-      });
-      router.push(`/workspace?${params.toString()}`);
+      router.push(workspaceHref(stream, nextMode, topicId));
     },
     [derived, mode, router, stream],
   );
 
-  if (!stream || !derived) {
+  const canonicalTopic =
+    derived?.activeNodeId ?? getSeedPack(stream, mode).entryNodeId;
+
+  useEffect(() => {
+    if (!hydrated) return;
+    if (
+      !paramsValid ||
+      streamParam !== stream ||
+      modeParam !== mode ||
+      topicParam !== canonicalTopic
+    ) {
+      router.replace(workspaceHref(stream, mode, canonicalTopic), { scroll: false });
+    }
+  }, [
+    hydrated,
+    paramsValid,
+    streamParam,
+    modeParam,
+    topicParam,
+    stream,
+    mode,
+    canonicalTopic,
+    router,
+  ]);
+
+  const enrichedRecommendations = useMemo(
+    () =>
+      (derived?.recommendations ?? []).map((rec) => ({
+        ...rec,
+        title: derived?.pack.nodes.find((node) => node.id === rec.nodeId)?.title,
+      })),
+    [derived?.recommendations, derived?.pack],
+  );
+  const recommendationReasons = useMemo(() => {
+    if (!derived) return {};
+    if (derived.explore) {
+      const { topPickId, topPickReason } = derived.explore;
+      return topPickId && topPickReason ? { [topPickId]: topPickReason } : {};
+    }
+    return Object.fromEntries(
+      derived.recommendations.map((rec) => [rec.nodeId, rec.reason]),
+    );
+  }, [derived]);
+  const recommendedIds = useMemo(() => {
+    if (!derived) return [];
+    if (derived.explore) return derived.explore.topPickId ? [derived.explore.topPickId] : [];
+    return derived.recommendations.map((rec) => rec.nodeId);
+  }, [derived]);
+
+  if (!derived) {
     return (
       <main className="valora-dot-grid flex min-h-screen flex-col items-center justify-center gap-5 px-6 text-center">
         <h1 className="text-2xl font-semibold">That journey isn’t bundled.</h1>
@@ -180,21 +320,9 @@ export function WorkspaceView() {
     layout,
     activeNode,
     activeNodeId,
-    recommendations,
     visitedCount,
     explore,
   } = derived;
-  const enrichedRecommendations = recommendations.map((rec) => ({
-    ...rec,
-    title: pack.nodes.find((node) => node.id === rec.nodeId)?.title,
-  }));
-  const recommendationReasons =
-    explore?.topPickId && explore.topPickReason
-      ? { [explore.topPickId]: explore.topPickReason }
-      : Object.fromEntries(recommendations.map((rec) => [rec.nodeId, rec.reason]));
-  const recommendedIds = explore?.topPickId
-    ? [explore.topPickId]
-    : recommendations.map((rec) => rec.nodeId);
 
   const graphPanel = (
     <div className="relative h-full w-full min-h-0">
@@ -314,6 +442,7 @@ export function WorkspaceView() {
               className={`${deepDiveView === 'reader' ? 'flex' : 'hidden'} h-full w-full min-h-0 border-line lg:flex lg:border-l`}
             >
               <DeepDiveReader
+                key={activeNodeId}
                 node={activeNode!}
                 stream={stream}
                 recommendations={enrichedRecommendations}

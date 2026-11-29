@@ -7,7 +7,7 @@ No account, backend, database, analytics, or live AI API is required.
 ## Highlights
 
 - **Two ways to learn**
-  - **Explore:** a full-bleed force-directed graph with a floating 420px glass field-notes drawer.
+  - **Explore:** a full-bleed radial cluster graph with a 420px glass field-notes drawer on desktop and a bottom sheet on mobile.
   - **Deep Dive:** a 50/50 dagre curriculum graph and study reader with progress, bookmarking, paper mode, and **Mark Understood & Next**.
 - **Deterministic engine:** local scoring for next concepts, seeded force layout, dagre layout, and a sliding 10-node lookahead buffer.
 - **Rich local content:** 8 zod-validated seed packs with summaries, connections, long-form deep dives, key terms, real-world examples, optional Wikimedia metadata, and canonical Wikipedia/YouTube links.
@@ -105,13 +105,13 @@ The current bundle contains:
 | Stream | Mode | Nodes | Edges |
 | --- | --- | ---: | ---: |
 | Psychology | Deep Dive | 40 | 50 |
-| Psychology | Explore | 34 | 49 |
-| History | Deep Dive | 40 | 52 |
+| Psychology | Explore | 34 | 52 |
+| History | Deep Dive | 40 | 50 |
 | History | Explore | 32 | 47 |
-| Science | Deep Dive | 40 | 54 |
-| Science | Explore | 32 | 49 |
-| Technology | Deep Dive | 40 | 53 |
-| Technology | Explore | 32 | 51 |
+| Science | Deep Dive | 40 | 50 |
+| Science | Explore | 32 | 48 |
+| Technology | Deep Dive | 40 | 49 |
+| Technology | Explore | 32 | 45 |
 
 Deep-dive packs are ordered curricula with 6–7 pillars. Explore packs are broader, cross-linked concept maps. Canonical IDs and aliases are shared across modes so progress survives mode switches.
 

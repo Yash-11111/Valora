@@ -1,6 +1,7 @@
 'use client';
 
-import { ArrowRight, Bookmark, Moon, Sun } from 'lucide-react';
+import { useState } from 'react';
+import { ArrowRight, Bookmark, Check, Moon, Sun } from 'lucide-react';
 import {
   STREAM_ACCENTS,
   type Recommendation,
@@ -20,7 +21,7 @@ interface Props {
   onTogglePaper: () => void;
   onToggleBookmark: () => void;
   onFocus: (nodeId: string) => void;
-  onMarkUnderstood: () => void;
+  onMarkUnderstood: () => string | null;
 }
 
 export function DeepDiveReader({
@@ -38,6 +39,7 @@ export function DeepDiveReader({
 }: Props) {
   const accent = STREAM_ACCENTS[stream];
   const percent = totalCount > 0 ? Math.round((visitedCount / totalCount) * 100) : 0;
+  const [completed, setCompleted] = useState(false);
 
   return (
     <div className="relative flex h-full min-h-0 w-full flex-col">
@@ -116,14 +118,25 @@ export function DeepDiveReader({
       </div>
 
       <div className="border-line bg-panel/95 valora-safe-bottom shrink-0 border-t px-4 pt-3 backdrop-blur sm:px-6">
-        <button
-          type="button"
-          onClick={onMarkUnderstood}
-          className="flex min-h-[48px] w-full items-center justify-center gap-2 rounded-xl px-4 py-3 text-sm font-semibold text-white transition-opacity hover:opacity-90"
-          style={{ backgroundColor: accent }}
-        >
-          Mark Understood & Next <ArrowRight className="h-4 w-4" aria-hidden />
-        </button>
+        {completed ? (
+          <div
+            role="status"
+            className="flex min-h-[48px] w-full items-center justify-center gap-2 rounded-xl border px-4 py-3 text-sm font-semibold"
+            style={{ borderColor: accent, color: accent }}
+          >
+            <Check className="h-4 w-4" aria-hidden />
+            You’ve reached the end of this path
+          </div>
+        ) : (
+          <button
+            type="button"
+            onClick={() => setCompleted(onMarkUnderstood() === null)}
+            className="flex min-h-[48px] w-full items-center justify-center gap-2 rounded-xl px-4 py-3 text-sm font-semibold text-white transition-opacity hover:opacity-90"
+            style={{ backgroundColor: accent }}
+          >
+            Mark Understood & Next <ArrowRight className="h-4 w-4" aria-hidden />
+          </button>
+        )}
       </div>
     </div>
   );

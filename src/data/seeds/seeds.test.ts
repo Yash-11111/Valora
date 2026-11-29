@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest';
-import { getSeedPack, normalizeTitle, resolveTopic } from './index';
+import { canonicalizeId, getSeedPack, normalizeTitle, resolveTopic } from './index';
 
 describe('resolveTopic', () => {
   it('returns the requested node when it exists in the target pack', () => {
@@ -27,5 +27,24 @@ describe('resolveTopic', () => {
   it('falls back to the pack entry node for unknown topics', () => {
     const pack = getSeedPack('history', 'deep-dive');
     expect(resolveTopic('zzz-not-bundled', 'history', 'deep-dive')?.id).toBe(pack.entryNodeId);
+  });
+
+  it('scopes aliases to the requested stream with a mode fallback', () => {
+    expect(
+      canonicalizeId('scientific-method', { stream: 'psychology', mode: 'deep-dive' }),
+    ).toBe('psychology:scientific-method');
+    expect(canonicalizeId('scientific-method', { stream: 'psychology', mode: 'explore' })).toBe(
+      'psychology:scientific-method',
+    );
+    expect(resolveTopic('scientific-method', 'psychology', 'deep-dive')?.id).toBe(
+      'psychology:scientific-method',
+    );
+  });
+
+  it('does not resolve an alias from another stream', () => {
+    expect(canonicalizeId('industrial-revolution', { stream: 'psychology' })).toBeNull();
+    expect(canonicalizeId('industrial-revolution', { stream: 'history', mode: 'deep-dive' })).toBe(
+      'history:industrial-revolution',
+    );
   });
 });

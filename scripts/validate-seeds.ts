@@ -1,6 +1,7 @@
 import { allSeedPacks, getSeedPack, packStats } from '../src/data/seeds/index';
 import { MODES, STREAMS } from '../src/lib/types';
 import type { Mode, Stream } from '../src/lib/types';
+import { collectSeedIntegrityErrors } from './seed-integrity';
 
 const errors: string[] = [];
 const rows: string[] = [];
@@ -10,9 +11,10 @@ for (const stream of STREAMS) {
     const label = `${stream}/${mode}`;
     const pack = getSeedPack(stream as Stream, mode as Mode);
     const stats = packStats(stream as Stream, mode as Mode);
-    const nodeIds = new Set(pack.nodes.map((node) => node.id));
 
-    if (nodeIds.size !== pack.nodes.length) errors.push(`${label}: duplicate node ids`);
+    for (const error of collectSeedIntegrityErrors(pack)) {
+      errors.push(`${label}: ${error}`);
+    }
 
     const expectedMin = mode === 'deep-dive' ? 35 : 25;
     const expectedMax = mode === 'deep-dive' ? 45 : 35;
@@ -23,8 +25,6 @@ for (const stream of STREAMS) {
     if (mode === 'deep-dive' && (pack.pillars.length < 6 || pack.pillars.length > 7)) {
       errors.push(`${label}: ${pack.pillars.length} pillars, expected 6-7`);
     }
-
-    if (!nodeIds.has(pack.entryNodeId)) errors.push(`${label}: entry node not found`);
 
     for (const node of pack.nodes) {
       if (!node.id.startsWith(`${stream}:`)) {
@@ -51,12 +51,6 @@ for (const stream of STREAMS) {
           }
         }
       }
-    }
-
-    for (const edge of pack.edges) {
-      if (!nodeIds.has(edge.source)) errors.push(`${label}: edge ${edge.id} has unknown source ${edge.source}`);
-      if (!nodeIds.has(edge.target)) errors.push(`${label}: edge ${edge.id} has unknown target ${edge.target}`);
-      if (edge.source === edge.target) errors.push(`${label}: edge ${edge.id} is self-referential`);
     }
 
     const mediaRatio = stats.media / stats.nodes;

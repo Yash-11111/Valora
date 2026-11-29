@@ -1,6 +1,6 @@
 'use client';
 
-import { Fragment, useCallback, useEffect, useMemo, useState } from 'react';
+import { Fragment, useCallback, useEffect, useMemo, useRef, useState } from 'react';
 import {
   ReactFlow,
   Background,
@@ -81,6 +81,14 @@ function FlowCanvas({
 }: Props) {
   const { fitView } = useReactFlow<ConceptFlowNode, Edge>();
   const [hoveredNodeId, setHoveredNodeId] = useState<string | null>(null);
+  const containerRef = useRef<HTMLDivElement>(null);
+  const fitTimerRef = useRef<ReturnType<typeof setTimeout> | null>(null);
+
+  const cancelFitView = useCallback(() => {
+    if (fitTimerRef.current === null) return;
+    clearTimeout(fitTimerRef.current);
+    fitTimerRef.current = null;
+  }, []);
 
   const flowNodes = useMemo<ConceptFlowNode[]>(() => {
     const positions = new Map(layout.nodes.map((item) => [item.id, item]));
@@ -185,12 +193,18 @@ function FlowCanvas({
   );
 
   useEffect(() => {
-    if (!activeNodeId || flowNodes.length === 0) return;
-    const timer = setTimeout(() => {
+    cancelFitView();
+    if (!activeNodeId || nodes.length === 0) return;
+
+    fitTimerRef.current = setTimeout(() => {
+      fitTimerRef.current = null;
+      const container = containerRef.current;
+      if (!container || container.clientWidth === 0 || container.clientHeight === 0) return;
+
       const desktop = window.innerWidth >= 768;
       const padding = desktop
         ? { left: 0.18, right: 0.42, top: 0.12, bottom: 0.12 }
-        : { left: 0.12, right: 0.12, top: 0.3, bottom: 0.3 };
+        : { left: 0.12, right: 0.12, top: 0.12, bottom: 0.75 };
       void fitView({
         nodes: [{ id: activeNodeId }],
         padding,
@@ -198,8 +212,9 @@ function FlowCanvas({
         maxZoom: desktop ? 1.05 : 0.95,
       });
     }, 60);
-    return () => clearTimeout(timer);
-  }, [layoutKey, activeNodeId, flowNodes, fitView]);
+
+    return cancelFitView;
+  }, [layoutKey, activeNodeId, nodes.length, fitView, cancelFitView]);
 
   const handleNodeClick = useCallback(
     (_: React.MouseEvent, node: Node) => onNodeClick(node.id),
@@ -213,11 +228,12 @@ function FlowCanvas({
   const handleNodeLeave = useCallback(() => setHoveredNodeId(null), []);
 
   return (
-    <div className="relative h-full w-full overflow-hidden">
+    <div ref={containerRef} className="relative h-full w-full overflow-hidden">
       <ReactFlow<ConceptFlowNode, Edge>
         nodes={flowNodes}
         edges={flowEdges}
         nodeTypes={nodeTypes}
+        onMoveStart={cancelFitView}
         onNodeClick={handleNodeClick}
         onNodeMouseEnter={handleNodeEnter}
         onNodeMouseLeave={handleNodeLeave}
@@ -232,13 +248,13 @@ function FlowCanvas({
         className="h-full w-full"
       >
         <Background variant={BackgroundVariant.Dots} gap={24} size={1} color="#1A1F2E" />
-        <Controls showInteractive={false} position="bottom-right" />
+        <Controls showInteractive={false} position="top-left" />
       </ReactFlow>
 
       {mode === 'explore' && breadcrumbs.length > 0 && onBreadcrumbClick && (
         <nav
           aria-label="Explore breadcrumb"
-          className="valora-glass absolute left-3 top-3 z-20 flex max-w-[calc(100%-1.5rem)] items-center gap-0.5 overflow-x-auto rounded-xl px-2 py-1.5 shadow-xl shadow-black/30 sm:max-w-[min(520px,calc(100%-1.5rem))]"
+          className="valora-glass absolute left-16 top-3 z-20 flex max-w-[calc(100%-4.5rem)] items-center gap-0.5 overflow-x-auto rounded-xl px-2 py-1.5 shadow-xl shadow-black/30 md:max-w-[calc(100%-31rem)]"
         >
           {breadcrumbs.map((crumb, index) => (
             <Fragment key={`${crumb.id}:${index}`}>

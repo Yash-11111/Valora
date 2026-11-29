@@ -13,6 +13,11 @@ export const FAMILIARITY_LEVELS = ['unseen', 'explored', 'understood'] as const;
 
 export const streamSchema = z.enum(STREAMS);
 export const modeSchema = z.enum(MODES);
+export const workspaceParamsSchema = z.object({
+  stream: streamSchema.optional(),
+  mode: modeSchema.optional(),
+  topic: z.string().trim().min(1).max(200).optional(),
+});
 export const edgeKindSchema = z.enum(EDGE_KINDS);
 export const familiaritySchema = z.enum(FAMILIARITY_LEVELS);
 

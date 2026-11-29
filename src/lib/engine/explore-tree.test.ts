@@ -133,6 +133,11 @@ describe('Explore semantic cluster tree', () => {
     expect(navigation.edges.filter((edge) => edge.role === 'spoke').every((edge) => edge.source === topicId)).toBe(
       true,
     );
+    expect(navigation.topPickId ? 1 : 0).toBeLessThanOrEqual(1);
+    if (navigation.topPickId) {
+      expect(navigation.childIds).toContain(navigation.topPickId);
+      expect(navigation.topPickReason?.length).toBeGreaterThan(3);
+    }
 
     const deeper = tree.navigate(navigation.childIds[0]);
     expect(deeper.level).toBe(2);

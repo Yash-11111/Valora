@@ -2,6 +2,7 @@ import { writeFileSync } from 'node:fs';
 import { resolve } from 'node:path';
 import type { EdgeKind, SeedPack, Stream, ValoraEdge, ValoraNode } from '../src/lib/types';
 
+import { collectSeedIntegrityErrors, isSemanticDuplicateEdge } from './seed-integrity';
 import { historyDeepDive } from './seed-data/history-deep-dive';
 import { historyExplore } from './seed-data/history-explore';
 import { psychologyDeepDive } from './seed-data/psychology-deep-dive';
@@ -40,13 +41,16 @@ function buildPack(input: SeedPackInput): SeedPack {
   const nodes = input.nodes.map((node) => buildNode(node, input.stream));
   const nodeIds = new Set(nodes.map((node) => node.id));
   const edges: ValoraEdge[] = [];
+  const addEdge = (edge: ValoraEdge): void => {
+    if (!isSemanticDuplicateEdge(edges, edge)) edges.push(edge);
+  };
 
   if (input.mode === 'deep-dive') {
     const spine = [...nodes]
       .sort((a, b) => (a.sequenceOrder ?? 0) - (b.sequenceOrder ?? 0))
       .map((node) => node.id);
     for (let index = 0; index < spine.length - 1; index += 1) {
-      edges.push({
+      addEdge({
         id: `${input.stream}-dd-spine-${index + 1}`,
         source: spine[index],
         target: spine[index + 1],
@@ -56,7 +60,7 @@ function buildPack(input: SeedPackInput): SeedPack {
   } else {
     // Organic webs get a deterministic ring so every concept is reachable.
     for (let index = 0; index < nodes.length; index += 1) {
-      edges.push({
+      addEdge({
         id: `${input.stream}-ex-ring-${index + 1}`,
         source: nodes[index].id,
         target: nodes[(index + 1) % nodes.length].id,
@@ -69,7 +73,7 @@ function buildPack(input: SeedPackInput): SeedPack {
     if (!nodeIds.has(source) || !nodeIds.has(target)) {
       throw new Error(`${input.stream}/${input.mode}: extra edge ${index + 1} references an unknown node`);
     }
-    edges.push({
+    addEdge({
       id: `${input.stream}-${input.mode === 'deep-dive' ? 'dd' : 'ex'}-extra-${index + 1}`,
       source,
       target,
@@ -77,7 +81,7 @@ function buildPack(input: SeedPackInput): SeedPack {
     });
   });
 
-  return {
+  const pack: SeedPack = {
     stream: input.stream,
     mode: input.mode,
     title: input.title,
@@ -87,6 +91,12 @@ function buildPack(input: SeedPackInput): SeedPack {
     nodes,
     edges,
   };
+
+  const errors = collectSeedIntegrityErrors(pack);
+  if (errors.length > 0) {
+    throw new Error(`${input.stream}/${input.mode}: ${errors.join('; ')}`);
+  }
+  return pack;
 }
 
 const packs: SeedPackInput[] = [
