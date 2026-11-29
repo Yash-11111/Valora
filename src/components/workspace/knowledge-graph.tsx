@@ -39,8 +39,6 @@ interface Props {
   onNodeClick: (nodeId: string) => void;
 }
 
-interface CanvasProps extends Props {}
-
 function FlowCanvas({
   nodes,
   edges,
@@ -49,14 +47,14 @@ function FlowCanvas({
   recommendedIds,
   familiarity,
   onNodeClick,
-}: CanvasProps) {
+}: Props) {
   const { fitView, setCenter } = useReactFlow<ConceptFlowNode, Edge>();
 
   const flowNodes = useMemo<ConceptFlowNode[]>(() => {
     const positions = new Map(layout.nodes.map((item) => [item.id, item]));
     return nodes.map((node) => {
       const position = positions.get(node.id);
-      const status: Familiarity = node.id === activeNodeId ? 'explored' : (familiarity[node.id] ?? 'unseen');
+      const status: Familiarity = familiarity[node.id] ?? 'unseen';
       return {
         id: node.id,
         type: 'concept' as const,

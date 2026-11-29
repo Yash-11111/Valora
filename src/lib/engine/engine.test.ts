@@ -1,6 +1,6 @@
 import { describe, expect, it } from 'vitest';
 import { getSeedPack } from '@/data/seeds';
-import type { LearnerState, SeedPack } from '@/lib/types';
+import type { LearnerState } from '@/lib/types';
 
 import { BUFFER_SIZE, BufferManager } from './buffer-manager';
 import { computeLayout } from './layout';

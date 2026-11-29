@@ -10,8 +10,6 @@ import scienceExplore from './science-explore.json';
 import technologyDeepDive from './technology-deep-dive.json';
 import technologyExplore from './technology-explore.json';
 
-type PackMap = Record<Mode, SeedPack>;
-
 const RAW_PACKS = {
   psychology: { 'deep-dive': psychologyDeepDive, explore: psychologyExplore },
   history: { 'deep-dive': historyDeepDive, explore: historyExplore },
@@ -72,40 +70,57 @@ export function canonicalizeId(value: string | null | undefined): string | null 
   return tail ?? null;
 }
 
-/** Resolves a topic from the URL into a node of the requested pack when possible. */
+/**
+ * Resolves a topic from the URL into a node of the requested pack.
+ *
+ * When a concept exists only in the other mode, we map it to the closest
+ * canonical node in the requested pack instead of returning a node the pack
+ * cannot render. This keeps mode switches stable and preserves progress.
+ */
 export function resolveTopic(
   topic: string | null | undefined,
   stream: Stream,
   mode: Mode,
 ): ValoraNode | null {
-  const canonical = canonicalizeId(topic);
   const pack = getSeedPack(stream, mode);
-  if (canonical) {
-    const inPack = pack.nodes.find((node) => node.id === canonical);
-    if (inPack) return inPack;
+  const canonical = canonicalizeId(topic);
 
-    const otherMode: Mode = mode === 'deep-dive' ? 'explore' : 'deep-dive';
-    const elsewhere = getSeedPack(stream, otherMode).nodes.find((node) => node.id === canonical);
-    if (elsewhere) return elsewhere;
-
-    for (const otherStream of Object.keys(RAW_PACKS) as Stream[]) {
-      for (const otherPackMode of ['deep-dive', 'explore'] as Mode[]) {
-        const match = getSeedPack(otherStream, otherPackMode).nodes.find(
-          (node) => node.id === canonical,
-        );
-        if (match) return match;
-      }
+  const findCanonical = (packs: SeedPack[]): ValoraNode | null => {
+    if (!canonical) return null;
+    for (const candidatePack of packs) {
+      const match = candidatePack.nodes.find((node) => node.id === canonical);
+      if (match) return match;
     }
-  }
+    return null;
+  };
 
-  const normalized = normalizeTitle(topic ?? '');
-  if (!normalized) return pack.nodes[0] ?? null;
-  return (
-    pack.nodes.find((node) => normalizeTitle(node.title) === normalized) ??
-    pack.nodes.find((node) => normalizeTitle(node.title).includes(normalized)) ??
-    pack.nodes[0] ??
-    null
+  const source =
+    findCanonical([pack]) ??
+    findCanonical(allSeedPacks()) ??
+    pack.nodes.find((node) => normalizeTitle(node.title) === normalizeTitle(topic ?? '')) ??
+    null;
+
+  if (!source) return pack.nodes[0] ?? null;
+
+  const inPack = pack.nodes.find((node) => node.id === source.id);
+  if (inPack) return inPack;
+
+  const exactTitle = pack.nodes.find(
+    (node) => normalizeTitle(node.title) === normalizeTitle(source.title),
   );
+  if (exactTitle) return exactTitle;
+
+  const sourceWords = new Set(normalizeTitle(source.title).split(' ').filter(Boolean));
+  const closest = pack.nodes
+    .map((node) => {
+      const titleWords = normalizeTitle(node.title).split(' ').filter(Boolean);
+      const overlap = titleWords.filter((word) => sourceWords.has(word)).length;
+      return { node, score: overlap };
+    })
+    .filter((item) => item.score > 0)
+    .sort((a, b) => b.score - a.score || a.node.title.localeCompare(b.node.title))[0];
+
+  return closest?.node ?? pack.nodes[0] ?? null;
 }
 
 export interface SearchEntry {

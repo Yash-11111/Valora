@@ -1,34 +1,172 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# VALORA
 
-## Getting Started
+VALORA is a local-first, deterministic visual knowledge explorer and adaptive learning app. MVP 1 ships four bundled streams — Psychology, History, Science, and Technology — with interactive graphs, guided reading, and learner state that stays entirely in the browser.
 
-First, run the development server:
+No account, backend, database, analytics, or live AI API is required.
+
+## Highlights
+
+- **Two ways to learn**
+  - **Explore:** a full-bleed force-directed graph with a floating 420px glass field-notes drawer.
+  - **Deep Dive:** a 50/50 dagre curriculum graph and study reader with progress, bookmarking, paper mode, and **Mark Understood & Next**.
+- **Deterministic engine:** local scoring for next concepts, seeded force layout, dagre layout, and a sliding 10-node lookahead buffer.
+- **Rich local content:** 8 zod-validated seed packs with summaries, connections, long-form deep dives, key terms, real-world examples, optional Wikimedia metadata, and canonical Wikipedia/YouTube links.
+- **Graceful search:** autocomplete over bundled concepts; unknown topics show nearby matches and Surprise Me instead of fabricated placeholders.
+- **Persistent progress:** visited nodes, understood nodes, bookmarks, paper preference, active stream/mode, and revealed frontier are saved to `localStorage`.
+- **Future-ready boundary:** `src/lib/expansion/` isolates the local provider behind an async `expandSubgraph()` API so an LLM-backed provider can be swapped in later without touching the UI.
+
+## Stack
+
+- Next.js 16 App Router
+- React 19
+- TypeScript
+- Tailwind CSS v4
+- `@xyflow/react` for the graph canvas
+- `dagre` and `d3-force` for deterministic layouts
+- `zod` for seed and state validation
+- `lucide-react` for icons
+- Vitest for engine tests
+- `tsx` for seed generation/validation scripts
+
+UI type uses Plus Jakarta Sans; long-form reading uses Newsreader.
+
+## Getting started
 
 ```bash
+npm install
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Open http://localhost:3000.
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+Production build:
 
-## Learn More
+```bash
+npm run build
+npm start
+```
 
-To learn more about Next.js, take a look at the following resources:
+## Scripts
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+| Script | Purpose |
+| --- | --- |
+| `npm run dev` | Start the Next.js development server. |
+| `npm run build` | Create an optimized production build. |
+| `npm start` | Serve a production build. |
+| `npm run typecheck` | Run TypeScript with no emit. |
+| `npm test` | Run the deterministic engine Vitest suite. |
+| `npm run validate:seeds` | Validate all generated seed packs against schema and integrity rules. |
+| `npx tsx scripts/generate-seeds.ts` | Regenerate committed JSON packs from the compact authoring modules. |
+| `npm run lint` | Run ESLint. |
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+## Project structure
 
-## Deploy on Vercel
+```text
+src/
+  app/
+    layout.tsx                 Root layout, fonts, provider, metadata
+    page.tsx                   Dashboard route
+    workspace/page.tsx         Suspense-wrapped workspace route
+    globals.css                Theme tokens and global styles
+  components/
+    dashboard/                 Search, stream cards, mode modal, dashboard shell
+    workspace/                 React Flow graph, custom nodes, readers, workspace shell
+  data/seeds/                  Generated JSON packs and registry/search index
+  lib/
+    types.ts                   Zod schemas, shared types, theme constants
+    engine/                    Recommender, layouts, buffer manager, tests
+    expansion/                 Provider boundary and local deterministic implementation
+    store/                     localStorage-backed React context
+scripts/
+  generate-seeds.ts            Seed pack generator
+  validate-seeds.ts            Seed pack validator
+  seed-data/                   Compact source modules for seed authoring
+```
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+## Seed data workflow
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+Generated JSON packs live in `src/data/seeds/`. The committed JSON is the runtime source of truth; the compact authoring modules live in `scripts/seed-data/`.
+
+1. Edit the relevant module in `scripts/seed-data/`.
+2. Regenerate packs:
+
+   ```bash
+   npx tsx scripts/generate-seeds.ts
+   ```
+
+3. Validate them:
+
+   ```bash
+   npm run validate:seeds
+   ```
+
+The current bundle contains:
+
+| Stream | Mode | Nodes | Edges |
+| --- | --- | ---: | ---: |
+| Psychology | Deep Dive | 40 | 50 |
+| Psychology | Explore | 34 | 49 |
+| History | Deep Dive | 40 | 52 |
+| History | Explore | 32 | 47 |
+| Science | Deep Dive | 40 | 54 |
+| Science | Explore | 32 | 49 |
+| Technology | Deep Dive | 40 | 53 |
+| Technology | Explore | 32 | 51 |
+
+Deep-dive packs are ordered curricula with 6–7 pillars. Explore packs are broader, cross-linked concept maps. Canonical IDs and aliases are shared across modes so progress survives mode switches.
+
+## Engine and expansion boundary
+
+`src/lib/engine/recommender.ts` scores candidates from graph edges, pillar overlap, difficulty distance, curriculum order, familiarity, and visited state. It returns 2–3 `{ nodeId, score, reason }` suggestions and exposes weights as options for deterministic tests.
+
+`BufferManager` hydrates exactly 10 nodes and slides that window as the learner advances. Layouts are computed only for revealed/buffered nodes, keeping the canvas focused and bounded.
+
+`src/lib/expansion/` defines:
+
+```ts
+interface ExpansionProvider {
+  readonly id: string;
+  expand(request: ExpansionRequest): Promise<ExpansionResult>;
+}
+```
+
+The current `LocalSeedProvider` returns nodes and edges from the bundled packs. A future remote or LLM-backed provider can be registered with `setExpansionProvider()`; callers continue to use `expandSubgraph()`.
+
+## Local persistence
+
+VALORA writes only two browser keys:
+
+| Key | Contents |
+| --- | --- |
+| `valora:graph:v1` | Active stream, mode, active node, revealed node IDs |
+| `valora:learner:v1` | Visited/understood/bookmarked nodes, familiarity, paper preference |
+
+**Reset journey** and **New journey** clear both keys and return to the dashboard. If storage is unavailable, the app continues with in-memory state.
+
+Media is presented locally: seed nodes include Wikimedia caption/alt metadata plus canonical Wikipedia and YouTube search links, but the app never fetches or embeds remote media at runtime.
+
+## Theme
+
+The canvas uses `#0B0D12` with a 24px `#1A1F2E` dot grid. Panels are `#13161F` with `#232838` borders and `#EAE6DF` text. Muted text is `#949BA8`.
+
+Stream accents:
+
+- Psychology: `#A78BFA`
+- History: `#FBBF24`
+- Science: `#34D399`
+- Technology: `#38BDF8`
+
+The reader supports Paper/Dark mode (`#F7F5F0` / `#1E1D1A`) and constrains long-form prose to `62ch` with 1.7 line height at 16px.
+
+## Verification
+
+The completed MVP 1 verification suite is:
+
+```bash
+npm run build
+npx tsc --noEmit
+npm run validate:seeds
+npm test
+```
+
+The `/workspace` route wraps its `useSearchParams()` view in `<Suspense>`, every React Flow wrapper has explicit parent dimensions, and `@xyflow/react/dist/style.css` is imported by the graph component.

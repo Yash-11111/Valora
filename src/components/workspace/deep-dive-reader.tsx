@@ -12,7 +12,7 @@ import { ReaderContent } from './reader-content';
 interface Props {
   node: ValoraNode;
   stream: Stream;
-  recommendations: Recommendation[];
+  recommendations: Array<Recommendation & { title?: string }>;
   visitedCount: number;
   totalCount: number;
   paperMode: boolean;
@@ -92,7 +92,7 @@ export function DeepDiveReader({
                 >
                   <span className="min-w-0">
                     <span className="text-ink block truncate text-sm font-medium">
-                      {rec.nodeId.split(':')[1]?.replace(/-/g, ' ') ?? rec.nodeId}
+                      {rec.title ?? rec.nodeId}
                     </span>
                     <span className="text-muted block truncate text-[11px]">{rec.reason}</span>
                   </span>

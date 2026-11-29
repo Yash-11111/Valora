@@ -1,7 +1,7 @@
 'use client';
 
 import { Handle, Position, type Node, type NodeProps } from '@xyflow/react';
-import { Check, Circle, Sparkles } from 'lucide-react';
+import { Check, CircleDot, Sparkles } from 'lucide-react';
 import type { Familiarity, Stream } from '@/lib/types';
 import { STREAM_ACCENTS } from '@/lib/types';
 
@@ -47,9 +47,9 @@ export function ConceptNode({ data }: NodeProps<ConceptFlowNode>) {
           <p className="text-muted mt-1 truncate text-[10px]">{data.pillar}</p>
         </div>
         {understood ? (
-          <Check className="h-3.5 w-3.5 shrink-0" style={{ color: accent }} aria-label="Understood" />
+          <CircleDot className="h-3.5 w-3.5 shrink-0" style={{ color: accent }} aria-label="Understood" />
         ) : visited ? (
-          <Circle className="text-muted h-3 w-3 shrink-0" aria-label="Visited" />
+          <Check className="text-muted h-3.5 w-3.5 shrink-0" aria-label="Visited" />
         ) : data.isRecommended ? (
           <Sparkles className="h-3.5 w-3.5 shrink-0" style={{ color: accent }} aria-label="Recommended" />
         ) : null}

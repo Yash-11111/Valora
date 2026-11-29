@@ -2,12 +2,7 @@
 
 import { useMemo, useRef, useState } from 'react';
 import { ArrowRight, Search, Sparkles } from 'lucide-react';
-import {
-  closestMatches,
-  findConcepts,
-  randomConcept,
-  type SearchEntry,
-} from '@/data/seeds';
+import { closestMatches, findConcepts, type SearchEntry } from '@/data/seeds';
 import { STREAM_ACCENTS } from '@/lib/types';
 import type { Stream } from '@/lib/types';
 

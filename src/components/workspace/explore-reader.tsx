@@ -7,7 +7,7 @@ import { ReaderContent } from './reader-content';
 interface Props {
   node: ValoraNode;
   stream: Stream;
-  recommendations: Recommendation[];
+  recommendations: Array<Recommendation & { title?: string }>;
   paperMode: boolean;
   bookmarked: boolean;
   onTogglePaper: () => void;
@@ -67,7 +67,7 @@ export function ExploreReader({
                 className="border-line hover:border-current flex w-full items-center justify-between rounded-xl border px-3 py-2.5 text-left transition-colors"
               >
                 <span className="min-w-0">
-                  <span className="text-ink block truncate text-sm font-medium">{rec.nodeId.split(':')[1]?.replace(/-/g, ' ') ?? rec.nodeId}</span>
+                  <span className="text-ink block truncate text-sm font-medium">{rec.title ?? rec.nodeId}</span>
                   <span className="text-muted block truncate text-[11px]">{rec.reason}</span>
                 </span>
                 <ArrowUpRight className="text-muted h-4 w-4 shrink-0" aria-hidden />

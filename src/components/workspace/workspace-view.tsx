@@ -97,6 +97,10 @@ export function WorkspaceView() {
 
   const accent = STREAM_ACCENTS[stream];
   const { pack, nodes, edges, layout, activeNode, recommendations, visitedCount } = derived;
+  const enrichedRecommendations = recommendations.map((rec) => ({
+    ...rec,
+    title: pack.nodes.find((node) => node.id === rec.nodeId)?.title,
+  }));
 
   return (
     <main className="flex h-screen min-h-0 flex-col overflow-hidden bg-canvas">
@@ -148,7 +152,7 @@ export function WorkspaceView() {
             <DeepDiveReader
               node={activeNode}
               stream={stream}
-              recommendations={recommendations}
+              recommendations={enrichedRecommendations}
               visitedCount={visitedCount}
               totalCount={pack.nodes.length}
               paperMode={learner.paperMode}
@@ -178,7 +182,7 @@ export function WorkspaceView() {
           <ExploreReader
             node={activeNode}
             stream={stream}
-            recommendations={recommendations}
+            recommendations={enrichedRecommendations}
             paperMode={learner.paperMode}
             bookmarked={learner.bookmarkedNodeIds.includes(activeNode.id)}
             onTogglePaper={() => setPaperMode(!learner.paperMode)}
