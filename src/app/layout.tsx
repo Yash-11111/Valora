@@ -1,5 +1,6 @@
 import type { Metadata } from 'next';
 import { Newsreader, Plus_Jakarta_Sans } from 'next/font/google';
+import { ValoraProvider } from '@/lib/store/valora-context';
 import './globals.css';
 
 const jakarta = Plus_Jakarta_Sans({
@@ -27,7 +28,9 @@ export default function RootLayout({
 }>) {
   return (
     <html lang="en" className={`${jakarta.variable} ${newsreader.variable}`}>
-      <body className="min-h-screen bg-canvas text-ink antialiased">{children}</body>
+      <body className="min-h-screen bg-canvas text-ink antialiased">
+        <ValoraProvider>{children}</ValoraProvider>
+      </body>
     </html>
   );
 }
