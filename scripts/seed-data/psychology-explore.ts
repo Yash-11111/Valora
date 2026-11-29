@@ -366,6 +366,9 @@ export const psychologyExplore: SeedPackInput = {
   extraEdges: [
     ['psychology:behavioral-economics', 'psychology:nudge-theory', 'application_of'],
     ['psychology:behavioral-economics', 'psychology:behavioral-finance', 'derived_from'],
+    ['psychology:behavioral-economics', 'psychology:decision-fatigue', 'related_to'],
+    ['psychology:behavioral-economics', 'psychology:stress-and-health', 'related_to'],
+    ['psychology:behavioral-economics', 'psychology:cultural-psychology', 'related_to'],
     ['psychology:decision-fatigue', 'psychology:ai-and-human-judgment', 'related_to'],
     ['psychology:emotion-and-memory', 'psychology:trauma-and-resilience', 'related_to'],
     ['psychology:stress-and-health', 'psychology:trauma-and-resilience', 'related_to'],

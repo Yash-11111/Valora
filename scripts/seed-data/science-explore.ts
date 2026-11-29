@@ -345,6 +345,9 @@ export const scienceExplore: SeedPackInput = {
   extraEdges: [
     ['science:complex-systems', 'science:chaos-theory', 'derived_from'],
     ['science:complex-systems', 'science:network-science', 'application_of'],
+    ['science:complex-systems', 'science:information-theory', 'related_to'],
+    ['science:complex-systems', 'science:mathematical-modeling', 'application_of'],
+    ['science:complex-systems', 'science:epidemiology', 'related_to'],
     ['science:information-theory', 'science:quantum-computing', 'related_to'],
     ['science:mathematical-modeling', 'science:epidemiology', 'application_of'],
     ['science:epidemiology', 'science:public-health', 'application_of'],

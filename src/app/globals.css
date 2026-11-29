@@ -23,12 +23,14 @@
 html,
 body {
   height: 100%;
+  overflow-x: hidden;
 }
 
 body {
   background-color: #0b0d12;
   color: #eae6df;
   font-family: var(--font-jakarta), ui-sans-serif, system-ui, sans-serif;
+  -webkit-tap-highlight-color: transparent;
 }
 
 ::selection {
@@ -60,6 +62,10 @@ body {
 .valora-scroll::-webkit-scrollbar-thumb {
   background: #232838;
   border-radius: 999px;
+}
+
+.valora-safe-bottom {
+  padding-bottom: max(0.75rem, env(safe-area-inset-bottom));
 }
 
 @keyframes valora-drift {
@@ -103,6 +109,13 @@ body {
 .react-flow__handle {
   opacity: 0;
   pointer-events: none;
+}
+
+@media (max-width: 640px) {
+  .react-flow__controls-button {
+    width: 28px;
+    height: 28px;
+  }
 }
 
 @media (prefers-reduced-motion: reduce) {

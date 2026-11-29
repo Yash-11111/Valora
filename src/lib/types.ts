@@ -135,10 +135,10 @@ export const STREAM_HOOKS: Record<Stream, string> = {
 };
 
 export const EDGE_LABELS: Record<EdgeKind, string> = {
-  prerequisite_of: 'Prerequisite of',
+  prerequisite_of: 'Prerequisite',
   part_of: 'Part of',
   derived_from: 'Derived from',
-  application_of: 'Application of',
+  application_of: 'Applied in',
   related_to: 'Related to',
 };
 
@@ -149,6 +149,12 @@ export const EDGE_COLORS: Record<EdgeKind, string> = {
   application_of: '#FBBF24',
   related_to: '#5B6478',
 };
+
+export const EDGE_LEGEND = EDGE_KINDS.map((kind) => ({
+  kind,
+  label: EDGE_LABELS[kind],
+  color: EDGE_COLORS[kind],
+}));
 
 export function isStream(value: string | null | undefined): value is Stream {
   return !!value && (STREAMS as readonly string[]).includes(value);

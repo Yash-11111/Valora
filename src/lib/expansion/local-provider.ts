@@ -7,7 +7,15 @@ export class LocalSeedProvider implements ExpansionProvider {
 
   async expand(request: ExpansionRequest): Promise<ExpansionResult> {
     const manager = new BufferManager(request.pack);
-    const nodeIds = manager.hydrate(request.activeNodeId);
+
+    if (request.mode === 'explore' && request.revealedNodeIds.length > 0) {
+      manager.restore(request.revealedNodeIds);
+      manager.advance(request.activeNodeId);
+    } else {
+      manager.hydrate(request.activeNodeId);
+    }
+
+    const nodeIds = manager.current();
     const allowed = new Set(nodeIds);
     const edges = request.pack.edges.filter(
       (edge) => allowed.has(edge.source) && allowed.has(edge.target),

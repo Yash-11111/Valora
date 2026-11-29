@@ -1250,102 +1250,114 @@
     },
     {
       "id": "technology-ex-extra-3",
+      "source": "technology:knowledge-graphs",
+      "target": "technology:computational-thinking",
+      "kind": "related_to"
+    },
+    {
+      "id": "technology-ex-extra-4",
+      "source": "technology:knowledge-graphs",
+      "target": "technology:data-science",
+      "kind": "derived_from"
+    },
+    {
+      "id": "technology-ex-extra-5",
       "source": "technology:technology-and-society",
       "target": "technology:platform-economics",
       "kind": "related_to"
     },
     {
-      "id": "technology-ex-extra-4",
+      "id": "technology-ex-extra-6",
       "source": "technology:ethics-of-ai",
       "target": "technology:ai-alignment",
       "kind": "related_to"
     },
     {
-      "id": "technology-ex-extra-5",
+      "id": "technology-ex-extra-7",
       "source": "technology:human-centered-design",
       "target": "technology:human-data-interaction",
       "kind": "application_of"
     },
     {
-      "id": "technology-ex-extra-6",
+      "id": "technology-ex-extra-8",
       "source": "technology:open-source",
       "target": "technology:standards-and-protocols",
       "kind": "related_to"
     },
     {
-      "id": "technology-ex-extra-7",
+      "id": "technology-ex-extra-9",
       "source": "technology:computational-thinking",
       "target": "technology:data-science",
       "kind": "derived_from"
     },
     {
-      "id": "technology-ex-extra-8",
+      "id": "technology-ex-extra-10",
       "source": "technology:visualization",
       "target": "technology:human-data-interaction",
       "kind": "related_to"
     },
     {
-      "id": "technology-ex-extra-9",
+      "id": "technology-ex-extra-11",
       "source": "technology:search-engines",
       "target": "technology:recommender-systems",
       "kind": "related_to"
     },
     {
-      "id": "technology-ex-extra-10",
+      "id": "technology-ex-extra-12",
       "source": "technology:platform-economics",
       "target": "technology:future-of-work",
       "kind": "derived_from"
     },
     {
-      "id": "technology-ex-extra-11",
+      "id": "technology-ex-extra-13",
       "source": "technology:software-architecture",
       "target": "technology:devops",
       "kind": "application_of"
     },
     {
-      "id": "technology-ex-extra-12",
+      "id": "technology-ex-extra-14",
       "source": "technology:cloud-computing",
       "target": "technology:edge-computing",
       "kind": "related_to"
     },
     {
-      "id": "technology-ex-extra-13",
+      "id": "technology-ex-extra-15",
       "source": "technology:cybersecurity",
       "target": "technology:privacy-engineering",
       "kind": "related_to"
     },
     {
-      "id": "technology-ex-extra-14",
+      "id": "technology-ex-extra-16",
       "source": "technology:blockchain",
       "target": "technology:standards-and-protocols",
       "kind": "related_to"
     },
     {
-      "id": "technology-ex-extra-15",
+      "id": "technology-ex-extra-17",
       "source": "technology:robotics",
       "target": "technology:human-robot-interaction",
       "kind": "application_of"
     },
     {
-      "id": "technology-ex-extra-16",
+      "id": "technology-ex-extra-18",
       "source": "technology:generative-ai",
       "target": "technology:explainable-ai",
       "kind": "related_to"
     },
     {
-      "id": "technology-ex-extra-17",
+      "id": "technology-ex-extra-19",
       "source": "technology:quantum-computing",
       "target": "technology:biocomputing",
       "kind": "related_to"
     },
     {
-      "id": "technology-ex-extra-18",
+      "id": "technology-ex-extra-20",
       "source": "technology:digital-divide",
       "target": "technology:future-of-work",
       "kind": "related_to"
     },
     {
-      "id": "technology-ex-extra-19",
+      "id": "technology-ex-extra-21",
       "source": "technology:systems-thinking",
       "target": "technology:technology-and-society",
       "kind": "application_of"

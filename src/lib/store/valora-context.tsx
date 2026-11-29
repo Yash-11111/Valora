@@ -69,6 +69,9 @@ export function ValoraProvider({ children }: { children: React.ReactNode }) {
     if (currentGraph.stream) {
       const pack = getSeedPack(currentGraph.stream, currentGraph.mode);
       const manager = new BufferManager(pack);
+      if (currentGraph.mode === 'explore' && currentGraph.revealedNodeIds.length > 0) {
+        manager.restore(currentGraph.revealedNodeIds);
+      }
       const revealed = manager.advance(canonical);
       persistGraph({ ...currentGraph, activeNodeId: canonical, revealedNodeIds: revealed });
     }
@@ -114,6 +117,9 @@ export function ValoraProvider({ children }: { children: React.ReactNode }) {
           : { ...understoodLearner.familiarity, [next.nodeId]: 'explored' },
       };
       const manager = new BufferManager(pack);
+      if (currentGraph.mode === 'explore' && currentGraph.revealedNodeIds.length > 0) {
+        manager.restore(currentGraph.revealedNodeIds);
+      }
       persistGraph({
         ...currentGraph,
         activeNodeId: next.nodeId,

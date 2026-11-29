@@ -1329,78 +1329,96 @@
     },
     {
       "id": "psychology-ex-extra-3",
+      "source": "psychology:behavioral-economics",
+      "target": "psychology:decision-fatigue",
+      "kind": "related_to"
+    },
+    {
+      "id": "psychology-ex-extra-4",
+      "source": "psychology:behavioral-economics",
+      "target": "psychology:stress-and-health",
+      "kind": "related_to"
+    },
+    {
+      "id": "psychology-ex-extra-5",
+      "source": "psychology:behavioral-economics",
+      "target": "psychology:cultural-psychology",
+      "kind": "related_to"
+    },
+    {
+      "id": "psychology-ex-extra-6",
       "source": "psychology:decision-fatigue",
       "target": "psychology:ai-and-human-judgment",
       "kind": "related_to"
     },
     {
-      "id": "psychology-ex-extra-4",
+      "id": "psychology-ex-extra-7",
       "source": "psychology:emotion-and-memory",
       "target": "psychology:trauma-and-resilience",
       "kind": "related_to"
     },
     {
-      "id": "psychology-ex-extra-5",
+      "id": "psychology-ex-extra-8",
       "source": "psychology:stress-and-health",
       "target": "psychology:trauma-and-resilience",
       "kind": "related_to"
     },
     {
-      "id": "psychology-ex-extra-6",
+      "id": "psychology-ex-extra-9",
       "source": "psychology:cultural-psychology",
       "target": "psychology:language-and-thought",
       "kind": "derived_from"
     },
     {
-      "id": "psychology-ex-extra-7",
+      "id": "psychology-ex-extra-10",
       "source": "psychology:psychology-of-belief",
       "target": "psychology:research-replication",
       "kind": "related_to"
     },
     {
-      "id": "psychology-ex-extra-8",
+      "id": "psychology-ex-extra-11",
       "source": "psychology:crowd-behavior",
       "target": "psychology:social-networks",
       "kind": "application_of"
     },
     {
-      "id": "psychology-ex-extra-9",
+      "id": "psychology-ex-extra-12",
       "source": "psychology:empathy",
       "target": "psychology:clinical-neuroscience",
       "kind": "related_to"
     },
     {
-      "id": "psychology-ex-extra-10",
+      "id": "psychology-ex-extra-13",
       "source": "psychology:trust",
       "target": "psychology:behavioral-finance",
       "kind": "related_to"
     },
     {
-      "id": "psychology-ex-extra-11",
+      "id": "psychology-ex-extra-14",
       "source": "psychology:creativity",
       "target": "psychology:design-psychology",
       "kind": "application_of"
     },
     {
-      "id": "psychology-ex-extra-12",
+      "id": "psychology-ex-extra-15",
       "source": "psychology:motivation",
       "target": "psychology:memory-and-education",
       "kind": "application_of"
     },
     {
-      "id": "psychology-ex-extra-13",
+      "id": "psychology-ex-extra-16",
       "source": "psychology:self-concept",
       "target": "psychology:negotiation-of-identity",
       "kind": "derived_from"
     },
     {
-      "id": "psychology-ex-extra-14",
+      "id": "psychology-ex-extra-17",
       "source": "psychology:placebo-effect",
       "target": "psychology:clinical-neuroscience",
       "kind": "related_to"
     },
     {
-      "id": "psychology-ex-extra-15",
+      "id": "psychology-ex-extra-18",
       "source": "psychology:psychometrics",
       "target": "psychology:research-replication",
       "kind": "related_to"

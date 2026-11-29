@@ -1245,78 +1245,96 @@
     },
     {
       "id": "history-ex-extra-3",
+      "source": "history:geopolitics",
+      "target": "history:behavioral-economics",
+      "kind": "related_to"
+    },
+    {
+      "id": "history-ex-extra-4",
+      "source": "history:geopolitics",
+      "target": "history:nationalism",
+      "kind": "derived_from"
+    },
+    {
+      "id": "history-ex-extra-5",
+      "source": "history:geopolitics",
+      "target": "history:capitalism",
+      "kind": "related_to"
+    },
+    {
+      "id": "history-ex-extra-6",
       "source": "history:behavioral-economics",
       "target": "history:capitalism",
       "kind": "related_to"
     },
     {
-      "id": "history-ex-extra-4",
+      "id": "history-ex-extra-7",
       "source": "history:history-of-science",
       "target": "history:medicine-history",
       "kind": "related_to"
     },
     {
-      "id": "history-ex-extra-5",
+      "id": "history-ex-extra-8",
       "source": "history:environmental-history",
       "target": "history:urbanization",
       "kind": "related_to"
     },
     {
-      "id": "history-ex-extra-6",
+      "id": "history-ex-extra-9",
       "source": "history:migration",
       "target": "history:globalization-and-culture",
       "kind": "derived_from"
     },
     {
-      "id": "history-ex-extra-7",
+      "id": "history-ex-extra-10",
       "source": "history:epidemics",
       "target": "history:historical-demography",
       "kind": "application_of"
     },
     {
-      "id": "history-ex-extra-8",
+      "id": "history-ex-extra-11",
       "source": "history:printing-revolution",
       "target": "history:education-history",
       "kind": "application_of"
     },
     {
-      "id": "history-ex-extra-9",
+      "id": "history-ex-extra-12",
       "source": "history:colonialism",
       "target": "history:slavery",
       "kind": "related_to"
     },
     {
-      "id": "history-ex-extra-10",
+      "id": "history-ex-extra-13",
       "source": "history:capitalism",
       "target": "history:labor-movements",
       "kind": "derived_from"
     },
     {
-      "id": "history-ex-extra-11",
+      "id": "history-ex-extra-14",
       "source": "history:archives-and-power",
       "target": "history:oral-history",
       "kind": "related_to"
     },
     {
-      "id": "history-ex-extra-12",
+      "id": "history-ex-extra-15",
       "source": "history:memory-politics",
       "target": "history:nationalism",
       "kind": "application_of"
     },
     {
-      "id": "history-ex-extra-13",
+      "id": "history-ex-extra-16",
       "source": "history:intelligence-history",
       "target": "history:technology-and-war",
       "kind": "related_to"
     },
     {
-      "id": "history-ex-extra-14",
+      "id": "history-ex-extra-17",
       "source": "history:digital-humanities",
       "target": "history:archives-and-power",
       "kind": "application_of"
     },
     {
-      "id": "history-ex-extra-15",
+      "id": "history-ex-extra-18",
       "source": "history:ancient-economy",
       "target": "history:law-and-society",
       "kind": "related_to"

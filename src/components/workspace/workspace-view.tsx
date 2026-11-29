@@ -1,9 +1,9 @@
 'use client';
 
-import { useCallback, useEffect, useMemo } from 'react';
+import { useCallback, useEffect, useMemo, useState } from 'react';
 import Link from 'next/link';
 import { useRouter, useSearchParams } from 'next/navigation';
-import { ArrowLeft, RotateCcw } from 'lucide-react';
+import { ArrowLeft, Compass, Layers, RotateCcw } from 'lucide-react';
 import { getSeedPack, resolveTopic } from '@/data/seeds';
 import { BufferManager } from '@/lib/engine/buffer-manager';
 import { computeLayout } from '@/lib/engine/layout';
@@ -14,6 +14,8 @@ import type { Mode, Stream } from '@/lib/types';
 import { DeepDiveReader } from './deep-dive-reader';
 import { ExploreReader } from './explore-reader';
 import { KnowledgeGraph } from './knowledge-graph';
+
+type DeepDiveView = 'graph' | 'reader';
 
 export function WorkspaceView() {
   const router = useRouter();
@@ -33,6 +35,7 @@ export function WorkspaceView() {
     setPaperMode,
     resetJourney,
   } = useValora();
+  const [deepDiveView, setDeepDiveView] = useState<DeepDiveView>('graph');
 
   const paramsKey = `${streamParam ?? ''}|${modeParam ?? ''}|${topicParam ?? ''}`;
 
@@ -55,14 +58,15 @@ export function WorkspaceView() {
     const allowed = new Set(revealedIds);
     const nodes = pack.nodes.filter((node) => allowed.has(node.id));
     const edges = pack.edges.filter((edge) => allowed.has(edge.source) && allowed.has(edge.target));
-    const layout = computeLayout(mode, nodes, edges);
-    const activeNodeId =
+    const selectedId =
       (graph.stream === stream && graph.activeNodeId && allowed.has(graph.activeNodeId)
         ? graph.activeNodeId
         : null) ??
       topicNode?.id ??
       pack.entryNodeId;
-    const activeNode = pack.nodes.find((node) => node.id === activeNodeId) ?? pack.nodes[0];
+    const activeNode = pack.nodes.find((node) => node.id === selectedId) ?? pack.nodes[0];
+    const activeNodeId = activeNode?.id ?? pack.entryNodeId;
+    const layout = computeLayout(mode, nodes, edges, activeNodeId);
     const recommendations = activeNode
       ? recommendNext(pack, activeNode.id, learner, { limit: 3 })
       : [];
@@ -80,6 +84,19 @@ export function WorkspaceView() {
     });
     router.push(`/workspace?${params.toString()}`);
   }, [derived, router, stream]);
+
+  const handleModeChange = useCallback(
+    (nextMode: Mode) => {
+      if (!stream || !derived || nextMode === mode) return;
+      const params = new URLSearchParams({
+        stream,
+        mode: nextMode,
+        topic: topicParam || derived.activeNode.id,
+      });
+      router.push(`/workspace?${params.toString()}`);
+    },
+    [derived, mode, router, stream, topicParam],
+  );
 
   if (!stream || !derived) {
     return (
@@ -101,88 +118,152 @@ export function WorkspaceView() {
     ...rec,
     title: pack.nodes.find((node) => node.id === rec.nodeId)?.title,
   }));
+  const recommendationReasons = Object.fromEntries(
+    recommendations.map((rec) => [rec.nodeId, rec.reason]),
+  );
+  const recommendedIds = recommendations.map((rec) => rec.nodeId);
+
+  const graphPanel = (
+    <div className="relative h-full w-full min-h-0">
+      <KnowledgeGraph
+        stream={stream}
+        mode={mode}
+        nodes={nodes}
+        edges={edges}
+        layout={layout}
+        activeNodeId={activeNode.id}
+        recommendedIds={recommendedIds}
+        recommendationReasons={recommendationReasons}
+        familiarity={learner.familiarity}
+        onNodeClick={focusNode}
+      />
+    </div>
+  );
 
   return (
-    <main className="flex h-screen min-h-0 flex-col overflow-hidden bg-canvas">
-      <header className="border-line flex h-16 shrink-0 items-center justify-between border-b px-5">
-        <div className="flex min-w-0 items-center gap-4">
-          <Link href="/" aria-label="Back to dashboard" className="text-muted hover:text-ink shrink-0">
+    <main className="flex h-[100dvh] min-h-0 flex-col overflow-hidden bg-canvas">
+      <header className="border-line flex min-h-14 shrink-0 flex-wrap items-center justify-between gap-x-3 gap-y-2 border-b px-3 py-2 sm:h-16 sm:flex-nowrap sm:px-5 sm:py-0">
+        <div className="flex min-w-0 items-center gap-2">
+          <Link
+            href="/"
+            aria-label="Back to dashboard"
+            className="text-muted hover:text-ink flex h-10 w-10 shrink-0 items-center justify-center rounded-lg"
+          >
             <ArrowLeft className="h-5 w-5" />
           </Link>
           <div className="min-w-0">
-            <div className="flex items-center gap-2">
-              <span className="h-2 w-2 rounded-full" style={{ backgroundColor: accent }} />
-              <span className="truncate text-sm font-semibold">{stream[0].toUpperCase() + stream.slice(1)}</span>
-              <span className="text-muted text-xs">/ {mode === 'deep-dive' ? 'Deep Dive' : 'Explore'}</span>
+            <div className="flex min-w-0 items-center gap-2">
+              <span className="h-2 w-2 shrink-0 rounded-full" style={{ backgroundColor: accent }} />
+              <span className="truncate text-sm font-semibold">
+                {stream[0].toUpperCase() + stream.slice(1)}
+              </span>
             </div>
-            <p className="text-muted truncate text-[11px]">
-              {nodes.length} nodes in view · {visitedCount}/{pack.nodes.length} explored
+            <p className="text-muted truncate text-[11px] tabular-nums">
+              <span className="text-ink font-semibold">{visitedCount}</span> / {pack.nodes.length} explored
             </p>
           </div>
         </div>
-        <button
-          type="button"
-          onClick={() => {
-            resetJourney();
-            router.push('/');
-          }}
-          className="border-line text-muted hover:text-ink flex shrink-0 items-center gap-2 rounded-lg border px-3 py-2 text-xs transition-colors"
-        >
-          <RotateCcw className="h-3.5 w-3.5" aria-hidden />
-          New journey
-        </button>
+
+        <div className="flex shrink-0 items-center gap-1.5">
+          <div
+            role="group"
+            aria-label="Learning mode"
+            className="border-line flex items-center rounded-xl border bg-panel/70 p-0.5"
+          >
+            {(
+              [
+                { id: 'explore' as Mode, label: 'Explore', Icon: Compass },
+                { id: 'deep-dive' as Mode, label: 'Deep Dive', Icon: Layers },
+              ]
+            ).map(({ id, label, Icon }) => (
+              <button
+                key={id}
+                type="button"
+                onClick={() => handleModeChange(id)}
+                aria-label={`Switch to ${label} mode`}
+                aria-pressed={mode === id}
+                className={`flex min-h-[36px] items-center gap-1.5 rounded-lg px-2.5 text-xs font-medium transition-colors sm:min-h-[38px] sm:px-3 ${
+                  mode === id ? 'bg-line/80 text-ink' : 'text-muted hover:text-ink'
+                }`}
+              >
+                <Icon className="h-3.5 w-3.5" aria-hidden />
+                <span className="hidden min-[400px]:inline">{label}</span>
+              </button>
+            ))}
+          </div>
+          <button
+            type="button"
+            onClick={() => {
+              resetJourney();
+              router.push('/');
+            }}
+            aria-label="Reset journey"
+            className="border-line text-muted hover:text-ink flex min-h-[36px] items-center gap-1.5 rounded-lg border px-2.5 text-xs transition-colors sm:min-h-[38px]"
+          >
+            <RotateCcw className="h-3.5 w-3.5" aria-hidden />
+            <span className="hidden sm:inline">Reset</span>
+          </button>
+        </div>
       </header>
 
       {mode === 'deep-dive' ? (
-        <div className="grid min-h-0 flex-1 grid-cols-1 md:grid-cols-2">
-          <div className="relative h-full w-full min-h-0">
-            <KnowledgeGraph
-              stream={stream}
-              mode={mode}
-              nodes={nodes}
-              edges={edges}
-              layout={layout}
-              activeNodeId={activeNode.id}
-              recommendedIds={recommendations.map((rec) => rec.nodeId)}
-              familiarity={learner.familiarity}
-              onNodeClick={focusNode}
-            />
+        <>
+          <div className="border-line flex shrink-0 items-center gap-1 border-b px-3 py-2 lg:hidden">
+            {(
+              [
+                { id: 'graph' as DeepDiveView, label: 'Graph View' },
+                { id: 'reader' as DeepDiveView, label: 'Study Reader' },
+              ]
+            ).map(({ id, label }) => (
+              <button
+                key={id}
+                type="button"
+                onClick={() => setDeepDiveView(id)}
+                aria-pressed={deepDiveView === id}
+                className={`min-h-[44px] flex-1 rounded-lg px-3 text-xs font-semibold transition-colors ${
+                  deepDiveView === id ? 'bg-line/80 text-ink' : 'text-muted'
+                }`}
+              >
+                {label}
+              </button>
+            ))}
           </div>
-          <div className="border-line h-full w-full min-h-0 border-l">
-            <DeepDiveReader
-              node={activeNode}
-              stream={stream}
-              recommendations={enrichedRecommendations}
-              visitedCount={visitedCount}
-              totalCount={pack.nodes.length}
-              paperMode={learner.paperMode}
-              bookmarked={learner.bookmarkedNodeIds.includes(activeNode.id)}
-              onTogglePaper={() => setPaperMode(!learner.paperMode)}
-              onToggleBookmark={() => toggleBookmark(activeNode.id)}
-              onFocus={focusNode}
-              onMarkUnderstood={() => markUnderstood(activeNode.id)}
-            />
+          <div className="grid min-h-0 flex-1 grid-cols-1 lg:grid-cols-2">
+            <div
+              className={`${deepDiveView === 'graph' ? 'flex' : 'hidden'} h-full w-full min-h-0 lg:flex`}
+            >
+              {graphPanel}
+            </div>
+            <div
+              className={`${deepDiveView === 'reader' ? 'flex' : 'hidden'} h-full w-full min-h-0 border-line lg:flex lg:border-l`}
+            >
+              <DeepDiveReader
+                node={activeNode}
+                stream={stream}
+                recommendations={enrichedRecommendations}
+                visitedCount={visitedCount}
+                totalCount={pack.nodes.length}
+                paperMode={learner.paperMode}
+                bookmarked={learner.bookmarkedNodeIds.includes(activeNode.id)}
+                onTogglePaper={() => setPaperMode(!learner.paperMode)}
+                onToggleBookmark={() => toggleBookmark(activeNode.id)}
+                onFocus={focusNode}
+                onMarkUnderstood={() => markUnderstood(activeNode.id)}
+              />
+            </div>
           </div>
-        </div>
+        </>
       ) : (
         <div className="relative min-h-0 flex-1">
-          <div className="absolute inset-0">
-            <KnowledgeGraph
-              stream={stream}
-              mode={mode}
-              nodes={nodes}
-              edges={edges}
-              layout={layout}
-              activeNodeId={activeNode.id}
-              recommendedIds={recommendations.map((rec) => rec.nodeId)}
-              familiarity={learner.familiarity}
-              onNodeClick={focusNode}
-            />
-          </div>
+          <div className="absolute inset-0">{graphPanel}</div>
           <ExploreReader
+            key={activeNode.id}
             node={activeNode}
             stream={stream}
             recommendations={enrichedRecommendations}
+            visitedCount={visitedCount}
+            totalCount={pack.nodes.length}
+            entryNodeId={pack.entryNodeId}
             paperMode={learner.paperMode}
             bookmarked={learner.bookmarkedNodeIds.includes(activeNode.id)}
             onTogglePaper={() => setPaperMode(!learner.paperMode)}

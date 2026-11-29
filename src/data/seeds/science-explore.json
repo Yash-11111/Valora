@@ -1250,90 +1250,108 @@
     },
     {
       "id": "science-ex-extra-3",
+      "source": "science:complex-systems",
+      "target": "science:information-theory",
+      "kind": "related_to"
+    },
+    {
+      "id": "science-ex-extra-4",
+      "source": "science:complex-systems",
+      "target": "science:mathematical-modeling",
+      "kind": "application_of"
+    },
+    {
+      "id": "science-ex-extra-5",
+      "source": "science:complex-systems",
+      "target": "science:epidemiology",
+      "kind": "related_to"
+    },
+    {
+      "id": "science-ex-extra-6",
       "source": "science:information-theory",
       "target": "science:quantum-computing",
       "kind": "related_to"
     },
     {
-      "id": "science-ex-extra-4",
+      "id": "science-ex-extra-7",
       "source": "science:mathematical-modeling",
       "target": "science:epidemiology",
       "kind": "application_of"
     },
     {
-      "id": "science-ex-extra-5",
+      "id": "science-ex-extra-8",
       "source": "science:epidemiology",
       "target": "science:public-health",
       "kind": "application_of"
     },
     {
-      "id": "science-ex-extra-6",
+      "id": "science-ex-extra-9",
       "source": "science:measurement-in-medicine",
       "target": "science:public-health",
       "kind": "related_to"
     },
     {
-      "id": "science-ex-extra-7",
+      "id": "science-ex-extra-10",
       "source": "science:behavioral-ecology",
       "target": "science:neuroscience-of-decision",
       "kind": "related_to"
     },
     {
-      "id": "science-ex-extra-8",
+      "id": "science-ex-extra-11",
       "source": "science:biotechnology",
       "target": "science:synthetic-biology",
       "kind": "derived_from"
     },
     {
-      "id": "science-ex-extra-9",
+      "id": "science-ex-extra-12",
       "source": "science:genomics",
       "target": "science:synthetic-biology",
       "kind": "prerequisite_of"
     },
     {
-      "id": "science-ex-extra-10",
+      "id": "science-ex-extra-13",
       "source": "science:planetary-science",
       "target": "science:astrobiology",
       "kind": "application_of"
     },
     {
-      "id": "science-ex-extra-11",
+      "id": "science-ex-extra-14",
       "source": "science:exoplanets",
       "target": "science:astrobiology",
       "kind": "application_of"
     },
     {
-      "id": "science-ex-extra-12",
+      "id": "science-ex-extra-15",
       "source": "science:dark-matter",
       "target": "science:quantum-biology",
       "kind": "related_to"
     },
     {
-      "id": "science-ex-extra-13",
+      "id": "science-ex-extra-16",
       "source": "science:nanotechnology",
       "target": "science:materials-science",
       "kind": "application_of"
     },
     {
-      "id": "science-ex-extra-14",
+      "id": "science-ex-extra-17",
       "source": "science:carbon-cycle",
       "target": "science:renewable-energy",
       "kind": "related_to"
     },
     {
-      "id": "science-ex-extra-15",
+      "id": "science-ex-extra-18",
       "source": "science:ocean-science",
       "target": "science:extinction-events",
       "kind": "related_to"
     },
     {
-      "id": "science-ex-extra-16",
+      "id": "science-ex-extra-19",
       "source": "science:science-communication",
       "target": "science:reproducibility-crisis",
       "kind": "related_to"
     },
     {
-      "id": "science-ex-extra-17",
+      "id": "science-ex-extra-20",
       "source": "science:quantum-biology",
       "target": "science:quantum-computing",
       "kind": "related_to"

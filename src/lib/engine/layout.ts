@@ -1,13 +1,10 @@
 import {
-  forceCenter,
   forceCollide,
-  forceLink,
-  forceManyBody,
   forceSimulation,
   forceX,
   forceY,
+  type SimulationNodeDatum,
 } from 'd3-force';
-import type { SimulationLinkDatum, SimulationNodeDatum } from 'd3-force';
 import dagre from 'dagre';
 import type { Mode, ValoraEdge, ValoraNode } from '@/lib/types';
 
@@ -23,8 +20,11 @@ export interface LayoutResult {
   height: number;
 }
 
-const NODE_WIDTH = 200;
-const NODE_HEIGHT = 64;
+const NODE_WIDTH = 230;
+const NODE_HEIGHT = 72;
+const INNER_RADIUS = 320;
+const OUTER_RADIUS = 600;
+const COLLISION_RADIUS = 150;
 
 /**
  * Left-to-right dagre layout for the structured deep-dive curriculum.
@@ -60,62 +60,134 @@ export function dagreLayout(nodes: ValoraNode[], edges: ValoraEdge[]): LayoutRes
 }
 
 /**
- * Deterministic force-directed layout for the explore mode.
+ * Deterministic hub-and-spoke layout for Explore mode.
  *
- * d3-force uses a seeded initial placement derived from node ids, so the same
- * set of revealed nodes always produces the same coordinates. Only the
- * supplied (revealed/buffered) nodes participate.
+ * The active node is pinned at (0, 0). Its direct neighbours form an evenly
+ * spaced inner ring, and second-degree neighbours form an outer ring. A
+ * collision force keeps cards from overlapping while ring and target forces
+ * pull everything back to a predictable radial structure.
  */
-export function forceLayout(nodes: ValoraNode[], edges: ValoraEdge[]): LayoutResult {
-  if (nodes.length === 0) return { nodes: [], width: 800, height: 600 };
+export function radialLayout(
+  nodes: ValoraNode[],
+  edges: ValoraEdge[],
+  rootId?: string | null,
+): LayoutResult {
+  if (nodes.length === 0) return { nodes: [], width: 900, height: 700 };
 
-  const allowed = new Set(nodes.map((node) => node.id));
   interface LayoutNode extends SimulationNodeDatum {
     id: string;
-  }
-  interface LayoutLink extends SimulationLinkDatum<LayoutNode> {
-    source: string | LayoutNode;
-    target: string | LayoutNode;
+    targetX: number;
+    targetY: number;
+    ring: 0 | 1 | 2;
   }
 
-  const simulationNodes: LayoutNode[] = nodes.map((node, index) => ({
-    id: node.id,
-    x: seededCoord(node.id, 'x', index),
-    y: seededCoord(node.id, 'y', index),
-  }));
-  const simulationLinks: LayoutLink[] = edges
-    .filter((edge) => allowed.has(edge.source) && allowed.has(edge.target))
-    .map((edge) => ({ source: edge.source, target: edge.target }));
+  const nodeById = new Map(nodes.map((node) => [node.id, node]));
+  const root = rootId && nodeById.has(rootId) ? rootId : nodes[0].id;
+  const adjacency = new Map<string, Set<string>>();
+  for (const node of nodes) adjacency.set(node.id, new Set());
+  for (const edge of edges) {
+    if (!nodeById.has(edge.source) || !nodeById.has(edge.target)) continue;
+    adjacency.get(edge.source)?.add(edge.target);
+    adjacency.get(edge.target)?.add(edge.source);
+  }
 
-  const width = Math.max(800, Math.sqrt(nodes.length) * 240);
-  const height = width * 0.72;
+  const distance = new Map<string, number>([[root, 0]]);
+  const queue = [root];
+  while (queue.length > 0) {
+    const current = queue.shift()!;
+    const currentDistance = distance.get(current) ?? 0;
+    for (const neighbour of adjacency.get(current) ?? []) {
+      if (distance.has(neighbour)) continue;
+      distance.set(neighbour, currentDistance + 1);
+      queue.push(neighbour);
+    }
+  }
+
+  const stableSort = (ids: string[]) =>
+    ids.sort((a, b) => {
+      const titleA = nodeById.get(a)?.title ?? a;
+      const titleB = nodeById.get(b)?.title ?? b;
+      return titleA.localeCompare(titleB) || a.localeCompare(b);
+    });
+
+  const direct = stableSort(
+    nodes.filter((node) => node.id !== root && distance.get(node.id) === 1).map((node) => node.id),
+  );
+  const secondary = stableSort(
+    nodes.filter((node) => node.id !== root && distance.get(node.id) !== 1).map((node) => node.id),
+  );
+
+  const targets = new Map<string, { x: number; y: number; ring: 1 | 2 }>();
+  const placeRing = (ids: string[], radius: number, ring: 1 | 2, offset = 0) => {
+    ids.forEach((id, index) => {
+      const angle = -Math.PI / 2 + ((index + offset) / Math.max(1, ids.length)) * Math.PI * 2;
+      targets.set(id, { x: Math.cos(angle) * radius, y: Math.sin(angle) * radius, ring });
+    });
+  };
+  placeRing(direct, INNER_RADIUS, 1);
+  placeRing(secondary, OUTER_RADIUS, 2, direct.length > 0 ? 0.5 : 0);
+
+  const simulationNodes: LayoutNode[] = nodes.map((node) => {
+    if (node.id === root) {
+      return { id: node.id, x: 0, y: 0, fx: 0, fy: 0, targetX: 0, targetY: 0, ring: 0 };
+    }
+    const target = targets.get(node.id) ?? { x: 0, y: OUTER_RADIUS, ring: 2 as const };
+    return {
+      id: node.id,
+      x: target.x,
+      y: target.y,
+      targetX: target.x,
+      targetY: target.y,
+      ring: target.ring,
+    };
+  });
 
   const simulation = forceSimulation(simulationNodes)
     .force(
-      'link',
-      forceLink(simulationLinks)
-        .id((node) => (node as LayoutNode).id)
-        .distance(150)
-        .strength(0.35),
+      'target',
+      forceX<LayoutNode>((node) => node.targetX).strength(0.32),
     )
-    .force('charge', forceManyBody().strength(-420))
-    .force('center', forceCenter(width / 2, height / 2))
-    .force('x', forceX(width / 2).strength(0.045))
-    .force('y', forceY(height / 2).strength(0.06))
-    .force('collide', forceCollide(90))
+    .force(
+      'targetY',
+      forceY<LayoutNode>((node) => node.targetY).strength(0.32),
+    )
+    .force('collide', forceCollide<LayoutNode>(COLLISION_RADIUS).strength(1).iterations(3))
+    .force('ring', (alpha: number) => {
+      for (const node of simulationNodes) {
+        if (node.id === root) continue;
+        const x = node.x ?? 0;
+        const y = node.y ?? 0;
+        const currentRadius = Math.hypot(x, y);
+        if (currentRadius < 1) continue;
+        const desiredRadius = node.ring === 1 ? INNER_RADIUS : OUTER_RADIUS;
+        const correction = (desiredRadius - currentRadius) * 0.1 * alpha;
+        node.x = x + (x / currentRadius) * correction;
+        node.y = y + (y / currentRadius) * correction;
+      }
+    })
+    .velocityDecay(0.45)
+    .alphaDecay(0.035)
     .stop();
 
-  // Fixed iteration count keeps the layout deterministic and bounded.
-  simulation.tick(280);
+  simulation.tick(260);
 
+  const positioned = simulationNodes.map((node) => ({
+    id: node.id,
+    x: Math.round(node.x ?? 0),
+    y: Math.round(node.y ?? 0),
+  }));
+  const rootNode = positioned.find((node) => node.id === root);
+  if (rootNode) {
+    rootNode.x = 0;
+    rootNode.y = 0;
+  }
+
+  const xs = positioned.map((node) => node.x);
+  const ys = positioned.map((node) => node.y);
   return {
-    nodes: simulationNodes.map((node) => ({
-      id: node.id,
-      x: Math.round(node.x ?? 0),
-      y: Math.round(node.y ?? 0),
-    })),
-    width,
-    height,
+    nodes: positioned,
+    width: Math.max(900, Math.max(...xs) - Math.min(...xs) + NODE_WIDTH),
+    height: Math.max(700, Math.max(...ys) - Math.min(...ys) + NODE_HEIGHT),
   };
 }
 
@@ -123,16 +195,9 @@ export function computeLayout(
   mode: Mode,
   nodes: ValoraNode[],
   edges: ValoraEdge[],
+  rootId?: string | null,
 ): LayoutResult {
-  return mode === 'deep-dive' ? dagreLayout(nodes, edges) : forceLayout(nodes, edges);
-}
-
-function seededCoord(id: string, axis: 'x' | 'y', index: number): number {
-  let hash = 2166136261 ^ (axis === 'x' ? 0x9e3779b9 : 0x85ebca6b);
-  for (let i = 0; i < id.length; i += 1) {
-    hash ^= id.charCodeAt(i);
-    hash = Math.imul(hash, 16777619);
-  }
-  const normalized = (hash >>> 0) / 0xffffffff;
-  return normalized * 500 + index * 6;
+  return mode === 'deep-dive'
+    ? dagreLayout(nodes, edges)
+    : radialLayout(nodes, edges, rootId);
 }

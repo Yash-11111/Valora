@@ -48,54 +48,54 @@ export function Dashboard() {
   );
 
   return (
-    <main className="valora-dot-grid relative min-h-screen overflow-hidden">
+    <main className="valora-dot-grid relative min-h-screen overflow-x-hidden">
       <div className="pointer-events-none absolute inset-0 bg-[radial-gradient(ellipse_at_50%_-10%,rgba(167,139,250,0.12),transparent_55%)]" />
 
-      <header className="relative flex items-center justify-between px-6 py-6 md:px-10">
-        <div className="flex items-baseline gap-3">
-          <span className="text-xl font-bold tracking-[0.2em]">VALORA</span>
+      <header className="relative flex items-center justify-between gap-3 px-4 py-4 sm:px-6 sm:py-6 md:px-10">
+        <div className="flex min-w-0 items-baseline gap-3">
+          <span className="shrink-0 text-lg font-bold tracking-[0.2em] sm:text-xl">VALORA</span>
           <span className="text-muted hidden text-xs tracking-wide sm:inline">Knowledge, as a living map.</span>
         </div>
         <button
           type="button"
           onClick={resetJourney}
-          className="border-line text-muted hover:text-ink flex items-center gap-2 rounded-lg border px-3 py-2 text-xs transition-colors"
+          className="border-line text-muted hover:text-ink flex min-h-[44px] shrink-0 items-center gap-2 rounded-lg border px-3 py-2 text-xs transition-colors"
         >
           <RotateCcw className="h-3.5 w-3.5" aria-hidden />
           Reset journey
         </button>
       </header>
 
-      <section className="relative mx-auto flex max-w-4xl flex-col items-center px-6 pb-16 pt-16 text-center md:pt-24">
-        <span className="border-line text-muted rounded-full border px-3 py-1 text-[11px] uppercase tracking-[0.2em]">
+      <section className="relative mx-auto flex max-w-4xl flex-col items-center px-4 pb-12 pt-12 text-center sm:px-6 sm:pb-16 sm:pt-16 md:pt-24">
+        <span className="border-line text-muted rounded-full border px-3 py-1 text-[10px] uppercase tracking-[0.18em] sm:text-[11px] sm:tracking-[0.2em]">
           Local-first · Deterministic · Yours
         </span>
-        <h1 className="mt-8 text-4xl font-semibold tracking-tight md:text-6xl">
+        <h1 className="mt-7 text-3xl font-semibold tracking-tight sm:mt-8 sm:text-4xl md:text-6xl">
           Follow the thread of <span className="text-psych">understanding.</span>
         </h1>
-        <p className="text-muted mt-5 max-w-xl text-base leading-relaxed md:text-lg">
+        <p className="text-muted mt-5 max-w-xl text-sm leading-relaxed sm:text-base md:text-lg">
           Pick a stream, then dive deep or wander wide. VALORA builds a visual map of ideas as you learn — and quietly remembers what you already know.
         </p>
 
-        <div className="mt-10 w-full max-w-2xl">
+        <div className="mt-8 w-full max-w-2xl sm:mt-10">
           <SearchBar onPick={selectEntry} onSurprise={surprise} />
         </div>
 
       </section>
 
-      <section className="relative mx-auto max-w-6xl px-6 pb-24">
-        <div className="mb-6 flex items-end justify-between">
-          <h2 className="text-lg font-semibold tracking-tight">Four streams. One map.</h2>
-          <span className="text-muted text-xs">Choose where to begin</span>
+      <section className="relative mx-auto max-w-6xl px-4 pb-16 sm:px-6 sm:pb-24">
+        <div className="mb-5 flex items-end justify-between gap-3 sm:mb-6">
+          <h2 className="text-base font-semibold tracking-tight sm:text-lg">Four streams. One map.</h2>
+          <span className="text-muted shrink-0 text-[11px] sm:text-xs">Choose where to begin</span>
         </div>
-        <div className="grid gap-5 sm:grid-cols-2 lg:grid-cols-4">
+        <div className="grid grid-cols-1 gap-4 sm:grid-cols-2 sm:gap-5 lg:grid-cols-4">
           {STREAMS.map((stream) => (
             <StreamCard key={stream} stream={stream} onSelect={selectStream} />
           ))}
         </div>
       </section>
 
-      <footer className="text-muted relative border-t border-line px-6 py-8 text-center text-xs">
+      <footer className="text-muted relative border-line border-t px-4 py-8 text-center text-[11px] sm:px-6 sm:text-xs">
         VALORA MVP · All content lives in your browser · No account required
       </footer>
 

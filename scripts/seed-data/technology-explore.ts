@@ -345,6 +345,8 @@ export const technologyExplore: SeedPackInput = {
   extraEdges: [
     ['technology:knowledge-graphs', 'technology:search-engines', 'application_of'],
     ['technology:knowledge-graphs', 'technology:recommender-systems', 'application_of'],
+    ['technology:knowledge-graphs', 'technology:computational-thinking', 'related_to'],
+    ['technology:knowledge-graphs', 'technology:data-science', 'derived_from'],
     ['technology:technology-and-society', 'technology:platform-economics', 'related_to'],
     ['technology:ethics-of-ai', 'technology:ai-alignment', 'related_to'],
     ['technology:human-centered-design', 'technology:human-data-interaction', 'application_of'],

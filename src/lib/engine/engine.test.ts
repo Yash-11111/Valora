@@ -1,8 +1,8 @@
 import { describe, expect, it } from 'vitest';
 import { getSeedPack } from '@/data/seeds';
-import type { LearnerState } from '@/lib/types';
+import type { LearnerState, SeedPack } from '@/lib/types';
 
-import { BUFFER_SIZE, BufferManager } from './buffer-manager';
+import { BUFFER_SIZE, BufferManager, EXPLORE_INITIAL_BRANCHES } from './buffer-manager';
 import { computeLayout } from './layout';
 import { recommendNext } from './recommender';
 
@@ -16,6 +16,15 @@ const cleanLearner: LearnerState = {
 
 function withFamiliarity(nodeId: string, level: 'unseen' | 'explored' | 'understood'): LearnerState {
   return { ...cleanLearner, familiarity: { [nodeId]: level } };
+}
+
+function directNeighbors(pack: SeedPack, nodeId: string): Set<string> {
+  const neighbors = new Set<string>();
+  for (const edge of pack.edges) {
+    if (edge.source === nodeId) neighbors.add(edge.target);
+    if (edge.target === nodeId) neighbors.add(edge.source);
+  }
+  return neighbors;
 }
 
 describe('recommender', () => {
@@ -76,7 +85,7 @@ describe('recommender', () => {
 });
 
 describe('BufferManager', () => {
-  it('hydrates exactly 10 nodes around the entry point', () => {
+  it('hydrates exactly 10 nodes around the Deep Dive entry point', () => {
     const pack = getSeedPack('psychology', 'deep-dive');
     const manager = new BufferManager(pack);
     const window = manager.hydrate();
@@ -86,8 +95,8 @@ describe('BufferManager', () => {
     expect(manager.current()).toEqual(window);
   });
 
-  it('slides the window deterministically when advancing', () => {
-    const pack = getSeedPack('history', 'explore');
+  it('slides the Deep Dive window deterministically when advancing', () => {
+    const pack = getSeedPack('history', 'deep-dive');
     const manager = new BufferManager(pack);
     manager.hydrate();
     const forward = manager.advance(pack.nodes[20].id);
@@ -99,6 +108,36 @@ describe('BufferManager', () => {
     const fresh = new BufferManager(pack);
     fresh.hydrate();
     expect(fresh.advance(pack.nodes[20].id)).toEqual(forward);
+  });
+
+  it('blooms the Explore root with its direct branches first', () => {
+    const pack = getSeedPack('science', 'explore');
+    const manager = new BufferManager(pack);
+    const initial = manager.hydrate();
+    const direct = directNeighbors(pack, pack.entryNodeId);
+
+    expect(initial).toHaveLength(EXPLORE_INITIAL_BRANCHES + 1);
+    expect(initial[0]).toBe(pack.entryNodeId);
+    expect(new Set(initial).size).toBe(initial.length);
+    expect(direct.size).toBeGreaterThanOrEqual(EXPLORE_INITIAL_BRANCHES);
+    expect(initial.slice(1).every((id) => direct.has(id))).toBe(true);
+  });
+
+  it('reveals Explore sub-topics cumulatively and can restore them', () => {
+    const pack = getSeedPack('history', 'explore');
+    const manager = new BufferManager(pack);
+    const initial = manager.hydrate();
+    const branchId = initial[1];
+    const revealed = manager.advance(branchId);
+
+    expect(revealed.length).toBeGreaterThan(initial.length);
+    expect(initial.every((id) => revealed.includes(id))).toBe(true);
+    expect(revealed).toContain(branchId);
+
+    const restored = new BufferManager(pack);
+    restored.restore(initial);
+    expect(restored.current()).toEqual(initial);
+    expect(restored.advance(branchId)).toEqual(revealed);
   });
 
   it('never includes nodes outside the pack order', () => {
@@ -121,11 +160,38 @@ describe('layouts', () => {
     expect(result.nodes.every((node) => Number.isFinite(node.x) && Number.isFinite(node.y))).toBe(true);
   });
 
-  it('positions only the supplied nodes for d3-force and is deterministic', () => {
-    const subset = explorePack.nodes.slice(0, 12);
-    const first = computeLayout('explore', subset, explorePack.edges);
-    const second = computeLayout('explore', subset, explorePack.edges);
-    expect(first.nodes).toHaveLength(12);
+  it('pins the Explore root and is deterministic', () => {
+    const manager = new BufferManager(explorePack);
+    const initial = manager.hydrate();
+    const subset = explorePack.nodes.filter((node) => initial.includes(node.id));
+    const first = computeLayout('explore', subset, explorePack.edges, explorePack.entryNodeId);
+    const second = computeLayout('explore', subset, explorePack.edges, explorePack.entryNodeId);
+
     expect(first).toEqual(second);
+    expect(first.nodes).toHaveLength(subset.length);
+    expect(first.nodes.find((node) => node.id === explorePack.entryNodeId)).toMatchObject({ x: 0, y: 0 });
+  });
+
+  it('places direct branches on the inner ring without overlaps', () => {
+    const manager = new BufferManager(explorePack);
+    const initial = manager.hydrate();
+    const subset = explorePack.nodes.filter((node) => initial.includes(node.id));
+    const result = computeLayout('explore', subset, explorePack.edges, explorePack.entryNodeId);
+    const positions = new Map(result.nodes.map((node) => [node.id, node]));
+
+    for (const id of initial.slice(1)) {
+      const point = positions.get(id)!;
+      const radius = Math.hypot(point.x, point.y);
+      expect(radius).toBeGreaterThan(200);
+      expect(radius).toBeLessThan(500);
+    }
+
+    for (let index = 0; index < result.nodes.length; index += 1) {
+      for (let other = index + 1; other < result.nodes.length; other += 1) {
+        const a = result.nodes[index];
+        const b = result.nodes[other];
+        expect(Math.hypot(a.x - b.x, a.y - b.y)).toBeGreaterThan(150);
+      }
+    }
   });
 });

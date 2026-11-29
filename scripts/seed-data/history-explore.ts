@@ -344,6 +344,9 @@ export const historyExplore: SeedPackInput = {
   extraEdges: [
     ['history:geopolitics', 'history:energy-history', 'related_to'],
     ['history:geopolitics', 'history:diplomacy', 'application_of'],
+    ['history:geopolitics', 'history:behavioral-economics', 'related_to'],
+    ['history:geopolitics', 'history:nationalism', 'derived_from'],
+    ['history:geopolitics', 'history:capitalism', 'related_to'],
     ['history:behavioral-economics', 'history:capitalism', 'related_to'],
     ['history:history-of-science', 'history:medicine-history', 'related_to'],
     ['history:environmental-history', 'history:urbanization', 'related_to'],
