@@ -1627,12 +1627,6 @@
       "kind": "derived_from"
     },
     {
-      "id": "science-dd-extra-2",
-      "source": "science:newtons-laws",
-      "target": "science:energy-and-work",
-      "kind": "prerequisite_of"
-    },
-    {
       "id": "science-dd-extra-3",
       "source": "science:thermodynamics",
       "target": "science:entropy-and-the-second-law",
@@ -1645,22 +1639,10 @@
       "kind": "derived_from"
     },
     {
-      "id": "science-dd-extra-5",
-      "source": "science:special-relativity",
-      "target": "science:general-relativity",
-      "kind": "prerequisite_of"
-    },
-    {
       "id": "science-dd-extra-6",
       "source": "science:quantum-foundations",
       "target": "science:atomic-structure",
       "kind": "application_of"
-    },
-    {
-      "id": "science-dd-extra-7",
-      "source": "science:periodic-table",
-      "target": "science:chemical-bonding",
-      "kind": "prerequisite_of"
     },
     {
       "id": "science-dd-extra-8",
@@ -1673,12 +1655,6 @@
       "source": "science:stoichiometry",
       "target": "science:cellular-metabolism",
       "kind": "application_of"
-    },
-    {
-      "id": "science-dd-extra-10",
-      "source": "science:dna-double-helix",
-      "target": "science:genes-and-protein-synthesis",
-      "kind": "prerequisite_of"
     },
     {
       "id": "science-dd-extra-11",

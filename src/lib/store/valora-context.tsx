@@ -1,7 +1,7 @@
 'use client';
 
 import { createContext, useCallback, useContext, useMemo, useSyncExternalStore } from 'react';
-import { canonicalizeId, getSeedPack, resolveTopic } from '@/data/seeds';
+import { canonicalizeId, getSeedPack, resolveTopic, type AliasScope } from '@/data/seeds';
 import { BufferManager } from '@/lib/engine/buffer-manager';
 import { ExploreTree, streamRootId } from '@/lib/engine/explore-tree';
 import { recommendNext } from '@/lib/engine/recommender';
@@ -38,9 +38,13 @@ function isSeedTopic(pack: SeedPack, nodeId: string): boolean {
   return pack.nodes.some((node) => node.id === nodeId);
 }
 
-function resolveNodeId(value: string): string {
+function resolveNodeId(value: string, scope?: AliasScope): string {
   if (value.startsWith('cluster:') || value.startsWith('stream:')) return value;
-  return canonicalizeId(value) ?? value;
+  return canonicalizeId(value, scope) ?? value;
+}
+
+function graphScope(graph: GraphState): AliasScope | undefined {
+  return graph.stream ? { stream: graph.stream, mode: graph.mode } : undefined;
 }
 
 function trackTopic(learner: LearnerState, nodeId: string): LearnerState {
@@ -67,21 +71,28 @@ export function ValoraProvider({ children }: { children: React.ReactNode }) {
   const startJourney = useCallback((stream: Stream, mode: Mode, topic?: string | null) => {
     const pack = getSeedPack(stream, mode);
     const current = getLearnerSnapshot();
+    const currentGraph = getGraphSnapshot();
     const manager = new BufferManager(pack);
+    const scope: AliasScope = { stream, mode };
+    const sameJourney = currentGraph.stream === stream && currentGraph.mode === mode;
     let activeNodeId: string;
-    let revealed: string[];
+    let nextRevealed: string[];
 
     if (mode === 'explore') {
       const tree = new ExploreTree(pack, current);
       const resolved = topic?.trim() ? resolveTopic(topic, stream, mode) : null;
-      const canonical = resolved ? resolveNodeId(resolved.id) : null;
+      const canonical = resolved ? resolveNodeId(resolved.id, scope) : null;
       activeNodeId = canonical && tree.getClusterForTopic(canonical) ? canonical : streamRootId(stream);
-      revealed = tree.getRevealedTopicIds(activeNodeId);
+      nextRevealed = tree.getRevealedTopicIds(activeNodeId);
     } else {
       const resolved = resolveTopic(topic, stream, mode) ?? pack.nodes[0];
-      activeNodeId = resolveNodeId(resolved?.id ?? pack.entryNodeId);
-      revealed = manager.hydrate(activeNodeId);
+      activeNodeId = resolveNodeId(resolved?.id ?? pack.entryNodeId, scope);
+      nextRevealed = manager.hydrate(activeNodeId);
     }
+
+    const revealed = sameJourney
+      ? mergeRevealed(currentGraph.revealedNodeIds, nextRevealed, pack)
+      : nextRevealed;
 
     persistGraph({
       version: 1,
@@ -94,8 +105,8 @@ export function ValoraProvider({ children }: { children: React.ReactNode }) {
   }, []);
 
   const focusNode = useCallback((nodeId: string) => {
-    const target = resolveNodeId(nodeId);
     const currentGraph = getGraphSnapshot();
+    const target = resolveNodeId(nodeId, graphScope(currentGraph));
     const currentLearner = getLearnerSnapshot();
 
     if (currentGraph.stream) {
@@ -133,10 +144,13 @@ export function ValoraProvider({ children }: { children: React.ReactNode }) {
 
   const markUnderstood = useCallback(
     (nodeId: string): string | null => {
-      const canonical = resolveNodeId(nodeId);
       const currentGraph = getGraphSnapshot();
+      if (!currentGraph.stream) return null;
+
+      const scope: AliasScope = { stream: currentGraph.stream, mode: currentGraph.mode };
+      const canonical = resolveNodeId(nodeId, scope);
       const currentLearner = getLearnerSnapshot();
-      if (!isSeedTopic(getSeedPack(currentGraph.stream ?? 'science', currentGraph.mode), canonical)) {
+      if (!isSeedTopic(getSeedPack(currentGraph.stream, currentGraph.mode), canonical)) {
         persistLearner(trackTopic(currentLearner, canonical));
         return null;
       }
@@ -148,11 +162,6 @@ export function ValoraProvider({ children }: { children: React.ReactNode }) {
         },
         canonical,
       );
-
-      if (!currentGraph.stream) {
-        persistLearner(understoodLearner);
-        return null;
-      }
 
       const pack = getSeedPack(currentGraph.stream, currentGraph.mode);
       const next = recommendNext(pack, canonical, understoodLearner, { limit: 1 })[0];
@@ -186,7 +195,7 @@ export function ValoraProvider({ children }: { children: React.ReactNode }) {
   );
 
   const toggleBookmark = useCallback((nodeId: string) => {
-    const canonical = resolveNodeId(nodeId);
+    const canonical = resolveNodeId(nodeId, graphScope(getGraphSnapshot()));
     const current = getLearnerSnapshot();
     persistLearner({
       ...current,

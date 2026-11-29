@@ -1244,12 +1244,6 @@
       "kind": "application_of"
     },
     {
-      "id": "history-ex-extra-3",
-      "source": "history:geopolitics",
-      "target": "history:behavioral-economics",
-      "kind": "related_to"
-    },
-    {
       "id": "history-ex-extra-4",
       "source": "history:geopolitics",
       "target": "history:nationalism",
@@ -1274,12 +1268,6 @@
       "kind": "related_to"
     },
     {
-      "id": "history-ex-extra-8",
-      "source": "history:environmental-history",
-      "target": "history:urbanization",
-      "kind": "related_to"
-    },
-    {
       "id": "history-ex-extra-9",
       "source": "history:migration",
       "target": "history:globalization-and-culture",
@@ -1296,12 +1284,6 @@
       "source": "history:printing-revolution",
       "target": "history:education-history",
       "kind": "application_of"
-    },
-    {
-      "id": "history-ex-extra-12",
-      "source": "history:colonialism",
-      "target": "history:slavery",
-      "kind": "related_to"
     },
     {
       "id": "history-ex-extra-13",

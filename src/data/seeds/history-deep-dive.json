@@ -1639,12 +1639,6 @@
       "kind": "application_of"
     },
     {
-      "id": "history-dd-extra-4",
-      "source": "history:written-record-origins",
-      "target": "history:mesopotamia",
-      "kind": "prerequisite_of"
-    },
-    {
       "id": "history-dd-extra-5",
       "source": "history:classical-greece",
       "target": "history:hellenistic-world",
@@ -1667,12 +1661,6 @@
       "source": "history:islamic-golden-age",
       "target": "history:scientific-revolution",
       "kind": "derived_from"
-    },
-    {
-      "id": "history-dd-extra-9",
-      "source": "history:medieval-universities",
-      "target": "history:renaissance",
-      "kind": "prerequisite_of"
     },
     {
       "id": "history-dd-extra-10",

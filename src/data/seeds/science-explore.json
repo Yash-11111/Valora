@@ -1291,12 +1291,6 @@
       "kind": "related_to"
     },
     {
-      "id": "science-ex-extra-10",
-      "source": "science:behavioral-ecology",
-      "target": "science:neuroscience-of-decision",
-      "kind": "related_to"
-    },
-    {
       "id": "science-ex-extra-11",
       "source": "science:biotechnology",
       "target": "science:synthetic-biology",
@@ -1331,24 +1325,6 @@
       "source": "science:nanotechnology",
       "target": "science:materials-science",
       "kind": "application_of"
-    },
-    {
-      "id": "science-ex-extra-17",
-      "source": "science:carbon-cycle",
-      "target": "science:renewable-energy",
-      "kind": "related_to"
-    },
-    {
-      "id": "science-ex-extra-18",
-      "source": "science:ocean-science",
-      "target": "science:extinction-events",
-      "kind": "related_to"
-    },
-    {
-      "id": "science-ex-extra-19",
-      "source": "science:science-communication",
-      "target": "science:reproducibility-crisis",
-      "kind": "related_to"
     },
     {
       "id": "science-ex-extra-20",

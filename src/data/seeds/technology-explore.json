@@ -1279,28 +1279,10 @@
       "kind": "application_of"
     },
     {
-      "id": "technology-ex-extra-8",
-      "source": "technology:open-source",
-      "target": "technology:standards-and-protocols",
-      "kind": "related_to"
-    },
-    {
       "id": "technology-ex-extra-9",
       "source": "technology:computational-thinking",
       "target": "technology:data-science",
       "kind": "derived_from"
-    },
-    {
-      "id": "technology-ex-extra-10",
-      "source": "technology:visualization",
-      "target": "technology:human-data-interaction",
-      "kind": "related_to"
-    },
-    {
-      "id": "technology-ex-extra-11",
-      "source": "technology:search-engines",
-      "target": "technology:recommender-systems",
-      "kind": "related_to"
     },
     {
       "id": "technology-ex-extra-12",
@@ -1315,18 +1297,6 @@
       "kind": "application_of"
     },
     {
-      "id": "technology-ex-extra-14",
-      "source": "technology:cloud-computing",
-      "target": "technology:edge-computing",
-      "kind": "related_to"
-    },
-    {
-      "id": "technology-ex-extra-15",
-      "source": "technology:cybersecurity",
-      "target": "technology:privacy-engineering",
-      "kind": "related_to"
-    },
-    {
       "id": "technology-ex-extra-16",
       "source": "technology:blockchain",
       "target": "technology:standards-and-protocols",
@@ -1337,24 +1307,6 @@
       "source": "technology:robotics",
       "target": "technology:human-robot-interaction",
       "kind": "application_of"
-    },
-    {
-      "id": "technology-ex-extra-18",
-      "source": "technology:generative-ai",
-      "target": "technology:explainable-ai",
-      "kind": "related_to"
-    },
-    {
-      "id": "technology-ex-extra-19",
-      "source": "technology:quantum-computing",
-      "target": "technology:biocomputing",
-      "kind": "related_to"
-    },
-    {
-      "id": "technology-ex-extra-20",
-      "source": "technology:digital-divide",
-      "target": "technology:future-of-work",
-      "kind": "related_to"
     },
     {
       "id": "technology-ex-extra-21",

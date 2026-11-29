@@ -47,27 +47,61 @@ export function normalizeTitle(value: string): string {
     .trim();
 }
 
+export interface AliasScope {
+  stream: Stream;
+  mode?: Mode;
+}
+
 const canonicalIds = new Set<string>();
-const aliases = new Map<string, string>();
+const aliasesByPack = new Map<string, Map<string, string>>();
+const aliasesByStream = new Map<string, Map<string, string>>();
+
+function addAlias(map: Map<string, string>, key: string, id: string): void {
+  if (key && !map.has(key)) map.set(key, id);
+}
 
 for (const pack of allSeedPacks()) {
+  const packAliases =
+    aliasesByPack.get(`${pack.stream}:${pack.mode}`) ?? new Map<string, string>();
+  const streamAliases = aliasesByStream.get(pack.stream) ?? new Map<string, string>();
+  aliasesByPack.set(`${pack.stream}:${pack.mode}`, packAliases);
+  aliasesByStream.set(pack.stream, streamAliases);
+
   for (const node of pack.nodes) {
     canonicalIds.add(node.id);
-    aliases.set(normalizeTitle(node.title), node.id);
-    const slugTail = node.id.slice(node.id.indexOf(':') + 1);
-    aliases.set(slugTail, node.id);
+    const titleKey = normalizeTitle(node.title);
+    const tailKey = node.id.slice(node.id.indexOf(':') + 1);
+    addAlias(packAliases, titleKey, node.id);
+    addAlias(packAliases, tailKey, node.id);
+    addAlias(streamAliases, titleKey, node.id);
+    addAlias(streamAliases, tailKey, node.id);
   }
 }
 
-/** Resolves either a canonical id, a slug tail, or a human title to a canonical id. */
-export function canonicalizeId(value: string | null | undefined): string | null {
+/** Resolves a canonical id, or a scoped slug/title alias, to a canonical id. */
+export function canonicalizeId(
+  value: string | null | undefined,
+  scope?: AliasScope,
+): string | null {
   if (!value) return null;
   const trimmed = value.trim();
   if (canonicalIds.has(trimmed)) return trimmed;
-  const direct = aliases.get(normalizeTitle(trimmed));
-  if (direct) return direct;
-  const tail = aliases.get(trimmed.replace(/^.*:/, ''));
-  return tail ?? null;
+  if (!scope) return null;
+
+  const titleKey = normalizeTitle(trimmed);
+  const tailKey = trimmed.replace(/^.*:/, '');
+  const packAliases = scope.mode
+    ? aliasesByPack.get(`${scope.stream}:${scope.mode}`)
+    : undefined;
+  const streamAliases = aliasesByStream.get(scope.stream);
+
+  return (
+    packAliases?.get(titleKey) ??
+    packAliases?.get(tailKey) ??
+    streamAliases?.get(titleKey) ??
+    streamAliases?.get(tailKey) ??
+    null
+  );
 }
 
 /**
@@ -83,7 +117,7 @@ export function resolveTopic(
   mode: Mode,
 ): ValoraNode | null {
   const pack = getSeedPack(stream, mode);
-  const canonical = canonicalizeId(topic);
+  const canonical = canonicalizeId(topic, { stream, mode });
 
   const findCanonical = (packs: SeedPack[]): ValoraNode | null => {
     if (!canonical) return null;

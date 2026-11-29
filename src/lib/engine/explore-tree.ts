@@ -202,7 +202,7 @@ export class ExploreTree {
     const centerNode = this.clusterNode(cluster);
     const children = cluster.entryNodeIds.map((id) => this.topicNode(id));
     const childIds = children.map((node) => node.id);
-    const topPick = this.topPick(cluster, childIds);
+    const topPick = this.topPick(cluster.entryNodeIds[0] ?? cluster.nodeIds[0], childIds);
 
     return {
       level: 1,
@@ -232,6 +232,7 @@ export class ExploreTree {
     const childIds = this.getChildIds(node.id);
     const children = childIds.map((id) => this.topicNode(id));
     const ancestors = this.getAncestorIds(node.id);
+    const topPick = this.topPick(node.id, childIds);
 
     return {
       level: 2,
@@ -255,6 +256,8 @@ export class ExploreTree {
         { id: node.id, label: node.title, kind: 'topic' },
       ],
       childIds,
+      topPickId: topPick?.nodeId,
+      topPickReason: topPick?.reason,
       isLeaf: childIds.length === 0,
       clusterId: cluster.id,
     };
@@ -325,10 +328,9 @@ export class ExploreTree {
   }
 
   private topPick(
-    cluster: ExploreCluster,
+    anchorId: string | undefined,
     childIds: string[],
   ): { nodeId: string; reason: string } | undefined {
-    const anchorId = cluster.entryNodeIds[0] ?? cluster.nodeIds[0];
     if (!anchorId) return undefined;
 
     const allowed = new Set(childIds);
@@ -382,13 +384,14 @@ export class ExploreTree {
 
     const sorted = drafts.sort((a, b) => a.title.localeCompare(b.title));
     const usedTitles = new Set<string>();
+    let dedupeSuffix = 1;
     return sorted.map((draft, index) => {
       const entryNodeIds = this.selectEntryNodeIds(draft.nodeIds);
       let title = draft.title;
       if (usedTitles.has(title)) {
         title = `${title} · ${this.nodeById.get(draft.nodeIds[0])?.title ?? `Theme ${index + 1}`}`;
       }
-      while (usedTitles.has(title)) title = `${draft.title} ${index + 1}`;
+      while (usedTitles.has(title)) title = `${draft.title} ${dedupeSuffix++}`;
       usedTitles.add(title);
 
       return {
