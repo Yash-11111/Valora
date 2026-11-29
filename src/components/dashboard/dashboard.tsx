@@ -3,6 +3,8 @@
 import { useCallback, useState } from 'react';
 import { useRouter } from 'next/navigation';
 import { RotateCcw } from 'lucide-react';
+import { SignOutButton } from '@/components/auth/sign-out-button';
+import type { SessionUser } from '@/lib/types/auth';
 import { randomConcept, type SearchEntry } from '@/data/seeds';
 import { useValora } from '@/lib/store/valora-context';
 import { STREAMS } from '@/lib/types';
@@ -16,7 +18,7 @@ interface Selection {
   topic?: { id: string; title: string };
 }
 
-export function Dashboard() {
+export function Dashboard({ user }: { user: SessionUser }) {
   const router = useRouter();
   const { resetJourney } = useValora();
   const [selection, setSelection] = useState<Selection | null>(null);
@@ -56,14 +58,21 @@ export function Dashboard() {
           <span className="text-xl font-bold tracking-[0.2em]">VALORA</span>
           <span className="text-muted hidden text-xs tracking-wide sm:inline">Knowledge, as a living map.</span>
         </div>
-        <button
-          type="button"
-          onClick={resetJourney}
-          className="border-line text-muted hover:text-ink flex items-center gap-2 rounded-lg border px-3 py-2 text-xs transition-colors"
-        >
-          <RotateCcw className="h-3.5 w-3.5" aria-hidden />
-          Reset journey
-        </button>
+        <div className="flex items-center gap-3">
+          <div className="hidden text-right sm:block">
+            <p className="text-xs font-medium text-ink">{user.name}</p>
+            <p className="text-[10px] text-muted">{user.email}</p>
+          </div>
+          <button
+            type="button"
+            onClick={resetJourney}
+            className="border-line text-muted hover:text-ink flex items-center gap-2 rounded-lg border px-3 py-2 text-xs transition-colors"
+          >
+            <RotateCcw className="h-3.5 w-3.5" aria-hidden />
+            Reset journey
+          </button>
+          <SignOutButton />
+        </div>
       </header>
 
       <section className="relative mx-auto flex max-w-4xl flex-col items-center px-6 pb-16 pt-16 text-center md:pt-24">
@@ -96,7 +105,7 @@ export function Dashboard() {
       </section>
 
       <footer className="text-muted relative border-t border-line px-6 py-8 text-center text-xs">
-        VALORA MVP · All content lives in your browser · No account required
+        VALORA · Your learning progress is stored locally in this browser
       </footer>
 
       {selection && (

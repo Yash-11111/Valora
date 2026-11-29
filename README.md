@@ -1,8 +1,6 @@
 # VALORA
 
-VALORA is a local-first, deterministic visual knowledge explorer and adaptive learning app. MVP 1 ships four bundled streams — Psychology, History, Science, and Technology — with interactive graphs, guided reading, and learner state that stays entirely in the browser.
-
-No account, backend, database, analytics, or live AI API is required.
+VALORA is a deterministic visual knowledge explorer and adaptive learning app. It ships four bundled streams — Psychology, History, Science, and Technology — with interactive graphs, guided reading, and learner state that stays in the browser. User accounts are supported through email verification, Google sign-in, and JWT sessions.
 
 ## Highlights
 
@@ -13,17 +11,19 @@ No account, backend, database, analytics, or live AI API is required.
 - **Rich local content:** 8 zod-validated seed packs with summaries, connections, long-form deep dives, key terms, real-world examples, optional Wikimedia metadata, and canonical Wikipedia/YouTube links.
 - **Graceful search:** autocomplete over bundled concepts; unknown topics show nearby matches and Surprise Me instead of fabricated placeholders.
 - **Persistent progress:** visited nodes, understood nodes, bookmarks, paper preference, active stream/mode, and revealed frontier are saved to `localStorage`.
+- **Account security:** password sign-in with scrypt hashing, one-time email verification links, Google OAuth, login-attempt throttling, and signed JWTs in HTTP-only cookies.
 - **Future-ready boundary:** `src/lib/expansion/` isolates the local provider behind an async `expandSubgraph()` API so an LLM-backed provider can be swapped in later without touching the UI.
 
 ## Stack
 
-- Next.js 16 App Router
+- Next.js 16 App Router (Node.js runtime)
 - React 19
 - TypeScript
 - Tailwind CSS v4
 - `@xyflow/react` for the graph canvas
 - `dagre` and `d3-force` for deterministic layouts
 - `zod` for seed and state validation
+- MongoDB Atlas for persistent production accounts on Vercel; local SQLite fallback for development
 - `lucide-react` for icons
 - Vitest for engine tests
 - `tsx` for seed generation/validation scripts
@@ -32,12 +32,71 @@ UI type uses Plus Jakarta Sans; long-form reading uses Newsreader.
 
 ## Getting started
 
+Use Node.js **22.16 or newer**. Local development can use the built-in `node:sqlite` module; Vercel production uses MongoDB Atlas.
+
 ```bash
 npm install
+cp .env.example .env.local
 npm run dev
 ```
 
-Open http://localhost:3000.
+Open http://localhost:3000. Without `MONGODB_URI`, local development creates `.data/valora.sqlite` automatically. If `MONGODB_URI` is present, the app uses MongoDB instead.
+
+### Authentication configuration
+
+Set these values in `.env.local`:
+
+| Variable | Purpose |
+| --- | --- |
+| `SESSION_SECRET` | Random secret of at least 32 characters used to sign JWT sessions. Required in production. |
+| `APP_URL` | Canonical public app origin. Use `http://localhost:3000` locally and `https://valora-pink.vercel.app` in Vercel Production. |
+| `MONGODB_URI` | MongoDB Atlas connection string used by Vercel Functions and optional local MongoDB development. |
+| `MONGODB_DB_NAME` | MongoDB database name; defaults to `valora`. |
+| `VALORA_DATABASE_PATH` | Local SQLite path when `MONGODB_URI` is not set; defaults to `.data/valora.sqlite`. Never use this as Vercel production storage. |
+| `RESEND_API_KEY` | Resend API key used to send email verification links. |
+| `RESEND_FROM_EMAIL` | Sender address on a domain verified with Resend. |
+| `GOOGLE_CLIENT_ID` | Google OAuth 2.0 client ID. |
+| `GOOGLE_CLIENT_SECRET` | Google OAuth 2.0 client secret. |
+| `GOOGLE_REDIRECT_URI` | Must exactly match the authorized redirect URI in Google Cloud Console. |
+
+Generate a session secret with:
+
+```bash
+openssl rand -base64 32
+```
+
+For initial Resend testing without a custom domain, set `RESEND_FROM_EMAIL` to `VALORA <onboarding@resend.dev>`. Resend only allows this testing sender to deliver to the email address associated with your Resend account; it cannot send to arbitrary users. For public registration, verify a domain in Resend and change the sender to an address on that domain. In development only, if the Resend values are absent, the verification URL is printed to the server terminal so the flow can be tested. Production registration fails closed when email delivery is not configured. The link expires after 30 minutes; users confirm the link and choose their password on the verification page. Email registration does not create a user record or accept a password until that confirmation succeeds. The token is consumed only after the user submits that page, so email security scanners that prefetch links do not activate accounts.
+
+To enable Google sign-in, create an OAuth 2.0 **Web application** client in Google Cloud Console. Add both redirect URIs when testing locally and in production:
+
+```text
+http://localhost:3000/api/auth/google/callback
+https://valora-pink.vercel.app/api/auth/google/callback
+```
+
+Set the client ID, client secret, redirect URI, and `APP_URL` in the environment where the app is actually running (`.env.local` for local development; Vercel Environment Variables for deployed environments). The login page checks Google configuration at runtime through `/api/auth/google/status`, so changes take effect after restarting the local server or redeploying Vercel. For local development, use `GOOGLE_REDIRECT_URI=http://localhost:3000/api/auth/google/callback` and add that exact URI in Google Cloud Console. For Vercel Production, set `GOOGLE_REDIRECT_URI=https://valora-pink.vercel.app/api/auth/google/callback`, add that exact URI in Google Cloud Console, set the variables for the Production environment, and redeploy. If the Google OAuth consent screen is in Testing status, add the Google account you are signing in with under Test users. Google sign-in verifies the ID token's RS256 signature against Google's published keys, then checks its audience, issuer, expiry, nonce, and Google's `email_verified` claim before creating or linking an account.
+
+## Deploying to Vercel (Production)
+
+The deployed app must use a persistent database. Vercel Functions do not provide a durable local filesystem for SQLite, so production authentication uses MongoDB Atlas.
+
+1. Create a MongoDB Atlas cluster, create a database user with read/write access to the VALORA database, and add the network access rule required by your Vercel deployment. For a quick setup, Atlas allows `0.0.0.0/0`; use strong database credentials and restrict access further where your deployment plan supports static egress IPs.
+2. In Atlas, choose **Connect → Drivers**, copy the Node.js connection string, and replace the username, password, and cluster placeholders. URL-encode special characters in the password.
+3. In Vercel, open the **VALORA** project → **Settings → Environment Variables** and add these values for Production (and Preview if needed):
+
+   - `MONGODB_URI`: the Atlas connection string.
+   - `MONGODB_DB_NAME`: `valora` (or your chosen database name).
+   - `SESSION_SECRET`: a unique random secret of at least 32 characters (`openssl rand -base64 32`).
+   - `APP_URL`: `https://valora-pink.vercel.app`.
+   - `RESEND_API_KEY` and `RESEND_FROM_EMAIL`: use a sender domain verified in Resend.
+   - `GOOGLE_CLIENT_ID` and `GOOGLE_CLIENT_SECRET`: your Google OAuth web-client credentials.
+   - `GOOGLE_REDIRECT_URI`: `https://valora-pink.vercel.app/api/auth/google/callback`.
+
+4. In Google Cloud Console, add `https://valora-pink.vercel.app/api/auth/google/callback` under **Authorized redirect URIs**. Keep the localhost URI as a separate entry for local development.
+5. Redeploy the Vercel project. The `npm run build` script connects to MongoDB and creates the required unique, lookup, and TTL indexes before `next build`. A Vercel production build intentionally fails if `MONGODB_URI` is missing, rather than silently using ephemeral SQLite storage.
+6. After deployment, test registration, email verification, password login, Google login, and logout on the production domain.
+
+For local development, leave `MONGODB_URI` empty to use SQLite. To test MongoDB locally, add your Atlas connection string to `.env.local` and run `npm run db:migrate` once to create indexes. Never commit `.env.local` or expose database/OAuth secrets in client-side variables.
 
 Production build:
 
@@ -51,7 +110,8 @@ npm start
 | Script | Purpose |
 | --- | --- |
 | `npm run dev` | Start the Next.js development server. |
-| `npm run build` | Create an optimized production build. |
+| `npm run build` | Create the required MongoDB indexes (when `MONGODB_URI` is configured), then create an optimized production build. |
+| `npm run db:migrate` | Create the authentication collections’ unique, lookup, and TTL indexes in MongoDB. Skips safely for local SQLite development. |
 | `npm start` | Serve a production build. |
 | `npm run typecheck` | Run TypeScript with no emit. |
 | `npm test` | Run the deterministic engine Vitest suite. |
@@ -66,9 +126,13 @@ src/
   app/
     layout.tsx                 Root layout, fonts, provider, metadata
     page.tsx                   Dashboard route
-    workspace/page.tsx         Suspense-wrapped workspace route
+    workspace/page.tsx         Auth-protected workspace route
+    login/page.tsx             Sign-in and registration screen
+    verify-email/page.tsx      Explicit email verification and password setup
+    api/auth/                  Registration, login, logout, email and Google OAuth handlers
     globals.css                Theme tokens and global styles
   components/
+    auth/                       Sign-in, verification, and sign-out UI
     dashboard/                 Search, stream cards, mode modal, dashboard shell
     workspace/                 React Flow graph, custom nodes, readers, workspace shell
   data/seeds/                  Generated JSON packs and registry/search index
@@ -77,6 +141,7 @@ src/
     engine/                    Recommender, layouts, buffer manager, tests
     expansion/                 Provider boundary and local deterministic implementation
     store/                     localStorage-backed React context
+    server/                     MongoDB/SQLite auth store, email delivery, password hashing, JWT and OAuth helpers
 scripts/
   generate-seeds.ts            Seed pack generator
   validate-seeds.ts            Seed pack validator
@@ -134,12 +199,16 @@ The current `LocalSeedProvider` returns nodes and edges from the bundled packs. 
 
 ## Local persistence
 
-VALORA writes only two browser keys:
+Learning progress still lives in the browser and is not synced between devices or accounts. Authentication records are stored separately in the server-side database: SQLite locally or MongoDB Atlas on Vercel.
+
+VALORA writes two browser keys:
 
 | Key | Contents |
 | --- | --- |
 | `valora:graph:v1` | Active stream, mode, active node, revealed node IDs |
 | `valora:learner:v1` | Visited/understood/bookmarked nodes, familiarity, paper preference |
+
+In local development, authentication data is stored in `.data/valora.sqlite` by default. On Vercel, accounts, pending email verifications, and login-attempt records are stored in MongoDB Atlas. The session is a seven-day HS256 JWT held in a Secure (production), HTTP-only, same-site cookie; passwords are scrypt-hashed, verification tokens are stored only as SHA-256 hashes, and password sign-in is throttled after repeated failures.
 
 **Reset journey** and **New journey** clear both keys and return to the dashboard. If storage is unavailable, the app continues with in-memory state.
 

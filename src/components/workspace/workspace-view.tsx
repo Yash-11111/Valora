@@ -4,6 +4,7 @@ import { useCallback, useEffect, useMemo } from 'react';
 import Link from 'next/link';
 import { useRouter, useSearchParams } from 'next/navigation';
 import { ArrowLeft, RotateCcw } from 'lucide-react';
+import { SignOutButton } from '@/components/auth/sign-out-button';
 import { getSeedPack, resolveTopic } from '@/data/seeds';
 import { BufferManager } from '@/lib/engine/buffer-manager';
 import { computeLayout } from '@/lib/engine/layout';
@@ -120,17 +121,20 @@ export function WorkspaceView() {
             </p>
           </div>
         </div>
-        <button
-          type="button"
-          onClick={() => {
-            resetJourney();
-            router.push('/');
-          }}
-          className="border-line text-muted hover:text-ink flex shrink-0 items-center gap-2 rounded-lg border px-3 py-2 text-xs transition-colors"
-        >
-          <RotateCcw className="h-3.5 w-3.5" aria-hidden />
-          New journey
-        </button>
+        <div className="flex shrink-0 items-center gap-2">
+          <button
+            type="button"
+            onClick={() => {
+              resetJourney();
+              router.push('/');
+            }}
+            className="border-line text-muted hover:text-ink flex shrink-0 items-center gap-2 rounded-lg border px-3 py-2 text-xs transition-colors"
+          >
+            <RotateCcw className="h-3.5 w-3.5" aria-hidden />
+            New journey
+          </button>
+          <SignOutButton />
+        </div>
       </header>
 
       {mode === 'deep-dive' ? (

@@ -1,5 +1,9 @@
 import { Suspense } from 'react';
 import { WorkspaceView } from '@/components/workspace/workspace-view';
+import { getCurrentUser } from '@/lib/server/auth';
+import { redirect } from 'next/navigation';
+
+export const instant = false;
 
 function WorkspaceFallback() {
   return (
@@ -12,7 +16,11 @@ function WorkspaceFallback() {
   );
 }
 
-export default function WorkspacePage() {
+
+export default async function WorkspacePage() {
+  const user = await getCurrentUser();
+  if (!user) redirect('/login');
+
   return (
     <Suspense fallback={<WorkspaceFallback />}>
       <WorkspaceView />
