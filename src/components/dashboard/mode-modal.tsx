@@ -1,6 +1,6 @@
 'use client';
 
-import { useEffect } from 'react';
+import { useCallback, useEffect, useRef } from 'react';
 import { Compass, Layers, X } from 'lucide-react';
 import type { Mode, Stream } from '@/lib/types';
 import { STREAM_ACCENTS, STREAM_HOOKS } from '@/lib/types';
@@ -25,16 +25,54 @@ const MODE_COPY: Record<Mode, { title: string; description: string; detail: stri
   },
 };
 
+const FOCUSABLE =
+  'a[href], button:not([disabled]), input:not([disabled]), select:not([disabled]), textarea:not([disabled]), [tabindex]:not([tabindex="-1"])';
+
 export function ModeModal({ stream, topic, onClose, onChoose }: Props) {
   const accent = STREAM_ACCENTS[stream];
+  const dialogRef = useRef<HTMLDivElement>(null);
+  const firstChoiceRef = useRef<HTMLButtonElement>(null);
 
   useEffect(() => {
-    const onKey = (event: KeyboardEvent) => {
-      if (event.key === 'Escape') onClose();
+    const previouslyFocused = document.activeElement as HTMLElement | null;
+    firstChoiceRef.current?.focus();
+
+    return () => {
+      if (previouslyFocused?.isConnected) previouslyFocused.focus();
     };
-    window.addEventListener('keydown', onKey);
-    return () => window.removeEventListener('keydown', onKey);
+  }, []);
+
+  const trapFocus = useCallback((event: KeyboardEvent) => {
+    if (event.key === 'Escape') {
+      event.preventDefault();
+      onClose();
+      return;
+    }
+    if (event.key !== 'Tab' || !dialogRef.current) return;
+
+    const focusable = Array.from(dialogRef.current.querySelectorAll<HTMLElement>(FOCUSABLE));
+    if (focusable.length === 0) return;
+
+    const first = focusable[0];
+    const last = focusable[focusable.length - 1];
+    const active = document.activeElement;
+
+    if (!dialogRef.current.contains(active)) {
+      event.preventDefault();
+      first.focus();
+    } else if (event.shiftKey && active === first) {
+      event.preventDefault();
+      last.focus();
+    } else if (!event.shiftKey && active === last) {
+      event.preventDefault();
+      first.focus();
+    }
   }, [onClose]);
+
+  useEffect(() => {
+    window.addEventListener('keydown', trapFocus);
+    return () => window.removeEventListener('keydown', trapFocus);
+  }, [trapFocus]);
 
   return (
     <div
@@ -44,7 +82,13 @@ export function ModeModal({ stream, topic, onClose, onChoose }: Props) {
         if (event.target === event.currentTarget) onClose();
       }}
     >
-      <div className="valora-glass valora-scroll relative max-h-[calc(100dvh-2rem)] w-full max-w-lg overflow-y-auto rounded-3xl p-5 shadow-2xl shadow-black/60 sm:p-7">
+      <div
+        ref={dialogRef}
+        role="dialog"
+        aria-modal="true"
+        aria-labelledby="valora-mode-title"
+        className="valora-glass valora-scroll relative max-h-[calc(100dvh-2rem)] w-full max-w-lg overflow-y-auto rounded-3xl p-5 shadow-2xl shadow-black/60 sm:p-7"
+      >
         <button
           type="button"
           onClick={onClose}
@@ -55,18 +99,19 @@ export function ModeModal({ stream, topic, onClose, onChoose }: Props) {
         </button>
 
         <p className="text-muted text-xs font-medium uppercase tracking-[0.18em]">Choose your path</p>
-        <h2 className="mt-2 break-words pr-10 text-xl font-semibold tracking-tight sm:text-2xl">
+        <h2 id="valora-mode-title" className="mt-2 break-words pr-10 text-xl font-semibold tracking-tight sm:text-2xl">
           {topic ? topic.title : <span style={{ color: accent }}>{stream[0].toUpperCase() + stream.slice(1)}</span>}
         </h2>
         <p className="text-muted mt-2 text-sm">{STREAM_HOOKS[stream]}</p>
 
         <div className="mt-6 grid gap-3 sm:grid-cols-2">
-          {(['deep-dive', 'explore'] as Mode[]).map((mode) => {
+          {(['deep-dive', 'explore'] as Mode[]).map((mode, index) => {
             const copy = MODE_COPY[mode];
             const Icon = mode === 'deep-dive' ? Layers : Compass;
             return (
               <button
                 key={mode}
+                ref={index === 0 ? firstChoiceRef : undefined}
                 type="button"
                 onClick={() => onChoose(mode)}
                 className="border-line hover:border-current group min-h-[120px] rounded-2xl border p-4 text-left transition-colors sm:p-5"

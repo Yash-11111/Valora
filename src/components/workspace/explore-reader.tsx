@@ -1,6 +1,6 @@
 'use client';
 
-import { useState } from 'react';
+import { useEffect, useRef, useState } from 'react';
 import { ArrowUpRight, Bookmark, ChevronDown, ChevronUp, Moon, Sparkles, Sun } from 'lucide-react';
 import {
   STREAM_ACCENTS,
@@ -30,6 +30,8 @@ interface Props {
   onStudy: () => void;
 }
 
+const PANEL_ID = 'valora-explore-field-notes';
+
 export function ExploreReader({
   center,
   topic,
@@ -50,6 +52,23 @@ export function ExploreReader({
 }: Props) {
   const accent = STREAM_ACCENTS[stream];
   const [expanded, setExpanded] = useState(true);
+  const expandButtonRef = useRef<HTMLButtonElement>(null);
+  const collapseButtonRef = useRef<HTMLButtonElement>(null);
+  const panelRef = useRef<HTMLElement>(null);
+  const previousExpanded = useRef(expanded);
+
+  // Keep keyboard focus alive when the sheet collapses/expands. The collapse
+  // handle is mobile-only, so the panel itself takes focus on desktop.
+  useEffect(() => {
+    if (previousExpanded.current === expanded) return;
+    previousExpanded.current = expanded;
+    const toggle = expanded ? collapseButtonRef.current : expandButtonRef.current;
+    const target = toggle && toggle.getClientRects().length > 0 ? toggle : panelRef.current;
+    target?.focus();
+  }, [expanded]);
+
+  const muted = paperMode ? 'text-paper-muted' : 'text-muted';
+  const ink = paperMode ? 'text-paper-ink' : 'text-ink';
 
   const orientation =
     level === 0
@@ -63,12 +82,14 @@ export function ExploreReader({
   if (!expanded) {
     return (
       <button
+        ref={expandButtonRef}
         type="button"
         onClick={() => setExpanded(true)}
         aria-expanded={false}
-        className="valora-glass valora-safe-bottom absolute inset-x-0 bottom-0 z-20 flex min-h-[64px] w-full items-center justify-center gap-2 rounded-t-3xl border-b-0 text-sm font-medium shadow-2xl shadow-black/50 md:hidden"
+        aria-controls={PANEL_ID}
+        className={`valora-focus-ring ${paperMode ? 'valora-paper bg-paper text-paper-ink' : 'valora-glass'} valora-safe-bottom absolute inset-x-0 bottom-0 z-20 flex min-h-[64px] w-full items-center justify-center gap-2 rounded-t-3xl border-b-0 text-sm font-medium shadow-2xl shadow-black/50 md:hidden`}
       >
-        <ChevronUp className="text-muted h-4 w-4" aria-hidden />
+        <ChevronUp className={muted} aria-hidden />
         Field notes
       </button>
     );
@@ -76,20 +97,30 @@ export function ExploreReader({
 
   return (
     <aside
+      ref={panelRef}
+      id={PANEL_ID}
       aria-label="Explore field notes"
-      className="valora-glass absolute inset-x-0 bottom-0 z-20 flex max-h-[72%] flex-col overflow-hidden rounded-t-3xl border-b-0 shadow-2xl shadow-black/50 md:inset-x-auto md:bottom-4 md:right-4 md:top-4 md:max-h-none md:w-[420px] md:rounded-3xl md:border-b"
+      tabIndex={-1}
+      className={`valora-focus-ring ${
+        paperMode
+          ? 'valora-paper bg-paper text-paper-ink'
+          : 'valora-glass text-ink'
+      } absolute inset-x-0 bottom-0 z-20 flex max-h-[72%] flex-col overflow-hidden rounded-t-3xl border-b-0 shadow-2xl shadow-black/50 md:inset-x-auto md:bottom-4 md:right-4 md:top-4 md:max-h-none md:w-[420px] md:rounded-3xl md:border-b`}
     >
       <div className="shrink-0 px-4 pt-3 md:px-4 md:pt-3">
         <button
+          ref={collapseButtonRef}
           type="button"
           onClick={() => setExpanded(false)}
+          aria-expanded
+          aria-controls={PANEL_ID}
           aria-label="Collapse field notes"
-          className="mx-auto mb-2 flex h-5 w-12 items-center justify-center rounded-full md:hidden"
+          className="valora-focus-ring mx-auto mb-2 flex min-h-[44px] w-12 items-center justify-center rounded-full md:hidden"
         >
-          <span className="bg-line h-1 w-10 rounded-full" />
+          <span className={`bg-line h-1 w-10 rounded-full`} aria-hidden />
         </button>
         <div className="flex min-h-[44px] items-center justify-between gap-2">
-          <span className="text-muted text-[11px] font-medium uppercase tracking-[0.16em]">
+          <span className={`${muted} text-[11px] font-medium uppercase tracking-[0.16em]`}>
             Field notes
           </span>
           <div className="flex items-center gap-1">
@@ -98,7 +129,7 @@ export function ExploreReader({
                 type="button"
                 onClick={onToggleBookmark}
                 aria-label={bookmarked ? 'Remove bookmark' : 'Bookmark concept'}
-                className="text-muted hover:text-ink flex h-11 w-11 items-center justify-center rounded-lg transition-colors"
+                className={`valora-focus-ring ${muted} hover:text-current flex h-11 w-11 items-center justify-center rounded-lg transition-colors`}
               >
                 <Bookmark
                   className={`h-4 w-4 ${bookmarked ? 'fill-current' : ''}`}
@@ -110,26 +141,28 @@ export function ExploreReader({
               type="button"
               onClick={onTogglePaper}
               aria-label="Toggle paper mode"
-              className="text-muted hover:text-ink flex h-11 w-11 items-center justify-center rounded-lg transition-colors"
+              className={`valora-focus-ring ${muted} hover:text-current flex h-11 w-11 items-center justify-center rounded-lg transition-colors`}
             >
               {paperMode ? <Moon className="h-4 w-4" /> : <Sun className="h-4 w-4" />}
             </button>
             <button
               type="button"
               onClick={() => setExpanded(false)}
+              aria-expanded
+              aria-controls={PANEL_ID}
               aria-label="Collapse field notes"
-              className="text-muted hover:text-ink flex h-11 w-11 items-center justify-center rounded-lg transition-colors md:hidden"
+              className={`valora-focus-ring ${muted} hover:text-current flex h-11 w-11 items-center justify-center rounded-lg transition-colors md:hidden`}
             >
-              <ChevronDown className="h-4 w-4" />
+              <ChevronDown className="h-4 w-4" aria-hidden />
             </button>
           </div>
         </div>
       </div>
 
       <div className="valora-scroll valora-safe-bottom min-h-0 flex-1 overflow-y-auto px-4 pb-4">
-        <section className="border-line bg-panel/60 mt-2 rounded-xl border p-3">
+        <section className={`border-line bg-panel/60 mt-2 rounded-xl border p-3 ${paperMode ? 'border-black/15 bg-black/[0.03]' : ''}`}>
           <div className="flex flex-wrap items-center gap-2">
-            <p className="text-muted text-[10px] font-semibold uppercase tracking-[0.16em]">
+            <p className={`${muted} text-[10px] font-semibold uppercase tracking-[0.16em]`}>
               {level === 0 ? 'Stream overview' : level === 1 ? 'Thematic doorway' : 'Subtopic'}
             </p>
             {isLeaf && (
@@ -141,28 +174,28 @@ export function ExploreReader({
               </span>
             )}
           </div>
-          <h2 className="text-ink mt-1.5 text-base font-semibold leading-snug">{center.title}</h2>
-          <p className="text-muted mt-1 text-xs leading-relaxed">{center.summary}</p>
+          <h2 className={`${ink} mt-1.5 text-base font-semibold leading-snug`}>{center.title}</h2>
+          <p className={`${muted} mt-1 text-xs leading-relaxed`}>{center.summary}</p>
           {center.kind === 'cluster' && typeof center.topicCount === 'number' && (
-            <p className="text-muted mt-2 text-[11px] tabular-nums">
+            <p className={`${muted} mt-2 text-[11px] tabular-nums`}>
               {center.topicCount} topics in this doorway
             </p>
           )}
-          <p className="text-ink/80 mt-2 text-xs leading-relaxed">{orientation}</p>
-          <p className="text-muted mt-2 text-[11px] tabular-nums">
+          <p className={`${ink} mt-2 text-xs leading-relaxed opacity-90`}>{orientation}</p>
+          <p className={`${muted} mt-2 text-[11px] tabular-nums`}>
             {visitedCount} / {totalCount} concepts explored
           </p>
         </section>
 
         {topic && (
           <div className="mt-3">
-            <ReaderContent node={topic} paperMode={paperMode} />
+            <ReaderContent node={topic} paperMode={paperMode} headingLevel={3} />
           </div>
         )}
 
         {childNodes.length > 0 && (
           <section className="mt-5">
-            <h3 className="text-muted text-[11px] font-semibold uppercase tracking-wider">
+            <h3 className={`${muted} text-[11px] font-semibold uppercase tracking-wider`}>
               {level === 0 ? 'Doorways' : level === 1 ? 'Entry points' : 'Next branches'}
             </h3>
             <div className="mt-2 flex flex-wrap gap-2">
@@ -171,13 +204,13 @@ export function ExploreReader({
                   key={child.id}
                   type="button"
                   onClick={() => onFocus(child.id)}
-                  className="border-line hover:border-current flex min-h-[44px] max-w-full items-center gap-2 rounded-full border px-3 py-2 text-left transition-colors"
+                  className={`valora-focus-ring border-line hover:border-current flex min-h-[44px] max-w-full items-center gap-2 rounded-full border px-3 py-2 text-left transition-colors ${ink}`}
                 >
-                  <span className="text-ink min-w-0 text-xs font-medium">{child.title}</span>
+                  <span className="min-w-0 text-xs font-medium">{child.title}</span>
                   {child.id === topPickId && (
                     <Sparkles className="h-3.5 w-3.5 shrink-0" style={{ color: accent }} aria-label="Top Pick" />
                   )}
-                  <ArrowUpRight className="text-muted h-3.5 w-3.5 shrink-0" aria-hidden />
+                  <ArrowUpRight className={`${muted} h-3.5 w-3.5 shrink-0`} aria-hidden />
                 </button>
               ))}
             </div>
@@ -186,7 +219,9 @@ export function ExploreReader({
 
         {topic && recommendations.length > 0 && level === 2 && (
           <section className="mt-5">
-            <h2 className="text-muted text-[11px] font-semibold uppercase tracking-wider">Related ideas</h2>
+            <h3 className={`${muted} text-[11px] font-semibold uppercase tracking-wider`}>
+              Related ideas
+            </h3>
             <div className="mt-2 flex flex-wrap gap-2">
               {recommendations.map((rec) => (
                 <button
@@ -194,12 +229,12 @@ export function ExploreReader({
                   type="button"
                   onClick={() => onFocus(rec.nodeId)}
                   title={rec.reason}
-                  className="border-line hover:border-current flex min-h-[44px] max-w-full items-center gap-2 rounded-full border px-3 py-2 text-left transition-colors"
+                  className={`valora-focus-ring border-line hover:border-current flex min-h-[44px] max-w-full items-center gap-2 rounded-full border px-3 py-2 text-left transition-colors ${ink}`}
                 >
-                  <span className="text-ink min-w-0 text-xs font-medium">
+                  <span className="min-w-0 text-xs font-medium">
                     {rec.title ?? rec.nodeId}
                   </span>
-                  <ArrowUpRight className="text-muted h-3.5 w-3.5 shrink-0" aria-hidden />
+                  <ArrowUpRight className={`${muted} h-3.5 w-3.5 shrink-0`} aria-hidden />
                 </button>
               ))}
             </div>
@@ -210,7 +245,7 @@ export function ExploreReader({
           <button
             type="button"
             onClick={onStudy}
-            className="mt-4 flex min-h-[44px] w-full items-center justify-center rounded-xl px-4 py-2.5 text-sm font-medium text-white transition-opacity hover:opacity-90"
+            className="valora-focus-ring mt-4 flex min-h-[44px] w-full items-center justify-center rounded-xl px-4 py-2.5 text-sm font-medium text-white transition-opacity hover:opacity-90"
             style={{ backgroundColor: accent }}
           >
             {isLeaf ? 'Open Core Concept in Deep Dive →' : 'Study this in Deep Dive →'}

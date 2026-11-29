@@ -1,6 +1,6 @@
 'use client';
 
-import { useMemo, useRef, useState } from 'react';
+import { useCallback, useEffect, useMemo, useRef, useState } from 'react';
 import { ArrowRight, Search, Sparkles } from 'lucide-react';
 import { closestMatches, findConcepts, type SearchEntry } from '@/data/seeds';
 import { STREAM_ACCENTS } from '@/lib/types';
@@ -19,6 +19,31 @@ export function SearchBar({ onPick, onSurprise }: Props) {
   const results = useMemo(() => findConcepts(query, 8), [query]);
   const fallback = useMemo(() => (query.trim() ? closestMatches(query, 3) : []), [query]);
 
+  const clearBlurTimer = useCallback(() => {
+    if (blurTimer.current === null) return;
+    clearTimeout(blurTimer.current);
+    blurTimer.current = null;
+  }, []);
+
+  useEffect(() => clearBlurTimer, [clearBlurTimer]);
+
+  const pick = useCallback(
+    (entry: SearchEntry) => {
+      clearBlurTimer();
+      onPick(entry);
+      setQuery('');
+      setFocused(false);
+    },
+    [clearBlurTimer, onPick],
+  );
+
+  const surprise = useCallback(() => {
+    clearBlurTimer();
+    onSurprise();
+    setQuery('');
+    setFocused(false);
+  }, [clearBlurTimer, onSurprise]);
+
   return (
     <div className="relative z-30 w-full max-w-2xl">
       <div className="valora-glass flex flex-col gap-2 rounded-2xl px-3 py-3 shadow-2xl shadow-black/30 sm:flex-row sm:items-center sm:gap-3 sm:px-4">
@@ -27,31 +52,42 @@ export function SearchBar({ onPick, onSurprise }: Props) {
           <input
             value={query}
             onChange={(event) => setQuery(event.target.value)}
-            onFocus={() => setFocused(true)}
+            onFocus={() => {
+              clearBlurTimer();
+              setFocused(true);
+            }}
             onBlur={() => {
-              blurTimer.current = setTimeout(() => setFocused(false), 140);
+              clearBlurTimer();
+              blurTimer.current = setTimeout(() => {
+                blurTimer.current = null;
+                setFocused(false);
+              }, 140);
             }}
             onKeyDown={(event) => {
-              if (event.key === 'Enter' && results[0]) {
-                event.preventDefault();
-                onPick(results[0]);
-                setQuery('');
+              if (event.key === 'Enter') {
+                const match = results[0] ?? fallback[0];
+                if (match) {
+                  event.preventDefault();
+                  pick(match);
+                }
+              }
+              if (event.key === 'Escape') {
+                clearBlurTimer();
                 setFocused(false);
               }
-              if (event.key === 'Escape') setFocused(false);
             }}
             placeholder="Search a concept across psychology, history, science…"
             aria-label="Search concepts"
-            className="text-ink placeholder:text-muted min-h-[44px] w-full bg-transparent text-sm outline-none"
+            role="combobox"
+            aria-expanded={focused && !!query.trim()}
+            aria-controls="valora-search-results"
+            className="valora-focus-ring text-ink placeholder:text-muted min-h-[44px] w-full bg-transparent text-sm outline-none"
           />
         </div>
         <button
           type="button"
-          onClick={() => {
-            onSurprise();
-            setQuery('');
-          }}
-          className="border-line text-muted hover:text-ink hover:border-psych flex min-h-[44px] w-full shrink-0 items-center justify-center gap-1.5 rounded-lg border px-3 text-xs transition-colors sm:w-auto"
+          onClick={surprise}
+          className="valora-focus-ring border-line text-muted hover:text-ink hover:border-psych flex min-h-[44px] w-full shrink-0 items-center justify-center gap-1.5 rounded-lg border px-3 text-xs transition-colors sm:w-auto"
         >
           <Sparkles className="h-3.5 w-3.5" aria-hidden />
           Surprise me
@@ -59,23 +95,27 @@ export function SearchBar({ onPick, onSurprise }: Props) {
       </div>
 
       {focused && query.trim() && (
-        <div className="valora-glass valora-scroll mt-2 max-h-80 overflow-y-auto rounded-2xl p-2 shadow-2xl shadow-black/40">
+        <div
+          id="valora-search-results"
+          role="listbox"
+          aria-label="Search results"
+          className="valora-glass valora-scroll mt-2 max-h-80 overflow-y-auto rounded-2xl p-2 shadow-2xl shadow-black/40"
+        >
           {results.length > 0 ? (
             results.map((entry) => (
               <button
                 key={entry.id}
                 type="button"
+                role="option"
+                aria-selected={false}
                 onMouseDown={(event) => event.preventDefault()}
-                onClick={() => {
-                  onPick(entry);
-                  setQuery('');
-                  setFocused(false);
-                }}
-                className="hover:bg-line/40 flex min-h-[44px] w-full items-center gap-3 rounded-xl px-3 py-2 text-left transition-colors"
+                onClick={() => pick(entry)}
+                className="valora-focus-ring hover:bg-line/40 flex min-h-[44px] w-full items-center gap-3 rounded-xl px-3 py-2 text-left transition-colors"
               >
                 <span
                   className="h-2 w-2 shrink-0 rounded-full"
                   style={{ background: STREAM_ACCENTS[entry.stream as Stream] }}
+                  aria-hidden
                 />
                 <span className="min-w-0 flex-1">
                   <span className="text-ink block truncate text-sm font-medium">{entry.title}</span>
@@ -94,13 +134,11 @@ export function SearchBar({ onPick, onSurprise }: Props) {
                     <button
                       key={entry.id}
                       type="button"
+                      role="option"
+                      aria-selected={false}
                       onMouseDown={(event) => event.preventDefault()}
-                      onClick={() => {
-                        onPick(entry);
-                        setQuery('');
-                        setFocused(false);
-                      }}
-                      className="border-line text-ink hover:border-psych flex min-h-[44px] items-center rounded-full border px-3 py-1 text-xs transition-colors"
+                      onClick={() => pick(entry)}
+                      className="valora-focus-ring border-line text-ink hover:border-psych flex min-h-[44px] items-center rounded-full border px-3 py-1 text-xs transition-colors"
                     >
                       {entry.title}
                     </button>
@@ -108,13 +146,11 @@ export function SearchBar({ onPick, onSurprise }: Props) {
                 ) : (
                   <button
                     type="button"
+                    role="option"
+                    aria-selected={false}
                     onMouseDown={(event) => event.preventDefault()}
-                    onClick={() => {
-                      onSurprise();
-                      setQuery('');
-                      setFocused(false);
-                    }}
-                    className="border-psych text-psych flex min-h-[44px] items-center rounded-full border px-3 py-1 text-xs"
+                    onClick={surprise}
+                    className="valora-focus-ring border-psych text-psych flex min-h-[44px] items-center rounded-full border px-3 py-1 text-xs"
                   >
                     Surprise me instead
                   </button>

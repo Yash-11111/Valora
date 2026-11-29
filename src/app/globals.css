@@ -12,6 +12,7 @@
   --color-tech: #38bdf8;
   --color-paper: #f7f5f0;
   --color-paper-ink: #1e1d1a;
+  --color-paper-muted: #56534d;
   --font-ui: var(--font-jakarta);
   --font-read: var(--font-newsreader);
 }
@@ -68,6 +69,25 @@ body {
   padding-bottom: max(0.75rem, env(safe-area-inset-bottom));
 }
 
+.valora-paper {
+  color-scheme: light;
+}
+
+:focus-visible,
+.valora-focus-ring:focus-visible,
+.valora-node-button:focus-visible,
+.valora-node-badge:focus-visible {
+  outline: 2px solid #a78bfa;
+  outline-offset: 2px;
+}
+
+.valora-tooltip-portal {
+  position: fixed;
+  z-index: 100;
+  width: 230px;
+  pointer-events: none;
+}
+
 @keyframes valora-drift {
   from {
     transform: translate3d(0, 0, 0);
@@ -104,6 +124,20 @@ body {
 
 .react-flow__edge-path {
   stroke-width: 1.6;
+  transition: opacity 160ms ease, stroke-width 160ms ease;
+}
+
+/* Secondary edges stay mounted but invisible until an adjacent node or edge is
+   hovered/focused. Visibility is toggled with data attributes, not new arrays. */
+.react-flow__edge.valora-edge--hidden .react-flow__edge-path,
+.react-flow__edge.valora-edge--hidden .react-flow__edge-text {
+  opacity: 0;
+}
+
+.react-flow__edge[data-related='true'] .react-flow__edge-path,
+.react-flow__edge[data-focused='true'] .react-flow__edge-path {
+  opacity: 0.95 !important;
+  stroke-width: 2.2;
 }
 
 .react-flow__handle {
@@ -113,12 +147,21 @@ body {
 
 @media (max-width: 640px) {
   .react-flow__controls-button {
-    width: 28px;
-    height: 28px;
+    width: 44px;
+    height: 44px;
   }
 }
 
 @media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    scroll-behavior: auto !important;
+    transition-duration: 0.01ms !important;
+  }
+
   .valora-ambient,
   .valora-recommended-glow {
     animation: none;

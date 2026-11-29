@@ -49,6 +49,26 @@ function oppositeSide(side: Side): Side {
   return OPPOSITE_SIDE[side];
 }
 
+function usePrefersReducedMotion(): boolean {
+  const [reduced, setReduced] = useState(
+    () =>
+      typeof window !== 'undefined' &&
+      typeof window.matchMedia === 'function' &&
+      window.matchMedia('(prefers-reduced-motion: reduce)').matches,
+  );
+
+  useEffect(() => {
+    if (typeof window === 'undefined' || typeof window.matchMedia !== 'function') return;
+    const query = window.matchMedia('(prefers-reduced-motion: reduce)');
+    const update = () => setReduced(query.matches);
+    update();
+    query.addEventListener?.('change', update);
+    return () => query.removeEventListener?.('change', update);
+  }, []);
+
+  return reduced;
+}
+
 interface Props {
   stream: Stream;
   mode: Mode;
@@ -80,6 +100,7 @@ function FlowCanvas({
   onBreadcrumbClick,
 }: Props) {
   const { fitView } = useReactFlow<ConceptFlowNode, Edge>();
+  const reducedMotion = usePrefersReducedMotion();
   const [hoveredNodeId, setHoveredNodeId] = useState<string | null>(null);
   const containerRef = useRef<HTMLDivElement>(null);
   const fitTimerRef = useRef<ReturnType<typeof setTimeout> | null>(null);
@@ -99,6 +120,7 @@ function FlowCanvas({
         id: node.id,
         type: 'concept' as const,
         position: { x: position?.x ?? 0, y: position?.y ?? 0 },
+        focusable: false,
         data: {
           label: node.title,
           summary: node.summary,
@@ -112,6 +134,7 @@ function FlowCanvas({
           badgeLabel: node.id === topPickId ? 'Top Pick' : 'Recommended',
           recommendationReason: recommendationReasons?.[node.id],
           familiarity: status,
+          onActivate: () => onNodeClick(node.id),
         },
       };
     });
@@ -123,8 +146,11 @@ function FlowCanvas({
     recommendationReasons,
     familiarity,
     topPickId,
+    onNodeClick,
   ]);
 
+  // Edge identity/styles are built once per graph state. Hover and focus only
+  // toggle data attributes on the rendered <g> elements via CSS.
   const flowEdges = useMemo<Edge[]>(() => {
     const positions = new Map(layout.nodes.map((item) => [item.id, item]));
     return edges.flatMap((edge): Edge[] => {
@@ -134,9 +160,15 @@ function FlowCanvas({
 
       const sourceSide = sideForDelta(target.x - source.x, target.y - source.y);
       const isSecondary = edge.role === 'secondary';
-      const secondaryVisible =
-        isSecondary && (hoveredNodeId === edge.source || hoveredNodeId === edge.target);
-      if (isSecondary && !secondaryVisible) {
+      const color = EDGE_COLORS[edge.kind];
+      const activeEdge = edge.role === 'spoke' || (mode === 'deep-dive' && edge.role === 'primary');
+      const domAttributes = {
+        'data-source': edge.source,
+        'data-target': edge.target,
+        'data-role': edge.role,
+      };
+
+      if (isSecondary && !activeEdge) {
         return [
           {
             id: edge.id,
@@ -145,15 +177,16 @@ function FlowCanvas({
             sourceHandle: `source-${sourceSide}`,
             targetHandle: `target-${oppositeSide(sourceSide)}`,
             type: 'straight',
-            style: { stroke: EDGE_COLORS[edge.kind], strokeWidth: 1, opacity: 0 },
+            className: 'valora-edge valora-edge--hidden',
+            style: { stroke: color, strokeWidth: 1 },
             selectable: false,
+            focusable: false,
             zIndex: 0,
+            domAttributes: domAttributes as unknown as Edge['domAttributes'],
           },
         ];
       }
 
-      const color = EDGE_COLORS[edge.kind];
-      const activeEdge = edge.role === 'spoke' || (mode === 'deep-dive' && edge.role === 'primary');
       return [
         {
           id: edge.id,
@@ -162,7 +195,9 @@ function FlowCanvas({
           sourceHandle: `source-${sourceSide}`,
           targetHandle: `target-${oppositeSide(sourceSide)}`,
           type: mode === 'explore' ? 'straight' : 'smoothstep',
+          className: 'valora-edge',
           animated: mode === 'deep-dive' && edge.kind === 'prerequisite_of',
+          focusable: false,
           style: {
             stroke: color,
             strokeWidth: activeEdge ? (isSecondary ? 1.2 : 1.8) : 1.1,
@@ -179,10 +214,49 @@ function FlowCanvas({
           labelBgPadding: activeEdge ? ([7, 3] as [number, number]) : undefined,
           labelBgBorderRadius: activeEdge ? 999 : undefined,
           zIndex: activeEdge ? 2 : 1,
+          domAttributes: domAttributes as unknown as Edge['domAttributes'],
         },
       ];
     });
-  }, [edges, layout, mode, hoveredNodeId]);
+  }, [edges, layout, mode]);
+
+  const setEdgeFlag = useCallback((edgeId: string, flag: 'data-related' | 'data-focused', on: boolean) => {
+    const element = Array.from(
+      containerRef.current?.querySelectorAll<SVGGElement>('.react-flow__edge') ?? [],
+    ).find((candidate) => candidate.getAttribute('data-id') === edgeId);
+    if (!element) return;
+    if (on) element.setAttribute(flag, 'true');
+    else element.removeAttribute(flag);
+  }, []);
+
+  const clearEdgeFlags = useCallback((flag: 'data-related' | 'data-focused') => {
+    containerRef.current
+      ?.querySelectorAll<SVGGElement>(`.react-flow__edge[${flag}]`)
+      .forEach((element) => element.removeAttribute(flag));
+  }, []);
+
+  const highlightEdgesForNode = useCallback(
+    (nodeId: string | null) => {
+      clearEdgeFlags('data-related');
+      if (!nodeId) return;
+      containerRef.current
+        ?.querySelectorAll<SVGGElement>('.react-flow__edge[data-source], .react-flow__edge[data-target]')
+        .forEach((element) => {
+          if (
+            element.getAttribute('data-source') === nodeId ||
+            element.getAttribute('data-target') === nodeId
+          ) {
+            element.setAttribute('data-related', 'true');
+          }
+        });
+    },
+    [clearEdgeFlags],
+  );
+
+  // Re-apply after React Flow rebuilds edge DOM (layout/mode/active changes).
+  useEffect(() => {
+    highlightEdgesForNode(hoveredNodeId);
+  }, [hoveredNodeId, flowEdges, highlightEdgesForNode]);
 
   const layoutKey = useMemo(
     () =>
@@ -208,18 +282,13 @@ function FlowCanvas({
       void fitView({
         nodes: [{ id: activeNodeId }],
         padding,
-        duration: 380,
+        duration: reducedMotion ? 0 : 380,
         maxZoom: desktop ? 1.05 : 0.95,
       });
-    }, 60);
+    }, reducedMotion ? 0 : 60);
 
     return cancelFitView;
-  }, [layoutKey, activeNodeId, nodes.length, fitView, cancelFitView]);
-
-  const handleNodeClick = useCallback(
-    (_: React.MouseEvent, node: Node) => onNodeClick(node.id),
-    [onNodeClick],
-  );
+  }, [layoutKey, activeNodeId, nodes.length, fitView, cancelFitView, reducedMotion]);
 
   const handleNodeEnter = useCallback((_: React.MouseEvent, node: Node) => {
     setHoveredNodeId(node.id);
@@ -227,18 +296,57 @@ function FlowCanvas({
 
   const handleNodeLeave = useCallback(() => setHoveredNodeId(null), []);
 
+  const handleEdgeEnter = useCallback(
+    (_: React.MouseEvent, edge: Edge) => {
+      setEdgeFlag(edge.id, 'data-focused', true);
+    },
+    [setEdgeFlag],
+  );
+
+  const handleEdgeLeave = useCallback(
+    (_: React.MouseEvent, edge: Edge) => setEdgeFlag(edge.id, 'data-focused', false),
+    [setEdgeFlag],
+  );
+
+  const handleFocusCapture = useCallback(
+    (event: React.FocusEvent<HTMLDivElement>) => {
+      const nodeElement = (event.target as Element).closest('.react-flow__node');
+      const nodeId = nodeElement?.getAttribute('data-id');
+      if (nodeId) highlightEdgesForNode(nodeId);
+    },
+    [highlightEdgesForNode],
+  );
+
+  const handleBlurCapture = useCallback(
+    (event: React.FocusEvent<HTMLDivElement>) => {
+      if (!event.currentTarget.contains(event.relatedTarget as globalThis.Node | null)) {
+        setHoveredNodeId(null);
+        clearEdgeFlags('data-focused');
+      }
+    },
+    [clearEdgeFlags],
+  );
+
   return (
-    <div ref={containerRef} className="relative h-full w-full overflow-hidden">
+    <div
+      ref={containerRef}
+      className="relative h-full w-full overflow-hidden"
+      onFocusCapture={handleFocusCapture}
+      onBlurCapture={handleBlurCapture}
+    >
       <ReactFlow<ConceptFlowNode, Edge>
         nodes={flowNodes}
         edges={flowEdges}
         nodeTypes={nodeTypes}
         onMoveStart={cancelFitView}
-        onNodeClick={handleNodeClick}
         onNodeMouseEnter={handleNodeEnter}
         onNodeMouseLeave={handleNodeLeave}
+        onEdgeMouseEnter={handleEdgeEnter}
+        onEdgeMouseLeave={handleEdgeLeave}
         nodesDraggable={false}
         nodesConnectable={false}
+        nodesFocusable={false}
+        edgesFocusable={false}
         elementsSelectable
         panOnScroll
         zoomOnDoubleClick={false}
@@ -263,7 +371,7 @@ function FlowCanvas({
                 type="button"
                 onClick={() => onBreadcrumbClick(crumb.id)}
                 aria-current={index === breadcrumbs.length - 1 ? 'page' : undefined}
-                className={`min-h-[34px] max-w-[180px] shrink-0 truncate rounded-lg px-2 text-xs transition-colors ${
+                className={`min-h-[44px] max-w-[180px] shrink-0 truncate rounded-lg px-2 text-xs transition-colors ${
                   index === breadcrumbs.length - 1
                     ? 'text-ink font-semibold'
                     : 'text-muted hover:text-ink'
