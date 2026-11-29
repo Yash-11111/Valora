@@ -1,0 +1,113 @@
+@import 'tailwindcss';
+
+@theme inline {
+  --color-canvas: #0b0d12;
+  --color-panel: #13161f;
+  --color-line: #232838;
+  --color-ink: #eae6df;
+  --color-muted: #949ba8;
+  --color-psych: #a78bfa;
+  --color-history: #fbbf24;
+  --color-science: #34d399;
+  --color-tech: #38bdf8;
+  --color-paper: #f7f5f0;
+  --color-paper-ink: #1e1d1a;
+  --font-ui: var(--font-jakarta);
+  --font-read: var(--font-newsreader);
+}
+
+:root {
+  color-scheme: dark;
+}
+
+html,
+body {
+  height: 100%;
+}
+
+body {
+  background-color: #0b0d12;
+  color: #eae6df;
+  font-family: var(--font-jakarta), ui-sans-serif, system-ui, sans-serif;
+}
+
+::selection {
+  background: #232838;
+  color: #eae6df;
+}
+
+.valora-dot-grid {
+  background-color: #0b0d12;
+  background-image: radial-gradient(circle, #1a1f2e 1px, transparent 1px);
+  background-size: 24px 24px;
+}
+
+.valora-glass {
+  background-color: rgb(19 22 31 / 0.82);
+  border: 1px solid #232838;
+  backdrop-filter: blur(12px);
+}
+
+.valora-scroll::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+.valora-scroll::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+.valora-scroll::-webkit-scrollbar-thumb {
+  background: #232838;
+  border-radius: 999px;
+}
+
+@keyframes valora-drift {
+  from {
+    transform: translate3d(0, 0, 0);
+  }
+  to {
+    transform: translate3d(-24px, -24px, 0);
+  }
+}
+
+@keyframes valora-recommended {
+  0%,
+  100% {
+    opacity: 0.65;
+    transform: scale(1);
+  }
+  50% {
+    opacity: 1;
+    transform: scale(1.06);
+  }
+}
+
+.valora-recommended-glow {
+  animation: valora-recommended 2.4s ease-in-out infinite;
+}
+
+.valora-ambient {
+  animation: valora-drift 24s linear infinite alternate;
+}
+
+/* React Flow surface tuning for the obsidian canvas. */
+.react-flow__attribution {
+  display: none;
+}
+
+.react-flow__edge-path {
+  stroke-width: 1.6;
+}
+
+.react-flow__handle {
+  opacity: 0;
+  pointer-events: none;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .valora-ambient,
+  .valora-recommended-glow {
+    animation: none;
+  }
+}
