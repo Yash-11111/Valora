@@ -1,6 +1,6 @@
 'use client';
 
-import { useCallback, useEffect, useMemo } from 'react';
+import { Fragment, useCallback, useEffect, useMemo, useState } from 'react';
 import {
   ReactFlow,
   Background,
@@ -13,23 +13,23 @@ import {
   type Node,
 } from '@xyflow/react';
 import '@xyflow/react/dist/style.css';
+import { ChevronRight } from 'lucide-react';
 
 import type { LayoutResult } from '@/lib/engine/layout';
+import type { ExploreCrumb } from '@/lib/engine/explore-tree';
 import {
   EDGE_COLORS,
   EDGE_LABELS,
   EDGE_LEGEND,
+  type DisplayEdge,
+  type DisplayNode,
   type Familiarity,
   type Mode,
   type Stream,
-  type ValoraEdge,
-  type ValoraNode,
 } from '@/lib/types';
 import { ConceptNode, type ConceptFlowNode } from './concept-node';
 
 const nodeTypes = { concept: ConceptNode };
-const NODE_CENTER_X = 110;
-const NODE_CENTER_Y = 36;
 
 type Side = 'top' | 'right' | 'bottom' | 'left';
 
@@ -52,14 +52,17 @@ function oppositeSide(side: Side): Side {
 interface Props {
   stream: Stream;
   mode: Mode;
-  nodes: ValoraNode[];
-  edges: ValoraEdge[];
+  nodes: DisplayNode[];
+  edges: DisplayEdge[];
   layout: LayoutResult;
   activeNodeId: string | null;
   recommendedIds: string[];
   recommendationReasons?: Record<string, string>;
   familiarity: Record<string, Familiarity>;
+  breadcrumbs?: ExploreCrumb[];
+  topPickId?: string;
   onNodeClick: (nodeId: string) => void;
+  onBreadcrumbClick?: (nodeId: string) => void;
 }
 
 function FlowCanvas({
@@ -71,9 +74,13 @@ function FlowCanvas({
   recommendedIds,
   recommendationReasons,
   familiarity,
+  breadcrumbs = [],
+  topPickId,
   onNodeClick,
+  onBreadcrumbClick,
 }: Props) {
-  const { fitView, setCenter } = useReactFlow<ConceptFlowNode, Edge>();
+  const { fitView } = useReactFlow<ConceptFlowNode, Edge>();
+  const [hoveredNodeId, setHoveredNodeId] = useState<string | null>(null);
 
   const flowNodes = useMemo<ConceptFlowNode[]>(() => {
     const positions = new Map(layout.nodes.map((item) => [item.id, item]));
@@ -86,29 +93,59 @@ function FlowCanvas({
         position: { x: position?.x ?? 0, y: position?.y ?? 0 },
         data: {
           label: node.title,
+          summary: node.summary,
           pillar: node.pillar,
           difficulty: node.difficulty,
           stream: node.stream,
+          kind: node.kind,
+          topicCount: node.topicCount,
           isActive: node.id === activeNodeId,
           isRecommended: recommendedIds.includes(node.id),
+          badgeLabel: node.id === topPickId ? 'Top Pick' : 'Recommended',
           recommendationReason: recommendationReasons?.[node.id],
           familiarity: status,
         },
       };
     });
-  }, [nodes, layout, activeNodeId, recommendedIds, recommendationReasons, familiarity]);
+  }, [
+    nodes,
+    layout,
+    activeNodeId,
+    recommendedIds,
+    recommendationReasons,
+    familiarity,
+    topPickId,
+  ]);
 
   const flowEdges = useMemo<Edge[]>(() => {
     const positions = new Map(layout.nodes.map((item) => [item.id, item]));
-    return edges.flatMap((edge) => {
+    return edges.flatMap((edge): Edge[] => {
       const source = positions.get(edge.source);
       const target = positions.get(edge.target);
       if (!source || !target) return [];
 
       const sourceSide = sideForDelta(target.x - source.x, target.y - source.y);
-      const activeEdge = mode === 'explore' && (edge.source === activeNodeId || edge.target === activeNodeId);
-      const color = EDGE_COLORS[edge.kind];
+      const isSecondary = edge.role === 'secondary';
+      const secondaryVisible =
+        isSecondary && (hoveredNodeId === edge.source || hoveredNodeId === edge.target);
+      if (isSecondary && !secondaryVisible) {
+        return [
+          {
+            id: edge.id,
+            source: edge.source,
+            target: edge.target,
+            sourceHandle: `source-${sourceSide}`,
+            targetHandle: `target-${oppositeSide(sourceSide)}`,
+            type: 'straight',
+            style: { stroke: EDGE_COLORS[edge.kind], strokeWidth: 1, opacity: 0 },
+            selectable: false,
+            zIndex: 0,
+          },
+        ];
+      }
 
+      const color = EDGE_COLORS[edge.kind];
+      const activeEdge = edge.role === 'spoke' || (mode === 'deep-dive' && edge.role === 'primary');
       return [
         {
           id: edge.id,
@@ -118,9 +155,13 @@ function FlowCanvas({
           targetHandle: `target-${oppositeSide(sourceSide)}`,
           type: mode === 'explore' ? 'straight' : 'smoothstep',
           animated: mode === 'deep-dive' && edge.kind === 'prerequisite_of',
-          style: { stroke: color, strokeWidth: activeEdge ? 2.2 : 1.4, opacity: activeEdge ? 1 : 0.65 },
-          markerEnd: { type: MarkerType.ArrowClosed, color },
-          label: activeEdge ? EDGE_LABELS[edge.kind] : undefined,
+          style: {
+            stroke: color,
+            strokeWidth: activeEdge ? (isSecondary ? 1.2 : 1.8) : 1.1,
+            opacity: activeEdge ? 0.9 : 0.42,
+          },
+          markerEnd: { type: MarkerType.ArrowClosed, color, width: 14, height: 14 },
+          label: mode === 'deep-dive' && activeEdge ? EDGE_LABELS[edge.kind] : undefined,
           labelStyle: activeEdge
             ? { fill: color, fontSize: 9, fontWeight: 700, letterSpacing: '0.02em' }
             : undefined,
@@ -129,11 +170,11 @@ function FlowCanvas({
             : undefined,
           labelBgPadding: activeEdge ? ([7, 3] as [number, number]) : undefined,
           labelBgBorderRadius: activeEdge ? 999 : undefined,
-          zIndex: activeEdge ? 2 : 0,
+          zIndex: activeEdge ? 2 : 1,
         },
       ];
     });
-  }, [edges, layout, mode, activeNodeId]);
+  }, [edges, layout, mode, hoveredNodeId]);
 
   const layoutKey = useMemo(
     () =>
@@ -144,29 +185,32 @@ function FlowCanvas({
   );
 
   useEffect(() => {
-    if (flowNodes.length === 0) return;
+    if (!activeNodeId || flowNodes.length === 0) return;
     const timer = setTimeout(() => {
-      if (activeNodeId) {
-        const node = flowNodes.find((item) => item.id === activeNodeId);
-        if (!node) return;
-        const mobile = window.innerWidth < 768;
-        const xOffset = mobile ? 0 : 180;
-        const yOffset = mobile ? 170 : 0;
-        void setCenter(node.position.x + NODE_CENTER_X + xOffset, node.position.y + NODE_CENTER_Y + yOffset, {
-          zoom: mobile ? 0.95 : 1.05,
-          duration: 420,
-        });
-      } else {
-        void fitView({ padding: 0.25, duration: 420 });
-      }
+      const desktop = window.innerWidth >= 768;
+      const padding = desktop
+        ? { left: 0.18, right: 0.42, top: 0.12, bottom: 0.12 }
+        : { left: 0.12, right: 0.12, top: 0.3, bottom: 0.3 };
+      void fitView({
+        nodes: [{ id: activeNodeId }],
+        padding,
+        duration: 380,
+        maxZoom: desktop ? 1.05 : 0.95,
+      });
     }, 60);
     return () => clearTimeout(timer);
-  }, [layoutKey, activeNodeId, flowNodes, fitView, setCenter]);
+  }, [layoutKey, activeNodeId, flowNodes, fitView]);
 
   const handleNodeClick = useCallback(
     (_: React.MouseEvent, node: Node) => onNodeClick(node.id),
     [onNodeClick],
   );
+
+  const handleNodeEnter = useCallback((_: React.MouseEvent, node: Node) => {
+    setHoveredNodeId(node.id);
+  }, []);
+
+  const handleNodeLeave = useCallback(() => setHoveredNodeId(null), []);
 
   return (
     <div className="relative h-full w-full overflow-hidden">
@@ -175,6 +219,8 @@ function FlowCanvas({
         edges={flowEdges}
         nodeTypes={nodeTypes}
         onNodeClick={handleNodeClick}
+        onNodeMouseEnter={handleNodeEnter}
+        onNodeMouseLeave={handleNodeLeave}
         nodesDraggable={false}
         nodesConnectable={false}
         elementsSelectable
@@ -189,7 +235,32 @@ function FlowCanvas({
         <Controls showInteractive={false} position="bottom-right" />
       </ReactFlow>
 
-      {mode === 'explore' && (
+      {mode === 'explore' && breadcrumbs.length > 0 && onBreadcrumbClick && (
+        <nav
+          aria-label="Explore breadcrumb"
+          className="valora-glass absolute left-3 top-3 z-20 flex max-w-[calc(100%-1.5rem)] items-center gap-0.5 overflow-x-auto rounded-xl px-2 py-1.5 shadow-xl shadow-black/30 sm:max-w-[min(520px,calc(100%-1.5rem))]"
+        >
+          {breadcrumbs.map((crumb, index) => (
+            <Fragment key={`${crumb.id}:${index}`}>
+              {index > 0 && <ChevronRight className="text-muted h-3.5 w-3.5 shrink-0" aria-hidden />}
+              <button
+                type="button"
+                onClick={() => onBreadcrumbClick(crumb.id)}
+                aria-current={index === breadcrumbs.length - 1 ? 'page' : undefined}
+                className={`min-h-[34px] max-w-[180px] shrink-0 truncate rounded-lg px-2 text-xs transition-colors ${
+                  index === breadcrumbs.length - 1
+                    ? 'text-ink font-semibold'
+                    : 'text-muted hover:text-ink'
+                } ${crumb.kind === 'stream' ? 'font-semibold' : ''}`}
+              >
+                {crumb.label}
+              </button>
+            </Fragment>
+          ))}
+        </nav>
+      )}
+
+      {mode === 'deep-dive' && (
         <div className="valora-glass pointer-events-none absolute bottom-3 left-3 z-10 max-w-[230px] rounded-xl px-2.5 py-2 shadow-xl shadow-black/30">
           <p className="text-muted text-[9px] font-semibold uppercase tracking-[0.14em]">Edge legend</p>
           <div className="mt-1.5 grid grid-cols-2 gap-x-3 gap-y-1 sm:flex sm:flex-wrap sm:gap-x-3">

@@ -120,6 +120,29 @@ export interface Recommendation {
   reason: string;
 }
 
+/**
+ * Renderable graph node. Seed nodes remain unchanged; Explore adds synthetic
+ * stream and cluster cards that never enter the bundle or localStorage schema.
+ */
+export interface DisplayNode {
+  id: string;
+  title: string;
+  summary: string;
+  pillar: string;
+  difficulty: number;
+  stream: Stream;
+  kind: 'stream' | 'cluster' | 'topic';
+  topicCount?: number;
+}
+
+export interface DisplayEdge {
+  id: string;
+  source: string;
+  target: string;
+  kind: EdgeKind;
+  role: 'primary' | 'spoke' | 'secondary';
+}
+
 export const STREAM_ACCENTS: Record<Stream, string> = {
   psychology: '#A78BFA',
   history: '#FBBF24',

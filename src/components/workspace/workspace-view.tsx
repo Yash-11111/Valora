@@ -6,16 +6,29 @@ import { useRouter, useSearchParams } from 'next/navigation';
 import { ArrowLeft, Compass, Layers, RotateCcw } from 'lucide-react';
 import { getSeedPack, resolveTopic } from '@/data/seeds';
 import { BufferManager } from '@/lib/engine/buffer-manager';
+import { ExploreTree, type ExploreNavigation } from '@/lib/engine/explore-tree';
 import { computeLayout } from '@/lib/engine/layout';
 import { recommendNext } from '@/lib/engine/recommender';
 import { useValora } from '@/lib/store/valora-context';
 import { isMode, isStream, STREAM_ACCENTS } from '@/lib/types';
-import type { Mode, Stream } from '@/lib/types';
+import type { DisplayEdge, DisplayNode, Mode, Stream } from '@/lib/types';
 import { DeepDiveReader } from './deep-dive-reader';
 import { ExploreReader } from './explore-reader';
 import { KnowledgeGraph } from './knowledge-graph';
 
 type DeepDiveView = 'graph' | 'reader';
+
+interface DerivedView {
+  pack: ReturnType<typeof getSeedPack>;
+  displayNodes: DisplayNode[];
+  displayEdges: DisplayEdge[];
+  layout: ReturnType<typeof computeLayout>;
+  activeNode: ReturnType<typeof getSeedPack>['nodes'][number] | null;
+  activeNodeId: string;
+  recommendations: Array<{ nodeId: string; score: number; reason: string }>;
+  visitedCount: number;
+  explore: ExploreNavigation | null;
+}
 
 export function WorkspaceView() {
   const router = useRouter();
@@ -47,9 +60,31 @@ export function WorkspaceView() {
   const stream: Stream | null = isStream(streamParam) ? streamParam : graph.stream;
   const mode: Mode = isMode(modeParam) ? modeParam : graph.mode;
 
-  const derived = useMemo(() => {
+  const derived = useMemo<DerivedView | null>(() => {
     if (!stream) return null;
     const pack = getSeedPack(stream, mode);
+    const visitedCount = pack.nodes.filter((node) => learner.visitedNodeIds.includes(node.id)).length;
+
+    if (mode === 'explore') {
+      const tree = new ExploreTree(pack, learner);
+      const explore = tree.navigate(graph.activeNodeId);
+      const activeNode = pack.nodes.find((node) => node.id === explore.centerId) ?? null;
+      const layout = computeLayout(mode, explore.nodes, explore.edges, explore.centerId);
+      return {
+        pack,
+        displayNodes: explore.nodes,
+        displayEdges: explore.edges,
+        layout,
+        activeNode,
+        activeNodeId: explore.centerId,
+        recommendations: activeNode
+          ? recommendNext(pack, activeNode.id, learner, { limit: 3 })
+          : [],
+        visitedCount,
+        explore,
+      };
+    }
+
     const topicNode = resolveTopic(topicParam, stream, mode);
     const manager = new BufferManager(pack);
     const useStored =
@@ -66,36 +101,61 @@ export function WorkspaceView() {
       pack.entryNodeId;
     const activeNode = pack.nodes.find((node) => node.id === selectedId) ?? pack.nodes[0];
     const activeNodeId = activeNode?.id ?? pack.entryNodeId;
-    const layout = computeLayout(mode, nodes, edges, activeNodeId);
-    const recommendations = activeNode
-      ? recommendNext(pack, activeNode.id, learner, { limit: 3 })
-      : [];
-    const visitedCount = pack.nodes.filter((node) => learner.visitedNodeIds.includes(node.id)).length;
+    const displayNodes: DisplayNode[] = nodes.map((node) => ({
+      id: node.id,
+      title: node.title,
+      summary: node.summary,
+      pillar: node.pillar,
+      difficulty: node.difficulty,
+      stream: node.stream,
+      kind: 'topic',
+    }));
+    const displayEdges: DisplayEdge[] = edges.map((edge) => ({ ...edge, role: 'primary' }));
+    const layout = computeLayout(mode, displayNodes, displayEdges, activeNodeId);
 
-    return { pack, nodes, edges, layout, activeNode, recommendations, visitedCount };
-  }, [stream, mode, topicParam, graph.stream, graph.mode, graph.revealedNodeIds, graph.activeNodeId, learner]);
+    return {
+      pack,
+      displayNodes,
+      displayEdges,
+      layout,
+      activeNode: activeNode ?? null,
+      activeNodeId,
+      recommendations: activeNode
+        ? recommendNext(pack, activeNode.id, learner, { limit: 3 })
+        : [],
+      visitedCount,
+      explore: null,
+    };
+  }, [
+    stream,
+    mode,
+    topicParam,
+    graph.stream,
+    graph.mode,
+    graph.revealedNodeIds,
+    graph.activeNodeId,
+    learner,
+  ]);
 
   const handleStudy = useCallback(() => {
     if (!derived || !stream) return;
-    const params = new URLSearchParams({
-      stream,
-      mode: 'deep-dive',
-      topic: derived.activeNode.id,
-    });
+    const topicId = derived.activeNode?.id ?? packEntryId(derived);
+    const params = new URLSearchParams({ stream, mode: 'deep-dive', topic: topicId });
     router.push(`/workspace?${params.toString()}`);
   }, [derived, router, stream]);
 
   const handleModeChange = useCallback(
     (nextMode: Mode) => {
       if (!stream || !derived || nextMode === mode) return;
+      const topicId = derived.activeNode?.id ?? packEntryId(derived);
       const params = new URLSearchParams({
         stream,
         mode: nextMode,
-        topic: topicParam || derived.activeNode.id,
+        topic: mode === 'explore' ? '' : topicId,
       });
       router.push(`/workspace?${params.toString()}`);
     },
-    [derived, mode, router, stream, topicParam],
+    [derived, mode, router, stream],
   );
 
   if (!stream || !derived) {
@@ -113,29 +173,45 @@ export function WorkspaceView() {
   }
 
   const accent = STREAM_ACCENTS[stream];
-  const { pack, nodes, edges, layout, activeNode, recommendations, visitedCount } = derived;
+  const {
+    pack,
+    displayNodes,
+    displayEdges,
+    layout,
+    activeNode,
+    activeNodeId,
+    recommendations,
+    visitedCount,
+    explore,
+  } = derived;
   const enrichedRecommendations = recommendations.map((rec) => ({
     ...rec,
     title: pack.nodes.find((node) => node.id === rec.nodeId)?.title,
   }));
-  const recommendationReasons = Object.fromEntries(
-    recommendations.map((rec) => [rec.nodeId, rec.reason]),
-  );
-  const recommendedIds = recommendations.map((rec) => rec.nodeId);
+  const recommendationReasons =
+    explore?.topPickId && explore.topPickReason
+      ? { [explore.topPickId]: explore.topPickReason }
+      : Object.fromEntries(recommendations.map((rec) => [rec.nodeId, rec.reason]));
+  const recommendedIds = explore?.topPickId
+    ? [explore.topPickId]
+    : recommendations.map((rec) => rec.nodeId);
 
   const graphPanel = (
     <div className="relative h-full w-full min-h-0">
       <KnowledgeGraph
         stream={stream}
         mode={mode}
-        nodes={nodes}
-        edges={edges}
+        nodes={displayNodes}
+        edges={displayEdges}
         layout={layout}
-        activeNodeId={activeNode.id}
+        activeNodeId={activeNodeId}
         recommendedIds={recommendedIds}
         recommendationReasons={recommendationReasons}
         familiarity={learner.familiarity}
+        breadcrumbs={explore?.breadcrumbs}
+        topPickId={explore?.topPickId}
         onNodeClick={focusNode}
+        onBreadcrumbClick={focusNode}
       />
     </div>
   );
@@ -238,17 +314,17 @@ export function WorkspaceView() {
               className={`${deepDiveView === 'reader' ? 'flex' : 'hidden'} h-full w-full min-h-0 border-line lg:flex lg:border-l`}
             >
               <DeepDiveReader
-                node={activeNode}
+                node={activeNode!}
                 stream={stream}
                 recommendations={enrichedRecommendations}
                 visitedCount={visitedCount}
                 totalCount={pack.nodes.length}
                 paperMode={learner.paperMode}
-                bookmarked={learner.bookmarkedNodeIds.includes(activeNode.id)}
+                bookmarked={learner.bookmarkedNodeIds.includes(activeNodeId)}
                 onTogglePaper={() => setPaperMode(!learner.paperMode)}
-                onToggleBookmark={() => toggleBookmark(activeNode.id)}
+                onToggleBookmark={() => toggleBookmark(activeNodeId)}
                 onFocus={focusNode}
-                onMarkUnderstood={() => markUnderstood(activeNode.id)}
+                onMarkUnderstood={() => markUnderstood(activeNodeId)}
               />
             </div>
           </div>
@@ -257,17 +333,21 @@ export function WorkspaceView() {
         <div className="relative min-h-0 flex-1">
           <div className="absolute inset-0">{graphPanel}</div>
           <ExploreReader
-            key={activeNode.id}
-            node={activeNode}
+            key={explore?.centerId ?? activeNodeId}
+            center={displayNodes[0]}
+            topic={activeNode}
+            level={explore?.level ?? 0}
+            childNodes={displayNodes.slice(1)}
+            topPickId={explore?.topPickId}
+            isLeaf={explore?.isLeaf ?? false}
             stream={stream}
             recommendations={enrichedRecommendations}
             visitedCount={visitedCount}
             totalCount={pack.nodes.length}
-            entryNodeId={pack.entryNodeId}
             paperMode={learner.paperMode}
-            bookmarked={learner.bookmarkedNodeIds.includes(activeNode.id)}
+            bookmarked={learner.bookmarkedNodeIds.includes(activeNodeId)}
             onTogglePaper={() => setPaperMode(!learner.paperMode)}
-            onToggleBookmark={() => toggleBookmark(activeNode.id)}
+            onToggleBookmark={() => toggleBookmark(activeNodeId)}
             onFocus={focusNode}
             onStudy={handleStudy}
           />
@@ -275,4 +355,8 @@ export function WorkspaceView() {
       )}
     </main>
   );
+}
+
+function packEntryId(derived: DerivedView): string {
+  return derived.pack.entryNodeId;
 }

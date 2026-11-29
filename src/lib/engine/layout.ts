@@ -6,7 +6,7 @@ import {
   type SimulationNodeDatum,
 } from 'd3-force';
 import dagre from 'dagre';
-import type { Mode, ValoraEdge, ValoraNode } from '@/lib/types';
+import type { DisplayEdge, DisplayNode, Mode } from '@/lib/types';
 
 export interface PositionedNode {
   id: string;
@@ -32,7 +32,10 @@ const COLLISION_RADIUS = 150;
  * Callers must pass only currently revealed/buffered nodes; hidden nodes are
  * deliberately excluded so fitView frames the active frontier.
  */
-export function dagreLayout(nodes: ValoraNode[], edges: ValoraEdge[]): LayoutResult {
+export function dagreLayout(
+  nodes: Pick<DisplayNode, 'id'>[],
+  edges: Pick<DisplayEdge, 'source' | 'target'>[],
+): LayoutResult {
   const graph = new dagre.graphlib.Graph();
   graph.setDefaultEdgeLabel(() => ({}));
   graph.setGraph({ rankdir: 'LR', nodesep: 36, ranksep: 90, marginx: 48, marginy: 48 });
@@ -68,8 +71,8 @@ export function dagreLayout(nodes: ValoraNode[], edges: ValoraEdge[]): LayoutRes
  * pull everything back to a predictable radial structure.
  */
 export function radialLayout(
-  nodes: ValoraNode[],
-  edges: ValoraEdge[],
+  nodes: Pick<DisplayNode, 'id' | 'title'>[],
+  edges: Pick<DisplayEdge, 'source' | 'target'>[],
   rootId?: string | null,
 ): LayoutResult {
   if (nodes.length === 0) return { nodes: [], width: 900, height: 700 };
@@ -193,8 +196,8 @@ export function radialLayout(
 
 export function computeLayout(
   mode: Mode,
-  nodes: ValoraNode[],
-  edges: ValoraEdge[],
+  nodes: Pick<DisplayNode, 'id' | 'title'>[],
+  edges: Pick<DisplayEdge, 'source' | 'target'>[],
   rootId?: string | null,
 ): LayoutResult {
   return mode === 'deep-dive'
