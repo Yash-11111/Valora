@@ -1,0 +1,1714 @@
+{
+  "stream": "science",
+  "mode": "deep-dive",
+  "title": "Science · Deep Dive",
+  "description": "From measurement and motion through molecules, cells and planets to the origin of the universe.",
+  "entryNodeId": "science:scientific-method",
+  "pillars": [
+    "Scientific Method & Measurement",
+    "Classical Mechanics & Thermodynamics",
+    "Electromagnetism, Relativity & Quantum Foundations",
+    "Atomic Structure, Bonding & Chemical Reactions",
+    "Cellular Biology, Genetics & Evolution",
+    "Earth Systems, Ecology & Climate",
+    "Astrophysics & Cosmology"
+  ],
+  "nodes": [
+    {
+      "id": "science:scientific-method",
+      "title": "Scientific Method",
+      "stream": "science",
+      "pillar": "Scientific Method & Measurement",
+      "difficulty": 1,
+      "sequenceOrder": 1,
+      "summary": "A repeatable cycle of hypothesis, prediction, observation and revision builds scientific knowledge.",
+      "whyItConnects": "Every later scientific concept depends on this way of testing claims.",
+      "deepDive": {
+        "introduction": "Science advances by making claims that can be checked. Observations motivate hypotheses, hypotheses generate predictions, and results feed back into refined theories.",
+        "corePrinciples": [
+          "Claims must be testable against observation",
+          "Models are provisional and revisable",
+          "Independent replication strengthens confidence"
+        ],
+        "keyTerms": [
+          {
+            "term": "Hypothesis",
+            "definition": "A testable proposed explanation"
+          },
+          {
+            "term": "Theory",
+            "definition": "A well-supported explanatory framework"
+          }
+        ],
+        "realWorldExample": "A prediction about falling bodies is tested repeatedly and revised when precision improves."
+      },
+      "media": {
+        "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Scientific_method.svg?width=960",
+        "caption": "The iterative scientific method",
+        "alt": "Diagram of the scientific method"
+      },
+      "links": {
+        "wikipediaUrl": "https://en.wikipedia.org/wiki/Scientific_method",
+        "youtubeSearchUrl": "https://www.youtube.com/results?search_query=Scientific%20Method%20science%20explained"
+      }
+    },
+    {
+      "id": "science:measurement-and-units",
+      "title": "Measurement & Units",
+      "stream": "science",
+      "pillar": "Scientific Method & Measurement",
+      "difficulty": 1,
+      "sequenceOrder": 2,
+      "summary": "Standardized units and calibrated instruments make observations comparable across time and place.",
+      "whyItConnects": "It turns qualitative observation into quantitative evidence.",
+      "deepDive": {
+        "introduction": "A measurement is a comparison against an agreed standard. The choice of unit and instrument sets the limits of what a claim can mean.",
+        "corePrinciples": [
+          "SI units provide a shared reference",
+          "Calibration links instruments to standards",
+          "Precision and accuracy are distinct"
+        ],
+        "keyTerms": [
+          {
+            "term": "SI unit",
+            "definition": "An internationally agreed base unit"
+          },
+          {
+            "term": "Calibration",
+            "definition": "Comparison against a known standard"
+          }
+        ],
+        "realWorldExample": "A thermometer calibrated at fixed points can report temperatures that another laboratory can reproduce."
+      },
+      "links": {
+        "wikipediaUrl": "https://en.wikipedia.org/wiki/Measurement",
+        "youtubeSearchUrl": "https://www.youtube.com/results?search_query=Measurement%20%26%20Units%20science%20explained"
+      }
+    },
+    {
+      "id": "science:observation-and-experimentation",
+      "title": "Observation & Experimentation",
+      "stream": "science",
+      "pillar": "Scientific Method & Measurement",
+      "difficulty": 2,
+      "sequenceOrder": 3,
+      "summary": "Experiments isolate variables to test predictions while observations capture natural systems.",
+      "whyItConnects": "It distinguishes controlled tests from descriptive field science.",
+      "deepDive": {
+        "introduction": "Both observation and experimentation produce evidence, but they answer different questions. Experiments intervene; observations document what occurs without intervention.",
+        "corePrinciples": [
+          "Controlled variables isolate causal influence",
+          "Blinding reduces observer bias",
+          "Field observation captures real-world complexity"
+        ],
+        "keyTerms": [
+          {
+            "term": "Control variable",
+            "definition": "A factor held constant"
+          },
+          {
+            "term": "Replication",
+            "definition": "Repeating a test to check reliability"
+          }
+        ],
+        "realWorldExample": "Astronomers observe distant stars because they cannot manipulate them, while chemists run controlled laboratory reactions."
+      },
+      "links": {
+        "wikipediaUrl": "https://en.wikipedia.org/wiki/Experiment",
+        "youtubeSearchUrl": "https://www.youtube.com/results?search_query=Observation%20%26%20Experimentation%20science%20explained"
+      }
+    },
+    {
+      "id": "science:error-and-uncertainty",
+      "title": "Error & Uncertainty",
+      "stream": "science",
+      "pillar": "Scientific Method & Measurement",
+      "difficulty": 3,
+      "sequenceOrder": 4,
+      "summary": "Every measurement has uncertainty that must be estimated and propagated into conclusions.",
+      "whyItConnects": "It defines what a result can legitimately support.",
+      "deepDive": {
+        "introduction": "Scientific results are intervals rather than perfect numbers. Identifying sources of error helps distinguish noise from effect.",
+        "corePrinciples": [
+          "Random error can be reduced by repeated trials",
+          "Systematic error biases results in one direction",
+          "Uncertainty propagates through calculations"
+        ],
+        "keyTerms": [
+          {
+            "term": "Uncertainty",
+            "definition": "The doubt attached to a measurement"
+          },
+          {
+            "term": "Significant figures",
+            "definition": "Digits that carry meaningful precision"
+          }
+        ],
+        "realWorldExample": "A length reported without an uncertainty range can hide a systematic offset in the ruler."
+      },
+      "links": {
+        "wikipediaUrl": "https://en.wikipedia.org/wiki/Uncertainty",
+        "youtubeSearchUrl": "https://www.youtube.com/results?search_query=Error%20%26%20Uncertainty%20science%20explained"
+      }
+    },
+    {
+      "id": "science:modeling-and-simulation",
+      "title": "Modeling & Simulation",
+      "stream": "science",
+      "pillar": "Scientific Method & Measurement",
+      "difficulty": 4,
+      "sequenceOrder": 5,
+      "summary": "Simplified models and computational simulations explore systems too complex for direct calculation.",
+      "whyItConnects": "It extends scientific reasoning to climate, genomes and galaxies.",
+      "deepDive": {
+        "introduction": "Models are deliberate simplifications. They allow scientists to test mechanisms and make predictions where analytic solutions are unavailable.",
+        "corePrinciples": [
+          "Models omit details to reveal structure",
+          "Simulations approximate dynamics step by step",
+          "Validation tests models against independent data"
+        ],
+        "keyTerms": [
+          {
+            "term": "Model",
+            "definition": "A simplified representation of a system"
+          },
+          {
+            "term": "Validation",
+            "definition": "Checking a model against reality"
+          }
+        ],
+        "realWorldExample": "Climate simulations combine physical equations to project outcomes under different emissions scenarios."
+      },
+      "links": {
+        "wikipediaUrl": "https://en.wikipedia.org/wiki/Computer_simulation",
+        "youtubeSearchUrl": "https://www.youtube.com/results?search_query=Modeling%20%26%20Simulation%20science%20explained"
+      }
+    },
+    {
+      "id": "science:motion-and-forces",
+      "title": "Motion & Forces",
+      "stream": "science",
+      "pillar": "Classical Mechanics & Thermodynamics",
+      "difficulty": 1,
+      "sequenceOrder": 6,
+      "summary": "Describing motion requires position, velocity, acceleration and the forces that change them.",
+      "whyItConnects": "It provides the vocabulary for all later mechanics.",
+      "deepDive": {
+        "introduction": "Mechanics begins by describing how objects move. Forces are interactions that change motion, and vectors capture both magnitude and direction.",
+        "corePrinciples": [
+          "Velocity is the rate of change of position",
+          "Acceleration is the rate of change of velocity",
+          "Net force determines acceleration"
+        ],
+        "keyTerms": [
+          {
+            "term": "Vector",
+            "definition": "A quantity with magnitude and direction"
+          },
+          {
+            "term": "Net force",
+            "definition": "The combined force on an object"
+          }
+        ],
+        "realWorldExample": "A braking car has negative acceleration because the net force opposes its motion."
+      },
+      "links": {
+        "wikipediaUrl": "https://en.wikipedia.org/wiki/Classical_mechanics",
+        "youtubeSearchUrl": "https://www.youtube.com/results?search_query=Motion%20%26%20Forces%20science%20explained"
+      }
+    },
+    {
+      "id": "science:newtons-laws",
+      "title": "Newton’s Laws of Motion",
+      "stream": "science",
+      "pillar": "Classical Mechanics & Thermodynamics",
+      "difficulty": 2,
+      "sequenceOrder": 7,
+      "summary": "Three laws relate force, mass and acceleration and define action-reaction pairs.",
+      "whyItConnects": "It supplies the core predictive framework of classical mechanics.",
+      "deepDive": {
+        "introduction": "Newton codified how forces produce changes in motion. His laws remain accurate for everyday speeds and scales.",
+        "corePrinciples": [
+          "An object keeps its state without net force",
+          "Acceleration equals net force divided by mass",
+          "Forces occur in equal and opposite pairs"
+        ],
+        "keyTerms": [
+          {
+            "term": "Inertia",
+            "definition": "Resistance to changes in motion"
+          },
+          {
+            "term": "Free-body diagram",
+            "definition": "A sketch of forces on one object"
+          }
+        ],
+        "realWorldExample": "A passenger lurches forward when a bus stops suddenly because the body tends to keep moving."
+      },
+      "media": {
+        "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Newtons_laws.jpg?width=960",
+        "caption": "Newton’s laws illustrated",
+        "alt": "Diagram of Newtons laws"
+      },
+      "links": {
+        "wikipediaUrl": "https://en.wikipedia.org/wiki/Newton's_laws_of_motion",
+        "youtubeSearchUrl": "https://www.youtube.com/results?search_query=Newton%E2%80%99s%20Laws%20of%20Motion%20science%20explained"
+      }
+    },
+    {
+      "id": "science:energy-and-work",
+      "title": "Energy & Work",
+      "stream": "science",
+      "pillar": "Classical Mechanics & Thermodynamics",
+      "difficulty": 2,
+      "sequenceOrder": 8,
+      "summary": "Work transfers energy, which can take kinetic, potential, thermal and other forms.",
+      "whyItConnects": "It links mechanics to thermodynamics and chemistry.",
+      "deepDive": {
+        "introduction": "Energy is a conserved quantity that tracks the capacity to do work. Transforming energy between forms powers both machines and living cells.",
+        "corePrinciples": [
+          "Work is force applied over a distance",
+          "Kinetic energy depends on mass and speed",
+          "Energy changes form but is not created or destroyed"
+        ],
+        "keyTerms": [
+          {
+            "term": "Kinetic energy",
+            "definition": "Energy of motion"
+          },
+          {
+            "term": "Potential energy",
+            "definition": "Stored energy from position"
+          }
+        ],
+        "realWorldExample": "A falling ball converts gravitational potential energy into kinetic energy."
+      },
+      "links": {
+        "wikipediaUrl": "https://en.wikipedia.org/wiki/Energy",
+        "youtubeSearchUrl": "https://www.youtube.com/results?search_query=Energy%20%26%20Work%20science%20explained"
+      }
+    },
+    {
+      "id": "science:momentum-and-conservation",
+      "title": "Momentum & Conservation",
+      "stream": "science",
+      "pillar": "Classical Mechanics & Thermodynamics",
+      "difficulty": 3,
+      "sequenceOrder": 9,
+      "summary": "Momentum is conserved in isolated systems and governs collisions and explosions.",
+      "whyItConnects": "It explains outcomes that energy accounting alone cannot.",
+      "deepDive": {
+        "introduction": "Momentum combines mass and velocity. Conservation laws constrain what can happen in interactions without needing to track every force in detail.",
+        "corePrinciples": [
+          "Total momentum is conserved without external force",
+          "Elastic collisions conserve kinetic energy",
+          "Impulse equals change in momentum"
+        ],
+        "keyTerms": [
+          {
+            "term": "Momentum",
+            "definition": "Mass times velocity"
+          },
+          {
+            "term": "Impulse",
+            "definition": "Force applied over time"
+          }
+        ],
+        "realWorldExample": "Two ice skaters pushing apart move in opposite directions with momenta that cancel."
+      },
+      "links": {
+        "wikipediaUrl": "https://en.wikipedia.org/wiki/Momentum",
+        "youtubeSearchUrl": "https://www.youtube.com/results?search_query=Momentum%20%26%20Conservation%20science%20explained"
+      }
+    },
+    {
+      "id": "science:thermodynamics",
+      "title": "Thermodynamics",
+      "stream": "science",
+      "pillar": "Classical Mechanics & Thermodynamics",
+      "difficulty": 3,
+      "sequenceOrder": 10,
+      "summary": "Thermodynamics tracks heat, work and energy transfer in macroscopic systems.",
+      "whyItConnects": "It connects microscopic motion to engines and chemical reactions.",
+      "deepDive": {
+        "introduction": "Thermodynamics describes what is possible for systems exchanging energy. Its laws constrain engines, refrigerators and living organisms.",
+        "corePrinciples": [
+          "Heat flows from hotter to colder bodies",
+          "Internal energy changes through heat and work",
+          "Absolute zero cannot be reached by cooling"
+        ],
+        "keyTerms": [
+          {
+            "term": "Heat",
+            "definition": "Energy transferred due to temperature difference"
+          },
+          {
+            "term": "System",
+            "definition": "The part of the universe being studied"
+          }
+        ],
+        "realWorldExample": "An engine converts part of the heat from fuel into work and rejects the rest."
+      },
+      "links": {
+        "wikipediaUrl": "https://en.wikipedia.org/wiki/Thermodynamics",
+        "youtubeSearchUrl": "https://www.youtube.com/results?search_query=Thermodynamics%20science%20explained"
+      }
+    },
+    {
+      "id": "science:entropy-and-the-second-law",
+      "title": "Entropy & the Second Law",
+      "stream": "science",
+      "pillar": "Classical Mechanics & Thermodynamics",
+      "difficulty": 4,
+      "sequenceOrder": 11,
+      "summary": "Entropy measures energy dispersal and sets a direction for spontaneous processes.",
+      "whyItConnects": "It explains why some processes are irreversible.",
+      "deepDive": {
+        "introduction": "The second law states that total entropy increases in isolated systems. It gives physics an arrow of time and limits efficiency.",
+        "corePrinciples": [
+          "Spontaneous processes increase total entropy",
+          "Perfect heat engines are impossible",
+          "Entropy can be interpreted statistically"
+        ],
+        "keyTerms": [
+          {
+            "term": "Entropy",
+            "definition": "A measure of energy dispersal"
+          },
+          {
+            "term": "Reversible process",
+            "definition": "An ideal process with no entropy increase"
+          }
+        ],
+        "realWorldExample": "Heat spreading through a cold room never spontaneously concentrates back into one corner."
+      },
+      "links": {
+        "wikipediaUrl": "https://en.wikipedia.org/wiki/Entropy",
+        "youtubeSearchUrl": "https://www.youtube.com/results?search_query=Entropy%20%26%20the%20Second%20Law%20science%20explained"
+      }
+    },
+    {
+      "id": "science:electric-charge-and-fields",
+      "title": "Electric Charge & Fields",
+      "stream": "science",
+      "pillar": "Electromagnetism, Relativity & Quantum Foundations",
+      "difficulty": 2,
+      "sequenceOrder": 12,
+      "summary": "Charged objects exert forces through electric fields described by potential and flux.",
+      "whyItConnects": "It introduces the field concept used throughout modern physics.",
+      "deepDive": {
+        "introduction": "Electric charge is a fundamental property of matter. Fields provide a way to describe forces without instantaneous action at a distance.",
+        "corePrinciples": [
+          "Like charges repel and opposite charges attract",
+          "Electric fields exert force on charges",
+          "Voltage is electric potential difference"
+        ],
+        "keyTerms": [
+          {
+            "term": "Electric field",
+            "definition": "A region where a charge feels force"
+          },
+          {
+            "term": "Voltage",
+            "definition": "Potential energy per unit charge"
+          }
+        ],
+        "realWorldExample": "A charged balloon attracts neutral hair by polarizing it."
+      },
+      "links": {
+        "wikipediaUrl": "https://en.wikipedia.org/wiki/Electrostatics",
+        "youtubeSearchUrl": "https://www.youtube.com/results?search_query=Electric%20Charge%20%26%20Fields%20science%20explained"
+      }
+    },
+    {
+      "id": "science:magnetism-and-electromagnetism",
+      "title": "Magnetism & Electromagnetism",
+      "stream": "science",
+      "pillar": "Electromagnetism, Relativity & Quantum Foundations",
+      "difficulty": 3,
+      "sequenceOrder": 13,
+      "summary": "Electric currents create magnetic fields and changing magnetic fields induce currents.",
+      "whyItConnects": "It unifies electricity and magnetism into one interaction.",
+      "deepDive": {
+        "introduction": "Magnetism arises from moving charges. Maxwell’s equations unified electric and magnetic phenomena and predicted electromagnetic waves.",
+        "corePrinciples": [
+          "Currents generate magnetic fields",
+          "Changing flux induces voltage",
+          "Electromagnetic fields can propagate through space"
+        ],
+        "keyTerms": [
+          {
+            "term": "Magnetic field",
+            "definition": "A region affecting moving charges"
+          },
+          {
+            "term": "Induction",
+            "definition": "Generating voltage from changing magnetic flux"
+          }
+        ],
+        "realWorldExample": "A generator converts mechanical rotation into current through electromagnetic induction."
+      },
+      "media": {
+        "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Electromagnetic_waves.png?width=960",
+        "caption": "The electromagnetic spectrum",
+        "alt": "Diagram of electromagnetic waves"
+      },
+      "links": {
+        "wikipediaUrl": "https://en.wikipedia.org/wiki/Electromagnetism",
+        "youtubeSearchUrl": "https://www.youtube.com/results?search_query=Magnetism%20%26%20Electromagnetism%20science%20explained"
+      }
+    },
+    {
+      "id": "science:electromagnetic-waves",
+      "title": "Electromagnetic Waves",
+      "stream": "science",
+      "pillar": "Electromagnetism, Relativity & Quantum Foundations",
+      "difficulty": 3,
+      "sequenceOrder": 14,
+      "summary": "Oscillating electric and magnetic fields propagate at the speed of light.",
+      "whyItConnects": "It connects optics, radio technology and relativity.",
+      "deepDive": {
+        "introduction": "Electromagnetic waves carry energy through space without a material medium. Their frequency determines how they interact with matter.",
+        "corePrinciples": [
+          "Wave speed in vacuum is constant",
+          "Frequency and wavelength are inversely related",
+          "The spectrum ranges from radio waves to gamma rays"
+        ],
+        "keyTerms": [
+          {
+            "term": "Wavelength",
+            "definition": "Distance between successive wave peaks"
+          },
+          {
+            "term": "Photon",
+            "definition": "A quantum of electromagnetic energy"
+          }
+        ],
+        "realWorldExample": "Microwaves heat food by driving molecular rotations, while X-rays penetrate soft tissue."
+      },
+      "links": {
+        "wikipediaUrl": "https://en.wikipedia.org/wiki/Electromagnetic_wave",
+        "youtubeSearchUrl": "https://www.youtube.com/results?search_query=Electromagnetic%20Waves%20science%20explained"
+      }
+    },
+    {
+      "id": "science:special-relativity",
+      "title": "Special Relativity",
+      "stream": "science",
+      "pillar": "Electromagnetism, Relativity & Quantum Foundations",
+      "difficulty": 4,
+      "sequenceOrder": 15,
+      "summary": "Space and time depend on relative motion while the speed of light remains invariant.",
+      "whyItConnects": "It replaces Newtonian assumptions at high speeds.",
+      "deepDive": {
+        "introduction": "Einstein’s special relativity follows from two postulates: relativity of inertial frames and a constant light speed. It reshapes simultaneity and energy.",
+        "corePrinciples": [
+          "Light speed is the same for all inertial observers",
+          "Moving clocks run slow relative to an observer",
+          "Mass and energy are equivalent"
+        ],
+        "keyTerms": [
+          {
+            "term": "Time dilation",
+            "definition": "Apparent slowing of a moving clock"
+          },
+          {
+            "term": "Mass-energy equivalence",
+            "definition": "The relation expressed by E equals mc squared"
+          }
+        ],
+        "realWorldExample": "Muons created in the upper atmosphere reach the ground because their lifetime is dilated in our frame."
+      },
+      "links": {
+        "wikipediaUrl": "https://en.wikipedia.org/wiki/Special_relativity",
+        "youtubeSearchUrl": "https://www.youtube.com/results?search_query=Special%20Relativity%20science%20explained"
+      }
+    },
+    {
+      "id": "science:general-relativity",
+      "title": "General Relativity",
+      "stream": "science",
+      "pillar": "Electromagnetism, Relativity & Quantum Foundations",
+      "difficulty": 5,
+      "sequenceOrder": 16,
+      "summary": "Gravity is the curvature of spacetime caused by mass and energy.",
+      "whyItConnects": "It provides the framework for black holes and cosmology.",
+      "deepDive": {
+        "introduction": "General relativity extends relativity to accelerated frames and gravity. Matter curves spacetime and objects follow the straightest available paths.",
+        "corePrinciples": [
+          "Mass-energy curves spacetime",
+          "Free-falling objects follow geodesics",
+          "Gravitational time dilation is measurable"
+        ],
+        "keyTerms": [
+          {
+            "term": "Spacetime",
+            "definition": "A unified four-dimensional structure"
+          },
+          {
+            "term": "Geodesic",
+            "definition": "The natural path in curved spacetime"
+          }
+        ],
+        "realWorldExample": "GPS satellites correct for gravitational time dilation to keep positional accuracy."
+      },
+      "links": {
+        "wikipediaUrl": "https://en.wikipedia.org/wiki/General_relativity",
+        "youtubeSearchUrl": "https://www.youtube.com/results?search_query=General%20Relativity%20science%20explained"
+      }
+    },
+    {
+      "id": "science:quantum-foundations",
+      "title": "Quantum Foundations",
+      "stream": "science",
+      "pillar": "Electromagnetism, Relativity & Quantum Foundations",
+      "difficulty": 5,
+      "sequenceOrder": 17,
+      "summary": "Quantum theory describes matter and energy in discrete states with probabilistic outcomes.",
+      "whyItConnects": "It underlies chemistry, semiconductors and modern technology.",
+      "deepDive": {
+        "introduction": "At atomic scales, classical intuition fails. Quantum mechanics uses wavefunctions to predict probabilities rather than definite trajectories.",
+        "corePrinciples": [
+          "Energy levels are quantized",
+          "Measurement outcomes are probabilistic",
+          "The uncertainty principle limits paired measurements"
+        ],
+        "keyTerms": [
+          {
+            "term": "Wavefunction",
+            "definition": "A mathematical description of quantum state"
+          },
+          {
+            "term": "Superposition",
+            "definition": "A combination of possible states"
+          }
+        ],
+        "realWorldExample": "Electron orbitals in atoms arise from quantized wavefunctions rather than classical orbits."
+      },
+      "links": {
+        "wikipediaUrl": "https://en.wikipedia.org/wiki/Quantum_mechanics",
+        "youtubeSearchUrl": "https://www.youtube.com/results?search_query=Quantum%20Foundations%20science%20explained"
+      }
+    },
+    {
+      "id": "science:atomic-structure",
+      "title": "Atomic Structure",
+      "stream": "science",
+      "pillar": "Atomic Structure, Bonding & Chemical Reactions",
+      "difficulty": 2,
+      "sequenceOrder": 18,
+      "summary": "Atoms contain a dense nucleus surrounded by electrons in quantized orbitals.",
+      "whyItConnects": "It connects quantum theory to the periodic behavior of elements.",
+      "deepDive": {
+        "introduction": "Atoms are mostly empty space, yet their electron arrangements determine chemical behavior. The nuclear model replaced earlier indivisible atoms.",
+        "corePrinciples": [
+          "Protons define the element",
+          "Electrons occupy quantized shells",
+          "Neutrons stabilize the nucleus"
+        ],
+        "keyTerms": [
+          {
+            "term": "Atomic number",
+            "definition": "The number of protons"
+          },
+          {
+            "term": "Isotope",
+            "definition": "Atoms of one element with different neutron counts"
+          }
+        ],
+        "realWorldExample": "Carbon-14 decays at a known rate because of its unstable neutron-to-proton ratio."
+      },
+      "media": {
+        "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Atom_diagram.png?width=960",
+        "caption": "A simplified atomic model",
+        "alt": "Diagram of atomic structure"
+      },
+      "links": {
+        "wikipediaUrl": "https://en.wikipedia.org/wiki/Atom",
+        "youtubeSearchUrl": "https://www.youtube.com/results?search_query=Atomic%20Structure%20science%20explained"
+      }
+    },
+    {
+      "id": "science:periodic-table",
+      "title": "Periodic Table",
+      "stream": "science",
+      "pillar": "Atomic Structure, Bonding & Chemical Reactions",
+      "difficulty": 2,
+      "sequenceOrder": 19,
+      "summary": "Elements are arranged by atomic number so recurring chemical properties form patterns.",
+      "whyItConnects": "It organizes chemical knowledge and predicts reactivity.",
+      "deepDive": {
+        "introduction": "The periodic table reflects repeating electron configurations. Its structure allows chemists to infer properties from position.",
+        "corePrinciples": [
+          "Periods track electron shells",
+          "Groups share valence electron patterns",
+          "Trends predict size and electronegativity"
+        ],
+        "keyTerms": [
+          {
+            "term": "Valence electron",
+            "definition": "An electron in the outermost shell"
+          },
+          {
+            "term": "Electronegativity",
+            "definition": "Tendency to attract electrons"
+          }
+        ],
+        "realWorldExample": "Noble gases are unreactive because their outer shells are filled."
+      },
+      "links": {
+        "wikipediaUrl": "https://en.wikipedia.org/wiki/Periodic_table",
+        "youtubeSearchUrl": "https://www.youtube.com/results?search_query=Periodic%20Table%20science%20explained"
+      }
+    },
+    {
+      "id": "science:chemical-bonding",
+      "title": "Chemical Bonding",
+      "stream": "science",
+      "pillar": "Atomic Structure, Bonding & Chemical Reactions",
+      "difficulty": 3,
+      "sequenceOrder": 20,
+      "summary": "Atoms form ionic, covalent and metallic bonds to reach lower-energy arrangements.",
+      "whyItConnects": "It explains how atoms assemble into molecules and materials.",
+      "deepDive": {
+        "introduction": "Bonding arises from interactions between electrons and nuclei. Different bond types produce distinct structures and properties.",
+        "corePrinciples": [
+          "Ionic bonds transfer electrons",
+          "Covalent bonds share electron pairs",
+          "Bond strength shapes material properties"
+        ],
+        "keyTerms": [
+          {
+            "term": "Ionic bond",
+            "definition": "Electrostatic attraction between ions"
+          },
+          {
+            "term": "Covalent bond",
+            "definition": "A bond formed by shared electrons"
+          }
+        ],
+        "realWorldExample": "Salt crystals form through ionic bonding while water molecules form through covalent bonding."
+      },
+      "links": {
+        "wikipediaUrl": "https://en.wikipedia.org/wiki/Chemical_bond",
+        "youtubeSearchUrl": "https://www.youtube.com/results?search_query=Chemical%20Bonding%20science%20explained"
+      }
+    },
+    {
+      "id": "science:molecular-geometry",
+      "title": "Molecular Geometry",
+      "stream": "science",
+      "pillar": "Atomic Structure, Bonding & Chemical Reactions",
+      "difficulty": 3,
+      "sequenceOrder": 21,
+      "summary": "Three-dimensional molecular shapes emerge from electron repulsion around a central atom.",
+      "whyItConnects": "It connects microscopic structure to macroscopic behavior.",
+      "deepDive": {
+        "introduction": "Molecules have definite shapes determined by electron domains. Geometry affects polarity, reactivity and biological recognition.",
+        "corePrinciples": [
+          "Electron pairs repel one another",
+          "Lone pairs compress bond angles",
+          "Shape determines dipole behavior"
+        ],
+        "keyTerms": [
+          {
+            "term": "VSEPR",
+            "definition": "A model predicting molecular shape"
+          },
+          {
+            "term": "Dipole",
+            "definition": "A separation of charge in a molecule"
+          }
+        ],
+        "realWorldExample": "Water is bent rather than linear, which explains its strong solvent properties."
+      },
+      "links": {
+        "wikipediaUrl": "https://en.wikipedia.org/wiki/Molecular_geometry",
+        "youtubeSearchUrl": "https://www.youtube.com/results?search_query=Molecular%20Geometry%20science%20explained"
+      }
+    },
+    {
+      "id": "science:chemical-reactions",
+      "title": "Chemical Reactions",
+      "stream": "science",
+      "pillar": "Atomic Structure, Bonding & Chemical Reactions",
+      "difficulty": 3,
+      "sequenceOrder": 22,
+      "summary": "Reactions rearrange atoms and involve energy changes governed by kinetics and equilibrium.",
+      "whyItConnects": "It links atomic structure to the transformations of matter.",
+      "deepDive": {
+        "introduction": "Chemical reactions break and form bonds. Whether a reaction proceeds depends on both energy and the rate of molecular encounters.",
+        "corePrinciples": [
+          "Atoms are conserved in reactions",
+          "Activation energy controls rate",
+          "Equilibrium balances forward and reverse processes"
+        ],
+        "keyTerms": [
+          {
+            "term": "Activation energy",
+            "definition": "The minimum energy needed to react"
+          },
+          {
+            "term": "Equilibrium",
+            "definition": "A balanced dynamic state"
+          }
+        ],
+        "realWorldExample": "Catalysts speed industrial reactions by lowering activation energy without being consumed."
+      },
+      "links": {
+        "wikipediaUrl": "https://en.wikipedia.org/wiki/Chemical_reaction",
+        "youtubeSearchUrl": "https://www.youtube.com/results?search_query=Chemical%20Reactions%20science%20explained"
+      }
+    },
+    {
+      "id": "science:stoichiometry",
+      "title": "Stoichiometry",
+      "stream": "science",
+      "pillar": "Atomic Structure, Bonding & Chemical Reactions",
+      "difficulty": 3,
+      "sequenceOrder": 23,
+      "summary": "Balanced equations allow quantitative prediction of reactant and product amounts.",
+      "whyItConnects": "It turns chemical understanding into precise laboratory and industrial practice.",
+      "deepDive": {
+        "introduction": "Stoichiometry applies conservation of atoms to calculate quantities. It links the molecular scale to measurable masses and volumes.",
+        "corePrinciples": [
+          "Balanced equations encode mole ratios",
+          "The mole links particles to mass",
+          "Limiting reagents determine yield"
+        ],
+        "keyTerms": [
+          {
+            "term": "Mole",
+            "definition": "A counting unit for particles"
+          },
+          {
+            "term": "Limiting reagent",
+            "definition": "The reactant consumed first"
+          }
+        ],
+        "realWorldExample": "A chemist calculates how much reactant is needed to produce a target mass of product."
+      },
+      "links": {
+        "wikipediaUrl": "https://en.wikipedia.org/wiki/Stoichiometry",
+        "youtubeSearchUrl": "https://www.youtube.com/results?search_query=Stoichiometry%20science%20explained"
+      }
+    },
+    {
+      "id": "science:cell-structure",
+      "title": "Cell Structure",
+      "stream": "science",
+      "pillar": "Cellular Biology, Genetics & Evolution",
+      "difficulty": 2,
+      "sequenceOrder": 24,
+      "summary": "Cells are the basic units of life, containing organelles that perform specialized functions.",
+      "whyItConnects": "It provides the structural foundation for biology.",
+      "deepDive": {
+        "introduction": "All living organisms are built from cells. Organelles compartmentalize chemistry so that incompatible processes can occur simultaneously.",
+        "corePrinciples": [
+          "Membranes define cell boundaries",
+          "Organelles specialize in energy and synthesis",
+          "Genetic material is stored in the nucleus of eukaryotes"
+        ],
+        "keyTerms": [
+          {
+            "term": "Organelle",
+            "definition": "A specialized cell structure"
+          },
+          {
+            "term": "Eukaryote",
+            "definition": "A cell with a membrane-bound nucleus"
+          }
+        ],
+        "realWorldExample": "Mitochondria generate ATP while ribosomes assemble proteins from genetic instructions."
+      },
+      "media": {
+        "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Animal_cell.svg?width=960",
+        "caption": "Organelles in an animal cell",
+        "alt": "Diagram of an animal cell"
+      },
+      "links": {
+        "wikipediaUrl": "https://en.wikipedia.org/wiki/Cell_(biology)",
+        "youtubeSearchUrl": "https://www.youtube.com/results?search_query=Cell%20Structure%20science%20explained"
+      }
+    },
+    {
+      "id": "science:membranes-and-transport",
+      "title": "Membranes & Transport",
+      "stream": "science",
+      "pillar": "Cellular Biology, Genetics & Evolution",
+      "difficulty": 3,
+      "sequenceOrder": 25,
+      "summary": "Selectively permeable membranes control the movement of substances in and out of cells.",
+      "whyItConnects": "It connects chemistry to the maintenance of living systems.",
+      "deepDive": {
+        "introduction": "Cell membranes are dynamic barriers built from lipids and proteins. Transport mechanisms allow cells to regulate their internal environment.",
+        "corePrinciples": [
+          "Diffusion moves substances down gradients",
+          "Active transport uses energy to move against gradients",
+          "Membrane proteins provide specificity"
+        ],
+        "keyTerms": [
+          {
+            "term": "Osmosis",
+            "definition": "Diffusion of water across a membrane"
+          },
+          {
+            "term": "Active transport",
+            "definition": "Energy-using transport across a membrane"
+          }
+        ],
+        "realWorldExample": "Neurons use ion pumps to restore gradients after an electrical signal."
+      },
+      "links": {
+        "wikipediaUrl": "https://en.wikipedia.org/wiki/Cell_membrane",
+        "youtubeSearchUrl": "https://www.youtube.com/results?search_query=Membranes%20%26%20Transport%20science%20explained"
+      }
+    },
+    {
+      "id": "science:cellular-metabolism",
+      "title": "Cellular Metabolism",
+      "stream": "science",
+      "pillar": "Cellular Biology, Genetics & Evolution",
+      "difficulty": 4,
+      "sequenceOrder": 26,
+      "summary": "Metabolic networks extract energy from nutrients and build the molecules cells need.",
+      "whyItConnects": "It applies thermodynamics and chemistry to living systems.",
+      "deepDive": {
+        "introduction": "Metabolism is the sum of chemical reactions in a cell. Catabolism releases energy while anabolism consumes it to build structure.",
+        "corePrinciples": [
+          "ATP couples energy-releasing and energy-consuming reactions",
+          "Enzymes lower activation barriers",
+          "Feedback regulates pathway flux"
+        ],
+        "keyTerms": [
+          {
+            "term": "ATP",
+            "definition": "The main energy currency of cells"
+          },
+          {
+            "term": "Enzyme",
+            "definition": "A biological catalyst"
+          }
+        ],
+        "realWorldExample": "Glycolysis breaks glucose into smaller molecules and transfers energy to ATP."
+      },
+      "links": {
+        "wikipediaUrl": "https://en.wikipedia.org/wiki/Metabolism",
+        "youtubeSearchUrl": "https://www.youtube.com/results?search_query=Cellular%20Metabolism%20science%20explained"
+      }
+    },
+    {
+      "id": "science:dna-double-helix",
+      "title": "DNA & the Double Helix",
+      "stream": "science",
+      "pillar": "Cellular Biology, Genetics & Evolution",
+      "difficulty": 3,
+      "sequenceOrder": 27,
+      "summary": "DNA stores genetic information in a double-stranded molecular structure.",
+      "whyItConnects": "It explains how hereditary information is physically encoded.",
+      "deepDive": {
+        "introduction": "The double helix allows genetic information to be copied and read. Base pairing provides both stability and a mechanism for replication.",
+        "corePrinciples": [
+          "Complementary base pairing enables copying",
+          "Sequence encodes biological instructions",
+          "The sugar-phosphate backbone provides structure"
+        ],
+        "keyTerms": [
+          {
+            "term": "Nucleotide",
+            "definition": "A DNA building block"
+          },
+          {
+            "term": "Base pairing",
+            "definition": "Specific pairing of A with T and G with C"
+          }
+        ],
+        "realWorldExample": "Semi-conservative replication lets each daughter cell receive a complete genetic instruction set."
+      },
+      "media": {
+        "url": "https://commons.wikimedia.org/wiki/Special:FilePath/DNA_double_helix.png?width=960",
+        "caption": "The DNA double helix",
+        "alt": "Illustration of DNA double helix"
+      },
+      "links": {
+        "wikipediaUrl": "https://en.wikipedia.org/wiki/DNA",
+        "youtubeSearchUrl": "https://www.youtube.com/results?search_query=DNA%20%26%20the%20Double%20Helix%20science%20explained"
+      }
+    },
+    {
+      "id": "science:genes-and-protein-synthesis",
+      "title": "Genes & Protein Synthesis",
+      "stream": "science",
+      "pillar": "Cellular Biology, Genetics & Evolution",
+      "difficulty": 4,
+      "sequenceOrder": 28,
+      "summary": "Genes are transcribed into RNA and translated into proteins that carry out cell functions.",
+      "whyItConnects": "It connects genetic sequence to observable traits.",
+      "deepDive": {
+        "introduction": "The flow of information from DNA to RNA to protein is central to molecular biology. Regulation determines which genes are active in a given cell.",
+        "corePrinciples": [
+          "Transcription copies DNA into RNA",
+          "Translation reads codons to build proteins",
+          "Gene regulation controls when expression occurs"
+        ],
+        "keyTerms": [
+          {
+            "term": "Transcription",
+            "definition": "Copying a gene into RNA"
+          },
+          {
+            "term": "Codon",
+            "definition": "A three-base code unit"
+          }
+        ],
+        "realWorldExample": "A mutation can change a codon and alter the resulting protein."
+      },
+      "links": {
+        "wikipediaUrl": "https://en.wikipedia.org/wiki/Gene_expression",
+        "youtubeSearchUrl": "https://www.youtube.com/results?search_query=Genes%20%26%20Protein%20Synthesis%20science%20explained"
+      }
+    },
+    {
+      "id": "science:mendelian-genetics",
+      "title": "Mendelian Genetics",
+      "stream": "science",
+      "pillar": "Cellular Biology, Genetics & Evolution",
+      "difficulty": 2,
+      "sequenceOrder": 29,
+      "summary": "Discrete inheritance units explain predictable ratios of traits across generations.",
+      "whyItConnects": "It provides the entry point to modern genetics.",
+      "deepDive": {
+        "introduction": "Mendel inferred genes before knowing their molecular basis. His laws describe how alleles segregate and combine.",
+        "corePrinciples": [
+          "Alleles segregate during gamete formation",
+          "Independent assortment reshuffles traits",
+          "Dominance affects expression but not inheritance"
+        ],
+        "keyTerms": [
+          {
+            "term": "Allele",
+            "definition": "A variant form of a gene"
+          },
+          {
+            "term": "Genotype",
+            "definition": "The genetic makeup of an organism"
+          }
+        ],
+        "realWorldExample": "Crossing heterozygous pea plants produces a predictable three-to-one phenotypic ratio."
+      },
+      "links": {
+        "wikipediaUrl": "https://en.wikipedia.org/wiki/Heredity",
+        "youtubeSearchUrl": "https://www.youtube.com/results?search_query=Mendelian%20Genetics%20science%20explained"
+      }
+    },
+    {
+      "id": "science:natural-selection",
+      "title": "Natural Selection",
+      "stream": "science",
+      "pillar": "Cellular Biology, Genetics & Evolution",
+      "difficulty": 3,
+      "sequenceOrder": 30,
+      "summary": "Heritable variation plus differential survival changes populations over generations.",
+      "whyItConnects": "It unifies genetics, ecology and the history of life.",
+      "deepDive": {
+        "introduction": "Evolution by natural selection requires variation, heredity and differential reproductive success. It acts on populations rather than individuals.",
+        "corePrinciples": [
+          "Variation arises before selection acts",
+          "Traits spread if they improve reproductive success",
+          "Environments determine which traits are favored"
+        ],
+        "keyTerms": [
+          {
+            "term": "Fitness",
+            "definition": "Reproductive success in a given environment"
+          },
+          {
+            "term": "Adaptation",
+            "definition": "A trait shaped by selection"
+          }
+        ],
+        "realWorldExample": "Antibiotic resistance evolves when bacteria with resistant variants survive treatment."
+      },
+      "links": {
+        "wikipediaUrl": "https://en.wikipedia.org/wiki/Natural_selection",
+        "youtubeSearchUrl": "https://www.youtube.com/results?search_query=Natural%20Selection%20science%20explained"
+      }
+    },
+    {
+      "id": "science:earth-structure",
+      "title": "Earth Structure",
+      "stream": "science",
+      "pillar": "Earth Systems, Ecology & Climate",
+      "difficulty": 2,
+      "sequenceOrder": 31,
+      "summary": "Earth is layered into crust, mantle and core with distinct physical and chemical properties.",
+      "whyItConnects": "It explains earthquakes, volcanoes and the planets magnetic field.",
+      "deepDive": {
+        "introduction": "Earth’s interior is inaccessible directly, so scientists infer structure from seismic waves and density. Layering drives geological processes.",
+        "corePrinciples": [
+          "Seismic waves reveal internal boundaries",
+          "Density increases toward the core",
+          "The outer core generates a magnetic field"
+        ],
+        "keyTerms": [
+          {
+            "term": "Mantle",
+            "definition": "The thick layer beneath the crust"
+          },
+          {
+            "term": "Seismic wave",
+            "definition": "A vibration traveling through Earth"
+          }
+        ],
+        "realWorldExample": "Seismic wave shadow zones revealed the size of Earths liquid outer core."
+      },
+      "links": {
+        "wikipediaUrl": "https://en.wikipedia.org/wiki/Structure_of_Earth",
+        "youtubeSearchUrl": "https://www.youtube.com/results?search_query=Earth%20Structure%20science%20explained"
+      }
+    },
+    {
+      "id": "science:plate-tectonics",
+      "title": "Plate Tectonics",
+      "stream": "science",
+      "pillar": "Earth Systems, Ecology & Climate",
+      "difficulty": 3,
+      "sequenceOrder": 32,
+      "summary": "Earth’s lithosphere is divided into plates that move and interact at boundaries.",
+      "whyItConnects": "It unifies earthquakes, mountain building and ocean formation.",
+      "deepDive": {
+        "introduction": "Plates move slowly over the mantle. Their interactions explain most large-scale geological features and hazards.",
+        "corePrinciples": [
+          "Plates diverge, converge or slide past one another",
+          "Subduction recycles oceanic crust",
+          "Motion is driven by mantle convection and slab pull"
+        ],
+        "keyTerms": [
+          {
+            "term": "Subduction",
+            "definition": "One plate descending beneath another"
+          },
+          {
+            "term": "Lithosphere",
+            "definition": "The rigid outer shell of Earth"
+          }
+        ],
+        "realWorldExample": "The Himalayas formed as the Indian plate collided with Eurasia."
+      },
+      "media": {
+        "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Plate_tectonics_map.jpg?width=960",
+        "caption": "Map of tectonic plates",
+        "alt": "Map showing tectonic plate boundaries"
+      },
+      "links": {
+        "wikipediaUrl": "https://en.wikipedia.org/wiki/Plate_tectonics",
+        "youtubeSearchUrl": "https://www.youtube.com/results?search_query=Plate%20Tectonics%20science%20explained"
+      }
+    },
+    {
+      "id": "science:water-cycle",
+      "title": "Water Cycle",
+      "stream": "science",
+      "pillar": "Earth Systems, Ecology & Climate",
+      "difficulty": 2,
+      "sequenceOrder": 33,
+      "summary": "Water circulates between atmosphere, surface and subsurface through evaporation and precipitation.",
+      "whyItConnects": "It connects climate, weather and ecosystems.",
+      "deepDive": {
+        "introduction": "The water cycle redistributes heat and fresh water across the planet. Human activity increasingly alters its fluxes.",
+        "corePrinciples": [
+          "Evaporation transfers water and energy",
+          "Condensation forms clouds",
+          "Runoff returns water to oceans"
+        ],
+        "keyTerms": [
+          {
+            "term": "Evaporation",
+            "definition": "Liquid water becoming vapor"
+          },
+          {
+            "term": "Precipitation",
+            "definition": "Water falling from clouds"
+          }
+        ],
+        "realWorldExample": "Deforestation reduces transpiration and can alter regional rainfall patterns."
+      },
+      "links": {
+        "wikipediaUrl": "https://en.wikipedia.org/wiki/Water_cycle",
+        "youtubeSearchUrl": "https://www.youtube.com/results?search_query=Water%20Cycle%20science%20explained"
+      }
+    },
+    {
+      "id": "science:ecosystems",
+      "title": "Ecosystems",
+      "stream": "science",
+      "pillar": "Earth Systems, Ecology & Climate",
+      "difficulty": 3,
+      "sequenceOrder": 34,
+      "summary": "Ecosystems link organisms to one another and to their physical environment through flows of energy and matter.",
+      "whyItConnects": "It connects evolution to ecology and climate.",
+      "deepDive": {
+        "introduction": "Ecosystems are networks of feeding relationships and material cycles. Their structure determines resilience to disturbance.",
+        "corePrinciples": [
+          "Energy flows from producers to consumers",
+          "Nutrients cycle through biological and geological reservoirs",
+          "Interactions create emergent stability"
+        ],
+        "keyTerms": [
+          {
+            "term": "Trophic level",
+            "definition": "A position in a food chain"
+          },
+          {
+            "term": "Nutrient cycle",
+            "definition": "Movement of elements through an ecosystem"
+          }
+        ],
+        "realWorldExample": "A predator removal can trigger a trophic cascade that reshapes an entire landscape."
+      },
+      "links": {
+        "wikipediaUrl": "https://en.wikipedia.org/wiki/Ecosystem",
+        "youtubeSearchUrl": "https://www.youtube.com/results?search_query=Ecosystems%20science%20explained"
+      }
+    },
+    {
+      "id": "science:biodiversity",
+      "title": "Biodiversity",
+      "stream": "science",
+      "pillar": "Earth Systems, Ecology & Climate",
+      "difficulty": 3,
+      "sequenceOrder": 35,
+      "summary": "Biodiversity describes variation at genetic, species and ecosystem levels.",
+      "whyItConnects": "It measures the living foundation of ecosystem function.",
+      "deepDive": {
+        "introduction": "Biodiversity is not just a species count. It includes genetic variation and the variety of ecological roles that support resilience.",
+        "corePrinciples": [
+          "Diversity supports ecosystem stability",
+          "Habitat loss is the dominant driver of decline",
+          "Conservation prioritizes function as well as rarity"
+        ],
+        "keyTerms": [
+          {
+            "term": "Species richness",
+            "definition": "The number of species in an area"
+          },
+          {
+            "term": "Ecosystem service",
+            "definition": "A benefit humans derive from ecosystems"
+          }
+        ],
+        "realWorldExample": "Pollinator diversity improves crop resilience when one species declines."
+      },
+      "links": {
+        "wikipediaUrl": "https://en.wikipedia.org/wiki/Biodiversity",
+        "youtubeSearchUrl": "https://www.youtube.com/results?search_query=Biodiversity%20science%20explained"
+      }
+    },
+    {
+      "id": "science:climate-system",
+      "title": "Climate System",
+      "stream": "science",
+      "pillar": "Earth Systems, Ecology & Climate",
+      "difficulty": 4,
+      "sequenceOrder": 36,
+      "summary": "Climate emerges from interactions among atmosphere, ocean, land and ice over long timescales.",
+      "whyItConnects": "It integrates physics, chemistry and biology in a planetary system.",
+      "deepDive": {
+        "introduction": "Climate is statistical weather shaped by energy balance and feedbacks. Greenhouse gases regulate the planets temperature.",
+        "corePrinciples": [
+          "Greenhouse gases trap outgoing radiation",
+          "Feedbacks can amplify or damp warming",
+          "Ocean currents redistribute heat"
+        ],
+        "keyTerms": [
+          {
+            "term": "Greenhouse effect",
+            "definition": "Atmospheric trapping of thermal radiation"
+          },
+          {
+            "term": "Climate feedback",
+            "definition": "A process that changes climate response"
+          }
+        ],
+        "realWorldExample": "Rising carbon dioxide increases retained heat, while ice loss reduces reflectivity and amplifies warming."
+      },
+      "media": {
+        "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Climate_graph.png?width=960",
+        "caption": "A graph of global temperature change",
+        "alt": "Chart of climate data"
+      },
+      "links": {
+        "wikipediaUrl": "https://en.wikipedia.org/wiki/Climate_change",
+        "youtubeSearchUrl": "https://www.youtube.com/results?search_query=Climate%20System%20science%20explained"
+      }
+    },
+    {
+      "id": "science:solar-system",
+      "title": "Solar System",
+      "stream": "science",
+      "pillar": "Astrophysics & Cosmology",
+      "difficulty": 2,
+      "sequenceOrder": 37,
+      "summary": "The solar system contains a star, planets, moons and smaller bodies bound by gravity.",
+      "whyItConnects": "It provides the nearest laboratory for astrophysical processes.",
+      "deepDive": {
+        "introduction": "The solar system formed from a rotating disk of gas and dust. Orbital mechanics explains the regular motion of its bodies.",
+        "corePrinciples": [
+          "Gravity governs orbits",
+          "Planets formed by accretion",
+          "Distance from the Sun controls temperature zones"
+        ],
+        "keyTerms": [
+          {
+            "term": "Orbit",
+            "definition": "A path around a body under gravity"
+          },
+          {
+            "term": "Accretion",
+            "definition": "Growth of bodies by collisions"
+          }
+        ],
+        "realWorldExample": "Comets follow highly elliptical orbits and release gas as they approach the Sun."
+      },
+      "media": {
+        "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Solar_system.jpg?width=960",
+        "caption": "The planets of the solar system",
+        "alt": "Illustration of the solar system"
+      },
+      "links": {
+        "wikipediaUrl": "https://en.wikipedia.org/wiki/Solar_System",
+        "youtubeSearchUrl": "https://www.youtube.com/results?search_query=Solar%20System%20science%20explained"
+      }
+    },
+    {
+      "id": "science:stellar-evolution",
+      "title": "Stellar Evolution",
+      "stream": "science",
+      "pillar": "Astrophysics & Cosmology",
+      "difficulty": 4,
+      "sequenceOrder": 38,
+      "summary": "Stars are born in nebulae, burn fuel for millions to billions of years and end as compact remnants.",
+      "whyItConnects": "It explains the origin of elements and the life cycles of galaxies.",
+      "deepDive": {
+        "introduction": "A stars mass determines its temperature, lifetime and fate. Nuclear fusion powers stars and produces heavier elements.",
+        "corePrinciples": [
+          "Fusion converts hydrogen to helium",
+          "Mass determines evolutionary path",
+          "Supernovae seed space with heavy elements"
+        ],
+        "keyTerms": [
+          {
+            "term": "Nebula",
+            "definition": "A cloud of gas and dust"
+          },
+          {
+            "term": "Supernova",
+            "definition": "A catastrophic stellar explosion"
+          }
+        ],
+        "realWorldExample": "The Sun will eventually expand into a red giant before shedding its outer layers."
+      },
+      "links": {
+        "wikipediaUrl": "https://en.wikipedia.org/wiki/Stellar_evolution",
+        "youtubeSearchUrl": "https://www.youtube.com/results?search_query=Stellar%20Evolution%20science%20explained"
+      }
+    },
+    {
+      "id": "science:galaxies",
+      "title": "Galaxies",
+      "stream": "science",
+      "pillar": "Astrophysics & Cosmology",
+      "difficulty": 4,
+      "sequenceOrder": 39,
+      "summary": "Galaxies are gravitationally bound systems of stars, gas and dark matter.",
+      "whyItConnects": "It connects stellar evolution to the large-scale structure of the universe.",
+      "deepDive": {
+        "introduction": "Galaxies come in spiral, elliptical and irregular forms. Their motions provide evidence for dark matter.",
+        "corePrinciples": [
+          "Gravity organizes stars into galaxies",
+          "Rotation curves imply unseen mass",
+          "Galaxies evolve through mergers"
+        ],
+        "keyTerms": [
+          {
+            "term": "Dark matter",
+            "definition": "Unseen matter inferred from gravity"
+          },
+          {
+            "term": "Galactic merger",
+            "definition": "The collision of two galaxies"
+          }
+        ],
+        "realWorldExample": "The Milky Way is absorbing smaller satellite galaxies over time."
+      },
+      "media": {
+        "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Milky_Way.jpg?width=960",
+        "caption": "The band of the Milky Way",
+        "alt": "Photograph of the Milky Way"
+      },
+      "links": {
+        "wikipediaUrl": "https://en.wikipedia.org/wiki/Galaxy",
+        "youtubeSearchUrl": "https://www.youtube.com/results?search_query=Galaxies%20science%20explained"
+      }
+    },
+    {
+      "id": "science:big-bang-cosmology",
+      "title": "Big Bang Cosmology",
+      "stream": "science",
+      "pillar": "Astrophysics & Cosmology",
+      "difficulty": 5,
+      "sequenceOrder": 40,
+      "summary": "The universe expanded from a hot early state and continues to evolve over cosmic time.",
+      "whyItConnects": "It frames the largest-scale story of matter, space and time.",
+      "deepDive": {
+        "introduction": "Cosmology combines relativity, particle physics and observation. Evidence includes galaxy redshifts, background radiation and element abundances.",
+        "corePrinciples": [
+          "The universe has expanded from a hot dense state",
+          "Cosmic microwave background is a relic of early light",
+          "Dark energy drives accelerated expansion"
+        ],
+        "keyTerms": [
+          {
+            "term": "Redshift",
+            "definition": "Stretching of light from distant galaxies"
+          },
+          {
+            "term": "Cosmic microwave background",
+            "definition": "Radiation from the early universe"
+          }
+        ],
+        "realWorldExample": "Distant galaxies are redshifted because space itself has expanded while their light traveled."
+      },
+      "links": {
+        "wikipediaUrl": "https://en.wikipedia.org/wiki/Big_Bang",
+        "youtubeSearchUrl": "https://www.youtube.com/results?search_query=Big%20Bang%20Cosmology%20science%20explained"
+      }
+    }
+  ],
+  "edges": [
+    {
+      "id": "science-dd-spine-1",
+      "source": "science:scientific-method",
+      "target": "science:measurement-and-units",
+      "kind": "prerequisite_of"
+    },
+    {
+      "id": "science-dd-spine-2",
+      "source": "science:measurement-and-units",
+      "target": "science:observation-and-experimentation",
+      "kind": "prerequisite_of"
+    },
+    {
+      "id": "science-dd-spine-3",
+      "source": "science:observation-and-experimentation",
+      "target": "science:error-and-uncertainty",
+      "kind": "prerequisite_of"
+    },
+    {
+      "id": "science-dd-spine-4",
+      "source": "science:error-and-uncertainty",
+      "target": "science:modeling-and-simulation",
+      "kind": "prerequisite_of"
+    },
+    {
+      "id": "science-dd-spine-5",
+      "source": "science:modeling-and-simulation",
+      "target": "science:motion-and-forces",
+      "kind": "prerequisite_of"
+    },
+    {
+      "id": "science-dd-spine-6",
+      "source": "science:motion-and-forces",
+      "target": "science:newtons-laws",
+      "kind": "prerequisite_of"
+    },
+    {
+      "id": "science-dd-spine-7",
+      "source": "science:newtons-laws",
+      "target": "science:energy-and-work",
+      "kind": "prerequisite_of"
+    },
+    {
+      "id": "science-dd-spine-8",
+      "source": "science:energy-and-work",
+      "target": "science:momentum-and-conservation",
+      "kind": "prerequisite_of"
+    },
+    {
+      "id": "science-dd-spine-9",
+      "source": "science:momentum-and-conservation",
+      "target": "science:thermodynamics",
+      "kind": "prerequisite_of"
+    },
+    {
+      "id": "science-dd-spine-10",
+      "source": "science:thermodynamics",
+      "target": "science:entropy-and-the-second-law",
+      "kind": "prerequisite_of"
+    },
+    {
+      "id": "science-dd-spine-11",
+      "source": "science:entropy-and-the-second-law",
+      "target": "science:electric-charge-and-fields",
+      "kind": "prerequisite_of"
+    },
+    {
+      "id": "science-dd-spine-12",
+      "source": "science:electric-charge-and-fields",
+      "target": "science:magnetism-and-electromagnetism",
+      "kind": "prerequisite_of"
+    },
+    {
+      "id": "science-dd-spine-13",
+      "source": "science:magnetism-and-electromagnetism",
+      "target": "science:electromagnetic-waves",
+      "kind": "prerequisite_of"
+    },
+    {
+      "id": "science-dd-spine-14",
+      "source": "science:electromagnetic-waves",
+      "target": "science:special-relativity",
+      "kind": "prerequisite_of"
+    },
+    {
+      "id": "science-dd-spine-15",
+      "source": "science:special-relativity",
+      "target": "science:general-relativity",
+      "kind": "prerequisite_of"
+    },
+    {
+      "id": "science-dd-spine-16",
+      "source": "science:general-relativity",
+      "target": "science:quantum-foundations",
+      "kind": "prerequisite_of"
+    },
+    {
+      "id": "science-dd-spine-17",
+      "source": "science:quantum-foundations",
+      "target": "science:atomic-structure",
+      "kind": "prerequisite_of"
+    },
+    {
+      "id": "science-dd-spine-18",
+      "source": "science:atomic-structure",
+      "target": "science:periodic-table",
+      "kind": "prerequisite_of"
+    },
+    {
+      "id": "science-dd-spine-19",
+      "source": "science:periodic-table",
+      "target": "science:chemical-bonding",
+      "kind": "prerequisite_of"
+    },
+    {
+      "id": "science-dd-spine-20",
+      "source": "science:chemical-bonding",
+      "target": "science:molecular-geometry",
+      "kind": "prerequisite_of"
+    },
+    {
+      "id": "science-dd-spine-21",
+      "source": "science:molecular-geometry",
+      "target": "science:chemical-reactions",
+      "kind": "prerequisite_of"
+    },
+    {
+      "id": "science-dd-spine-22",
+      "source": "science:chemical-reactions",
+      "target": "science:stoichiometry",
+      "kind": "prerequisite_of"
+    },
+    {
+      "id": "science-dd-spine-23",
+      "source": "science:stoichiometry",
+      "target": "science:cell-structure",
+      "kind": "prerequisite_of"
+    },
+    {
+      "id": "science-dd-spine-24",
+      "source": "science:cell-structure",
+      "target": "science:membranes-and-transport",
+      "kind": "prerequisite_of"
+    },
+    {
+      "id": "science-dd-spine-25",
+      "source": "science:membranes-and-transport",
+      "target": "science:cellular-metabolism",
+      "kind": "prerequisite_of"
+    },
+    {
+      "id": "science-dd-spine-26",
+      "source": "science:cellular-metabolism",
+      "target": "science:dna-double-helix",
+      "kind": "prerequisite_of"
+    },
+    {
+      "id": "science-dd-spine-27",
+      "source": "science:dna-double-helix",
+      "target": "science:genes-and-protein-synthesis",
+      "kind": "prerequisite_of"
+    },
+    {
+      "id": "science-dd-spine-28",
+      "source": "science:genes-and-protein-synthesis",
+      "target": "science:mendelian-genetics",
+      "kind": "prerequisite_of"
+    },
+    {
+      "id": "science-dd-spine-29",
+      "source": "science:mendelian-genetics",
+      "target": "science:natural-selection",
+      "kind": "prerequisite_of"
+    },
+    {
+      "id": "science-dd-spine-30",
+      "source": "science:natural-selection",
+      "target": "science:earth-structure",
+      "kind": "prerequisite_of"
+    },
+    {
+      "id": "science-dd-spine-31",
+      "source": "science:earth-structure",
+      "target": "science:plate-tectonics",
+      "kind": "prerequisite_of"
+    },
+    {
+      "id": "science-dd-spine-32",
+      "source": "science:plate-tectonics",
+      "target": "science:water-cycle",
+      "kind": "prerequisite_of"
+    },
+    {
+      "id": "science-dd-spine-33",
+      "source": "science:water-cycle",
+      "target": "science:ecosystems",
+      "kind": "prerequisite_of"
+    },
+    {
+      "id": "science-dd-spine-34",
+      "source": "science:ecosystems",
+      "target": "science:biodiversity",
+      "kind": "prerequisite_of"
+    },
+    {
+      "id": "science-dd-spine-35",
+      "source": "science:biodiversity",
+      "target": "science:climate-system",
+      "kind": "prerequisite_of"
+    },
+    {
+      "id": "science-dd-spine-36",
+      "source": "science:climate-system",
+      "target": "science:solar-system",
+      "kind": "prerequisite_of"
+    },
+    {
+      "id": "science-dd-spine-37",
+      "source": "science:solar-system",
+      "target": "science:stellar-evolution",
+      "kind": "prerequisite_of"
+    },
+    {
+      "id": "science-dd-spine-38",
+      "source": "science:stellar-evolution",
+      "target": "science:galaxies",
+      "kind": "prerequisite_of"
+    },
+    {
+      "id": "science-dd-spine-39",
+      "source": "science:galaxies",
+      "target": "science:big-bang-cosmology",
+      "kind": "prerequisite_of"
+    },
+    {
+      "id": "science-dd-extra-1",
+      "source": "science:measurement-and-units",
+      "target": "science:error-and-uncertainty",
+      "kind": "derived_from"
+    },
+    {
+      "id": "science-dd-extra-2",
+      "source": "science:newtons-laws",
+      "target": "science:energy-and-work",
+      "kind": "prerequisite_of"
+    },
+    {
+      "id": "science-dd-extra-3",
+      "source": "science:thermodynamics",
+      "target": "science:entropy-and-the-second-law",
+      "kind": "derived_from"
+    },
+    {
+      "id": "science-dd-extra-4",
+      "source": "science:magnetism-and-electromagnetism",
+      "target": "science:electromagnetic-waves",
+      "kind": "derived_from"
+    },
+    {
+      "id": "science-dd-extra-5",
+      "source": "science:special-relativity",
+      "target": "science:general-relativity",
+      "kind": "prerequisite_of"
+    },
+    {
+      "id": "science-dd-extra-6",
+      "source": "science:quantum-foundations",
+      "target": "science:atomic-structure",
+      "kind": "application_of"
+    },
+    {
+      "id": "science-dd-extra-7",
+      "source": "science:periodic-table",
+      "target": "science:chemical-bonding",
+      "kind": "prerequisite_of"
+    },
+    {
+      "id": "science-dd-extra-8",
+      "source": "science:chemical-bonding",
+      "target": "science:molecular-geometry",
+      "kind": "derived_from"
+    },
+    {
+      "id": "science-dd-extra-9",
+      "source": "science:stoichiometry",
+      "target": "science:cellular-metabolism",
+      "kind": "application_of"
+    },
+    {
+      "id": "science-dd-extra-10",
+      "source": "science:dna-double-helix",
+      "target": "science:genes-and-protein-synthesis",
+      "kind": "prerequisite_of"
+    },
+    {
+      "id": "science-dd-extra-11",
+      "source": "science:mendelian-genetics",
+      "target": "science:natural-selection",
+      "kind": "derived_from"
+    },
+    {
+      "id": "science-dd-extra-12",
+      "source": "science:plate-tectonics",
+      "target": "science:climate-system",
+      "kind": "related_to"
+    },
+    {
+      "id": "science-dd-extra-13",
+      "source": "science:ecosystems",
+      "target": "science:biodiversity",
+      "kind": "part_of"
+    },
+    {
+      "id": "science-dd-extra-14",
+      "source": "science:stellar-evolution",
+      "target": "science:galaxies",
+      "kind": "part_of"
+    },
+    {
+      "id": "science-dd-extra-15",
+      "source": "science:galaxies",
+      "target": "science:big-bang-cosmology",
+      "kind": "related_to"
+    }
+  ]
+}

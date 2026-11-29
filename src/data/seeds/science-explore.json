@@ -1,0 +1,1342 @@
+{
+  "stream": "science",
+  "mode": "explore",
+  "title": "Science · Explore",
+  "description": "A web linking physics, biology and Earth systems to medicine, technology, policy and culture.",
+  "entryNodeId": "science:complex-systems",
+  "pillars": [
+    "Cross-Disciplinary Bridges",
+    "Applied Science & Society",
+    "Frontiers of Inquiry"
+  ],
+  "nodes": [
+    {
+      "id": "science:complex-systems",
+      "title": "Complex Systems",
+      "stream": "science",
+      "pillar": "Cross-Disciplinary Bridges",
+      "difficulty": 4,
+      "summary": "Many interacting parts produce behavior that cannot be understood from any single part.",
+      "whyItConnects": "It connects physics, biology, economics and computation.",
+      "deepDive": {
+        "introduction": "Complex systems show emergence: global patterns arising from local interactions. They are studied across disciplines with similar mathematical tools.",
+        "corePrinciples": [
+          "Local rules generate global patterns",
+          "Feedback loops amplify or damp change"
+        ],
+        "keyTerms": [
+          {
+            "term": "Emergence",
+            "definition": "New properties at a higher level"
+          },
+          {
+            "term": "Feedback",
+            "definition": "A loop where output affects input"
+          }
+        ],
+        "realWorldExample": "Ant colonies coordinate foraging without any central plan."
+      },
+      "media": {
+        "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Complex_network.png?width=960",
+        "caption": "A complex network of interactions",
+        "alt": "Diagram of a complex network"
+      },
+      "links": {
+        "wikipediaUrl": "https://en.wikipedia.org/wiki/Complex_system",
+        "youtubeSearchUrl": "https://www.youtube.com/results?search_query=Complex%20Systems%20science%20explained"
+      }
+    },
+    {
+      "id": "science:chaos-theory",
+      "title": "Chaos Theory",
+      "stream": "science",
+      "pillar": "Cross-Disciplinary Bridges",
+      "difficulty": 4,
+      "summary": "Deterministic systems can be unpredictable because tiny differences grow rapidly.",
+      "whyItConnects": "It explains the limits of long-term prediction.",
+      "deepDive": {
+        "introduction": "Chaotic systems follow deterministic rules yet remain practically unpredictable. Sensitivity to initial conditions limits forecasting.",
+        "corePrinciples": [
+          "Small differences grow exponentially",
+          "Determinism does not imply predictability"
+        ],
+        "keyTerms": [
+          {
+            "term": "Attractor",
+            "definition": "A set of states a system tends toward"
+          },
+          {
+            "term": "Lyapunov exponent",
+            "definition": "A measure of divergence rate"
+          }
+        ],
+        "realWorldExample": "Weather models diverge after a few days because initial measurements cannot be infinitely precise."
+      },
+      "links": {
+        "wikipediaUrl": "https://en.wikipedia.org/wiki/Chaos_theory",
+        "youtubeSearchUrl": "https://www.youtube.com/results?search_query=Chaos%20Theory%20science%20explained"
+      }
+    },
+    {
+      "id": "science:network-science",
+      "title": "Network Science",
+      "stream": "science",
+      "pillar": "Cross-Disciplinary Bridges",
+      "difficulty": 4,
+      "summary": "Networks describe connections among components in biology, technology and society.",
+      "whyItConnects": "It supplies a common language for many scientific domains.",
+      "deepDive": {
+        "introduction": "Network science studies how topology shapes behavior. Hubs, clusters and paths determine how systems respond to failure.",
+        "corePrinciples": [
+          "Topology shapes dynamics",
+          "Hubs create both efficiency and vulnerability"
+        ],
+        "keyTerms": [
+          {
+            "term": "Node",
+            "definition": "An element of a network"
+          },
+          {
+            "term": "Degree",
+            "definition": "The number of connections a node has"
+          }
+        ],
+        "realWorldExample": "The internet remains robust to random failures but vulnerable to targeted attacks on hubs."
+      },
+      "links": {
+        "wikipediaUrl": "https://en.wikipedia.org/wiki/Network_science",
+        "youtubeSearchUrl": "https://www.youtube.com/results?search_query=Network%20Science%20science%20explained"
+      }
+    },
+    {
+      "id": "science:information-theory",
+      "title": "Information Theory",
+      "stream": "science",
+      "pillar": "Cross-Disciplinary Bridges",
+      "difficulty": 4,
+      "summary": "Information is quantified as uncertainty reduction and constrains communication and coding.",
+      "whyItConnects": "It links physics, computing and biology through a common measure.",
+      "deepDive": {
+        "introduction": "Shannon’s theory defines information in terms of surprise. It sets limits on compression and reliable transmission.",
+        "corePrinciples": [
+          "Entropy measures average surprise",
+          "Redundancy protects against noise"
+        ],
+        "keyTerms": [
+          {
+            "term": "Bit",
+            "definition": "A unit of information"
+          },
+          {
+            "term": "Channel capacity",
+            "definition": "The maximum reliable transmission rate"
+          }
+        ],
+        "realWorldExample": "Error-correcting codes let spacecraft send clear images across noisy channels."
+      },
+      "media": {
+        "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Binary_tree.svg?width=960",
+        "caption": "A branching information structure",
+        "alt": "Diagram of binary choices"
+      },
+      "links": {
+        "wikipediaUrl": "https://en.wikipedia.org/wiki/Information_theory",
+        "youtubeSearchUrl": "https://www.youtube.com/results?search_query=Information%20Theory%20science%20explained"
+      }
+    },
+    {
+      "id": "science:science-and-technology-studies",
+      "title": "Science & Technology Studies",
+      "stream": "science",
+      "pillar": "Applied Science & Society",
+      "difficulty": 4,
+      "summary": "Scientific knowledge is examined as a social and material practice.",
+      "whyItConnects": "It connects science to history, sociology and policy.",
+      "deepDive": {
+        "introduction": "Science and technology studies ask how facts are made, stabilized and used. Laboratory practices and instruments matter as much as theories.",
+        "corePrinciples": [
+          "Facts are stabilized through practice",
+          "Instruments shape what can be observed"
+        ],
+        "keyTerms": [
+          {
+            "term": "Social construction",
+            "definition": "The process by which shared facts are built"
+          },
+          {
+            "term": "Black box",
+            "definition": "A technology treated as opaque"
+          }
+        ],
+        "realWorldExample": "A measuring device becomes a black box once its outputs are trusted without inspection."
+      },
+      "links": {
+        "wikipediaUrl": "https://en.wikipedia.org/wiki/Science_and_technology_studies",
+        "youtubeSearchUrl": "https://www.youtube.com/results?search_query=Science%20%26%20Technology%20Studies%20science%20explained"
+      }
+    },
+    {
+      "id": "science:science-policy",
+      "title": "Science Policy",
+      "stream": "science",
+      "pillar": "Applied Science & Society",
+      "difficulty": 3,
+      "summary": "Funding, regulation and advice shape which research is done and how results are used.",
+      "whyItConnects": "It connects scientific evidence to public decisions.",
+      "deepDive": {
+        "introduction": "Science policy governs the conditions of research and the translation of evidence into rules. It balances autonomy with accountability.",
+        "corePrinciples": [
+          "Funding priorities shape research agendas",
+          "Evidence interacts with values in policy"
+        ],
+        "keyTerms": [
+          {
+            "term": "Peer review",
+            "definition": "Evaluation by other experts"
+          },
+          {
+            "term": "Research ethics",
+            "definition": "Rules governing responsible research"
+          }
+        ],
+        "realWorldExample": "Public agencies commission studies to inform standards for air quality."
+      },
+      "links": {
+        "wikipediaUrl": "https://en.wikipedia.org/wiki/Science_policy",
+        "youtubeSearchUrl": "https://www.youtube.com/results?search_query=Science%20Policy%20science%20explained"
+      }
+    },
+    {
+      "id": "science:citizen-science",
+      "title": "Citizen Science",
+      "stream": "science",
+      "pillar": "Applied Science & Society",
+      "difficulty": 2,
+      "summary": "Members of the public contribute observations and data to scientific projects.",
+      "whyItConnects": "It expands the scale and reach of data collection.",
+      "deepDive": {
+        "introduction": "Citizen science combines public participation with research goals. It can gather data at scales no single lab can match.",
+        "corePrinciples": [
+          "Distributed observation increases coverage",
+          "Training improves data quality"
+        ],
+        "keyTerms": [
+          {
+            "term": "Crowdsourcing",
+            "definition": "Gathering contributions from many people"
+          },
+          {
+            "term": "Data validation",
+            "definition": "Checking contributed observations"
+          }
+        ],
+        "realWorldExample": "Bird counts by volunteers reveal migration shifts across continents."
+      },
+      "links": {
+        "wikipediaUrl": "https://en.wikipedia.org/wiki/Citizen_science",
+        "youtubeSearchUrl": "https://www.youtube.com/results?search_query=Citizen%20Science%20science%20explained"
+      }
+    },
+    {
+      "id": "science:history-of-scientific-instruments",
+      "title": "History of Scientific Instruments",
+      "stream": "science",
+      "pillar": "Cross-Disciplinary Bridges",
+      "difficulty": 3,
+      "summary": "Instruments extend observation and define what counts as evidence in an era.",
+      "whyItConnects": "It connects technology history to the history of ideas.",
+      "deepDive": {
+        "introduction": "New instruments create new observations. The microscope, telescope and particle detector each redefined the boundaries of science.",
+        "corePrinciples": [
+          "Instruments shape discovery",
+          "Calibration builds trust in measurements"
+        ],
+        "keyTerms": [
+          {
+            "term": "Instrumentation",
+            "definition": "The tools used in investigation"
+          },
+          {
+            "term": "Resolution",
+            "definition": "The smallest distinguishable detail"
+          }
+        ],
+        "realWorldExample": "The microscope revealed cells, creating a new object of biological study."
+      },
+      "links": {
+        "wikipediaUrl": "https://en.wikipedia.org/wiki/Scientific_instrument",
+        "youtubeSearchUrl": "https://www.youtube.com/results?search_query=History%20of%20Scientific%20Instruments%20science%20explained"
+      }
+    },
+    {
+      "id": "science:mathematical-modeling",
+      "title": "Mathematical Modeling",
+      "stream": "science",
+      "pillar": "Cross-Disciplinary Bridges",
+      "difficulty": 4,
+      "summary": "Equations and algorithms encode assumptions about how a system behaves.",
+      "whyItConnects": "It is the shared method behind physics, engineering and economics.",
+      "deepDive": {
+        "introduction": "Models translate verbal ideas into formal structures. Their usefulness depends on which features are kept and which are ignored.",
+        "corePrinciples": [
+          "Simplification is deliberate",
+          "Parameters must be estimated from data"
+        ],
+        "keyTerms": [
+          {
+            "term": "Parameter",
+            "definition": "A quantity set in a model"
+          },
+          {
+            "term": "Sensitivity analysis",
+            "definition": "Testing how outputs depend on inputs"
+          }
+        ],
+        "realWorldExample": "Epidemiological models translate contact patterns into projections of spread."
+      },
+      "links": {
+        "wikipediaUrl": "https://en.wikipedia.org/wiki/Mathematical_model",
+        "youtubeSearchUrl": "https://www.youtube.com/results?search_query=Mathematical%20Modeling%20science%20explained"
+      }
+    },
+    {
+      "id": "science:measurement-in-medicine",
+      "title": "Measurement in Medicine",
+      "stream": "science",
+      "pillar": "Applied Science & Society",
+      "difficulty": 3,
+      "summary": "Clinical measurements translate biology into decisions about diagnosis and treatment.",
+      "whyItConnects": "It connects measurement theory to health outcomes.",
+      "deepDive": {
+        "introduction": "A medical test is useful only if it changes decisions appropriately. Sensitivity, specificity and prevalence shape interpretation.",
+        "corePrinciples": [
+          "Test accuracy depends on context",
+          "Thresholds trade false positives against false negatives"
+        ],
+        "keyTerms": [
+          {
+            "term": "Sensitivity",
+            "definition": "Ability to detect true cases"
+          },
+          {
+            "term": "Specificity",
+            "definition": "Ability to exclude non-cases"
+          }
+        ],
+        "realWorldExample": "A screening test with many false positives can overwhelm follow-up capacity."
+      },
+      "links": {
+        "wikipediaUrl": "https://en.wikipedia.org/wiki/Medical_test",
+        "youtubeSearchUrl": "https://www.youtube.com/results?search_query=Measurement%20in%20Medicine%20science%20explained"
+      }
+    },
+    {
+      "id": "science:epidemiology",
+      "title": "Epidemiology",
+      "stream": "science",
+      "pillar": "Applied Science & Society",
+      "difficulty": 3,
+      "summary": "Epidemiology studies patterns and causes of disease in populations.",
+      "whyItConnects": "It connects statistics, medicine and public health.",
+      "deepDive": {
+        "introduction": "Epidemiologists measure who becomes ill and why. Observational designs must contend with confounding and bias.",
+        "corePrinciples": [
+          "Association does not prove causation",
+          "Study design determines inferential strength"
+        ],
+        "keyTerms": [
+          {
+            "term": "Cohort study",
+            "definition": "Following a group over time"
+          },
+          {
+            "term": "Confounding",
+            "definition": "A third factor distorting an association"
+          }
+        ],
+        "realWorldExample": "Comparing smokers and non-smokers revealed the strong link between smoking and lung cancer."
+      },
+      "media": {
+        "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Epidemiology.jpg?width=960",
+        "caption": "Tracking disease in a population",
+        "alt": "Illustration of disease tracking"
+      },
+      "links": {
+        "wikipediaUrl": "https://en.wikipedia.org/wiki/Epidemiology",
+        "youtubeSearchUrl": "https://www.youtube.com/results?search_query=Epidemiology%20science%20explained"
+      }
+    },
+    {
+      "id": "science:public-health",
+      "title": "Public Health",
+      "stream": "science",
+      "pillar": "Applied Science & Society",
+      "difficulty": 3,
+      "summary": "Public health prevents disease and extends life through population-level systems.",
+      "whyItConnects": "It connects science to policy, infrastructure and equity.",
+      "deepDive": {
+        "introduction": "Public health works through sanitation, vaccination, surveillance and education. Its successes are often invisible because disease does not occur.",
+        "corePrinciples": [
+          "Prevention scales better than treatment",
+          "Trust is essential for compliance"
+        ],
+        "keyTerms": [
+          {
+            "term": "Vaccination",
+            "definition": "Stimulating immunity before exposure"
+          },
+          {
+            "term": "Surveillance",
+            "definition": "Systematic monitoring of health data"
+          }
+        ],
+        "realWorldExample": "Clean water systems dramatically reduced waterborne disease in cities."
+      },
+      "links": {
+        "wikipediaUrl": "https://en.wikipedia.org/wiki/Public_health",
+        "youtubeSearchUrl": "https://www.youtube.com/results?search_query=Public%20Health%20science%20explained"
+      }
+    },
+    {
+      "id": "science:neuroscience-of-decision",
+      "title": "Neuroscience of Decision Making",
+      "stream": "science",
+      "pillar": "Applied Science & Society",
+      "difficulty": 4,
+      "summary": "Choices emerge from brain systems that value options and resolve conflict.",
+      "whyItConnects": "It connects biology with psychology and economics.",
+      "deepDive": {
+        "introduction": "Decision neuroscience examines how the brain represents value and uncertainty. It links neural signals to behavioral models.",
+        "corePrinciples": [
+          "Value signals guide choice",
+          "Conflict engages control systems"
+        ],
+        "keyTerms": [
+          {
+            "term": "Reward prediction error",
+            "definition": "Difference between expected and received reward"
+          },
+          {
+            "term": "Value signal",
+            "definition": "Neural representation of worth"
+          }
+        ],
+        "realWorldExample": "Unexpected rewards generate signals that update future expectations."
+      },
+      "links": {
+        "wikipediaUrl": "https://en.wikipedia.org/wiki/Decision_neuroscience",
+        "youtubeSearchUrl": "https://www.youtube.com/results?search_query=Neuroscience%20of%20Decision%20Making%20science%20explained"
+      }
+    },
+    {
+      "id": "science:behavioral-ecology",
+      "title": "Behavioral Ecology",
+      "stream": "science",
+      "pillar": "Cross-Disciplinary Bridges",
+      "difficulty": 3,
+      "summary": "Animal behavior is understood as an adaptation to ecological problems.",
+      "whyItConnects": "It connects evolution to psychology and social behavior.",
+      "deepDive": {
+        "introduction": "Behavioral ecology asks how behavior improves survival and reproduction. It treats decisions as strategies shaped by selection.",
+        "corePrinciples": [
+          "Behavior is adaptive in context",
+          "Cost-benefit analysis explains strategy choice"
+        ],
+        "keyTerms": [
+          {
+            "term": "Foraging theory",
+            "definition": "A model of feeding decisions"
+          },
+          {
+            "term": "Mating system",
+            "definition": "A pattern of reproductive behavior"
+          }
+        ],
+        "realWorldExample": "Birds choose foraging patches by balancing food intake against predation risk."
+      },
+      "links": {
+        "wikipediaUrl": "https://en.wikipedia.org/wiki/Behavioral_ecology",
+        "youtubeSearchUrl": "https://www.youtube.com/results?search_query=Behavioral%20Ecology%20science%20explained"
+      }
+    },
+    {
+      "id": "science:biotechnology",
+      "title": "Biotechnology",
+      "stream": "science",
+      "pillar": "Applied Science & Society",
+      "difficulty": 3,
+      "summary": "Biological systems are engineered to produce medicines, foods and materials.",
+      "whyItConnects": "It turns molecular biology into practical technology.",
+      "deepDive": {
+        "introduction": "Biotechnology applies living systems to human goals. It raises both technical possibilities and ethical questions.",
+        "corePrinciples": [
+          "Cells can be programmed as producers",
+          "Scale-up introduces new constraints"
+        ],
+        "keyTerms": [
+          {
+            "term": "Bioreactor",
+            "definition": "A vessel for growing cells"
+          },
+          {
+            "term": "Fermentation",
+            "definition": "Microbial production at scale"
+          }
+        ],
+        "realWorldExample": "Engineered bacteria produce insulin for diabetes treatment."
+      },
+      "links": {
+        "wikipediaUrl": "https://en.wikipedia.org/wiki/Biotechnology",
+        "youtubeSearchUrl": "https://www.youtube.com/results?search_query=Biotechnology%20science%20explained"
+      }
+    },
+    {
+      "id": "science:genomics",
+      "title": "Genomics",
+      "stream": "science",
+      "pillar": "Frontiers of Inquiry",
+      "difficulty": 4,
+      "summary": "Genomics studies complete sets of genes and their interactions at scale.",
+      "whyItConnects": "It connects genetics to data science and medicine.",
+      "deepDive": {
+        "introduction": "Sequencing technologies turned genetics into a data-rich field. Genomics asks how whole genomes shape biology.",
+        "corePrinciples": [
+          "Genomes are analyzed as systems",
+          "Variation links sequence to traits"
+        ],
+        "keyTerms": [
+          {
+            "term": "Genome",
+            "definition": "The complete genetic material of an organism"
+          },
+          {
+            "term": "Sequencing",
+            "definition": "Determining nucleotide order"
+          }
+        ],
+        "realWorldExample": "Comparing genomes reveals relationships among species and variants linked to disease."
+      },
+      "media": {
+        "url": "https://commons.wikimedia.org/wiki/Special:FilePath/DNA_sequencing.jpg?width=960",
+        "caption": "DNA sequencing technology",
+        "alt": "Laboratory sequencing equipment"
+      },
+      "links": {
+        "wikipediaUrl": "https://en.wikipedia.org/wiki/Genomics",
+        "youtubeSearchUrl": "https://www.youtube.com/results?search_query=Genomics%20science%20explained"
+      }
+    },
+    {
+      "id": "science:synthetic-biology",
+      "title": "Synthetic Biology",
+      "stream": "science",
+      "pillar": "Frontiers of Inquiry",
+      "difficulty": 5,
+      "summary": "Engineered biological circuits are designed to perform predictable functions.",
+      "whyItConnects": "It merges biology with engineering design principles.",
+      "deepDive": {
+        "introduction": "Synthetic biology treats biological parts as components that can be assembled. Standardization remains a central challenge.",
+        "corePrinciples": [
+          "Biological parts can be combined",
+          "Context affects component behavior"
+        ],
+        "keyTerms": [
+          {
+            "term": "Genetic circuit",
+            "definition": "A designed network of genes"
+          },
+          {
+            "term": "BioBrick",
+            "definition": "A standardized biological part"
+          }
+        ],
+        "realWorldExample": "A designed circuit can make bacteria glow when they detect a pollutant."
+      },
+      "links": {
+        "wikipediaUrl": "https://en.wikipedia.org/wiki/Synthetic_biology",
+        "youtubeSearchUrl": "https://www.youtube.com/results?search_query=Synthetic%20Biology%20science%20explained"
+      }
+    },
+    {
+      "id": "science:planetary-science",
+      "title": "Planetary Science",
+      "stream": "science",
+      "pillar": "Frontiers of Inquiry",
+      "difficulty": 4,
+      "summary": "Planets are studied as integrated systems of geology, atmosphere and chemistry.",
+      "whyItConnects": "It connects Earth science to astronomy.",
+      "deepDive": {
+        "introduction": "Planetary science compares worlds to understand Earth. Spacecraft data reveal diverse climates and surfaces.",
+        "corePrinciples": [
+          "Comparative planetology clarifies Earth",
+          "Atmospheres shape surface conditions"
+        ],
+        "keyTerms": [
+          {
+            "term": "Planetary geology",
+            "definition": "Study of planetary surfaces"
+          },
+          {
+            "term": "Spectroscopy",
+            "definition": "Analyzing light to infer composition"
+          }
+        ],
+        "realWorldExample": "Studying Venus helps explain runaway greenhouse processes."
+      },
+      "links": {
+        "wikipediaUrl": "https://en.wikipedia.org/wiki/Planetary_science",
+        "youtubeSearchUrl": "https://www.youtube.com/results?search_query=Planetary%20Science%20science%20explained"
+      }
+    },
+    {
+      "id": "science:astrobiology",
+      "title": "Astrobiology",
+      "stream": "science",
+      "pillar": "Frontiers of Inquiry",
+      "difficulty": 4,
+      "summary": "Astrobiology studies the potential for life beyond Earth and its prerequisites.",
+      "whyItConnects": "It connects biology, chemistry and cosmology.",
+      "deepDive": {
+        "introduction": "Astrobiology asks what conditions allow life and where they might exist. It guides the search for biosignatures.",
+        "corePrinciples": [
+          "Life requires energy, chemistry and stability",
+          "Biosignatures can be ambiguous"
+        ],
+        "keyTerms": [
+          {
+            "term": "Habitable zone",
+            "definition": "A range where liquid water could exist"
+          },
+          {
+            "term": "Biosignature",
+            "definition": "A possible sign of life"
+          }
+        ],
+        "realWorldExample": "Mars rovers search for ancient organic molecules and evidence of past water."
+      },
+      "links": {
+        "wikipediaUrl": "https://en.wikipedia.org/wiki/Astrobiology",
+        "youtubeSearchUrl": "https://www.youtube.com/results?search_query=Astrobiology%20science%20explained"
+      }
+    },
+    {
+      "id": "science:exoplanets",
+      "title": "Exoplanets",
+      "stream": "science",
+      "pillar": "Frontiers of Inquiry",
+      "difficulty": 4,
+      "summary": "Planets orbiting other stars are detected through tiny changes in starlight or motion.",
+      "whyItConnects": "It expands planetary science beyond the solar system.",
+      "deepDive": {
+        "introduction": "Exoplanet detection relies on precise measurement. Thousands of worlds now reveal the diversity of planetary systems.",
+        "corePrinciples": [
+          "Transits cause small dips in brightness",
+          "Radial velocity reveals stellar wobble"
+        ],
+        "keyTerms": [
+          {
+            "term": "Transit",
+            "definition": "A planet passing in front of its star"
+          },
+          {
+            "term": "Radial velocity",
+            "definition": "Motion along the line of sight"
+          }
+        ],
+        "realWorldExample": "Space telescopes detect repeated dimming as planets cross their stars."
+      },
+      "media": {
+        "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Exoplanet.jpg?width=960",
+        "caption": "An artists view of an exoplanet",
+        "alt": "Illustration of an exoplanet"
+      },
+      "links": {
+        "wikipediaUrl": "https://en.wikipedia.org/wiki/Exoplanet",
+        "youtubeSearchUrl": "https://www.youtube.com/results?search_query=Exoplanets%20science%20explained"
+      }
+    },
+    {
+      "id": "science:dark-matter",
+      "title": "Dark Matter",
+      "stream": "science",
+      "pillar": "Frontiers of Inquiry",
+      "difficulty": 5,
+      "summary": "Unseen mass is inferred from gravity in galaxies and the cosmic web.",
+      "whyItConnects": "It connects astrophysics to particle physics.",
+      "deepDive": {
+        "introduction": "Galaxy rotation and lensing imply more mass than visible matter accounts for. Its identity remains unknown.",
+        "corePrinciples": [
+          "Gravity reveals mass regardless of light",
+          "Rotation curves flatten unexpectedly"
+        ],
+        "keyTerms": [
+          {
+            "term": "Gravitational lensing",
+            "definition": "Bending of light by mass"
+          },
+          {
+            "term": "Cosmic web",
+            "definition": "Large-scale structure of matter"
+          }
+        ],
+        "realWorldExample": "Clusters of galaxies bend background light in ways that require additional unseen mass."
+      },
+      "media": {
+        "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Dark_matter.jpg?width=960",
+        "caption": "Simulation of dark matter structure",
+        "alt": "Visualization of dark matter distribution"
+      },
+      "links": {
+        "wikipediaUrl": "https://en.wikipedia.org/wiki/Dark_matter",
+        "youtubeSearchUrl": "https://www.youtube.com/results?search_query=Dark%20Matter%20science%20explained"
+      }
+    },
+    {
+      "id": "science:quantum-computing",
+      "title": "Quantum Computing",
+      "stream": "science",
+      "pillar": "Frontiers of Inquiry",
+      "difficulty": 5,
+      "summary": "Quantum computers use superposition and interference to process information differently.",
+      "whyItConnects": "It connects quantum physics to computer science and cryptography.",
+      "deepDive": {
+        "introduction": "Quantum devices manipulate qubits whose states can be combined. Useful algorithms exploit interference to amplify correct answers.",
+        "corePrinciples": [
+          "Qubits can occupy superpositions",
+          "Measurement collapses quantum states"
+        ],
+        "keyTerms": [
+          {
+            "term": "Qubit",
+            "definition": "A quantum bit of information"
+          },
+          {
+            "term": "Entanglement",
+            "definition": "Correlated quantum states"
+          }
+        ],
+        "realWorldExample": "Shor’s algorithm threatens public-key cryptography by factoring efficiently in principle."
+      },
+      "media": {
+        "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Quantum_computer.jpg?width=960",
+        "caption": "A quantum computing device",
+        "alt": "Quantum computer hardware"
+      },
+      "links": {
+        "wikipediaUrl": "https://en.wikipedia.org/wiki/Quantum_computing",
+        "youtubeSearchUrl": "https://www.youtube.com/results?search_query=Quantum%20Computing%20science%20explained"
+      }
+    },
+    {
+      "id": "science:nanotechnology",
+      "title": "Nanotechnology",
+      "stream": "science",
+      "pillar": "Applied Science & Society",
+      "difficulty": 4,
+      "summary": "Materials engineered at nanometer scales exhibit new physical and chemical behavior.",
+      "whyItConnects": "It applies quantum and surface effects to practical materials.",
+      "deepDive": {
+        "introduction": "At tiny scales, surface area and quantum effects dominate. Nanotechnology exploits these effects in medicine, electronics and materials.",
+        "corePrinciples": [
+          "Surface effects grow at small scales",
+          "Quantum confinement changes properties"
+        ],
+        "keyTerms": [
+          {
+            "term": "Nanometer",
+            "definition": "One billionth of a meter"
+          },
+          {
+            "term": "Quantum dot",
+            "definition": "A nanoscale structure with discrete energy levels"
+          }
+        ],
+        "realWorldExample": "Quantum dots produce precise colors in displays because their size tunes emitted light."
+      },
+      "links": {
+        "wikipediaUrl": "https://en.wikipedia.org/wiki/Nanotechnology",
+        "youtubeSearchUrl": "https://www.youtube.com/results?search_query=Nanotechnology%20science%20explained"
+      }
+    },
+    {
+      "id": "science:materials-science",
+      "title": "Materials Science",
+      "stream": "science",
+      "pillar": "Applied Science & Society",
+      "difficulty": 3,
+      "summary": "Structure at multiple scales determines the strength, conductivity and reactivity of materials.",
+      "whyItConnects": "It connects chemistry, physics and engineering.",
+      "deepDive": {
+        "introduction": "Materials science links atomic structure to macroscopic performance. Processing changes microstructure and therefore behavior.",
+        "corePrinciples": [
+          "Structure determines properties",
+          "Processing shapes microstructure"
+        ],
+        "keyTerms": [
+          {
+            "term": "Crystal lattice",
+            "definition": "An ordered atomic arrangement"
+          },
+          {
+            "term": "Alloy",
+            "definition": "A mixture designed for better properties"
+          }
+        ],
+        "realWorldExample": "Steel gains strength from controlled carbon content and heat treatment."
+      },
+      "links": {
+        "wikipediaUrl": "https://en.wikipedia.org/wiki/Materials_science",
+        "youtubeSearchUrl": "https://www.youtube.com/results?search_query=Materials%20Science%20science%20explained"
+      }
+    },
+    {
+      "id": "science:renewable-energy",
+      "title": "Renewable Energy",
+      "stream": "science",
+      "pillar": "Applied Science & Society",
+      "difficulty": 3,
+      "summary": "Energy systems based on sunlight, wind and flows can reduce reliance on fossil fuels.",
+      "whyItConnects": "It connects thermodynamics, materials and climate policy.",
+      "deepDive": {
+        "introduction": "Renewable technologies convert naturally replenished flows into usable energy. Integration requires storage and grid design.",
+        "corePrinciples": [
+          "Conversion efficiency sets practical limits",
+          "Intermittency requires system flexibility"
+        ],
+        "keyTerms": [
+          {
+            "term": "Photovoltaic effect",
+            "definition": "Conversion of light into electricity"
+          },
+          {
+            "term": "Grid storage",
+            "definition": "Storing energy for later use"
+          }
+        ],
+        "realWorldExample": "Solar panels paired with batteries smooth daytime generation into evening supply."
+      },
+      "media": {
+        "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Solar_panels.jpg?width=960",
+        "caption": "Solar panels in a field",
+        "alt": "Photograph of a solar farm"
+      },
+      "links": {
+        "wikipediaUrl": "https://en.wikipedia.org/wiki/Renewable_energy",
+        "youtubeSearchUrl": "https://www.youtube.com/results?search_query=Renewable%20Energy%20science%20explained"
+      }
+    },
+    {
+      "id": "science:carbon-cycle",
+      "title": "Carbon Cycle",
+      "stream": "science",
+      "pillar": "Cross-Disciplinary Bridges",
+      "difficulty": 4,
+      "summary": "Carbon moves among atmosphere, ocean, land and rocks over many timescales.",
+      "whyItConnects": "It connects chemistry, geology and climate.",
+      "deepDive": {
+        "introduction": "Carbon cycles through reservoirs at rates ranging from days to millions of years. Human emissions perturb the fast cycle.",
+        "corePrinciples": [
+          "Reservoirs exchange carbon at different rates",
+          "Feedbacks can accelerate or slow accumulation"
+        ],
+        "keyTerms": [
+          {
+            "term": "Carbon sink",
+            "definition": "A reservoir absorbing more carbon than it releases"
+          },
+          {
+            "term": "Residence time",
+            "definition": "Average time carbon stays in a reservoir"
+          }
+        ],
+        "realWorldExample": "Oceans absorb a substantial share of emitted carbon, but warming reduces solubility."
+      },
+      "links": {
+        "wikipediaUrl": "https://en.wikipedia.org/wiki/Carbon_cycle",
+        "youtubeSearchUrl": "https://www.youtube.com/results?search_query=Carbon%20Cycle%20science%20explained"
+      }
+    },
+    {
+      "id": "science:ocean-science",
+      "title": "Ocean Science",
+      "stream": "science",
+      "pillar": "Frontiers of Inquiry",
+      "difficulty": 3,
+      "summary": "Oceans regulate climate, host diverse ecosystems and remain incompletely explored.",
+      "whyItConnects": "It connects Earth systems to biology and climate policy.",
+      "deepDive": {
+        "introduction": "Oceans cover most of Earth and store heat and carbon. Their currents and chemistry shape planetary conditions.",
+        "corePrinciples": [
+          "Ocean currents redistribute heat",
+          "Chemistry changes with absorption of carbon dioxide"
+        ],
+        "keyTerms": [
+          {
+            "term": "Thermohaline circulation",
+            "definition": "Deep ocean flow driven by density"
+          },
+          {
+            "term": "Ocean acidification",
+            "definition": "Declining seawater pH"
+          }
+        ],
+        "realWorldExample": "Coral reefs are stressed by both warming and changing seawater chemistry."
+      },
+      "links": {
+        "wikipediaUrl": "https://en.wikipedia.org/wiki/Oceanography",
+        "youtubeSearchUrl": "https://www.youtube.com/results?search_query=Ocean%20Science%20science%20explained"
+      }
+    },
+    {
+      "id": "science:extinction-events",
+      "title": "Mass Extinctions",
+      "stream": "science",
+      "pillar": "Frontiers of Inquiry",
+      "difficulty": 4,
+      "summary": "Rapid loss of species reshapes ecosystems and evolutionary trajectories.",
+      "whyItConnects": "It links evolution, geology and climate history.",
+      "deepDive": {
+        "introduction": "Mass extinctions occur when environmental change outpaces adaptation. Recovery unfolds over millions of years.",
+        "corePrinciples": [
+          "Multiple stressors amplify extinction risk",
+          "Recovery favors opportunistic lineages"
+        ],
+        "keyTerms": [
+          {
+            "term": "Extinction event",
+            "definition": "A widespread loss of species"
+          },
+          {
+            "term": "Recovery fauna",
+            "definition": "Species that dominate after a collapse"
+          }
+        ],
+        "realWorldExample": "The end-Permian extinction reshaped marine and terrestrial ecosystems for millions of years."
+      },
+      "links": {
+        "wikipediaUrl": "https://en.wikipedia.org/wiki/Mass_extinction",
+        "youtubeSearchUrl": "https://www.youtube.com/results?search_query=Mass%20Extinctions%20science%20explained"
+      }
+    },
+    {
+      "id": "science:science-communication",
+      "title": "Science Communication",
+      "stream": "science",
+      "pillar": "Applied Science & Society",
+      "difficulty": 3,
+      "summary": "Scientific findings reach audiences through narratives, visuals and trusted intermediaries.",
+      "whyItConnects": "It connects evidence to public understanding and behavior.",
+      "deepDive": {
+        "introduction": "Communication shapes which findings are noticed and understood. Accuracy must be balanced with clarity and context.",
+        "corePrinciples": [
+          "Framing changes interpretation",
+          "Trust depends on the messenger"
+        ],
+        "keyTerms": [
+          {
+            "term": "Science literacy",
+            "definition": "Understanding of scientific concepts and methods"
+          },
+          {
+            "term": "Framing",
+            "definition": "How information is presented"
+          }
+        ],
+        "realWorldExample": "Explaining uncertainty as a range rather than a caveat improves public understanding of forecasts."
+      },
+      "links": {
+        "wikipediaUrl": "https://en.wikipedia.org/wiki/Science_communication",
+        "youtubeSearchUrl": "https://www.youtube.com/results?search_query=Science%20Communication%20science%20explained"
+      }
+    },
+    {
+      "id": "science:reproducibility-crisis",
+      "title": "Reproducibility Crisis",
+      "stream": "science",
+      "pillar": "Applied Science & Society",
+      "difficulty": 4,
+      "summary": "Many published findings fail replication because of bias, flexibility and incentive structures.",
+      "whyItConnects": "It connects research methods to institutional reform.",
+      "deepDive": {
+        "introduction": "Reproducibility concerns whether results can be obtained again under similar conditions. It is a problem of methods and incentives.",
+        "corePrinciples": [
+          "Publication bias inflates effect sizes",
+          "Pre-registration limits flexible analysis"
+        ],
+        "keyTerms": [
+          {
+            "term": "Replication",
+            "definition": "Repeating a study independently"
+          },
+          {
+            "term": "p-hacking",
+            "definition": "Selective analysis to achieve significance"
+          }
+        ],
+        "realWorldExample": "Multi-lab projects have shown that some celebrated psychology and biomedical effects are much smaller than reported."
+      },
+      "links": {
+        "wikipediaUrl": "https://en.wikipedia.org/wiki/Reproducibility_crisis",
+        "youtubeSearchUrl": "https://www.youtube.com/results?search_query=Reproducibility%20Crisis%20science%20explained"
+      }
+    },
+    {
+      "id": "science:quantum-biology",
+      "title": "Quantum Biology",
+      "stream": "science",
+      "pillar": "Frontiers of Inquiry",
+      "difficulty": 5,
+      "summary": "Some biological processes may exploit quantum effects such as coherence or tunneling.",
+      "whyItConnects": "It connects quantum physics to living systems.",
+      "deepDive": {
+        "introduction": "Biological warmth and noise usually destroy quantum effects, but certain processes may harness them briefly.",
+        "corePrinciples": [
+          "Coherence can persist briefly in warm systems",
+          "Tunneling can enable reactions"
+        ],
+        "keyTerms": [
+          {
+            "term": "Quantum coherence",
+            "definition": "A coordinated quantum state"
+          },
+          {
+            "term": "Tunneling",
+            "definition": "Passing through an energy barrier"
+          }
+        ],
+        "realWorldExample": "Bird navigation may involve quantum spin effects in sensory proteins."
+      },
+      "links": {
+        "wikipediaUrl": "https://en.wikipedia.org/wiki/Quantum_biology",
+        "youtubeSearchUrl": "https://www.youtube.com/results?search_query=Quantum%20Biology%20science%20explained"
+      }
+    },
+    {
+      "id": "science:science-of-science",
+      "title": "Science of Science",
+      "stream": "science",
+      "pillar": "Cross-Disciplinary Bridges",
+      "difficulty": 4,
+      "summary": "Research itself is studied as a system with patterns in productivity, collaboration and impact.",
+      "whyItConnects": "It connects data science to the institution of science.",
+      "deepDive": {
+        "introduction": "Science of science uses large datasets to study how research changes. It examines careers, teams and citation networks.",
+        "corePrinciples": [
+          "Collaboration shapes impact",
+          "Citation patterns are noisy signals"
+        ],
+        "keyTerms": [
+          {
+            "term": "Bibliometrics",
+            "definition": "Quantitative study of publications"
+          },
+          {
+            "term": "Citation network",
+            "definition": "Links among scholarly works"
+          }
+        ],
+        "realWorldExample": "Analyzing co-authorship reveals how interdisciplinary teams produce different kinds of work."
+      },
+      "links": {
+        "wikipediaUrl": "https://en.wikipedia.org/wiki/Science_of_science",
+        "youtubeSearchUrl": "https://www.youtube.com/results?search_query=Science%20of%20Science%20science%20explained"
+      }
+    }
+  ],
+  "edges": [
+    {
+      "id": "science-ex-ring-1",
+      "source": "science:complex-systems",
+      "target": "science:chaos-theory",
+      "kind": "related_to"
+    },
+    {
+      "id": "science-ex-ring-2",
+      "source": "science:chaos-theory",
+      "target": "science:network-science",
+      "kind": "related_to"
+    },
+    {
+      "id": "science-ex-ring-3",
+      "source": "science:network-science",
+      "target": "science:information-theory",
+      "kind": "related_to"
+    },
+    {
+      "id": "science-ex-ring-4",
+      "source": "science:information-theory",
+      "target": "science:science-and-technology-studies",
+      "kind": "related_to"
+    },
+    {
+      "id": "science-ex-ring-5",
+      "source": "science:science-and-technology-studies",
+      "target": "science:science-policy",
+      "kind": "related_to"
+    },
+    {
+      "id": "science-ex-ring-6",
+      "source": "science:science-policy",
+      "target": "science:citizen-science",
+      "kind": "related_to"
+    },
+    {
+      "id": "science-ex-ring-7",
+      "source": "science:citizen-science",
+      "target": "science:history-of-scientific-instruments",
+      "kind": "related_to"
+    },
+    {
+      "id": "science-ex-ring-8",
+      "source": "science:history-of-scientific-instruments",
+      "target": "science:mathematical-modeling",
+      "kind": "related_to"
+    },
+    {
+      "id": "science-ex-ring-9",
+      "source": "science:mathematical-modeling",
+      "target": "science:measurement-in-medicine",
+      "kind": "related_to"
+    },
+    {
+      "id": "science-ex-ring-10",
+      "source": "science:measurement-in-medicine",
+      "target": "science:epidemiology",
+      "kind": "related_to"
+    },
+    {
+      "id": "science-ex-ring-11",
+      "source": "science:epidemiology",
+      "target": "science:public-health",
+      "kind": "related_to"
+    },
+    {
+      "id": "science-ex-ring-12",
+      "source": "science:public-health",
+      "target": "science:neuroscience-of-decision",
+      "kind": "related_to"
+    },
+    {
+      "id": "science-ex-ring-13",
+      "source": "science:neuroscience-of-decision",
+      "target": "science:behavioral-ecology",
+      "kind": "related_to"
+    },
+    {
+      "id": "science-ex-ring-14",
+      "source": "science:behavioral-ecology",
+      "target": "science:biotechnology",
+      "kind": "related_to"
+    },
+    {
+      "id": "science-ex-ring-15",
+      "source": "science:biotechnology",
+      "target": "science:genomics",
+      "kind": "related_to"
+    },
+    {
+      "id": "science-ex-ring-16",
+      "source": "science:genomics",
+      "target": "science:synthetic-biology",
+      "kind": "related_to"
+    },
+    {
+      "id": "science-ex-ring-17",
+      "source": "science:synthetic-biology",
+      "target": "science:planetary-science",
+      "kind": "related_to"
+    },
+    {
+      "id": "science-ex-ring-18",
+      "source": "science:planetary-science",
+      "target": "science:astrobiology",
+      "kind": "related_to"
+    },
+    {
+      "id": "science-ex-ring-19",
+      "source": "science:astrobiology",
+      "target": "science:exoplanets",
+      "kind": "related_to"
+    },
+    {
+      "id": "science-ex-ring-20",
+      "source": "science:exoplanets",
+      "target": "science:dark-matter",
+      "kind": "related_to"
+    },
+    {
+      "id": "science-ex-ring-21",
+      "source": "science:dark-matter",
+      "target": "science:quantum-computing",
+      "kind": "related_to"
+    },
+    {
+      "id": "science-ex-ring-22",
+      "source": "science:quantum-computing",
+      "target": "science:nanotechnology",
+      "kind": "related_to"
+    },
+    {
+      "id": "science-ex-ring-23",
+      "source": "science:nanotechnology",
+      "target": "science:materials-science",
+      "kind": "related_to"
+    },
+    {
+      "id": "science-ex-ring-24",
+      "source": "science:materials-science",
+      "target": "science:renewable-energy",
+      "kind": "related_to"
+    },
+    {
+      "id": "science-ex-ring-25",
+      "source": "science:renewable-energy",
+      "target": "science:carbon-cycle",
+      "kind": "related_to"
+    },
+    {
+      "id": "science-ex-ring-26",
+      "source": "science:carbon-cycle",
+      "target": "science:ocean-science",
+      "kind": "related_to"
+    },
+    {
+      "id": "science-ex-ring-27",
+      "source": "science:ocean-science",
+      "target": "science:extinction-events",
+      "kind": "related_to"
+    },
+    {
+      "id": "science-ex-ring-28",
+      "source": "science:extinction-events",
+      "target": "science:science-communication",
+      "kind": "related_to"
+    },
+    {
+      "id": "science-ex-ring-29",
+      "source": "science:science-communication",
+      "target": "science:reproducibility-crisis",
+      "kind": "related_to"
+    },
+    {
+      "id": "science-ex-ring-30",
+      "source": "science:reproducibility-crisis",
+      "target": "science:quantum-biology",
+      "kind": "related_to"
+    },
+    {
+      "id": "science-ex-ring-31",
+      "source": "science:quantum-biology",
+      "target": "science:science-of-science",
+      "kind": "related_to"
+    },
+    {
+      "id": "science-ex-ring-32",
+      "source": "science:science-of-science",
+      "target": "science:complex-systems",
+      "kind": "related_to"
+    },
+    {
+      "id": "science-ex-extra-1",
+      "source": "science:complex-systems",
+      "target": "science:chaos-theory",
+      "kind": "derived_from"
+    },
+    {
+      "id": "science-ex-extra-2",
+      "source": "science:complex-systems",
+      "target": "science:network-science",
+      "kind": "application_of"
+    },
+    {
+      "id": "science-ex-extra-3",
+      "source": "science:information-theory",
+      "target": "science:quantum-computing",
+      "kind": "related_to"
+    },
+    {
+      "id": "science-ex-extra-4",
+      "source": "science:mathematical-modeling",
+      "target": "science:epidemiology",
+      "kind": "application_of"
+    },
+    {
+      "id": "science-ex-extra-5",
+      "source": "science:epidemiology",
+      "target": "science:public-health",
+      "kind": "application_of"
+    },
+    {
+      "id": "science-ex-extra-6",
+      "source": "science:measurement-in-medicine",
+      "target": "science:public-health",
+      "kind": "related_to"
+    },
+    {
+      "id": "science-ex-extra-7",
+      "source": "science:behavioral-ecology",
+      "target": "science:neuroscience-of-decision",
+      "kind": "related_to"
+    },
+    {
+      "id": "science-ex-extra-8",
+      "source": "science:biotechnology",
+      "target": "science:synthetic-biology",
+      "kind": "derived_from"
+    },
+    {
+      "id": "science-ex-extra-9",
+      "source": "science:genomics",
+      "target": "science:synthetic-biology",
+      "kind": "prerequisite_of"
+    },
+    {
+      "id": "science-ex-extra-10",
+      "source": "science:planetary-science",
+      "target": "science:astrobiology",
+      "kind": "application_of"
+    },
+    {
+      "id": "science-ex-extra-11",
+      "source": "science:exoplanets",
+      "target": "science:astrobiology",
+      "kind": "application_of"
+    },
+    {
+      "id": "science-ex-extra-12",
+      "source": "science:dark-matter",
+      "target": "science:quantum-biology",
+      "kind": "related_to"
+    },
+    {
+      "id": "science-ex-extra-13",
+      "source": "science:nanotechnology",
+      "target": "science:materials-science",
+      "kind": "application_of"
+    },
+    {
+      "id": "science-ex-extra-14",
+      "source": "science:carbon-cycle",
+      "target": "science:renewable-energy",
+      "kind": "related_to"
+    },
+    {
+      "id": "science-ex-extra-15",
+      "source": "science:ocean-science",
+      "target": "science:extinction-events",
+      "kind": "related_to"
+    },
+    {
+      "id": "science-ex-extra-16",
+      "source": "science:science-communication",
+      "target": "science:reproducibility-crisis",
+      "kind": "related_to"
+    },
+    {
+      "id": "science-ex-extra-17",
+      "source": "science:quantum-biology",
+      "target": "science:quantum-computing",
+      "kind": "related_to"
+    }
+  ]
+}

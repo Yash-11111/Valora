@@ -1,0 +1,1685 @@
+{
+  "stream": "psychology",
+  "mode": "deep-dive",
+  "title": "Psychology · Deep Dive",
+  "description": "A structured path from research rigor and neural mechanisms to social behavior and clinical application.",
+  "entryNodeId": "psychology:scientific-method",
+  "pillars": [
+    "Research Methods & Experimental Design",
+    "Biological Bases & Neuroscience",
+    "Sensation, Perception & Consciousness",
+    "Learning, Memory & Cognition",
+    "Developmental & Personality Psychology",
+    "Social Psychology & Cognitive Biases",
+    "Clinical & Applied Psychology"
+  ],
+  "nodes": [
+    {
+      "id": "psychology:scientific-method",
+      "title": "The Scientific Method",
+      "stream": "psychology",
+      "pillar": "Research Methods & Experimental Design",
+      "difficulty": 1,
+      "sequenceOrder": 1,
+      "summary": "A cyclical process of observing, hypothesizing, testing and revising claims about behavior.",
+      "whyItConnects": "It is the foundation that makes every later psychological claim testable.",
+      "deepDive": {
+        "introduction": "Psychology becomes a science when ideas are translated into claims that can be checked against evidence. The method loops from observation to theory and back again.",
+        "corePrinciples": [
+          "Questions must be framed so evidence can disconfirm them",
+          "Replication separates reliable findings from chance",
+          "Operational definitions turn concepts into measurable variables"
+        ],
+        "keyTerms": [
+          {
+            "term": "Hypothesis",
+            "definition": "A testable prediction derived from theory"
+          },
+          {
+            "term": "Falsifiability",
+            "definition": "The possibility that evidence could refute a claim"
+          }
+        ],
+        "realWorldExample": "A researcher predicts that sleep loss slows reaction time, measures it in a controlled task, and revises the theory when the effect disappears after practice."
+      },
+      "media": {
+        "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Science_method.svg?width=960",
+        "caption": "The iterative cycle of scientific inquiry",
+        "alt": "Diagram of the scientific method cycle"
+      },
+      "links": {
+        "wikipediaUrl": "https://en.wikipedia.org/wiki/Scientific_method",
+        "youtubeSearchUrl": "https://www.youtube.com/results?search_query=The%20Scientific%20Method%20psychology%20explained"
+      }
+    },
+    {
+      "id": "psychology:variables-and-measurement",
+      "title": "Variables & Measurement",
+      "stream": "psychology",
+      "pillar": "Research Methods & Experimental Design",
+      "difficulty": 1,
+      "sequenceOrder": 2,
+      "summary": "Independent, dependent and control variables define what a study actually manipulates and records.",
+      "whyItConnects": "Clear variables let a researcher interpret a result as evidence about a cause.",
+      "deepDive": {
+        "introduction": "Measurement converts abstract ideas such as anxiety or memory into numbers. The quality of that conversion determines the quality of every conclusion drawn later.",
+        "corePrinciples": [
+          "The independent variable is deliberately manipulated",
+          "The dependent variable is observed for change",
+          "Confounds must be held constant or randomized away"
+        ],
+        "keyTerms": [
+          {
+            "term": "Operational definition",
+            "definition": "A precise description of how a variable is measured"
+          },
+          {
+            "term": "Reliability",
+            "definition": "Consistency of a measurement across repeated uses"
+          }
+        ],
+        "realWorldExample": "To study caffeine and alertness, caffeine dose is manipulated, alertness is measured by a reaction task, and time of day is held constant."
+      },
+      "links": {
+        "wikipediaUrl": "https://en.wikipedia.org/wiki/Variable_(research)",
+        "youtubeSearchUrl": "https://www.youtube.com/results?search_query=Variables%20%26%20Measurement%20psychology%20explained"
+      }
+    },
+    {
+      "id": "psychology:experimental-design",
+      "title": "Experimental Design",
+      "stream": "psychology",
+      "pillar": "Research Methods & Experimental Design",
+      "difficulty": 2,
+      "sequenceOrder": 3,
+      "summary": "Random assignment and control groups isolate the effect of one manipulation on behavior.",
+      "whyItConnects": "It converts a correlation into evidence that one factor produced another.",
+      "deepDive": {
+        "introduction": "A true experiment gives the researcher control over who receives the treatment. Random assignment makes groups equivalent before the manipulation begins.",
+        "corePrinciples": [
+          "Random assignment balances unknown differences across groups",
+          "A control group supplies the counterfactual baseline",
+          "Blinding reduces expectancy effects from participants and researchers"
+        ],
+        "keyTerms": [
+          {
+            "term": "Random assignment",
+            "definition": "Allocating participants to conditions by chance"
+          },
+          {
+            "term": "Placebo",
+            "definition": "An inert treatment used to control expectations"
+          }
+        ],
+        "realWorldExample": "A drug trial randomly assigns patients to medication or placebo and compares symptom change while neither party knows the assignment."
+      },
+      "links": {
+        "wikipediaUrl": "https://en.wikipedia.org/wiki/Controlled_experiment",
+        "youtubeSearchUrl": "https://www.youtube.com/results?search_query=Experimental%20Design%20psychology%20explained"
+      }
+    },
+    {
+      "id": "psychology:correlational-studies",
+      "title": "Correlational Studies",
+      "stream": "psychology",
+      "pillar": "Research Methods & Experimental Design",
+      "difficulty": 2,
+      "sequenceOrder": 4,
+      "summary": "Correlation quantifies co-variation between measured variables without manipulating either one.",
+      "whyItConnects": "It identifies relationships that experiments can later test for causation.",
+      "deepDive": {
+        "introduction": "When manipulation is impossible or unethical, researchers observe naturally occurring variation. Correlation describes the strength and direction of the link.",
+        "corePrinciples": [
+          "Correlation does not establish causal direction",
+          "Third variables can produce spurious associations",
+          "Effect size communicates practical importance beyond significance"
+        ],
+        "keyTerms": [
+          {
+            "term": "Correlation coefficient",
+            "definition": "A number from -1 to 1 describing linear association"
+          },
+          {
+            "term": "Confound",
+            "definition": "An unmeasured variable linked to both studied variables"
+          }
+        ],
+        "realWorldExample": "Ice cream sales and drowning both rise in summer; the seasonal heat is a third variable, not a causal link between the two."
+      },
+      "links": {
+        "wikipediaUrl": "https://en.wikipedia.org/wiki/Correlation",
+        "youtubeSearchUrl": "https://www.youtube.com/results?search_query=Correlational%20Studies%20psychology%20explained"
+      }
+    },
+    {
+      "id": "psychology:statistics-and-inference",
+      "title": "Statistics & Inference",
+      "stream": "psychology",
+      "pillar": "Research Methods & Experimental Design",
+      "difficulty": 3,
+      "sequenceOrder": 5,
+      "summary": "Inferential statistics estimate how likely an observed pattern is to generalize beyond the sample.",
+      "whyItConnects": "It provides the formal language for deciding whether evidence is strong enough.",
+      "deepDive": {
+        "introduction": "Samples are always smaller than the populations they represent. Statistical inference quantifies uncertainty so conclusions carry an explicit margin of doubt.",
+        "corePrinciples": [
+          "Sampling variability means every estimate carries uncertainty",
+          "P-values measure surprise under a null model, not truth",
+          "Confidence intervals communicate plausible effect magnitudes"
+        ],
+        "keyTerms": [
+          {
+            "term": "Null hypothesis",
+            "definition": "The assumption of no effect being tested"
+          },
+          {
+            "term": "Statistical power",
+            "definition": "The probability of detecting an effect that truly exists"
+          }
+        ],
+        "realWorldExample": "A study reports a mean difference with a 95% confidence interval so readers can judge both direction and precision."
+      },
+      "links": {
+        "wikipediaUrl": "https://en.wikipedia.org/wiki/Statistical_inference",
+        "youtubeSearchUrl": "https://www.youtube.com/results?search_query=Statistics%20%26%20Inference%20psychology%20explained"
+      }
+    },
+    {
+      "id": "psychology:ethics-in-research",
+      "title": "Ethics in Research",
+      "stream": "psychology",
+      "pillar": "Research Methods & Experimental Design",
+      "difficulty": 2,
+      "sequenceOrder": 6,
+      "summary": "Informed consent, privacy, welfare and debriefing protect participants in psychological research.",
+      "whyItConnects": "Ethical constraints define the boundary between useful evidence and harmful inquiry.",
+      "deepDive": {
+        "introduction": "Psychology studies people, so the pursuit of knowledge must be balanced against dignity and safety. Review boards evaluate risks before data collection begins.",
+        "corePrinciples": [
+          "Consent must be informed, voluntary and revocable",
+          "Deception requires justification and prompt debriefing",
+          "Data must be anonymized and stored responsibly"
+        ],
+        "keyTerms": [
+          {
+            "term": "Informed consent",
+            "definition": "Agreement to participate after understanding risks"
+          },
+          {
+            "term": "Debriefing",
+            "definition": "Explaining the true purpose after a study ends"
+          }
+        ],
+        "realWorldExample": "A study using misleading feedback debriefs participants afterward and offers support if distress appears."
+      },
+      "links": {
+        "wikipediaUrl": "https://en.wikipedia.org/wiki/Research_ethics",
+        "youtubeSearchUrl": "https://www.youtube.com/results?search_query=Ethics%20in%20Research%20psychology%20explained"
+      }
+    },
+    {
+      "id": "psychology:neurons-and-neurotransmission",
+      "title": "Neurons & Neurotransmission",
+      "stream": "psychology",
+      "pillar": "Biological Bases & Neuroscience",
+      "difficulty": 2,
+      "sequenceOrder": 7,
+      "summary": "Neurons transmit electrical impulses and chemical signals that form the substrate of behavior.",
+      "whyItConnects": "It links observable behavior to the biological machinery that produces it.",
+      "deepDive": {
+        "introduction": "The nervous system is built from cells that receive, integrate and pass on signals. Their chemical messaging is fast, specific and modifiable by experience.",
+        "corePrinciples": [
+          "Action potentials travel along axons in an all-or-none fashion",
+          "Neurotransmitters cross synapses and bind to specific receptors",
+          "Reuptake and enzymatic breakdown terminate signals"
+        ],
+        "keyTerms": [
+          {
+            "term": "Action potential",
+            "definition": "A rapid electrical spike in a neuron"
+          },
+          {
+            "term": "Synapse",
+            "definition": "The junction where neurons exchange chemical signals"
+          }
+        ],
+        "realWorldExample": "Serotonin released by one neuron binds to receptors on another; selective reuptake inhibitors prolong that signal to alter mood regulation."
+      },
+      "media": {
+        "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Neuron.jpg?width=960",
+        "caption": "A neuron with dendrites and axon",
+        "alt": "Illustration of a neuron"
+      },
+      "links": {
+        "wikipediaUrl": "https://en.wikipedia.org/wiki/Neuron",
+        "youtubeSearchUrl": "https://www.youtube.com/results?search_query=Neurons%20%26%20Neurotransmission%20psychology%20explained"
+      }
+    },
+    {
+      "id": "psychology:brain-structures",
+      "title": "Brain Structures",
+      "stream": "psychology",
+      "pillar": "Biological Bases & Neuroscience",
+      "difficulty": 3,
+      "sequenceOrder": 8,
+      "summary": "Specialized brain regions support perception, memory, emotion and executive control.",
+      "whyItConnects": "It shows how diverse mental functions map onto identifiable neural systems.",
+      "deepDive": {
+        "introduction": "The brain is not a single undifferentiated organ. Distinct structures contribute different computations while remaining densely interconnected.",
+        "corePrinciples": [
+          "The cortex supports perception, planning and language",
+          "The limbic system assigns emotional significance",
+          "The hippocampus is central to forming new declarative memories"
+        ],
+        "keyTerms": [
+          {
+            "term": "Amygdala",
+            "definition": "A structure involved in threat detection"
+          },
+          {
+            "term": "Prefrontal cortex",
+            "definition": "A region supporting planning and inhibition"
+          }
+        ],
+        "realWorldExample": "Damage to the hippocampus can leave old memories intact while preventing the formation of new factual ones."
+      },
+      "media": {
+        "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Brain_(PSF).png?width=960",
+        "caption": "Lateral view of the human brain",
+        "alt": "Diagram of human brain regions"
+      },
+      "links": {
+        "wikipediaUrl": "https://en.wikipedia.org/wiki/Brain",
+        "youtubeSearchUrl": "https://www.youtube.com/results?search_query=Brain%20Structures%20psychology%20explained"
+      }
+    },
+    {
+      "id": "psychology:nervous-system",
+      "title": "Nervous System Organization",
+      "stream": "psychology",
+      "pillar": "Biological Bases & Neuroscience",
+      "difficulty": 2,
+      "sequenceOrder": 9,
+      "summary": "Central and peripheral divisions coordinate sensory input, internal state and behavioral output.",
+      "whyItConnects": "It supplies the wiring plan that connects neurons to action.",
+      "deepDive": {
+        "introduction": "The nervous system divides into the brain and spinal cord versus the nerves that link them to the body. Its branches balance rapid voluntary control with automatic regulation.",
+        "corePrinciples": [
+          "The somatic division governs voluntary muscle control",
+          "The autonomic division regulates arousal and homeostasis",
+          "Sympathetic and parasympathetic branches often act in opposition"
+        ],
+        "keyTerms": [
+          {
+            "term": "Sympathetic nervous system",
+            "definition": "Prepares the body for action"
+          },
+          {
+            "term": "Parasympathetic nervous system",
+            "definition": "Supports rest and recovery"
+          }
+        ],
+        "realWorldExample": "A sudden noise triggers sympathetic arousal, raising heart rate before conscious interpretation of the sound occurs."
+      },
+      "links": {
+        "wikipediaUrl": "https://en.wikipedia.org/wiki/Nervous_system",
+        "youtubeSearchUrl": "https://www.youtube.com/results?search_query=Nervous%20System%20Organization%20psychology%20explained"
+      }
+    },
+    {
+      "id": "psychology:endocrine-system",
+      "title": "Endocrine System",
+      "stream": "psychology",
+      "pillar": "Biological Bases & Neuroscience",
+      "difficulty": 3,
+      "sequenceOrder": 10,
+      "summary": "Hormones issued by glands regulate mood, stress, growth and reproductive behavior over longer timescales.",
+      "whyItConnects": "It explains slower chemical influences that complement fast neural signaling.",
+      "deepDive": {
+        "introduction": "Hormones are chemical messengers released into the bloodstream. Their effects unfold more slowly than neural signals but can persist for hours or days.",
+        "corePrinciples": [
+          "Hormones act only on cells with matching receptors",
+          "Feedback loops keep hormone levels within a working range",
+          "Stress hormones mobilize energy but impair cognition when chronic"
+        ],
+        "keyTerms": [
+          {
+            "term": "Cortisol",
+            "definition": "A stress hormone that mobilizes glucose"
+          },
+          {
+            "term": "Feedback loop",
+            "definition": "A mechanism that adjusts hormone output"
+          }
+        ],
+        "realWorldExample": "Chronic stress keeps cortisol elevated, which can disrupt sleep and weaken memory consolidation."
+      },
+      "links": {
+        "wikipediaUrl": "https://en.wikipedia.org/wiki/Endocrine_system",
+        "youtubeSearchUrl": "https://www.youtube.com/results?search_query=Endocrine%20System%20psychology%20explained"
+      }
+    },
+    {
+      "id": "psychology:genetics-and-behavior",
+      "title": "Genetics & Behavior",
+      "stream": "psychology",
+      "pillar": "Biological Bases & Neuroscience",
+      "difficulty": 3,
+      "sequenceOrder": 11,
+      "summary": "Behavioral genetics estimates how heredity and environment jointly shape individual differences.",
+      "whyItConnects": "It reframes nature versus nurture as an interaction rather than a contest.",
+      "deepDive": {
+        "introduction": "Genes influence probabilities rather than destinies. Twin and adoption studies separate genetic similarity from shared environment to estimate contribution.",
+        "corePrinciples": [
+          "Heritability applies to populations, not individuals",
+          "Gene expression depends on environmental context",
+          "Most behavioral traits are polygenic"
+        ],
+        "keyTerms": [
+          {
+            "term": "Heritability",
+            "definition": "The proportion of variance attributable to genetics"
+          },
+          {
+            "term": "Epigenetics",
+            "definition": "Chemical modifications that change gene expression"
+          }
+        ],
+        "realWorldExample": "Identical twins raised apart often resemble each other in temperament, yet differ markedly in beliefs and preferences."
+      },
+      "links": {
+        "wikipediaUrl": "https://en.wikipedia.org/wiki/Behavioral_genetics",
+        "youtubeSearchUrl": "https://www.youtube.com/results?search_query=Genetics%20%26%20Behavior%20psychology%20explained"
+      }
+    },
+    {
+      "id": "psychology:neuroplasticity",
+      "title": "Neuroplasticity",
+      "stream": "psychology",
+      "pillar": "Biological Bases & Neuroscience",
+      "difficulty": 4,
+      "sequenceOrder": 12,
+      "summary": "The brain reorganizes connections and sometimes function in response to learning and injury.",
+      "whyItConnects": "It explains how experience leaves a durable biological trace.",
+      "deepDive": {
+        "introduction": "Plasticity describes the brain capacity to change its structure and wiring. It supports skill learning and offers a mechanism for rehabilitation after damage.",
+        "corePrinciples": [
+          "Repeated activation strengthens relevant synapses",
+          "Unused connections can weaken over time",
+          "Recovery after injury can recruit neighboring regions"
+        ],
+        "keyTerms": [
+          {
+            "term": "Long-term potentiation",
+            "definition": "Persistent strengthening of synaptic transmission"
+          },
+          {
+            "term": "Cortical remapping",
+            "definition": "Reorganization of sensory or motor maps"
+          }
+        ],
+        "realWorldExample": "Intensive rehabilitation after a stroke can help adjacent motor areas assume some control of an affected limb."
+      },
+      "links": {
+        "wikipediaUrl": "https://en.wikipedia.org/wiki/Neuroplasticity",
+        "youtubeSearchUrl": "https://www.youtube.com/results?search_query=Neuroplasticity%20psychology%20explained"
+      }
+    },
+    {
+      "id": "psychology:sensation-vs-perception",
+      "title": "Sensation & Perception",
+      "stream": "psychology",
+      "pillar": "Sensation, Perception & Consciousness",
+      "difficulty": 1,
+      "sequenceOrder": 13,
+      "summary": "Sensation captures raw sensory energy while perception organizes it into meaningful experience.",
+      "whyItConnects": "It establishes the first transformation between the world and the mind.",
+      "deepDive": {
+        "introduction": "Receptors convert physical energy into neural signals. Perception then selects, combines and interprets those signals into objects and events.",
+        "corePrinciples": [
+          "Transduction converts energy into neural codes",
+          "Perception is constructive and influenced by expectation",
+          "Thresholds mark the boundary of detection"
+        ],
+        "keyTerms": [
+          {
+            "term": "Transduction",
+            "definition": "Conversion of stimulus energy into neural activity"
+          },
+          {
+            "term": "Absolute threshold",
+            "definition": "Minimum intensity detected reliably"
+          }
+        ],
+        "realWorldExample": "A faint tone becomes audible only when a room grows quiet, showing how context shifts detection thresholds."
+      },
+      "links": {
+        "wikipediaUrl": "https://en.wikipedia.org/wiki/Perception",
+        "youtubeSearchUrl": "https://www.youtube.com/results?search_query=Sensation%20%26%20Perception%20psychology%20explained"
+      }
+    },
+    {
+      "id": "psychology:visual-perception",
+      "title": "Visual Perception",
+      "stream": "psychology",
+      "pillar": "Sensation, Perception & Consciousness",
+      "difficulty": 2,
+      "sequenceOrder": 14,
+      "summary": "Vision builds stable objects from ambiguous retinal images using depth cues and learned assumptions.",
+      "whyItConnects": "It demonstrates how the brain resolves incomplete sensory information.",
+      "deepDive": {
+        "introduction": "The retina supplies a two-dimensional pattern, yet we perceive a stable three-dimensional world. The visual system applies cues and prior knowledge to disambiguate it.",
+        "corePrinciples": [
+          "Depth cues such as occlusion and perspective guide interpretation",
+          "Gestalt principles group nearby and similar elements",
+          "Perceptual constancy preserves identity despite changing views"
+        ],
+        "keyTerms": [
+          {
+            "term": "Gestalt principle",
+            "definition": "A rule describing how elements are grouped"
+          },
+          {
+            "term": "Perceptual constancy",
+            "definition": "Stable perception despite changing sensory input"
+          }
+        ],
+        "realWorldExample": "A door appears rectangular even when viewed at an angle because the visual system compensates for perspective."
+      },
+      "media": {
+        "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Eye_anatomy.jpg?width=960",
+        "caption": "Cross section of the human eye",
+        "alt": "Anatomical diagram of the eye"
+      },
+      "links": {
+        "wikipediaUrl": "https://en.wikipedia.org/wiki/Visual_perception",
+        "youtubeSearchUrl": "https://www.youtube.com/results?search_query=Visual%20Perception%20psychology%20explained"
+      }
+    },
+    {
+      "id": "psychology:auditory-perception",
+      "title": "Auditory Perception",
+      "stream": "psychology",
+      "pillar": "Sensation, Perception & Consciousness",
+      "difficulty": 2,
+      "sequenceOrder": 15,
+      "summary": "Hearing encodes frequency, intensity and timing to support speech, music and spatial awareness.",
+      "whyItConnects": "It complements vision with a sense specialized for time and change.",
+      "deepDive": {
+        "introduction": "Sound waves are transformed into patterns of neural firing along the auditory pathway. The system is tuned to detect subtle timing and frequency differences.",
+        "corePrinciples": [
+          "Frequency coding supports pitch perception",
+          "Loudness depends on amplitude and neural firing rate",
+          "Binaural timing differences help locate sounds"
+        ],
+        "keyTerms": [
+          {
+            "term": "Pitch",
+            "definition": "Perceived highness or lowness of a sound"
+          },
+          {
+            "term": "Auditory localization",
+            "definition": "Determining where a sound originates"
+          }
+        ],
+        "realWorldExample": "A listener can follow one voice in a crowded room by using spatial and timing cues to separate sources."
+      },
+      "links": {
+        "wikipediaUrl": "https://en.wikipedia.org/wiki/Hearing_(sense)",
+        "youtubeSearchUrl": "https://www.youtube.com/results?search_query=Auditory%20Perception%20psychology%20explained"
+      }
+    },
+    {
+      "id": "psychology:attention",
+      "title": "Attention",
+      "stream": "psychology",
+      "pillar": "Sensation, Perception & Consciousness",
+      "difficulty": 3,
+      "sequenceOrder": 16,
+      "summary": "Attention selects limited information for deeper processing while filtering competing input.",
+      "whyItConnects": "It determines which perceptions become available for memory and reasoning.",
+      "deepDive": {
+        "introduction": "Cognitive capacity is limited, so attention acts as a gate. Selection can be driven by goals or captured by salient stimuli in the environment.",
+        "corePrinciples": [
+          "Selective attention filters competing streams",
+          "Divided attention degrades performance on demanding tasks",
+          "Inattentional blindness arises when focus narrows"
+        ],
+        "keyTerms": [
+          {
+            "term": "Selective attention",
+            "definition": "Focusing on one source while ignoring others"
+          },
+          {
+            "term": "Inattentional blindness",
+            "definition": "Missing an unexpected visible event"
+          }
+        ],
+        "realWorldExample": "A driver absorbed in a navigation prompt may fail to notice a pedestrian because attention was narrowly allocated."
+      },
+      "links": {
+        "wikipediaUrl": "https://en.wikipedia.org/wiki/Attention",
+        "youtubeSearchUrl": "https://www.youtube.com/results?search_query=Attention%20psychology%20explained"
+      }
+    },
+    {
+      "id": "psychology:consciousness-and-sleep",
+      "title": "Consciousness & Sleep",
+      "stream": "psychology",
+      "pillar": "Sensation, Perception & Consciousness",
+      "difficulty": 3,
+      "sequenceOrder": 17,
+      "summary": "Consciousness varies across wakefulness, sleep stages and altered states of awareness.",
+      "whyItConnects": "It connects subjective experience to measurable brain states.",
+      "deepDive": {
+        "introduction": "Awareness is not an all-or-none state. Sleep cycles through distinct stages with characteristic brain rhythms, while dreaming blends internally generated experience.",
+        "corePrinciples": [
+          "Sleep follows a cyclical pattern of stages",
+          "Dream content can reflect memory processing",
+          "Circadian rhythms regulate alertness and sleep pressure"
+        ],
+        "keyTerms": [
+          {
+            "term": "REM sleep",
+            "definition": "A stage with vivid dreaming and rapid eye movements"
+          },
+          {
+            "term": "Circadian rhythm",
+            "definition": "A roughly 24-hour internal cycle"
+          }
+        ],
+        "realWorldExample": "Shift work misaligns circadian signals, producing fatigue and impaired decision-making during night hours."
+      },
+      "media": {
+        "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Sleep_stages.jpg?width=960",
+        "caption": "Stages of the sleep cycle",
+        "alt": "Chart showing sleep stage progression"
+      },
+      "links": {
+        "wikipediaUrl": "https://en.wikipedia.org/wiki/Consciousness",
+        "youtubeSearchUrl": "https://www.youtube.com/results?search_query=Consciousness%20%26%20Sleep%20psychology%20explained"
+      }
+    },
+    {
+      "id": "psychology:classical-conditioning",
+      "title": "Classical Conditioning",
+      "stream": "psychology",
+      "pillar": "Learning, Memory & Cognition",
+      "difficulty": 2,
+      "sequenceOrder": 18,
+      "summary": "Neutral stimuli acquire the power to trigger responses after repeated pairing with meaningful stimuli.",
+      "whyItConnects": "It reveals a basic mechanism by which experience changes behavior.",
+      "deepDive": {
+        "introduction": "Associative learning links events that occur together. Through pairing, a previously neutral cue comes to elicit a response once reserved for the original stimulus.",
+        "corePrinciples": [
+          "Acquisition builds an association through pairing",
+          "Extinction weakens responses when pairings stop",
+          "Generalization extends responses to similar cues"
+        ],
+        "keyTerms": [
+          {
+            "term": "Unconditioned stimulus",
+            "definition": "A stimulus that naturally evokes a response"
+          },
+          {
+            "term": "Conditioned response",
+            "definition": "A learned response to a previously neutral cue"
+          }
+        ],
+        "realWorldExample": "A tone repeatedly paired with food eventually triggers salivation on its own, as in Pavlovs famous experiments."
+      },
+      "media": {
+        "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Ivan_Pavlov.jpg?width=960",
+        "caption": "Ivan Pavlov, pioneer of conditioned responses",
+        "alt": "Portrait of Ivan Pavlov"
+      },
+      "links": {
+        "wikipediaUrl": "https://en.wikipedia.org/wiki/Classical_conditioning",
+        "youtubeSearchUrl": "https://www.youtube.com/results?search_query=Classical%20Conditioning%20psychology%20explained"
+      }
+    },
+    {
+      "id": "psychology:operant-conditioning",
+      "title": "Operant Conditioning",
+      "stream": "psychology",
+      "pillar": "Learning, Memory & Cognition",
+      "difficulty": 2,
+      "sequenceOrder": 19,
+      "summary": "Behavior is shaped by consequences, with reinforcement increasing and punishment reducing its frequency.",
+      "whyItConnects": "It explains how environments maintain habits over time.",
+      "deepDive": {
+        "introduction": "Learning is not only about associations between stimuli; it is also about the results of actions. Consequences select behaviors that are more likely to recur.",
+        "corePrinciples": [
+          "Reinforcement strengthens the behavior it follows",
+          "Schedules of reinforcement determine persistence",
+          "Shaping rewards successive approximations"
+        ],
+        "keyTerms": [
+          {
+            "term": "Reinforcement",
+            "definition": "A consequence that increases behavior"
+          },
+          {
+            "term": "Extinction",
+            "definition": "Removal of reinforcement leading to behavior decline"
+          }
+        ],
+        "realWorldExample": "A child earns tokens for completing homework; the tokens sustain the habit until the reward system is retired."
+      },
+      "links": {
+        "wikipediaUrl": "https://en.wikipedia.org/wiki/Operant_conditioning",
+        "youtubeSearchUrl": "https://www.youtube.com/results?search_query=Operant%20Conditioning%20psychology%20explained"
+      }
+    },
+    {
+      "id": "psychology:memory-systems",
+      "title": "Memory Systems",
+      "stream": "psychology",
+      "pillar": "Learning, Memory & Cognition",
+      "difficulty": 2,
+      "sequenceOrder": 20,
+      "summary": "Sensory, short-term and long-term stores differ in capacity, duration and encoding.",
+      "whyItConnects": "It provides the architecture for understanding how information survives over time.",
+      "deepDive": {
+        "introduction": "Memory is not a single warehouse. Multiple systems hold information for different lengths of time and use different coding strategies.",
+        "corePrinciples": [
+          "Sensory memory briefly holds raw impressions",
+          "Working memory manipulates a limited amount of content",
+          "Long-term memory stores information for extended periods"
+        ],
+        "keyTerms": [
+          {
+            "term": "Encoding",
+            "definition": "Transforming experience into a storable code"
+          },
+          {
+            "term": "Retrieval",
+            "definition": "Accessing stored information"
+          }
+        ],
+        "realWorldExample": "A phone number is held briefly by rehearsal, then stored permanently only if it is meaningfully linked to existing knowledge."
+      },
+      "media": {
+        "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Hippocampus.png?width=960",
+        "caption": "The hippocampus, central to memory formation",
+        "alt": "Diagram of the hippocampus"
+      },
+      "links": {
+        "wikipediaUrl": "https://en.wikipedia.org/wiki/Memory",
+        "youtubeSearchUrl": "https://www.youtube.com/results?search_query=Memory%20Systems%20psychology%20explained"
+      }
+    },
+    {
+      "id": "psychology:working-memory",
+      "title": "Working Memory",
+      "stream": "psychology",
+      "pillar": "Learning, Memory & Cognition",
+      "difficulty": 3,
+      "sequenceOrder": 21,
+      "summary": "Working memory temporarily holds and manipulates information for reasoning and comprehension.",
+      "whyItConnects": "It explains the bottleneck in complex thought and instruction following.",
+      "deepDive": {
+        "introduction": "Working memory is an active workspace rather than a passive buffer. Its limited capacity constrains how much information can be integrated at once.",
+        "corePrinciples": [
+          "Capacity is limited to a few meaningful chunks",
+          "Chunking expands effective capacity",
+          "Executive attention protects against interference"
+        ],
+        "keyTerms": [
+          {
+            "term": "Chunking",
+            "definition": "Grouping items into larger meaningful units"
+          },
+          {
+            "term": "Executive control",
+            "definition": "Directing attention within working memory"
+          }
+        ],
+        "realWorldExample": "Splitting a long number into familiar groups makes it easier to remember because chunking reduces the number of items held."
+      },
+      "links": {
+        "wikipediaUrl": "https://en.wikipedia.org/wiki/Working_memory",
+        "youtubeSearchUrl": "https://www.youtube.com/results?search_query=Working%20Memory%20psychology%20explained"
+      }
+    },
+    {
+      "id": "psychology:forgetting-and-consolidation",
+      "title": "Forgetting & Consolidation",
+      "stream": "psychology",
+      "pillar": "Learning, Memory & Cognition",
+      "difficulty": 3,
+      "sequenceOrder": 22,
+      "summary": "Memories stabilize through consolidation but can fade or be distorted through interference and retrieval.",
+      "whyItConnects": "It shows that forgetting is an active process with identifiable mechanisms.",
+      "deepDive": {
+        "introduction": "A memory trace changes after encoding. Consolidation stabilizes it, while interference and repeated retrieval can alter or weaken what is later recalled.",
+        "corePrinciples": [
+          "Sleep supports consolidation of new learning",
+          "Proactive and retroactive interference disrupt recall",
+          "Retrieval can reconstruct rather than replay a memory"
+        ],
+        "keyTerms": [
+          {
+            "term": "Consolidation",
+            "definition": "Stabilization of a memory trace over time"
+          },
+          {
+            "term": "Interference",
+            "definition": "Disruption of recall by other material"
+          }
+        ],
+        "realWorldExample": "Studying two similar languages in one evening can cause cross-talk, making vocabulary from each harder to retrieve."
+      },
+      "links": {
+        "wikipediaUrl": "https://en.wikipedia.org/wiki/Forgetting",
+        "youtubeSearchUrl": "https://www.youtube.com/results?search_query=Forgetting%20%26%20Consolidation%20psychology%20explained"
+      }
+    },
+    {
+      "id": "psychology:problem-solving-and-decision-making",
+      "title": "Problem Solving & Decision Making",
+      "stream": "psychology",
+      "pillar": "Learning, Memory & Cognition",
+      "difficulty": 4,
+      "sequenceOrder": 23,
+      "summary": "Reasoning selects actions under uncertainty using heuristics, analogy and accumulated knowledge.",
+      "whyItConnects": "It bridges memory and judgment in everyday choices.",
+      "deepDive": {
+        "introduction": "Problems require moving from a current state to a goal. People rely on prior knowledge and simplifying rules because exhaustive computation is rarely possible.",
+        "corePrinciples": [
+          "Heuristics trade accuracy for speed",
+          "Analogies transfer structure across domains",
+          "Frames change which options appear attractive"
+        ],
+        "keyTerms": [
+          {
+            "term": "Heuristic",
+            "definition": "A mental shortcut for judgment"
+          },
+          {
+            "term": "Problem representation",
+            "definition": "How a problem is mentally structured"
+          }
+        ],
+        "realWorldExample": "Reframing a choice as a loss rather than a gain changes preferences even when the objective outcomes are identical."
+      },
+      "links": {
+        "wikipediaUrl": "https://en.wikipedia.org/wiki/Decision_making",
+        "youtubeSearchUrl": "https://www.youtube.com/results?search_query=Problem%20Solving%20%26%20Decision%20Making%20psychology%20explained"
+      }
+    },
+    {
+      "id": "psychology:cognitive-development",
+      "title": "Cognitive Development",
+      "stream": "psychology",
+      "pillar": "Developmental & Personality Psychology",
+      "difficulty": 3,
+      "sequenceOrder": 24,
+      "summary": "Thinking changes qualitatively with age as children build increasingly abstract mental structures.",
+      "whyItConnects": "It maps the growth of reasoning from infancy to adolescence.",
+      "deepDive": {
+        "introduction": "Developmental psychologists study how reasoning, language and perspective-taking emerge. Classic theories describe stage-like shifts in what children can understand.",
+        "corePrinciples": [
+          "Children actively construct understanding",
+          "Sensorimotor thinking precedes abstract reasoning",
+          "Social interaction supports cognitive change"
+        ],
+        "keyTerms": [
+          {
+            "term": "Schema",
+            "definition": "A mental framework for organizing knowledge"
+          },
+          {
+            "term": "Assimilation",
+            "definition": "Fitting new information into an existing schema"
+          }
+        ],
+        "realWorldExample": "A child who calls every four-legged animal dog is assimilating new experiences into an existing category."
+      },
+      "links": {
+        "wikipediaUrl": "https://en.wikipedia.org/wiki/Cognitive_development",
+        "youtubeSearchUrl": "https://www.youtube.com/results?search_query=Cognitive%20Development%20psychology%20explained"
+      }
+    },
+    {
+      "id": "psychology:social-development",
+      "title": "Social Development",
+      "stream": "psychology",
+      "pillar": "Developmental & Personality Psychology",
+      "difficulty": 3,
+      "sequenceOrder": 25,
+      "summary": "Children learn norms, roles and emotional regulation through interaction with caregivers and peers.",
+      "whyItConnects": "It explains how social competence accumulates across childhood.",
+      "deepDive": {
+        "introduction": "Growing up involves learning to coordinate ones own needs with others. Peer relationships and parenting practices shape self-control and social understanding.",
+        "corePrinciples": [
+          "Peer interaction teaches negotiation and reciprocity",
+          "Caregiver responsiveness supports regulation",
+          "Culture defines expected social behavior"
+        ],
+        "keyTerms": [
+          {
+            "term": "Socialization",
+            "definition": "The process of learning societal norms"
+          },
+          {
+            "term": "Self-regulation",
+            "definition": "Managing emotion and behavior flexibly"
+          }
+        ],
+        "realWorldExample": "Toddlers who are helped to label emotions often develop stronger skills for waiting and sharing."
+      },
+      "links": {
+        "wikipediaUrl": "https://en.wikipedia.org/wiki/Developmental_psychology",
+        "youtubeSearchUrl": "https://www.youtube.com/results?search_query=Social%20Development%20psychology%20explained"
+      }
+    },
+    {
+      "id": "psychology:attachment-theory",
+      "title": "Attachment Theory",
+      "stream": "psychology",
+      "pillar": "Developmental & Personality Psychology",
+      "difficulty": 3,
+      "sequenceOrder": 26,
+      "summary": "Early caregiver bonds create working models that influence later relationships and emotional security.",
+      "whyItConnects": "It links early experience to adult patterns of trust and intimacy.",
+      "deepDive": {
+        "introduction": "Attachment theory proposes that infants form adaptive bonds with caregivers. These relationships become internal templates for what closeness feels like.",
+        "corePrinciples": [
+          "Caregiver sensitivity shapes attachment security",
+          "Secure bases encourage exploration",
+          "Internal working models guide later expectations"
+        ],
+        "keyTerms": [
+          {
+            "term": "Secure base",
+            "definition": "A caregiver who supports exploration"
+          },
+          {
+            "term": "Internal working model",
+            "definition": "A mental template of relationships"
+          }
+        ],
+        "realWorldExample": "A securely attached child explores a playground freely, returning to a caregiver for reassurance before venturing out again."
+      },
+      "media": {
+        "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Attachment.jpg?width=960",
+        "caption": "Caregiver and child interaction",
+        "alt": "Caregiver comforting a child"
+      },
+      "links": {
+        "wikipediaUrl": "https://en.wikipedia.org/wiki/Attachment_theory",
+        "youtubeSearchUrl": "https://www.youtube.com/results?search_query=Attachment%20Theory%20psychology%20explained"
+      }
+    },
+    {
+      "id": "psychology:personality-traits",
+      "title": "Personality Traits",
+      "stream": "psychology",
+      "pillar": "Developmental & Personality Psychology",
+      "difficulty": 2,
+      "sequenceOrder": 27,
+      "summary": "Stable patterns of thought, emotion and behavior can be described by a small set of broad traits.",
+      "whyItConnects": "It provides a common vocabulary for individual differences.",
+      "deepDive": {
+        "introduction": "Trait approaches describe people in terms of enduring tendencies. The five-factor model organizes these tendencies into dimensions that predict behavior across settings.",
+        "corePrinciples": [
+          "Traits are relatively stable over time",
+          "Traits predict average behavior rather than single acts",
+          "Situations interact with traits to shape action"
+        ],
+        "keyTerms": [
+          {
+            "term": "Big Five",
+            "definition": "Five broad dimensions of personality"
+          },
+          {
+            "term": "Trait",
+            "definition": "A consistent pattern of behavior"
+          }
+        ],
+        "realWorldExample": "A person high in conscientiousness tends to plan ahead, though a chaotic week can still disrupt that pattern."
+      },
+      "links": {
+        "wikipediaUrl": "https://en.wikipedia.org/wiki/Big_Five_personality_traits",
+        "youtubeSearchUrl": "https://www.youtube.com/results?search_query=Personality%20Traits%20psychology%20explained"
+      }
+    },
+    {
+      "id": "psychology:theories-of-personality",
+      "title": "Theories of Personality",
+      "stream": "psychology",
+      "pillar": "Developmental & Personality Psychology",
+      "difficulty": 4,
+      "sequenceOrder": 28,
+      "summary": "Psychoanalytic, humanistic and cognitive theories offer different accounts of what drives personality.",
+      "whyItConnects": "It situates trait descriptions within broader explanations of motivation.",
+      "deepDive": {
+        "introduction": "Personality theories differ in where they locate the causes of behavior: unconscious conflict, growth striving, or learned cognitive patterns. Each illuminates different evidence.",
+        "corePrinciples": [
+          "Psychoanalytic theories emphasize unconscious conflict",
+          "Humanistic theories emphasize growth and meaning",
+          "Cognitive theories emphasize learned interpretations"
+        ],
+        "keyTerms": [
+          {
+            "term": "Unconscious",
+            "definition": "Mental content outside awareness"
+          },
+          {
+            "term": "Self-actualization",
+            "definition": "Realizing ones potential"
+          }
+        ],
+        "realWorldExample": "Two therapies for the same difficulty may target either hidden conflicts or current distorted beliefs depending on the theory used."
+      },
+      "links": {
+        "wikipediaUrl": "https://en.wikipedia.org/wiki/Personality_psychology",
+        "youtubeSearchUrl": "https://www.youtube.com/results?search_query=Theories%20of%20Personality%20psychology%20explained"
+      }
+    },
+    {
+      "id": "psychology:social-cognition",
+      "title": "Social Cognition",
+      "stream": "psychology",
+      "pillar": "Social Psychology & Cognitive Biases",
+      "difficulty": 3,
+      "sequenceOrder": 29,
+      "summary": "People interpret social information by forming impressions and inferring others mental states.",
+      "whyItConnects": "It explains how we navigate a world of complex social signals.",
+      "deepDive": {
+        "introduction": "Social cognition studies how people perceive, judge and remember information about others. Fast inferences help coordination but introduce systematic error.",
+        "corePrinciples": [
+          "Impressions form rapidly from limited cues",
+          "Mental state inference supports prediction",
+          "Motivation shapes which social cues are noticed"
+        ],
+        "keyTerms": [
+          {
+            "term": "Theory of mind",
+            "definition": "Attributing mental states to others"
+          },
+          {
+            "term": "Impression formation",
+            "definition": "Building a judgment about a person"
+          }
+        ],
+        "realWorldExample": "Reading a brief profile can produce a lasting impression that later evidence only slowly revises."
+      },
+      "links": {
+        "wikipediaUrl": "https://en.wikipedia.org/wiki/Social_cognition",
+        "youtubeSearchUrl": "https://www.youtube.com/results?search_query=Social%20Cognition%20psychology%20explained"
+      }
+    },
+    {
+      "id": "psychology:attribution-theory",
+      "title": "Attribution Theory",
+      "stream": "psychology",
+      "pillar": "Social Psychology & Cognitive Biases",
+      "difficulty": 3,
+      "sequenceOrder": 30,
+      "summary": "Attribution explains how people assign causes to behavior, either to disposition or situation.",
+      "whyItConnects": "It reveals a key step between observing behavior and judging its meaning.",
+      "deepDive": {
+        "introduction": "When someone acts, we ask why. Attribution theory examines whether observers locate the cause in the person or in the surrounding circumstances.",
+        "corePrinciples": [
+          "Correspondence inference links action to disposition",
+          "Consensus and consistency information guide judgment",
+          "Fundamental attribution error overweights disposition"
+        ],
+        "keyTerms": [
+          {
+            "term": "Dispositional attribution",
+            "definition": "Explaining behavior by personal traits"
+          },
+          {
+            "term": "Situational attribution",
+            "definition": "Explaining behavior by context"
+          }
+        ],
+        "realWorldExample": "A driver who cuts someone off is judged reckless, while ones own identical maneuver is excused as an emergency."
+      },
+      "links": {
+        "wikipediaUrl": "https://en.wikipedia.org/wiki/Attribution_(psychology)",
+        "youtubeSearchUrl": "https://www.youtube.com/results?search_query=Attribution%20Theory%20psychology%20explained"
+      }
+    },
+    {
+      "id": "psychology:cognitive-biases",
+      "title": "Cognitive Biases",
+      "stream": "psychology",
+      "pillar": "Social Psychology & Cognitive Biases",
+      "difficulty": 3,
+      "sequenceOrder": 31,
+      "summary": "Systematic deviations from rational judgment arise from efficient but imperfect mental shortcuts.",
+      "whyItConnects": "It identifies predictable error patterns that shape decisions.",
+      "deepDive": {
+        "introduction": "Biases are not random mistakes; they are reliable patterns produced by the minds shortcuts. Recognizing them improves judgment without eliminating uncertainty.",
+        "corePrinciples": [
+          "Anchoring makes early values dominate later estimates",
+          "Confirmation bias favors supportive evidence",
+          "Availability bias overweights vivid examples"
+        ],
+        "keyTerms": [
+          {
+            "term": "Anchoring bias",
+            "definition": "Overreliance on an initial value"
+          },
+          {
+            "term": "Confirmation bias",
+            "definition": "Preference for evidence that supports existing views"
+          }
+        ],
+        "realWorldExample": "An initial price sets an anchor so strongly that later discounts feel generous even when the final price is high."
+      },
+      "media": {
+        "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Cognitive_bias.jpg?width=960",
+        "caption": "Visual metaphor for distorted judgment",
+        "alt": "Illustration of cognitive distortion"
+      },
+      "links": {
+        "wikipediaUrl": "https://en.wikipedia.org/wiki/Cognitive_bias",
+        "youtubeSearchUrl": "https://www.youtube.com/results?search_query=Cognitive%20Biases%20psychology%20explained"
+      }
+    },
+    {
+      "id": "psychology:conformity-and-obedience",
+      "title": "Conformity & Obedience",
+      "stream": "psychology",
+      "pillar": "Social Psychology & Cognitive Biases",
+      "difficulty": 3,
+      "sequenceOrder": 32,
+      "summary": "Social pressure can change public behavior and private belief through normative and informational influence.",
+      "whyItConnects": "It shows how situations override individual intentions.",
+      "deepDive": {
+        "introduction": "People adjust behavior to match groups and authority figures. Conformity may reflect a desire to belong or a belief that the group is better informed.",
+        "corePrinciples": [
+          "Normative influence seeks social approval",
+          "Informational influence accepts group evidence",
+          "Obedience increases when authority appears legitimate"
+        ],
+        "keyTerms": [
+          {
+            "term": "Conformity",
+            "definition": "Adjusting behavior to group norms"
+          },
+          {
+            "term": "Obedience",
+            "definition": "Following an authority instruction"
+          }
+        ],
+        "realWorldExample": "Classic line-judgment experiments showed participants publicly agreeing with an obviously wrong group majority."
+      },
+      "links": {
+        "wikipediaUrl": "https://en.wikipedia.org/wiki/Conformity",
+        "youtubeSearchUrl": "https://www.youtube.com/results?search_query=Conformity%20%26%20Obedience%20psychology%20explained"
+      }
+    },
+    {
+      "id": "psychology:group-dynamics",
+      "title": "Group Dynamics",
+      "stream": "psychology",
+      "pillar": "Social Psychology & Cognitive Biases",
+      "difficulty": 4,
+      "sequenceOrder": 33,
+      "summary": "Groups develop roles, norms and interaction patterns that alter individual behavior.",
+      "whyItConnects": "It extends social psychology from dyads to collectives.",
+      "deepDive": {
+        "introduction": "Once people form a group, new properties emerge: leadership, cohesion and shared norms. These properties influence participation and performance.",
+        "corePrinciples": [
+          "Roles organize expectations within a group",
+          "Group polarization amplifies initial tendencies",
+          "Cohesion can improve performance or suppress dissent"
+        ],
+        "keyTerms": [
+          {
+            "term": "Group polarization",
+            "definition": "Group discussion strengthens dominant views"
+          },
+          {
+            "term": "Social loafing",
+            "definition": "Reduced effort when working in a group"
+          }
+        ],
+        "realWorldExample": "A team that rewards consensus may silence a dissenting member, producing confident but poorly tested decisions."
+      },
+      "links": {
+        "wikipediaUrl": "https://en.wikipedia.org/wiki/Group_dynamics",
+        "youtubeSearchUrl": "https://www.youtube.com/results?search_query=Group%20Dynamics%20psychology%20explained"
+      }
+    },
+    {
+      "id": "psychology:attitudes-and-persuasion",
+      "title": "Attitudes & Persuasion",
+      "stream": "psychology",
+      "pillar": "Social Psychology & Cognitive Biases",
+      "difficulty": 3,
+      "sequenceOrder": 34,
+      "summary": "Attitudes combine beliefs, feelings and behavioral tendencies, and can shift through persuasive messages.",
+      "whyItConnects": "It explains how opinions form and change in response to communication.",
+      "deepDive": {
+        "introduction": "Attitudes are learned evaluations that guide behavior. Persuasion depends on who speaks, what is said and how the audience processes the message.",
+        "corePrinciples": [
+          "Central processing scrutinizes arguments",
+          "Peripheral processing relies on surface cues",
+          "Cognitive dissonance motivates attitude change"
+        ],
+        "keyTerms": [
+          {
+            "term": "Cognitive dissonance",
+            "definition": "Discomfort from conflicting beliefs"
+          },
+          {
+            "term": "Elaboration likelihood",
+            "definition": "Degree of careful message processing"
+          }
+        ],
+        "realWorldExample": "A detailed statistic may persuade an expert, while a trusted celebrity endorsement may persuade a distracted audience."
+      },
+      "links": {
+        "wikipediaUrl": "https://en.wikipedia.org/wiki/Persuasion",
+        "youtubeSearchUrl": "https://www.youtube.com/results?search_query=Attitudes%20%26%20Persuasion%20psychology%20explained"
+      }
+    },
+    {
+      "id": "psychology:psychological-assessment",
+      "title": "Psychological Assessment",
+      "stream": "psychology",
+      "pillar": "Clinical & Applied Psychology",
+      "difficulty": 3,
+      "sequenceOrder": 35,
+      "summary": "Structured interviews and standardized tests quantify abilities, symptoms and personality patterns.",
+      "whyItConnects": "It turns clinical observation into comparable, reliable information.",
+      "deepDive": {
+        "introduction": "Assessment combines interviews, tests and collateral information. Good instruments are reliable, valid and interpreted against appropriate norms.",
+        "corePrinciples": [
+          "Validity means a test measures what it claims",
+          "Norms supply a comparison group",
+          "Multiple methods reduce single-source error"
+        ],
+        "keyTerms": [
+          {
+            "term": "Validity",
+            "definition": "Accuracy of a measurement"
+          },
+          {
+            "term": "Standardization",
+            "definition": "Consistent administration and scoring"
+          }
+        ],
+        "realWorldExample": "A depression inventory is interpreted alongside a clinical interview rather than used alone to assign a diagnosis."
+      },
+      "links": {
+        "wikipediaUrl": "https://en.wikipedia.org/wiki/Psychological_testing",
+        "youtubeSearchUrl": "https://www.youtube.com/results?search_query=Psychological%20Assessment%20psychology%20explained"
+      }
+    },
+    {
+      "id": "psychology:anxiety-disorders",
+      "title": "Anxiety Disorders",
+      "stream": "psychology",
+      "pillar": "Clinical & Applied Psychology",
+      "difficulty": 3,
+      "sequenceOrder": 36,
+      "summary": "Anxiety disorders involve persistent fear and worry that exceed situational demands.",
+      "whyItConnects": "It applies learning and cognitive models to a common clinical problem.",
+      "deepDive": {
+        "introduction": "Anxiety is adaptive when it prepares action, but disorders arise when fear becomes persistent or disproportionate. Cognitive and avoidance processes maintain the cycle.",
+        "corePrinciples": [
+          "Avoidance relieves anxiety and reinforces fear",
+          "Catastrophic interpretation amplifies threat",
+          "Exposure weakens learned fear associations"
+        ],
+        "keyTerms": [
+          {
+            "term": "Exposure",
+            "definition": "Gradual contact with feared situations"
+          },
+          {
+            "term": "Panic attack",
+            "definition": "A sudden surge of intense fear"
+          }
+        ],
+        "realWorldExample": "A person with social anxiety avoids gatherings, which reduces distress temporarily but prevents learning that the feared outcome rarely occurs."
+      },
+      "links": {
+        "wikipediaUrl": "https://en.wikipedia.org/wiki/Anxiety_disorder",
+        "youtubeSearchUrl": "https://www.youtube.com/results?search_query=Anxiety%20Disorders%20psychology%20explained"
+      }
+    },
+    {
+      "id": "psychology:mood-disorders",
+      "title": "Mood Disorders",
+      "stream": "psychology",
+      "pillar": "Clinical & Applied Psychology",
+      "difficulty": 4,
+      "sequenceOrder": 37,
+      "summary": "Depressive and bipolar disorders involve persistent disturbances in mood, energy and functioning.",
+      "whyItConnects": "It connects biological, cognitive and social explanations of distress.",
+      "deepDive": {
+        "introduction": "Mood disorders are more than temporary sadness; they involve sustained changes across emotion, cognition and behavior. Multiple causes interact over time.",
+        "corePrinciples": [
+          "Negative cognitive biases maintain depression",
+          "Biological rhythms influence mood episodes",
+          "Social support affects recovery"
+        ],
+        "keyTerms": [
+          {
+            "term": "Major depressive episode",
+            "definition": "A sustained period of low mood and loss of interest"
+          },
+          {
+            "term": "Bipolar disorder",
+            "definition": "Alternating depressive and manic episodes"
+          }
+        ],
+        "realWorldExample": "Cognitive therapy helps a depressed client test pessimistic predictions against evidence gathered during daily activities."
+      },
+      "links": {
+        "wikipediaUrl": "https://en.wikipedia.org/wiki/Mood_disorder",
+        "youtubeSearchUrl": "https://www.youtube.com/results?search_query=Mood%20Disorders%20psychology%20explained"
+      }
+    },
+    {
+      "id": "psychology:personality-disorders",
+      "title": "Personality Disorders",
+      "stream": "psychology",
+      "pillar": "Clinical & Applied Psychology",
+      "difficulty": 4,
+      "sequenceOrder": 38,
+      "summary": "Enduring maladaptive patterns of relating and self-perception cause distress or impairment.",
+      "whyItConnects": "It highlights the boundary between personality variation and clinical disorder.",
+      "deepDive": {
+        "introduction": "Personality disorders involve rigid patterns that are stable across situations and difficult to change. Diagnosis requires careful assessment of impairment and duration.",
+        "corePrinciples": [
+          "Patterns are pervasive and persistent",
+          "Interpersonal difficulties are central",
+          "Change is possible but typically gradual"
+        ],
+        "keyTerms": [
+          {
+            "term": "Maladaptive pattern",
+            "definition": "A rigid strategy that creates problems"
+          },
+          {
+            "term": "Comorbidity",
+            "definition": "Presence of more than one disorder"
+          }
+        ],
+        "realWorldExample": "A person who expects abandonment may repeatedly test relationships, producing the very distance they fear."
+      },
+      "links": {
+        "wikipediaUrl": "https://en.wikipedia.org/wiki/Personality_disorder",
+        "youtubeSearchUrl": "https://www.youtube.com/results?search_query=Personality%20Disorders%20psychology%20explained"
+      }
+    },
+    {
+      "id": "psychology:psychotherapy-approaches",
+      "title": "Psychotherapy Approaches",
+      "stream": "psychology",
+      "pillar": "Clinical & Applied Psychology",
+      "difficulty": 4,
+      "sequenceOrder": 39,
+      "summary": "Cognitive-behavioral, psychodynamic and humanistic therapies target different mechanisms of change.",
+      "whyItConnects": "It translates theory into structured methods for relieving distress.",
+      "deepDive": {
+        "introduction": "Therapies differ in what they target: thoughts, unconscious conflicts, or the therapeutic relationship itself. Evidence supports common factors as well as specific techniques.",
+        "corePrinciples": [
+          "Cognitive therapy tests and revises beliefs",
+          "Exposure is a core mechanism for fear",
+          "Therapeutic alliance predicts outcome"
+        ],
+        "keyTerms": [
+          {
+            "term": "Cognitive restructuring",
+            "definition": "Revising distorted thoughts"
+          },
+          {
+            "term": "Therapeutic alliance",
+            "definition": "The collaborative therapeutic relationship"
+          }
+        ],
+        "realWorldExample": "A therapist uses homework to practice new responses between sessions, turning insight into behavior change."
+      },
+      "links": {
+        "wikipediaUrl": "https://en.wikipedia.org/wiki/Psychotherapy",
+        "youtubeSearchUrl": "https://www.youtube.com/results?search_query=Psychotherapy%20Approaches%20psychology%20explained"
+      }
+    },
+    {
+      "id": "psychology:health-psychology",
+      "title": "Health Psychology",
+      "stream": "psychology",
+      "pillar": "Clinical & Applied Psychology",
+      "difficulty": 3,
+      "sequenceOrder": 40,
+      "summary": "Behavioral factors influence physical health through stress, adherence and lifestyle choices.",
+      "whyItConnects": "It applies psychological science to prevention and chronic disease management.",
+      "deepDive": {
+        "introduction": "Health psychology examines how thoughts and behaviors affect physical outcomes. It studies stress physiology, health habits and adherence to medical advice.",
+        "corePrinciples": [
+          "Chronic stress contributes to physiological wear",
+          "Behavior change depends on motivation and environment",
+          "Adherence improves when regimens fit daily life"
+        ],
+        "keyTerms": [
+          {
+            "term": "Health behavior",
+            "definition": "An action that affects health"
+          },
+          {
+            "term": "Stress appraisal",
+            "definition": "Evaluation of a demand and ones resources"
+          }
+        ],
+        "realWorldExample": "A patient is more likely to follow a medication plan when reminders and dosing fit an existing daily routine."
+      },
+      "links": {
+        "wikipediaUrl": "https://en.wikipedia.org/wiki/Health_psychology",
+        "youtubeSearchUrl": "https://www.youtube.com/results?search_query=Health%20Psychology%20psychology%20explained"
+      }
+    }
+  ],
+  "edges": [
+    {
+      "id": "psychology-dd-spine-1",
+      "source": "psychology:scientific-method",
+      "target": "psychology:variables-and-measurement",
+      "kind": "prerequisite_of"
+    },
+    {
+      "id": "psychology-dd-spine-2",
+      "source": "psychology:variables-and-measurement",
+      "target": "psychology:experimental-design",
+      "kind": "prerequisite_of"
+    },
+    {
+      "id": "psychology-dd-spine-3",
+      "source": "psychology:experimental-design",
+      "target": "psychology:correlational-studies",
+      "kind": "prerequisite_of"
+    },
+    {
+      "id": "psychology-dd-spine-4",
+      "source": "psychology:correlational-studies",
+      "target": "psychology:statistics-and-inference",
+      "kind": "prerequisite_of"
+    },
+    {
+      "id": "psychology-dd-spine-5",
+      "source": "psychology:statistics-and-inference",
+      "target": "psychology:ethics-in-research",
+      "kind": "prerequisite_of"
+    },
+    {
+      "id": "psychology-dd-spine-6",
+      "source": "psychology:ethics-in-research",
+      "target": "psychology:neurons-and-neurotransmission",
+      "kind": "prerequisite_of"
+    },
+    {
+      "id": "psychology-dd-spine-7",
+      "source": "psychology:neurons-and-neurotransmission",
+      "target": "psychology:brain-structures",
+      "kind": "prerequisite_of"
+    },
+    {
+      "id": "psychology-dd-spine-8",
+      "source": "psychology:brain-structures",
+      "target": "psychology:nervous-system",
+      "kind": "prerequisite_of"
+    },
+    {
+      "id": "psychology-dd-spine-9",
+      "source": "psychology:nervous-system",
+      "target": "psychology:endocrine-system",
+      "kind": "prerequisite_of"
+    },
+    {
+      "id": "psychology-dd-spine-10",
+      "source": "psychology:endocrine-system",
+      "target": "psychology:genetics-and-behavior",
+      "kind": "prerequisite_of"
+    },
+    {
+      "id": "psychology-dd-spine-11",
+      "source": "psychology:genetics-and-behavior",
+      "target": "psychology:neuroplasticity",
+      "kind": "prerequisite_of"
+    },
+    {
+      "id": "psychology-dd-spine-12",
+      "source": "psychology:neuroplasticity",
+      "target": "psychology:sensation-vs-perception",
+      "kind": "prerequisite_of"
+    },
+    {
+      "id": "psychology-dd-spine-13",
+      "source": "psychology:sensation-vs-perception",
+      "target": "psychology:visual-perception",
+      "kind": "prerequisite_of"
+    },
+    {
+      "id": "psychology-dd-spine-14",
+      "source": "psychology:visual-perception",
+      "target": "psychology:auditory-perception",
+      "kind": "prerequisite_of"
+    },
+    {
+      "id": "psychology-dd-spine-15",
+      "source": "psychology:auditory-perception",
+      "target": "psychology:attention",
+      "kind": "prerequisite_of"
+    },
+    {
+      "id": "psychology-dd-spine-16",
+      "source": "psychology:attention",
+      "target": "psychology:consciousness-and-sleep",
+      "kind": "prerequisite_of"
+    },
+    {
+      "id": "psychology-dd-spine-17",
+      "source": "psychology:consciousness-and-sleep",
+      "target": "psychology:classical-conditioning",
+      "kind": "prerequisite_of"
+    },
+    {
+      "id": "psychology-dd-spine-18",
+      "source": "psychology:classical-conditioning",
+      "target": "psychology:operant-conditioning",
+      "kind": "prerequisite_of"
+    },
+    {
+      "id": "psychology-dd-spine-19",
+      "source": "psychology:operant-conditioning",
+      "target": "psychology:memory-systems",
+      "kind": "prerequisite_of"
+    },
+    {
+      "id": "psychology-dd-spine-20",
+      "source": "psychology:memory-systems",
+      "target": "psychology:working-memory",
+      "kind": "prerequisite_of"
+    },
+    {
+      "id": "psychology-dd-spine-21",
+      "source": "psychology:working-memory",
+      "target": "psychology:forgetting-and-consolidation",
+      "kind": "prerequisite_of"
+    },
+    {
+      "id": "psychology-dd-spine-22",
+      "source": "psychology:forgetting-and-consolidation",
+      "target": "psychology:problem-solving-and-decision-making",
+      "kind": "prerequisite_of"
+    },
+    {
+      "id": "psychology-dd-spine-23",
+      "source": "psychology:problem-solving-and-decision-making",
+      "target": "psychology:cognitive-development",
+      "kind": "prerequisite_of"
+    },
+    {
+      "id": "psychology-dd-spine-24",
+      "source": "psychology:cognitive-development",
+      "target": "psychology:social-development",
+      "kind": "prerequisite_of"
+    },
+    {
+      "id": "psychology-dd-spine-25",
+      "source": "psychology:social-development",
+      "target": "psychology:attachment-theory",
+      "kind": "prerequisite_of"
+    },
+    {
+      "id": "psychology-dd-spine-26",
+      "source": "psychology:attachment-theory",
+      "target": "psychology:personality-traits",
+      "kind": "prerequisite_of"
+    },
+    {
+      "id": "psychology-dd-spine-27",
+      "source": "psychology:personality-traits",
+      "target": "psychology:theories-of-personality",
+      "kind": "prerequisite_of"
+    },
+    {
+      "id": "psychology-dd-spine-28",
+      "source": "psychology:theories-of-personality",
+      "target": "psychology:social-cognition",
+      "kind": "prerequisite_of"
+    },
+    {
+      "id": "psychology-dd-spine-29",
+      "source": "psychology:social-cognition",
+      "target": "psychology:attribution-theory",
+      "kind": "prerequisite_of"
+    },
+    {
+      "id": "psychology-dd-spine-30",
+      "source": "psychology:attribution-theory",
+      "target": "psychology:cognitive-biases",
+      "kind": "prerequisite_of"
+    },
+    {
+      "id": "psychology-dd-spine-31",
+      "source": "psychology:cognitive-biases",
+      "target": "psychology:conformity-and-obedience",
+      "kind": "prerequisite_of"
+    },
+    {
+      "id": "psychology-dd-spine-32",
+      "source": "psychology:conformity-and-obedience",
+      "target": "psychology:group-dynamics",
+      "kind": "prerequisite_of"
+    },
+    {
+      "id": "psychology-dd-spine-33",
+      "source": "psychology:group-dynamics",
+      "target": "psychology:attitudes-and-persuasion",
+      "kind": "prerequisite_of"
+    },
+    {
+      "id": "psychology-dd-spine-34",
+      "source": "psychology:attitudes-and-persuasion",
+      "target": "psychology:psychological-assessment",
+      "kind": "prerequisite_of"
+    },
+    {
+      "id": "psychology-dd-spine-35",
+      "source": "psychology:psychological-assessment",
+      "target": "psychology:anxiety-disorders",
+      "kind": "prerequisite_of"
+    },
+    {
+      "id": "psychology-dd-spine-36",
+      "source": "psychology:anxiety-disorders",
+      "target": "psychology:mood-disorders",
+      "kind": "prerequisite_of"
+    },
+    {
+      "id": "psychology-dd-spine-37",
+      "source": "psychology:mood-disorders",
+      "target": "psychology:personality-disorders",
+      "kind": "prerequisite_of"
+    },
+    {
+      "id": "psychology-dd-spine-38",
+      "source": "psychology:personality-disorders",
+      "target": "psychology:psychotherapy-approaches",
+      "kind": "prerequisite_of"
+    },
+    {
+      "id": "psychology-dd-spine-39",
+      "source": "psychology:psychotherapy-approaches",
+      "target": "psychology:health-psychology",
+      "kind": "prerequisite_of"
+    },
+    {
+      "id": "psychology-dd-extra-1",
+      "source": "psychology:genetics-and-behavior",
+      "target": "psychology:neuroplasticity",
+      "kind": "derived_from"
+    },
+    {
+      "id": "psychology-dd-extra-2",
+      "source": "psychology:nervous-system",
+      "target": "psychology:endocrine-system",
+      "kind": "related_to"
+    },
+    {
+      "id": "psychology-dd-extra-3",
+      "source": "psychology:attention",
+      "target": "psychology:working-memory",
+      "kind": "application_of"
+    },
+    {
+      "id": "psychology-dd-extra-4",
+      "source": "psychology:classical-conditioning",
+      "target": "psychology:anxiety-disorders",
+      "kind": "application_of"
+    },
+    {
+      "id": "psychology-dd-extra-5",
+      "source": "psychology:operant-conditioning",
+      "target": "psychology:health-psychology",
+      "kind": "application_of"
+    },
+    {
+      "id": "psychology-dd-extra-6",
+      "source": "psychology:memory-systems",
+      "target": "psychology:forgetting-and-consolidation",
+      "kind": "part_of"
+    },
+    {
+      "id": "psychology-dd-extra-7",
+      "source": "psychology:cognitive-development",
+      "target": "psychology:social-cognition",
+      "kind": "related_to"
+    },
+    {
+      "id": "psychology-dd-extra-8",
+      "source": "psychology:personality-traits",
+      "target": "psychology:psychological-assessment",
+      "kind": "application_of"
+    },
+    {
+      "id": "psychology-dd-extra-9",
+      "source": "psychology:cognitive-biases",
+      "target": "psychology:attribution-theory",
+      "kind": "related_to"
+    },
+    {
+      "id": "psychology-dd-extra-10",
+      "source": "psychology:group-dynamics",
+      "target": "psychology:conformity-and-obedience",
+      "kind": "derived_from"
+    },
+    {
+      "id": "psychology-dd-extra-11",
+      "source": "psychology:psychotherapy-approaches",
+      "target": "psychology:mood-disorders",
+      "kind": "application_of"
+    }
+  ]
+}

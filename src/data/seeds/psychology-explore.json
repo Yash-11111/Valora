@@ -1,0 +1,1409 @@
+{
+  "stream": "psychology",
+  "mode": "explore",
+  "title": "Psychology · Explore",
+  "description": "A curiosity-driven web linking psychology to economics, design, medicine, culture and technology.",
+  "entryNodeId": "psychology:behavioral-economics",
+  "pillars": [
+    "Cross-Disciplinary Bridges",
+    "Applied & Everyday Mind",
+    "Frontiers & Culture"
+  ],
+  "nodes": [
+    {
+      "id": "psychology:behavioral-economics",
+      "title": "Behavioral Economics",
+      "stream": "psychology",
+      "pillar": "Cross-Disciplinary Bridges",
+      "difficulty": 3,
+      "summary": "A field combining psychology and economics to study how real people make financial choices.",
+      "whyItConnects": "It is the hub where judgment biases meet markets and policy.",
+      "deepDive": {
+        "introduction": "Standard economics assumes consistent preferences; behavioral economics adds limited attention, framing and social influence to explain observed choices.",
+        "corePrinciples": [
+          "Preferences depend on how options are framed",
+          "Losses loom larger than equivalent gains"
+        ],
+        "keyTerms": [
+          {
+            "term": "Prospect theory",
+            "definition": "A model of choice under risk"
+          },
+          {
+            "term": "Endowment effect",
+            "definition": "Valuing owned items more highly"
+          }
+        ],
+        "realWorldExample": "Automatic enrollment in retirement plans raises participation because inertia is used rather than fought."
+      },
+      "media": {
+        "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Behavioral_economics.jpg?width=960",
+        "caption": "Choices under uncertainty",
+        "alt": "Illustration of decision making"
+      },
+      "links": {
+        "wikipediaUrl": "https://en.wikipedia.org/wiki/Behavioral_economics",
+        "youtubeSearchUrl": "https://www.youtube.com/results?search_query=Behavioral%20Economics%20psychology%20explained"
+      }
+    },
+    {
+      "id": "psychology:nudge-theory",
+      "title": "Nudge Theory",
+      "stream": "psychology",
+      "pillar": "Cross-Disciplinary Bridges",
+      "difficulty": 2,
+      "summary": "Small changes in choice architecture can predictably alter behavior without restricting options.",
+      "whyItConnects": "It applies social cognition to public policy and product design.",
+      "deepDive": {
+        "introduction": "A nudge works with predictable human tendencies rather than relying on persuasion or force. It preserves freedom of choice while changing the default path.",
+        "corePrinciples": [
+          "Defaults exert powerful influence",
+          "Salience directs attention to selected options"
+        ],
+        "keyTerms": [
+          {
+            "term": "Choice architecture",
+            "definition": "The context in which decisions are made"
+          },
+          {
+            "term": "Default option",
+            "definition": "What happens if no choice is made"
+          }
+        ],
+        "realWorldExample": "Placing fruit at eye level in a cafeteria increases selection without removing other foods."
+      },
+      "media": {
+        "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Nudge.jpg?width=960",
+        "caption": "Choice architecture in action",
+        "alt": "Illustration of default choices"
+      },
+      "links": {
+        "wikipediaUrl": "https://en.wikipedia.org/wiki/Nudge_(psychology)",
+        "youtubeSearchUrl": "https://www.youtube.com/results?search_query=Nudge%20Theory%20psychology%20explained"
+      }
+    },
+    {
+      "id": "psychology:decision-fatigue",
+      "title": "Decision Fatigue",
+      "stream": "psychology",
+      "pillar": "Cross-Disciplinary Bridges",
+      "difficulty": 3,
+      "summary": "Repeated choices degrade the quality of later decisions through mental depletion.",
+      "whyItConnects": "It connects executive capacity to economic and legal judgments.",
+      "deepDive": {
+        "introduction": "Decision quality can decline across a long sequence of choices. Researchers study whether this reflects depleted resources or shifting motivation.",
+        "corePrinciples": [
+          "Later choices often favor defaults",
+          "Restoration may follow breaks or glucose"
+        ],
+        "keyTerms": [
+          {
+            "term": "Ego depletion",
+            "definition": "A contested model of limited self-control"
+          },
+          {
+            "term": "Default reliance",
+            "definition": "Accepting the pre-set option"
+          }
+        ],
+        "realWorldExample": "Judges may grant fewer favorable rulings late in a session before a break."
+      },
+      "links": {
+        "wikipediaUrl": "https://en.wikipedia.org/wiki/Decision_fatigue",
+        "youtubeSearchUrl": "https://www.youtube.com/results?search_query=Decision%20Fatigue%20psychology%20explained"
+      }
+    },
+    {
+      "id": "psychology:emotion-and-memory",
+      "title": "Emotion & Memory",
+      "stream": "psychology",
+      "pillar": "Applied & Everyday Mind",
+      "difficulty": 3,
+      "summary": "Emotional arousal shapes which events are encoded and how vividly they are recalled.",
+      "whyItConnects": "It links affective science with memory research and clinical practice.",
+      "deepDive": {
+        "introduction": "Emotion marks certain experiences as important. Arousal can strengthen central details while narrowing attention to peripheral information.",
+        "corePrinciples": [
+          "Arousal enhances consolidation of central details",
+          "Mood can bias retrieval toward congruent material"
+        ],
+        "keyTerms": [
+          {
+            "term": "Flashbulb memory",
+            "definition": "A vivid memory of a surprising event"
+          },
+          {
+            "term": "Mood-congruent recall",
+            "definition": "Remembering material matching current mood"
+          }
+        ],
+        "realWorldExample": "People recall where they were during a major news event with confidence, yet later details can still drift."
+      },
+      "links": {
+        "wikipediaUrl": "https://en.wikipedia.org/wiki/Memory_and_emotion",
+        "youtubeSearchUrl": "https://www.youtube.com/results?search_query=Emotion%20%26%20Memory%20psychology%20explained"
+      }
+    },
+    {
+      "id": "psychology:stress-and-health",
+      "title": "Stress & Health",
+      "stream": "psychology",
+      "pillar": "Applied & Everyday Mind",
+      "difficulty": 3,
+      "summary": "Chronic stress affects sleep, immunity and cognition through sustained physiological arousal.",
+      "whyItConnects": "It bridges laboratory stress research with public health outcomes.",
+      "deepDive": {
+        "introduction": "Short stress responses are adaptive, but prolonged activation creates wear across bodily systems. Psychological appraisal changes the size of the response.",
+        "corePrinciples": [
+          "Appraisal determines whether a demand is threatening",
+          "Recovery periods buffer cumulative load"
+        ],
+        "keyTerms": [
+          {
+            "term": "Allostatic load",
+            "definition": "Cumulative physiological wear"
+          },
+          {
+            "term": "Coping",
+            "definition": "Efforts to manage a stressor"
+          }
+        ],
+        "realWorldExample": "Long-term caregiving is associated with poorer sleep and slower wound healing."
+      },
+      "links": {
+        "wikipediaUrl": "https://en.wikipedia.org/wiki/Stress_(psychology)",
+        "youtubeSearchUrl": "https://www.youtube.com/results?search_query=Stress%20%26%20Health%20psychology%20explained"
+      }
+    },
+    {
+      "id": "psychology:cultural-psychology",
+      "title": "Cultural Psychology",
+      "stream": "psychology",
+      "pillar": "Frontiers & Culture",
+      "difficulty": 4,
+      "summary": "Culture and mind shape each other through shared practices, meanings and institutions.",
+      "whyItConnects": "It challenges the assumption that findings generalize across societies.",
+      "deepDive": {
+        "introduction": "Psychological processes are universal in capacity but variable in expression. Cultural practices supply the habits and meanings through which minds develop.",
+        "corePrinciples": [
+          "Self-construal varies across cultural contexts",
+          "WEIRD samples limit generalization"
+        ],
+        "keyTerms": [
+          {
+            "term": "WEIRD",
+            "definition": "Western, educated, industrialized, rich, democratic samples"
+          },
+          {
+            "term": "Self-construal",
+            "definition": "How people define the self"
+          }
+        ],
+        "realWorldExample": "Judgments of politeness differ sharply when independence rather than interdependence is the dominant norm."
+      },
+      "links": {
+        "wikipediaUrl": "https://en.wikipedia.org/wiki/Cultural_psychology",
+        "youtubeSearchUrl": "https://www.youtube.com/results?search_query=Cultural%20Psychology%20psychology%20explained"
+      }
+    },
+    {
+      "id": "psychology:language-and-thought",
+      "title": "Language & Thought",
+      "stream": "psychology",
+      "pillar": "Frontiers & Culture",
+      "difficulty": 4,
+      "summary": "Language influences how categories are learned and how readily certain ideas are expressed.",
+      "whyItConnects": "It connects psychology with linguistics and artificial intelligence.",
+      "deepDive": {
+        "introduction": "Words supply reusable categories for thought. Research examines whether linguistic structure shapes perception or merely labels pre-existing concepts.",
+        "corePrinciples": [
+          "Labels guide attention to shared features",
+          "Metaphor structures abstract reasoning"
+        ],
+        "keyTerms": [
+          {
+            "term": "Linguistic relativity",
+            "definition": "The hypothesis that language influences thought"
+          },
+          {
+            "term": "Category label",
+            "definition": "A word that marks a group of instances"
+          }
+        ],
+        "realWorldExample": "Speakers of languages with distinct spatial terms may attend to direction more habitually."
+      },
+      "media": {
+        "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Language_family_tree.svg?width=960",
+        "caption": "Branches of human language",
+        "alt": "Diagram of language relationships"
+      },
+      "links": {
+        "wikipediaUrl": "https://en.wikipedia.org/wiki/Linguistic_relativity",
+        "youtubeSearchUrl": "https://www.youtube.com/results?search_query=Language%20%26%20Thought%20psychology%20explained"
+      }
+    },
+    {
+      "id": "psychology:moral-psychology",
+      "title": "Moral Psychology",
+      "stream": "psychology",
+      "pillar": "Frontiers & Culture",
+      "difficulty": 4,
+      "summary": "Moral judgments arise from emotion, reasoning and social learning working together.",
+      "whyItConnects": "It joins psychology with philosophy, law and political behavior.",
+      "deepDive": {
+        "introduction": "People evaluate actions as right or wrong using intuitive reactions and deliberate principles. Moral disagreement often reflects different weighting of harm and fairness.",
+        "corePrinciples": [
+          "Intuition often precedes justification",
+          "Identity shapes moral commitments"
+        ],
+        "keyTerms": [
+          {
+            "term": "Moral intuition",
+            "definition": "A fast evaluative reaction"
+          },
+          {
+            "term": "Moral reasoning",
+            "definition": "Deliberate justification of a judgment"
+          }
+        ],
+        "realWorldExample": "Two people may agree that an action is wrong while disagreeing sharply about which principle explains it."
+      },
+      "links": {
+        "wikipediaUrl": "https://en.wikipedia.org/wiki/Moral_psychology",
+        "youtubeSearchUrl": "https://www.youtube.com/results?search_query=Moral%20Psychology%20psychology%20explained"
+      }
+    },
+    {
+      "id": "psychology:psychology-of-belief",
+      "title": "Psychology of Belief",
+      "stream": "psychology",
+      "pillar": "Frontiers & Culture",
+      "difficulty": 4,
+      "summary": "Beliefs persist through identity protection, social reinforcement and motivated reasoning.",
+      "whyItConnects": "It explains why evidence alone rarely changes minds.",
+      "deepDive": {
+        "introduction": "Beliefs organize experience and social identity. When a belief is tied to belonging, disconfirming evidence can be treated as a threat.",
+        "corePrinciples": [
+          "Motivated reasoning evaluates evidence asymmetrically",
+          "Belief updating depends on trust in the source"
+        ],
+        "keyTerms": [
+          {
+            "term": "Motivated reasoning",
+            "definition": "Biased evaluation driven by a goal"
+          },
+          {
+            "term": "Belief updating",
+            "definition": "Revising a belief after new evidence"
+          }
+        ],
+        "realWorldExample": "A community may reject accurate data because accepting it would conflict with a shared identity."
+      },
+      "links": {
+        "wikipediaUrl": "https://en.wikipedia.org/wiki/Belief",
+        "youtubeSearchUrl": "https://www.youtube.com/results?search_query=Psychology%20of%20Belief%20psychology%20explained"
+      }
+    },
+    {
+      "id": "psychology:crowd-behavior",
+      "title": "Crowd Behavior",
+      "stream": "psychology",
+      "pillar": "Applied & Everyday Mind",
+      "difficulty": 3,
+      "summary": "Crowds create emergent norms and emotional contagion that alter individual action.",
+      "whyItConnects": "It connects social psychology to history and collective events.",
+      "deepDive": {
+        "introduction": "People in crowds are influenced by visible behavior of others. Norms can spread rapidly, producing coordination as well as escalation.",
+        "corePrinciples": [
+          "Emotional states can spread through a crowd",
+          "Anonymity can reduce self-monitoring"
+        ],
+        "keyTerms": [
+          {
+            "term": "Emotional contagion",
+            "definition": "Spread of affect between people"
+          },
+          {
+            "term": "Deindividuation",
+            "definition": "Reduced self-awareness in groups"
+          }
+        ],
+        "realWorldExample": "A peaceful gathering can shift tone when a small group begins pushing and others follow the new norm."
+      },
+      "media": {
+        "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Crowd.jpg?width=960",
+        "caption": "A crowd as a social system",
+        "alt": "Photograph of a crowd"
+      },
+      "links": {
+        "wikipediaUrl": "https://en.wikipedia.org/wiki/Crowd_psychology",
+        "youtubeSearchUrl": "https://www.youtube.com/results?search_query=Crowd%20Behavior%20psychology%20explained"
+      }
+    },
+    {
+      "id": "psychology:leadership",
+      "title": "Leadership",
+      "stream": "psychology",
+      "pillar": "Applied & Everyday Mind",
+      "difficulty": 3,
+      "summary": "Leadership emerges from influence, legitimacy and the ability to coordinate group effort.",
+      "whyItConnects": "It connects social influence to organizational outcomes.",
+      "deepDive": {
+        "introduction": "Leadership is less a trait than a relational process. Followers grant influence when a person appears competent and aligned with group goals.",
+        "corePrinciples": [
+          "Legitimacy amplifies influence",
+          "Task and relationship styles suit different contexts"
+        ],
+        "keyTerms": [
+          {
+            "term": "Transformational leadership",
+            "definition": "Leadership that reframes shared purpose"
+          },
+          {
+            "term": "Legitimacy",
+            "definition": "Accepted right to influence"
+          }
+        ],
+        "realWorldExample": "A leader who explains a difficult change in terms of shared values gains more cooperation than one who only issues orders."
+      },
+      "links": {
+        "wikipediaUrl": "https://en.wikipedia.org/wiki/Leadership",
+        "youtubeSearchUrl": "https://www.youtube.com/results?search_query=Leadership%20psychology%20explained"
+      }
+    },
+    {
+      "id": "psychology:negotiation",
+      "title": "Negotiation",
+      "stream": "psychology",
+      "pillar": "Applied & Everyday Mind",
+      "difficulty": 3,
+      "summary": "Negotiation combines perspective-taking, anchoring and trust to divide contested resources.",
+      "whyItConnects": "It applies judgment research to realistic social conflict.",
+      "deepDive": {
+        "introduction": "Negotiators must infer hidden preferences while managing their own signals. Anchors and framing shape the perceived range of possible agreements.",
+        "corePrinciples": [
+          "First offers set powerful anchors",
+          "Understanding interests expands options"
+        ],
+        "keyTerms": [
+          {
+            "term": "BATNA",
+            "definition": "The best alternative if no deal is reached"
+          },
+          {
+            "term": "Anchor",
+            "definition": "An initial reference point"
+          }
+        ],
+        "realWorldExample": "A buyer who knows alternative suppliers can negotiate more confidently and resist an opening anchor."
+      },
+      "links": {
+        "wikipediaUrl": "https://en.wikipedia.org/wiki/Negotiation",
+        "youtubeSearchUrl": "https://www.youtube.com/results?search_query=Negotiation%20psychology%20explained"
+      }
+    },
+    {
+      "id": "psychology:creativity",
+      "title": "Creativity",
+      "stream": "psychology",
+      "pillar": "Applied & Everyday Mind",
+      "difficulty": 3,
+      "summary": "Creative work combines domain knowledge with divergent thinking and evaluation.",
+      "whyItConnects": "It links cognitive science with education and innovation.",
+      "deepDive": {
+        "introduction": "Creativity requires both generating unusual combinations and judging which are useful. Expertise supplies material while cognitive flexibility rearranges it.",
+        "corePrinciples": [
+          "Divergent thinking generates alternatives",
+          "Constraints can focus creative effort"
+        ],
+        "keyTerms": [
+          {
+            "term": "Divergent thinking",
+            "definition": "Generating many varied ideas"
+          },
+          {
+            "term": "Incubation",
+            "definition": "Unconscious work on a problem"
+          }
+        ],
+        "realWorldExample": "A designer imposes a strict palette to turn an overwhelming set of choices into a workable concept."
+      },
+      "media": {
+        "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Creative_process.svg?width=960",
+        "caption": "Stages of creative work",
+        "alt": "Diagram of the creative process"
+      },
+      "links": {
+        "wikipediaUrl": "https://en.wikipedia.org/wiki/Creativity",
+        "youtubeSearchUrl": "https://www.youtube.com/results?search_query=Creativity%20psychology%20explained"
+      }
+    },
+    {
+      "id": "psychology:motivation",
+      "title": "Motivation",
+      "stream": "psychology",
+      "pillar": "Applied & Everyday Mind",
+      "difficulty": 2,
+      "summary": "Motivation directs effort through goals, rewards and perceived competence.",
+      "whyItConnects": "It connects learning theory to education and workplace design.",
+      "deepDive": {
+        "introduction": "Motivation explains why people start, persist and stop. Theories differ in whether they emphasize drives, incentives or meaning.",
+        "corePrinciples": [
+          "Clear goals focus attention",
+          "Autonomy can strengthen persistence"
+        ],
+        "keyTerms": [
+          {
+            "term": "Intrinsic motivation",
+            "definition": "Interest in the activity itself"
+          },
+          {
+            "term": "Extrinsic motivation",
+            "definition": "Behavior driven by external reward"
+          }
+        ],
+        "realWorldExample": "A learner who sees personal relevance in a topic persists longer through difficult material."
+      },
+      "links": {
+        "wikipediaUrl": "https://en.wikipedia.org/wiki/Motivation",
+        "youtubeSearchUrl": "https://www.youtube.com/results?search_query=Motivation%20psychology%20explained"
+      }
+    },
+    {
+      "id": "psychology:self-concept",
+      "title": "Self-Concept",
+      "stream": "psychology",
+      "pillar": "Frontiers & Culture",
+      "difficulty": 3,
+      "summary": "The self is a changing model built from experience, feedback and social comparison.",
+      "whyItConnects": "It connects identity research with development and culture.",
+      "deepDive": {
+        "introduction": "Self-concept organizes memory and guides action. It is stable enough to feel continuous yet flexible enough to change with new roles.",
+        "corePrinciples": [
+          "Feedback shapes self-evaluation",
+          "Possible selves guide future behavior"
+        ],
+        "keyTerms": [
+          {
+            "term": "Possible self",
+            "definition": "A representation of who one might become"
+          },
+          {
+            "term": "Self-efficacy",
+            "definition": "Belief in ones capability"
+          }
+        ],
+        "realWorldExample": "A student who begins to see themselves as a scientist adopts study habits that fit that identity."
+      },
+      "links": {
+        "wikipediaUrl": "https://en.wikipedia.org/wiki/Self-concept",
+        "youtubeSearchUrl": "https://www.youtube.com/results?search_query=Self-Concept%20psychology%20explained"
+      }
+    },
+    {
+      "id": "psychology:empathy",
+      "title": "Empathy",
+      "stream": "psychology",
+      "pillar": "Applied & Everyday Mind",
+      "difficulty": 3,
+      "summary": "Empathy involves understanding another perspective with affective and cognitive components.",
+      "whyItConnects": "It links social cognition to clinical care and conflict resolution.",
+      "deepDive": {
+        "introduction": "Empathy supports cooperation by representing another persons state. It can be trained but also biased toward people who are similar or visible.",
+        "corePrinciples": [
+          "Cognitive empathy models another view",
+          "Affective empathy shares emotional states"
+        ],
+        "keyTerms": [
+          {
+            "term": "Cognitive empathy",
+            "definition": "Understanding another perspective"
+          },
+          {
+            "term": "Compassion fatigue",
+            "definition": "Reduced empathy after repeated exposure"
+          }
+        ],
+        "realWorldExample": "A clinician who names a patients concern accurately builds trust even before offering treatment."
+      },
+      "links": {
+        "wikipediaUrl": "https://en.wikipedia.org/wiki/Empathy",
+        "youtubeSearchUrl": "https://www.youtube.com/results?search_query=Empathy%20psychology%20explained"
+      }
+    },
+    {
+      "id": "psychology:trust",
+      "title": "Trust",
+      "stream": "psychology",
+      "pillar": "Applied & Everyday Mind",
+      "difficulty": 3,
+      "summary": "Trust reduces social uncertainty by relying on expected reliability and goodwill.",
+      "whyItConnects": "It connects individual judgment to institutions and markets.",
+      "deepDive": {
+        "introduction": "Trust allows cooperation under uncertainty. It develops through repeated interaction and is shaped by reputation and social norms.",
+        "corePrinciples": [
+          "Consistency builds credibility",
+          "Betrayal has asymmetric effects"
+        ],
+        "keyTerms": [
+          {
+            "term": "Social capital",
+            "definition": "Value embedded in relationships"
+          },
+          {
+            "term": "Reputation",
+            "definition": "Shared expectation about future behavior"
+          }
+        ],
+        "realWorldExample": "An online marketplace grows when rating systems make trust between strangers measurable."
+      },
+      "links": {
+        "wikipediaUrl": "https://en.wikipedia.org/wiki/Trust_(social_sciences)",
+        "youtubeSearchUrl": "https://www.youtube.com/results?search_query=Trust%20psychology%20explained"
+      }
+    },
+    {
+      "id": "psychology:addiction",
+      "title": "Addiction",
+      "stream": "psychology",
+      "pillar": "Applied & Everyday Mind",
+      "difficulty": 4,
+      "summary": "Addiction involves compulsive pursuit of reward despite harmful consequences.",
+      "whyItConnects": "It joins learning, neuroscience and clinical practice.",
+      "deepDive": {
+        "introduction": "Addictive behavior reflects changes in reward learning and control. Cues acquire power through conditioning while social context shapes availability.",
+        "corePrinciples": [
+          "Cues trigger learned craving",
+          "Tolerance changes the reward threshold"
+        ],
+        "keyTerms": [
+          {
+            "term": "Craving",
+            "definition": "An intense desire to use a substance"
+          },
+          {
+            "term": "Tolerance",
+            "definition": "Needing more of a substance for the same effect"
+          }
+        ],
+        "realWorldExample": "A person in recovery may feel intense craving when returning to the neighborhood where use began."
+      },
+      "media": {
+        "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Reward_pathway.jpg?width=960",
+        "caption": "Reward pathways in the brain",
+        "alt": "Illustration of neural reward pathways"
+      },
+      "links": {
+        "wikipediaUrl": "https://en.wikipedia.org/wiki/Addiction",
+        "youtubeSearchUrl": "https://www.youtube.com/results?search_query=Addiction%20psychology%20explained"
+      }
+    },
+    {
+      "id": "psychology:sleep-and-learning",
+      "title": "Sleep & Learning",
+      "stream": "psychology",
+      "pillar": "Applied & Everyday Mind",
+      "difficulty": 3,
+      "summary": "Sleep supports memory consolidation and emotional regulation after learning.",
+      "whyItConnects": "It links consciousness research to education and health.",
+      "deepDive": {
+        "introduction": "Sleep is not passive downtime. During sleep, recently encoded material is reactivated and integrated into existing knowledge.",
+        "corePrinciples": [
+          "Slow-wave sleep supports factual memory",
+          "REM sleep supports emotional processing"
+        ],
+        "keyTerms": [
+          {
+            "term": "Consolidation",
+            "definition": "Stabilization of memory after encoding"
+          },
+          {
+            "term": "Sleep spindle",
+            "definition": "A brief burst of activity during sleep"
+          }
+        ],
+        "realWorldExample": "Students who sleep after studying retain more than those who stay awake for the same interval."
+      },
+      "media": {
+        "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Sleeping_person.jpg?width=960",
+        "caption": "Sleep as a restorative state",
+        "alt": "Person sleeping"
+      },
+      "links": {
+        "wikipediaUrl": "https://en.wikipedia.org/wiki/Sleep",
+        "youtubeSearchUrl": "https://www.youtube.com/results?search_query=Sleep%20%26%20Learning%20psychology%20explained"
+      }
+    },
+    {
+      "id": "psychology:placebo-effect",
+      "title": "Placebo Effect",
+      "stream": "psychology",
+      "pillar": "Applied & Everyday Mind",
+      "difficulty": 3,
+      "summary": "Expectation of improvement can produce real changes in symptoms and brain activity.",
+      "whyItConnects": "It demonstrates how belief influences biology and clinical outcomes.",
+      "deepDive": {
+        "introduction": "Placebo responses reveal the power of context and expectation in treatment. They do not mean symptoms are imaginary; they show that perception modulates physiology.",
+        "corePrinciples": [
+          "Expectation changes symptom perception",
+          "Conditioning can amplify placebo responses"
+        ],
+        "keyTerms": [
+          {
+            "term": "Placebo",
+            "definition": "An inert treatment with symbolic meaning"
+          },
+          {
+            "term": "Nocebo",
+            "definition": "Harmful effects from negative expectation"
+          }
+        ],
+        "realWorldExample": "A sugar pill can reduce reported pain when patients believe it is an analgesic."
+      },
+      "links": {
+        "wikipediaUrl": "https://en.wikipedia.org/wiki/Placebo",
+        "youtubeSearchUrl": "https://www.youtube.com/results?search_query=Placebo%20Effect%20psychology%20explained"
+      }
+    },
+    {
+      "id": "psychology:psychometrics",
+      "title": "Psychometrics",
+      "stream": "psychology",
+      "pillar": "Frontiers & Culture",
+      "difficulty": 4,
+      "summary": "Psychometrics develops theories and methods for measuring latent psychological traits.",
+      "whyItConnects": "It connects assessment science with statistics and data science.",
+      "deepDive": {
+        "introduction": "Latent traits such as intelligence or conscientiousness cannot be observed directly. Psychometric models link responses to underlying characteristics.",
+        "corePrinciples": [
+          "Measurement error must be estimated",
+          "Item design affects inferred trait structure"
+        ],
+        "keyTerms": [
+          {
+            "term": "Latent variable",
+            "definition": "An unobserved construct inferred from indicators"
+          },
+          {
+            "term": "Item response theory",
+            "definition": "A model of item performance"
+          }
+        ],
+        "realWorldExample": "Two tests of the same trait can yield different scores if one contains ambiguous or culturally loaded items."
+      },
+      "links": {
+        "wikipediaUrl": "https://en.wikipedia.org/wiki/Psychometrics",
+        "youtubeSearchUrl": "https://www.youtube.com/results?search_query=Psychometrics%20psychology%20explained"
+      }
+    },
+    {
+      "id": "psychology:ai-and-human-judgment",
+      "title": "AI & Human Judgment",
+      "stream": "psychology",
+      "pillar": "Frontiers & Culture",
+      "difficulty": 4,
+      "summary": "Human decisions change when algorithms supply recommendations, explanations or rankings.",
+      "whyItConnects": "It connects psychology to technology and automation bias.",
+      "deepDive": {
+        "introduction": "Algorithmic advice can improve decisions but also induce overreliance. People respond differently depending on how confidence and uncertainty are communicated.",
+        "corePrinciples": [
+          "Automation bias favors suggested answers",
+          "Explanations can create unwarranted trust"
+        ],
+        "keyTerms": [
+          {
+            "term": "Automation bias",
+            "definition": "Overdependence on automated advice"
+          },
+          {
+            "term": "Human-in-the-loop",
+            "definition": "A design where people oversee automated decisions"
+          }
+        ],
+        "realWorldExample": "A clinician may accept an algorithm recommendation without checking a contradictory symptom because the interface appears authoritative."
+      },
+      "links": {
+        "wikipediaUrl": "https://en.wikipedia.org/wiki/Human–computer_interaction",
+        "youtubeSearchUrl": "https://www.youtube.com/results?search_query=AI%20%26%20Human%20Judgment%20psychology%20explained"
+      }
+    },
+    {
+      "id": "psychology:design-psychology",
+      "title": "Design Psychology",
+      "stream": "psychology",
+      "pillar": "Applied & Everyday Mind",
+      "difficulty": 3,
+      "summary": "Products are shaped by attention, memory limits and emotional response.",
+      "whyItConnects": "It applies cognitive findings to interfaces and environments.",
+      "deepDive": {
+        "introduction": "Design psychology translates cognitive constraints into usable systems. Good design reduces memory load and aligns with expectations.",
+        "corePrinciples": [
+          "Recognition is easier than recall",
+          "Feedback closes the loop on action"
+        ],
+        "keyTerms": [
+          {
+            "term": "Affordance",
+            "definition": "A cue suggesting how something is used"
+          },
+          {
+            "term": "Cognitive load",
+            "definition": "Mental effort required by a task"
+          }
+        ],
+        "realWorldExample": "A form that explains errors beside each field reduces frustration compared with a single message at the top."
+      },
+      "links": {
+        "wikipediaUrl": "https://en.wikipedia.org/wiki/Design_psychology",
+        "youtubeSearchUrl": "https://www.youtube.com/results?search_query=Design%20Psychology%20psychology%20explained"
+      }
+    },
+    {
+      "id": "psychology:clinical-neuroscience",
+      "title": "Clinical Neuroscience",
+      "stream": "psychology",
+      "pillar": "Frontiers & Culture",
+      "difficulty": 4,
+      "summary": "Clinical neuroscience links brain circuitry and chemistry to psychiatric symptoms.",
+      "whyItConnects": "It connects biological mechanisms to treatment selection.",
+      "deepDive": {
+        "introduction": "Psychiatric symptoms can be understood at multiple levels. Clinical neuroscience examines circuits and neurotransmitters while keeping behavior central.",
+        "corePrinciples": [
+          "Symptoms map onto distributed circuits",
+          "Medications alter signaling rather than \"fixing\" a single cause"
+        ],
+        "keyTerms": [
+          {
+            "term": "Neurotransmitter system",
+            "definition": "A network using a specific chemical messenger"
+          },
+          {
+            "term": "Circuit",
+            "definition": "A set of connected brain regions"
+          }
+        ],
+        "realWorldExample": "Depression treatment may target serotonin signaling while therapy targets cognitive patterns that sustain low mood."
+      },
+      "links": {
+        "wikipediaUrl": "https://en.wikipedia.org/wiki/Clinical_neuroscience",
+        "youtubeSearchUrl": "https://www.youtube.com/results?search_query=Clinical%20Neuroscience%20psychology%20explained"
+      }
+    },
+    {
+      "id": "psychology:trauma-and-resilience",
+      "title": "Trauma & Resilience",
+      "stream": "psychology",
+      "pillar": "Applied & Everyday Mind",
+      "difficulty": 4,
+      "summary": "Trauma can reorganize memory and threat systems, while resilience protects functioning.",
+      "whyItConnects": "It joins memory research with clinical and social support systems.",
+      "deepDive": {
+        "introduction": "Traumatic experiences can leave strong sensory memories and altered expectations of safety. Resilience emerges from biological, psychological and social resources.",
+        "corePrinciples": [
+          "Traumatic memories can be fragmented",
+          "Social support predicts recovery"
+        ],
+        "keyTerms": [
+          {
+            "term": "PTSD",
+            "definition": "A disorder following exposure to traumatic events"
+          },
+          {
+            "term": "Resilience",
+            "definition": "Adaptation despite significant stress"
+          }
+        ],
+        "realWorldExample": "A structured support network helps a survivor rebuild routines that restore a sense of safety."
+      },
+      "links": {
+        "wikipediaUrl": "https://en.wikipedia.org/wiki/Post-traumatic_stress_disorder",
+        "youtubeSearchUrl": "https://www.youtube.com/results?search_query=Trauma%20%26%20Resilience%20psychology%20explained"
+      }
+    },
+    {
+      "id": "psychology:developmental-psychopathology",
+      "title": "Developmental Psychopathology",
+      "stream": "psychology",
+      "pillar": "Frontiers & Culture",
+      "difficulty": 4,
+      "summary": "Disorders are understood as deviations in developmental trajectories rather than fixed categories.",
+      "whyItConnects": "It connects developmental theory with clinical assessment.",
+      "deepDive": {
+        "introduction": "Symptoms in childhood must be interpreted against changing developmental expectations. Early risks can lead to different outcomes depending on later context.",
+        "corePrinciples": [
+          "Multiple pathways lead to similar symptoms",
+          "Timing matters for risk and intervention"
+        ],
+        "keyTerms": [
+          {
+            "term": "Equifinality",
+            "definition": "Different causes producing the same outcome"
+          },
+          {
+            "term": "Multifinality",
+            "definition": "One risk producing different outcomes"
+          }
+        ],
+        "realWorldExample": "Early neglect can contribute to anxiety in one child and to behavioral problems in another."
+      },
+      "links": {
+        "wikipediaUrl": "https://en.wikipedia.org/wiki/Developmental_psychopathology",
+        "youtubeSearchUrl": "https://www.youtube.com/results?search_query=Developmental%20Psychopathology%20psychology%20explained"
+      }
+    },
+    {
+      "id": "psychology:evolutionary-psychology",
+      "title": "Evolutionary Psychology",
+      "stream": "psychology",
+      "pillar": "Frontiers & Culture",
+      "difficulty": 4,
+      "summary": "Some mental tendencies are explained as adaptations to recurring ancestral problems.",
+      "whyItConnects": "It connects psychology with biology and anthropology.",
+      "deepDive": {
+        "introduction": "Evolutionary accounts ask why certain cognitive biases might have been useful. They generate hypotheses that must still be tested empirically.",
+        "corePrinciples": [
+          "Adaptations solve recurring problems",
+          "Mismatches arise in modern environments"
+        ],
+        "keyTerms": [
+          {
+            "term": "Adaptation",
+            "definition": "A trait shaped by selection"
+          },
+          {
+            "term": "Mismatch",
+            "definition": "A conflict between ancestral design and current context"
+          }
+        ],
+        "realWorldExample": "A preference for calorie-dense food was adaptive when food was scarce but contributes to overeating today."
+      },
+      "links": {
+        "wikipediaUrl": "https://en.wikipedia.org/wiki/Evolutionary_psychology",
+        "youtubeSearchUrl": "https://www.youtube.com/results?search_query=Evolutionary%20Psychology%20psychology%20explained"
+      }
+    },
+    {
+      "id": "psychology:consciousness-studies",
+      "title": "Consciousness Studies",
+      "stream": "psychology",
+      "pillar": "Frontiers & Culture",
+      "difficulty": 5,
+      "summary": "Researchers investigate how subjective experience arises from physical information processing.",
+      "whyItConnects": "It links philosophy, neuroscience and cognitive science.",
+      "deepDive": {
+        "introduction": "Consciousness remains a hard problem because subjective experience is difficult to explain from third-party measurements alone.",
+        "corePrinciples": [
+          "Reports of experience must be reconciled with neural data",
+          "Attention and awareness are related but distinct"
+        ],
+        "keyTerms": [
+          {
+            "term": "Hard problem",
+            "definition": "Explaining why experience feels like something"
+          },
+          {
+            "term": "Phenomenal experience",
+            "definition": "Subjective qualitative experience"
+          }
+        ],
+        "realWorldExample": "In attentional blink experiments, a visible stimulus can fail to reach awareness when attention is occupied."
+      },
+      "media": {
+        "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Consciousness.jpg?width=960",
+        "caption": "Exploring subjective experience",
+        "alt": "Abstract illustration of awareness"
+      },
+      "links": {
+        "wikipediaUrl": "https://en.wikipedia.org/wiki/Consciousness",
+        "youtubeSearchUrl": "https://www.youtube.com/results?search_query=Consciousness%20Studies%20psychology%20explained"
+      }
+    },
+    {
+      "id": "psychology:research-replication",
+      "title": "Research Replication",
+      "stream": "psychology",
+      "pillar": "Frontiers & Culture",
+      "difficulty": 4,
+      "summary": "Replication tests whether published findings hold under new samples and procedures.",
+      "whyItConnects": "It connects research methods to the reliability of the entire knowledge base.",
+      "deepDive": {
+        "introduction": "A single significant result can be a fluke or a product of flexible analysis. Replication distinguishes robust effects from fragile ones.",
+        "corePrinciples": [
+          "Pre-registration limits analytical flexibility",
+          "Publication bias inflates the visible literature"
+        ],
+        "keyTerms": [
+          {
+            "term": "Pre-registration",
+            "definition": "Recording hypotheses before data collection"
+          },
+          {
+            "term": "Publication bias",
+            "definition": "Tendency to publish positive results"
+          }
+        ],
+        "realWorldExample": "A multi-lab replication can reveal that a famous priming effect is much smaller than originally reported."
+      },
+      "links": {
+        "wikipediaUrl": "https://en.wikipedia.org/wiki/Replication_(statistics)",
+        "youtubeSearchUrl": "https://www.youtube.com/results?search_query=Research%20Replication%20psychology%20explained"
+      }
+    },
+    {
+      "id": "psychology:perception-in-design",
+      "title": "Perception in Design",
+      "stream": "psychology",
+      "pillar": "Applied & Everyday Mind",
+      "difficulty": 2,
+      "summary": "Visual and auditory principles determine which signals users notice and interpret.",
+      "whyItConnects": "It connects perception research to practical interface decisions.",
+      "deepDive": {
+        "introduction": "Interfaces compete for limited perceptual resources. Contrast, grouping and motion guide where attention lands.",
+        "corePrinciples": [
+          "Similarity and proximity create grouping",
+          "Motion captures attention rapidly"
+        ],
+        "keyTerms": [
+          {
+            "term": "Visual hierarchy",
+            "definition": "Ordering elements by importance"
+          },
+          {
+            "term": "Signal detection",
+            "definition": "Distinguishing signal from noise"
+          }
+        ],
+        "realWorldExample": "A warning uses color and motion because those cues are detected before text is read."
+      },
+      "links": {
+        "wikipediaUrl": "https://en.wikipedia.org/wiki/Visual_perception",
+        "youtubeSearchUrl": "https://www.youtube.com/results?search_query=Perception%20in%20Design%20psychology%20explained"
+      }
+    },
+    {
+      "id": "psychology:memory-and-education",
+      "title": "Memory & Education",
+      "stream": "psychology",
+      "pillar": "Applied & Everyday Mind",
+      "difficulty": 3,
+      "summary": "Retrieval practice and spaced repetition improve durable learning more than rereading.",
+      "whyItConnects": "It translates memory science into study strategy.",
+      "deepDive": {
+        "introduction": "Educational practice is increasingly informed by cognitive science. Testing and spacing exploit the way memory strengthens through effortful retrieval.",
+        "corePrinciples": [
+          "Retrieval practice strengthens access routes",
+          "Spacing prevents rapid forgetting"
+        ],
+        "keyTerms": [
+          {
+            "term": "Spaced repetition",
+            "definition": "Reviewing material at increasing intervals"
+          },
+          {
+            "term": "Testing effect",
+            "definition": "Improved retention from retrieval practice"
+          }
+        ],
+        "realWorldExample": "A student who quizzes themselves across several days retains more than one who rereads notes in a single session."
+      },
+      "links": {
+        "wikipediaUrl": "https://en.wikipedia.org/wiki/Spaced_repetition",
+        "youtubeSearchUrl": "https://www.youtube.com/results?search_query=Memory%20%26%20Education%20psychology%20explained"
+      }
+    },
+    {
+      "id": "psychology:social-networks",
+      "title": "Social Networks",
+      "stream": "psychology",
+      "pillar": "Frontiers & Culture",
+      "difficulty": 4,
+      "summary": "Relationships and influence spread through network structure, not just individual traits.",
+      "whyItConnects": "It connects social psychology with sociology and data science.",
+      "deepDive": {
+        "introduction": "Networks describe who is connected to whom. Position in a network affects exposure to ideas, norms and opportunities.",
+        "corePrinciples": [
+          "Tie strength affects information flow",
+          "Central actors shape diffusion"
+        ],
+        "keyTerms": [
+          {
+            "term": "Tie strength",
+            "definition": "The intensity of a relationship"
+          },
+          {
+            "term": "Diffusion",
+            "definition": "Spread of behavior through a network"
+          }
+        ],
+        "realWorldExample": "A health campaign reaches more people when it starts with well-connected community members."
+      },
+      "media": {
+        "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Social_network.svg?width=960",
+        "caption": "A network of connected people",
+        "alt": "Diagram of a social network"
+      },
+      "links": {
+        "wikipediaUrl": "https://en.wikipedia.org/wiki/Social_network",
+        "youtubeSearchUrl": "https://www.youtube.com/results?search_query=Social%20Networks%20psychology%20explained"
+      }
+    },
+    {
+      "id": "psychology:negotiation-of-identity",
+      "title": "Identity Negotiation",
+      "stream": "psychology",
+      "pillar": "Frontiers & Culture",
+      "difficulty": 3,
+      "summary": "People adjust self-presentation across roles while seeking coherence over time.",
+      "whyItConnects": "It joins self-concept with social interaction and cultural expectations.",
+      "deepDive": {
+        "introduction": "Identity is negotiated in interaction. People present different facets of themselves depending on setting while maintaining a sense of continuity.",
+        "corePrinciples": [
+          "Context activates different identities",
+          "Feedback can destabilize a self-view"
+        ],
+        "keyTerms": [
+          {
+            "term": "Self-presentation",
+            "definition": "Managing how others perceive ones"
+          },
+          {
+            "term": "Identity salience",
+            "definition": "Which identity is active in a situation"
+          }
+        ],
+        "realWorldExample": "A person may emphasize professional competence at work and creativity among friends without feeling inconsistent."
+      },
+      "links": {
+        "wikipediaUrl": "https://en.wikipedia.org/wiki/Identity_(social_sciences)",
+        "youtubeSearchUrl": "https://www.youtube.com/results?search_query=Identity%20Negotiation%20psychology%20explained"
+      }
+    },
+    {
+      "id": "psychology:behavioral-finance",
+      "title": "Behavioral Finance",
+      "stream": "psychology",
+      "pillar": "Cross-Disciplinary Bridges",
+      "difficulty": 4,
+      "summary": "Investor psychology produces market patterns that pure rationality cannot explain.",
+      "whyItConnects": "It applies cognitive bias research to bubbles and crashes.",
+      "deepDive": {
+        "introduction": "Financial markets aggregate thousands of decisions. Herding, overconfidence and loss aversion can produce systematic mispricing.",
+        "corePrinciples": [
+          "Herding amplifies trends",
+          "Overconfidence increases trading volume"
+        ],
+        "keyTerms": [
+          {
+            "term": "Market bubble",
+            "definition": "Prices detached from fundamentals"
+          },
+          {
+            "term": "Loss aversion",
+            "definition": "Stronger preference for avoiding losses"
+          }
+        ],
+        "realWorldExample": "Rapid price increases can attract buyers who expect the trend to continue, pushing prices further from underlying value."
+      },
+      "links": {
+        "wikipediaUrl": "https://en.wikipedia.org/wiki/Behavioral_finance",
+        "youtubeSearchUrl": "https://www.youtube.com/results?search_query=Behavioral%20Finance%20psychology%20explained"
+      }
+    }
+  ],
+  "edges": [
+    {
+      "id": "psychology-ex-ring-1",
+      "source": "psychology:behavioral-economics",
+      "target": "psychology:nudge-theory",
+      "kind": "related_to"
+    },
+    {
+      "id": "psychology-ex-ring-2",
+      "source": "psychology:nudge-theory",
+      "target": "psychology:decision-fatigue",
+      "kind": "related_to"
+    },
+    {
+      "id": "psychology-ex-ring-3",
+      "source": "psychology:decision-fatigue",
+      "target": "psychology:emotion-and-memory",
+      "kind": "related_to"
+    },
+    {
+      "id": "psychology-ex-ring-4",
+      "source": "psychology:emotion-and-memory",
+      "target": "psychology:stress-and-health",
+      "kind": "related_to"
+    },
+    {
+      "id": "psychology-ex-ring-5",
+      "source": "psychology:stress-and-health",
+      "target": "psychology:cultural-psychology",
+      "kind": "related_to"
+    },
+    {
+      "id": "psychology-ex-ring-6",
+      "source": "psychology:cultural-psychology",
+      "target": "psychology:language-and-thought",
+      "kind": "related_to"
+    },
+    {
+      "id": "psychology-ex-ring-7",
+      "source": "psychology:language-and-thought",
+      "target": "psychology:moral-psychology",
+      "kind": "related_to"
+    },
+    {
+      "id": "psychology-ex-ring-8",
+      "source": "psychology:moral-psychology",
+      "target": "psychology:psychology-of-belief",
+      "kind": "related_to"
+    },
+    {
+      "id": "psychology-ex-ring-9",
+      "source": "psychology:psychology-of-belief",
+      "target": "psychology:crowd-behavior",
+      "kind": "related_to"
+    },
+    {
+      "id": "psychology-ex-ring-10",
+      "source": "psychology:crowd-behavior",
+      "target": "psychology:leadership",
+      "kind": "related_to"
+    },
+    {
+      "id": "psychology-ex-ring-11",
+      "source": "psychology:leadership",
+      "target": "psychology:negotiation",
+      "kind": "related_to"
+    },
+    {
+      "id": "psychology-ex-ring-12",
+      "source": "psychology:negotiation",
+      "target": "psychology:creativity",
+      "kind": "related_to"
+    },
+    {
+      "id": "psychology-ex-ring-13",
+      "source": "psychology:creativity",
+      "target": "psychology:motivation",
+      "kind": "related_to"
+    },
+    {
+      "id": "psychology-ex-ring-14",
+      "source": "psychology:motivation",
+      "target": "psychology:self-concept",
+      "kind": "related_to"
+    },
+    {
+      "id": "psychology-ex-ring-15",
+      "source": "psychology:self-concept",
+      "target": "psychology:empathy",
+      "kind": "related_to"
+    },
+    {
+      "id": "psychology-ex-ring-16",
+      "source": "psychology:empathy",
+      "target": "psychology:trust",
+      "kind": "related_to"
+    },
+    {
+      "id": "psychology-ex-ring-17",
+      "source": "psychology:trust",
+      "target": "psychology:addiction",
+      "kind": "related_to"
+    },
+    {
+      "id": "psychology-ex-ring-18",
+      "source": "psychology:addiction",
+      "target": "psychology:sleep-and-learning",
+      "kind": "related_to"
+    },
+    {
+      "id": "psychology-ex-ring-19",
+      "source": "psychology:sleep-and-learning",
+      "target": "psychology:placebo-effect",
+      "kind": "related_to"
+    },
+    {
+      "id": "psychology-ex-ring-20",
+      "source": "psychology:placebo-effect",
+      "target": "psychology:psychometrics",
+      "kind": "related_to"
+    },
+    {
+      "id": "psychology-ex-ring-21",
+      "source": "psychology:psychometrics",
+      "target": "psychology:ai-and-human-judgment",
+      "kind": "related_to"
+    },
+    {
+      "id": "psychology-ex-ring-22",
+      "source": "psychology:ai-and-human-judgment",
+      "target": "psychology:design-psychology",
+      "kind": "related_to"
+    },
+    {
+      "id": "psychology-ex-ring-23",
+      "source": "psychology:design-psychology",
+      "target": "psychology:clinical-neuroscience",
+      "kind": "related_to"
+    },
+    {
+      "id": "psychology-ex-ring-24",
+      "source": "psychology:clinical-neuroscience",
+      "target": "psychology:trauma-and-resilience",
+      "kind": "related_to"
+    },
+    {
+      "id": "psychology-ex-ring-25",
+      "source": "psychology:trauma-and-resilience",
+      "target": "psychology:developmental-psychopathology",
+      "kind": "related_to"
+    },
+    {
+      "id": "psychology-ex-ring-26",
+      "source": "psychology:developmental-psychopathology",
+      "target": "psychology:evolutionary-psychology",
+      "kind": "related_to"
+    },
+    {
+      "id": "psychology-ex-ring-27",
+      "source": "psychology:evolutionary-psychology",
+      "target": "psychology:consciousness-studies",
+      "kind": "related_to"
+    },
+    {
+      "id": "psychology-ex-ring-28",
+      "source": "psychology:consciousness-studies",
+      "target": "psychology:research-replication",
+      "kind": "related_to"
+    },
+    {
+      "id": "psychology-ex-ring-29",
+      "source": "psychology:research-replication",
+      "target": "psychology:perception-in-design",
+      "kind": "related_to"
+    },
+    {
+      "id": "psychology-ex-ring-30",
+      "source": "psychology:perception-in-design",
+      "target": "psychology:memory-and-education",
+      "kind": "related_to"
+    },
+    {
+      "id": "psychology-ex-ring-31",
+      "source": "psychology:memory-and-education",
+      "target": "psychology:social-networks",
+      "kind": "related_to"
+    },
+    {
+      "id": "psychology-ex-ring-32",
+      "source": "psychology:social-networks",
+      "target": "psychology:negotiation-of-identity",
+      "kind": "related_to"
+    },
+    {
+      "id": "psychology-ex-ring-33",
+      "source": "psychology:negotiation-of-identity",
+      "target": "psychology:behavioral-finance",
+      "kind": "related_to"
+    },
+    {
+      "id": "psychology-ex-ring-34",
+      "source": "psychology:behavioral-finance",
+      "target": "psychology:behavioral-economics",
+      "kind": "related_to"
+    },
+    {
+      "id": "psychology-ex-extra-1",
+      "source": "psychology:behavioral-economics",
+      "target": "psychology:nudge-theory",
+      "kind": "application_of"
+    },
+    {
+      "id": "psychology-ex-extra-2",
+      "source": "psychology:behavioral-economics",
+      "target": "psychology:behavioral-finance",
+      "kind": "derived_from"
+    },
+    {
+      "id": "psychology-ex-extra-3",
+      "source": "psychology:decision-fatigue",
+      "target": "psychology:ai-and-human-judgment",
+      "kind": "related_to"
+    },
+    {
+      "id": "psychology-ex-extra-4",
+      "source": "psychology:emotion-and-memory",
+      "target": "psychology:trauma-and-resilience",
+      "kind": "related_to"
+    },
+    {
+      "id": "psychology-ex-extra-5",
+      "source": "psychology:stress-and-health",
+      "target": "psychology:trauma-and-resilience",
+      "kind": "related_to"
+    },
+    {
+      "id": "psychology-ex-extra-6",
+      "source": "psychology:cultural-psychology",
+      "target": "psychology:language-and-thought",
+      "kind": "derived_from"
+    },
+    {
+      "id": "psychology-ex-extra-7",
+      "source": "psychology:psychology-of-belief",
+      "target": "psychology:research-replication",
+      "kind": "related_to"
+    },
+    {
+      "id": "psychology-ex-extra-8",
+      "source": "psychology:crowd-behavior",
+      "target": "psychology:social-networks",
+      "kind": "application_of"
+    },
+    {
+      "id": "psychology-ex-extra-9",
+      "source": "psychology:empathy",
+      "target": "psychology:clinical-neuroscience",
+      "kind": "related_to"
+    },
+    {
+      "id": "psychology-ex-extra-10",
+      "source": "psychology:trust",
+      "target": "psychology:behavioral-finance",
+      "kind": "related_to"
+    },
+    {
+      "id": "psychology-ex-extra-11",
+      "source": "psychology:creativity",
+      "target": "psychology:design-psychology",
+      "kind": "application_of"
+    },
+    {
+      "id": "psychology-ex-extra-12",
+      "source": "psychology:motivation",
+      "target": "psychology:memory-and-education",
+      "kind": "application_of"
+    },
+    {
+      "id": "psychology-ex-extra-13",
+      "source": "psychology:self-concept",
+      "target": "psychology:negotiation-of-identity",
+      "kind": "derived_from"
+    },
+    {
+      "id": "psychology-ex-extra-14",
+      "source": "psychology:placebo-effect",
+      "target": "psychology:clinical-neuroscience",
+      "kind": "related_to"
+    },
+    {
+      "id": "psychology-ex-extra-15",
+      "source": "psychology:psychometrics",
+      "target": "psychology:research-replication",
+      "kind": "related_to"
+    }
+  ]
+}

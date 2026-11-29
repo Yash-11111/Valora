@@ -1,0 +1,1702 @@
+{
+  "stream": "history",
+  "mode": "deep-dive",
+  "title": "History · Deep Dive",
+  "description": "A chronological spine from source criticism to globalization, with thematic lenses on power and ideas.",
+  "entryNodeId": "history:historiography",
+  "pillars": [
+    "Historiography & Primary Sources",
+    "Prehistory & Neolithic Revolution",
+    "Ancient Civilizations",
+    "Post-Classical & Medieval World",
+    "Early Modern Era",
+    "Modern & Contemporary History",
+    "Thematic History"
+  ],
+  "nodes": [
+    {
+      "id": "history:historiography",
+      "title": "Historiography",
+      "stream": "history",
+      "pillar": "Historiography & Primary Sources",
+      "difficulty": 2,
+      "sequenceOrder": 1,
+      "summary": "Historiography studies how accounts of the past are constructed, revised and contested.",
+      "whyItConnects": "It establishes the methods needed before interpreting any historical claim.",
+      "deepDive": {
+        "introduction": "History is not a fixed record but an ongoing argument about evidence. Historiography examines which questions are asked, whose voices survive and how narratives change.",
+        "corePrinciples": [
+          "Historical narratives depend on available evidence",
+          "Interpretations change as questions and values change",
+          "Silences in the archive are historically meaningful"
+        ],
+        "keyTerms": [
+          {
+            "term": "Historiography",
+            "definition": "The study of how history is written"
+          },
+          {
+            "term": "Primary source",
+            "definition": "Evidence created during the period studied"
+          }
+        ],
+        "realWorldExample": "Views of the Middle Ages shifted from decline narratives to accounts of continuity once economic records were re-examined."
+      },
+      "links": {
+        "wikipediaUrl": "https://en.wikipedia.org/wiki/Historiography",
+        "youtubeSearchUrl": "https://www.youtube.com/results?search_query=Historiography%20history%20explained"
+      }
+    },
+    {
+      "id": "history:primary-sources",
+      "title": "Primary Sources",
+      "stream": "history",
+      "pillar": "Historiography & Primary Sources",
+      "difficulty": 1,
+      "sequenceOrder": 2,
+      "summary": "Letters, records, artifacts and testimony provide direct traces of past activity.",
+      "whyItConnects": "Primary evidence is the raw material from which historical interpretations are built.",
+      "deepDive": {
+        "introduction": "Primary sources are remnants of the period under study. They are invaluable but incomplete, shaped by the purposes of those who created and preserved them.",
+        "corePrinciples": [
+          "Provenance determines what a source can support",
+          "Survival bias distorts the surviving record",
+          "Sources must be read for intention as well as content"
+        ],
+        "keyTerms": [
+          {
+            "term": "Provenance",
+            "definition": "The origin and chain of custody of a source"
+          },
+          {
+            "term": "Archive",
+            "definition": "A collection of preserved records"
+          }
+        ],
+        "realWorldExample": "A royal decree reveals elite priorities more reliably than it reveals how ordinary subjects experienced the policy."
+      },
+      "media": {
+        "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Rosetta_Stone.JPG?width=960",
+        "caption": "The Rosetta Stone enabled decipherment",
+        "alt": "Photograph of the Rosetta Stone"
+      },
+      "links": {
+        "wikipediaUrl": "https://en.wikipedia.org/wiki/Primary_source",
+        "youtubeSearchUrl": "https://www.youtube.com/results?search_query=Primary%20Sources%20history%20explained"
+      }
+    },
+    {
+      "id": "history:archaeology",
+      "title": "Archaeology",
+      "stream": "history",
+      "pillar": "Historiography & Primary Sources",
+      "difficulty": 2,
+      "sequenceOrder": 3,
+      "summary": "Archaeology reconstructs past lifeways from material remains and excavation contexts.",
+      "whyItConnects": "It extends historical evidence into periods and societies without written records.",
+      "deepDive": {
+        "introduction": "Artifacts do not speak for themselves; their meaning comes from context. Archaeology combines excavation, dating and comparison to interpret material patterns.",
+        "corePrinciples": [
+          "Context gives artifacts meaning",
+          "Stratigraphy establishes relative chronology",
+          "Material evidence can correct textual bias"
+        ],
+        "keyTerms": [
+          {
+            "term": "Stratigraphy",
+            "definition": "Layering of deposits used for dating"
+          },
+          {
+            "term": "Artifact",
+            "definition": "A human-made object of historical interest"
+          }
+        ],
+        "realWorldExample": "Grave goods can reveal trade connections when no written account of those exchanges survives."
+      },
+      "links": {
+        "wikipediaUrl": "https://en.wikipedia.org/wiki/Archaeology",
+        "youtubeSearchUrl": "https://www.youtube.com/results?search_query=Archaeology%20history%20explained"
+      }
+    },
+    {
+      "id": "history:chronology-and-calendars",
+      "title": "Chronology & Calendars",
+      "stream": "history",
+      "pillar": "Historiography & Primary Sources",
+      "difficulty": 2,
+      "sequenceOrder": 4,
+      "summary": "Dating systems organize events and reveal how societies understood time.",
+      "whyItConnects": "Chronology supplies the scaffolding on which historical causal stories depend.",
+      "deepDive": {
+        "introduction": " Historians must place events in order before explaining them. Calendars encode political, religious and astronomical assumptions about time.",
+        "corePrinciples": [
+          "Relative and absolute dating serve different purposes",
+          "Calendar reforms express political authority",
+          "Era names encode historical judgment"
+        ],
+        "keyTerms": [
+          {
+            "term": "Relative dating",
+            "definition": "Establishing sequence without exact years"
+          },
+          {
+            "term": "Absolute dating",
+            "definition": "Assigning a specific date or range"
+          }
+        ],
+        "realWorldExample": "The adoption of the Gregorian calendar shifted dates across Europe and reveals the link between timekeeping and state power."
+      },
+      "links": {
+        "wikipediaUrl": "https://en.wikipedia.org/wiki/Chronology",
+        "youtubeSearchUrl": "https://www.youtube.com/results?search_query=Chronology%20%26%20Calendars%20history%20explained"
+      }
+    },
+    {
+      "id": "history:source-criticism",
+      "title": "Source Criticism",
+      "stream": "history",
+      "pillar": "Historiography & Primary Sources",
+      "difficulty": 3,
+      "sequenceOrder": 5,
+      "summary": "Source criticism tests authenticity, bias and context before evidence is used.",
+      "whyItConnects": "It converts raw traces into trustworthy evidence.",
+      "deepDive": {
+        "introduction": "A source must be interrogated before it is trusted. Criticism asks who made it, for whom, why and how it survived to the present.",
+        "corePrinciples": [
+          "External criticism tests authenticity",
+          "Internal criticism tests meaning and reliability",
+          "Corroboration reduces dependence on one account"
+        ],
+        "keyTerms": [
+          {
+            "term": "Corroboration",
+            "definition": "Confirming a claim with independent sources"
+          },
+          {
+            "term": "Bias",
+            "definition": "A systematic tilt in perspective or selection"
+          }
+        ],
+        "realWorldExample": "A battlefield report is compared with enemy accounts and logistical records before casualties are estimated."
+      },
+      "links": {
+        "wikipediaUrl": "https://en.wikipedia.org/wiki/Source_criticism",
+        "youtubeSearchUrl": "https://www.youtube.com/results?search_query=Source%20Criticism%20history%20explained"
+      }
+    },
+    {
+      "id": "history:paleolithic-foragers",
+      "title": "Paleolithic Foragers",
+      "stream": "history",
+      "pillar": "Prehistory & Neolithic Revolution",
+      "difficulty": 2,
+      "sequenceOrder": 6,
+      "summary": "Mobile hunter-gatherer societies adapted to changing climates over tens of thousands of years.",
+      "whyItConnects": "It establishes the long baseline before settled agriculture.",
+      "deepDive": {
+        "introduction": "For most of human history, people lived in small mobile groups. Their technologies and social arrangements were shaped by ecological variability.",
+        "corePrinciples": [
+          "Mobility responds to seasonal resources",
+          "Tool traditions encode learned knowledge",
+          "Climate shifts reshaped migration routes"
+        ],
+        "keyTerms": [
+          {
+            "term": "Paleolithic",
+            "definition": "The Old Stone Age"
+          },
+          {
+            "term": "Foraging",
+            "definition": "Collecting wild plant and animal foods"
+          }
+        ],
+        "realWorldExample": "Cave art and portable tools reveal symbolic behavior and technical planning far earlier than written records."
+      },
+      "links": {
+        "wikipediaUrl": "https://en.wikipedia.org/wiki/Paleolithic",
+        "youtubeSearchUrl": "https://www.youtube.com/results?search_query=Paleolithic%20Foragers%20history%20explained"
+      }
+    },
+    {
+      "id": "history:neolithic-revolution",
+      "title": "Neolithic Revolution",
+      "stream": "history",
+      "pillar": "Prehistory & Neolithic Revolution",
+      "difficulty": 2,
+      "sequenceOrder": 7,
+      "summary": "The transition to farming and settlement transformed population, labor and social structure.",
+      "whyItConnects": "It is the foundational transformation behind later civilizations.",
+      "deepDive": {
+        "introduction": "Agriculture emerged independently in several regions. It increased food production but also introduced new burdens such as storage, disease and inequality.",
+        "corePrinciples": [
+          "Domestication changed both plants and people",
+          "Sedentism enabled accumulation of goods",
+          "Surpluses supported specialized labor"
+        ],
+        "keyTerms": [
+          {
+            "term": "Domestication",
+            "definition": "Selective breeding of plants and animals"
+          },
+          {
+            "term": "Sedentism",
+            "definition": "Living permanently in one place"
+          }
+        ],
+        "realWorldExample": "Early farming villages in the Fertile Crescent grew into larger settlements as stored grain supported non-farming specialists."
+      },
+      "media": {
+        "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Neolithic_house.jpg?width=960",
+        "caption": "A reconstructed Neolithic settlement",
+        "alt": "Model of an early farming village"
+      },
+      "links": {
+        "wikipediaUrl": "https://en.wikipedia.org/wiki/Neolithic_Revolution",
+        "youtubeSearchUrl": "https://www.youtube.com/results?search_query=Neolithic%20Revolution%20history%20explained"
+      }
+    },
+    {
+      "id": "history:agriculture-and-settlement",
+      "title": "Agriculture & Settlement",
+      "stream": "history",
+      "pillar": "Prehistory & Neolithic Revolution",
+      "difficulty": 2,
+      "sequenceOrder": 8,
+      "summary": "Farming systems and permanent settlements reshaped land use, health and community organization.",
+      "whyItConnects": "It explains the material basis of early towns and states.",
+      "deepDive": {
+        "introduction": "Settled agriculture required investments in land and water. Those investments created new forms of property and new vulnerabilities to harvest failure.",
+        "corePrinciples": [
+          "Irrigation demands coordinated labor",
+          "Storage creates both security and inequality",
+          "Disease spread increased in dense settlements"
+        ],
+        "keyTerms": [
+          {
+            "term": "Irrigation",
+            "definition": "Controlled supply of water to farmland"
+          },
+          {
+            "term": "Surplus",
+            "definition": "Production beyond immediate consumption"
+          }
+        ],
+        "realWorldExample": "Canal systems in Mesopotamia required collective maintenance, encouraging organized local authority."
+      },
+      "links": {
+        "wikipediaUrl": "https://en.wikipedia.org/wiki/Agriculture",
+        "youtubeSearchUrl": "https://www.youtube.com/results?search_query=Agriculture%20%26%20Settlement%20history%20explained"
+      }
+    },
+    {
+      "id": "history:early-metalworking",
+      "title": "Early Metalworking",
+      "stream": "history",
+      "pillar": "Prehistory & Neolithic Revolution",
+      "difficulty": 2,
+      "sequenceOrder": 9,
+      "summary": "Copper, bronze and iron technologies altered tools, warfare and long-distance exchange.",
+      "whyItConnects": "It links material innovation to changing power and trade networks.",
+      "deepDive": {
+        "introduction": "Metallurgy spread through learned craft traditions. Each metal demanded new sources, new techniques and new forms of specialized labor.",
+        "corePrinciples": [
+          "Alloys improve on pure metals",
+          "Ore sources shape trade geography",
+          "Metal tools change agricultural and military capacity"
+        ],
+        "keyTerms": [
+          {
+            "term": "Bronze Age",
+            "definition": "A period defined by bronze technology"
+          },
+          {
+            "term": "Alloy",
+            "definition": "A mixture of metals with improved properties"
+          }
+        ],
+        "realWorldExample": "Tin needed for bronze had limited sources, forcing communities into long-distance exchange networks."
+      },
+      "links": {
+        "wikipediaUrl": "https://en.wikipedia.org/wiki/Bronze_Age",
+        "youtubeSearchUrl": "https://www.youtube.com/results?search_query=Early%20Metalworking%20history%20explained"
+      }
+    },
+    {
+      "id": "history:written-record-origins",
+      "title": "Origins of Written Records",
+      "stream": "history",
+      "pillar": "Prehistory & Neolithic Revolution",
+      "difficulty": 3,
+      "sequenceOrder": 10,
+      "summary": "Writing first served accounting and administration before becoming a medium of literature and law.",
+      "whyItConnects": "It marks the threshold between prehistory and recorded history.",
+      "deepDive": {
+        "introduction": "Early writing systems emerged from practical needs to track goods and obligations. Over time they became tools of law, memory and cultural identity.",
+        "corePrinciples": [
+          "Record keeping precedes literary writing",
+          "Writing enables centralized administration",
+          "Scripts spread through trade and conquest"
+        ],
+        "keyTerms": [
+          {
+            "term": "Cuneiform",
+            "definition": "An early writing system of Mesopotamia"
+          },
+          {
+            "term": "Scribe",
+            "definition": "A trained professional writer"
+          }
+        ],
+        "realWorldExample": "Clay tablets from Uruk document grain and livestock, showing how administration drove early literacy."
+      },
+      "links": {
+        "wikipediaUrl": "https://en.wikipedia.org/wiki/Writing",
+        "youtubeSearchUrl": "https://www.youtube.com/results?search_query=Origins%20of%20Written%20Records%20history%20explained"
+      }
+    },
+    {
+      "id": "history:mesopotamia",
+      "title": "Mesopotamia",
+      "stream": "history",
+      "pillar": "Ancient Civilizations",
+      "difficulty": 3,
+      "sequenceOrder": 11,
+      "summary": "City-states and empires between two rivers developed law, writing and urban administration.",
+      "whyItConnects": "It provides one of the earliest models of urban civilization.",
+      "deepDive": {
+        "introduction": "Mesopotamian societies built institutions for managing water, trade and conflict. Their legal and literary traditions shaped later Near Eastern cultures.",
+        "corePrinciples": [
+          "City-states competed and allied",
+          "Written law codified social hierarchy",
+          "River management shaped political authority"
+        ],
+        "keyTerms": [
+          {
+            "term": "City-state",
+            "definition": "An independent urban polity"
+          },
+          {
+            "term": "Code of Hammurabi",
+            "definition": "An early written legal collection"
+          }
+        ],
+        "realWorldExample": "The Code of Hammurabi uses public law to project royal authority and define social obligations."
+      },
+      "links": {
+        "wikipediaUrl": "https://en.wikipedia.org/wiki/Mesopotamia",
+        "youtubeSearchUrl": "https://www.youtube.com/results?search_query=Mesopotamia%20history%20explained"
+      }
+    },
+    {
+      "id": "history:ancient-egypt",
+      "title": "Ancient Egypt",
+      "stream": "history",
+      "pillar": "Ancient Civilizations",
+      "difficulty": 3,
+      "sequenceOrder": 12,
+      "summary": "Egyptian state power centered on the Nile, divine kingship and monumental construction.",
+      "whyItConnects": "It shows how geography and belief sustain long-lived political orders.",
+      "deepDive": {
+        "introduction": "The Nile floods enabled predictable agriculture, supporting a centralized state. Egyptian religion linked cosmic order to royal authority.",
+        "corePrinciples": [
+          "Nile rhythms structured the economy",
+          "Pharaohs combined political and religious roles",
+          "Monuments projected state capacity"
+        ],
+        "keyTerms": [
+          {
+            "term": "Pharaoh",
+            "definition": "The ruler of ancient Egypt"
+          },
+          {
+            "term": "Ma’at",
+            "definition": "The principle of order and balance"
+          }
+        ],
+        "realWorldExample": "The pyramids required organized labor and resources, demonstrating the administrative reach of the early state."
+      },
+      "media": {
+        "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Great_Pyramid_of_Giza.jpg?width=960",
+        "caption": "The Great Pyramid at Giza",
+        "alt": "Photograph of the Great Pyramid"
+      },
+      "links": {
+        "wikipediaUrl": "https://en.wikipedia.org/wiki/Ancient_Egypt",
+        "youtubeSearchUrl": "https://www.youtube.com/results?search_query=Ancient%20Egypt%20history%20explained"
+      }
+    },
+    {
+      "id": "history:indus-valley",
+      "title": "Indus Valley Civilization",
+      "stream": "history",
+      "pillar": "Ancient Civilizations",
+      "difficulty": 3,
+      "sequenceOrder": 13,
+      "summary": "A highly urbanized South Asian civilization with planned cities and extensive trade.",
+      "whyItConnects": "It complicates the idea that early statehood followed a single pattern.",
+      "deepDive": {
+        "introduction": "Indus cities show careful urban planning and standardized weights, yet their political structure remains debated because the script is undeciphered.",
+        "corePrinciples": [
+          "Urban planning implies coordinated authority",
+          "Standardization supports trade",
+          "Undeciphered script limits interpretation"
+        ],
+        "keyTerms": [
+          {
+            "term": "Harappa",
+            "definition": "A major Indus Valley site"
+          },
+          {
+            "term": "Urban planning",
+            "definition": "Deliberate organization of city space"
+          }
+        ],
+        "realWorldExample": "Grid-planned streets and drainage systems at Mohenjo-daro indicate sophisticated municipal coordination."
+      },
+      "links": {
+        "wikipediaUrl": "https://en.wikipedia.org/wiki/Indus_Valley_Civilization",
+        "youtubeSearchUrl": "https://www.youtube.com/results?search_query=Indus%20Valley%20Civilization%20history%20explained"
+      }
+    },
+    {
+      "id": "history:classical-greece",
+      "title": "Classical Greece",
+      "stream": "history",
+      "pillar": "Ancient Civilizations",
+      "difficulty": 3,
+      "sequenceOrder": 14,
+      "summary": "Greek city-states developed distinctive political institutions, philosophy and artistic traditions.",
+      "whyItConnects": "It supplies key concepts for later political and intellectual history.",
+      "deepDive": {
+        "introduction": "Greek poleis experimented with oligarchy, democracy and empire. Their debates about citizenship and knowledge remained influential for centuries.",
+        "corePrinciples": [
+          "Polis identity shaped civic life",
+          "Democracy depended on citizen participation",
+          "Philosophy questioned traditional authority"
+        ],
+        "keyTerms": [
+          {
+            "term": "Polis",
+            "definition": "A Greek city-state"
+          },
+          {
+            "term": "Democracy",
+            "definition": "Rule by the citizen body"
+          }
+        ],
+        "realWorldExample": "Athenian assembly decisions show both the promise and limits of direct democracy in a slaveholding society."
+      },
+      "media": {
+        "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Parthenon.jpg?width=960",
+        "caption": "The Parthenon on the Acropolis",
+        "alt": "Photograph of the Parthenon"
+      },
+      "links": {
+        "wikipediaUrl": "https://en.wikipedia.org/wiki/Classical_Athens",
+        "youtubeSearchUrl": "https://www.youtube.com/results?search_query=Classical%20Greece%20history%20explained"
+      }
+    },
+    {
+      "id": "history:roman-empire",
+      "title": "Roman Empire",
+      "stream": "history",
+      "pillar": "Ancient Civilizations",
+      "difficulty": 3,
+      "sequenceOrder": 15,
+      "summary": "Rome built a Mediterranean empire through law, military organization and infrastructure.",
+      "whyItConnects": "It created administrative and legal models that outlived the empire.",
+      "deepDive": {
+        "introduction": "Rome transformed from a city-state into a vast empire. Its roads, law and citizenship policies integrated diverse populations.",
+        "corePrinciples": [
+          "Infrastructure enabled military and commercial integration",
+          "Roman law became a lasting institutional legacy",
+          "Citizenship gradually expanded"
+        ],
+        "keyTerms": [
+          {
+            "term": "Pax Romana",
+            "definition": "A long period of relative stability"
+          },
+          {
+            "term": "Roman law",
+            "definition": "A legal tradition developed over centuries"
+          }
+        ],
+        "realWorldExample": "A network of roads allowed rapid troop movement and sustained trade across provinces."
+      },
+      "links": {
+        "wikipediaUrl": "https://en.wikipedia.org/wiki/Roman_Empire",
+        "youtubeSearchUrl": "https://www.youtube.com/results?search_query=Roman%20Empire%20history%20explained"
+      }
+    },
+    {
+      "id": "history:hellenistic-world",
+      "title": "Hellenistic World",
+      "stream": "history",
+      "pillar": "Ancient Civilizations",
+      "difficulty": 3,
+      "sequenceOrder": 16,
+      "summary": "Alexander’s conquests spread Greek culture across a vast, culturally blended world.",
+      "whyItConnects": "It connects classical Greece to later Mediterranean and Asian societies.",
+      "deepDive": {
+        "introduction": "Hellenistic kingdoms combined Greek institutions with local traditions. Cities became centers of learning and commerce across continents.",
+        "corePrinciples": [
+          "Conquest produced cultural hybridity",
+          "New cities linked trade and scholarship",
+          "Local traditions persisted under Greek rule"
+        ],
+        "keyTerms": [
+          {
+            "term": "Hellenistic",
+            "definition": "Greek-influenced culture after Alexander"
+          },
+          {
+            "term": "Alexandria",
+            "definition": "A major center of learning"
+          }
+        ],
+        "realWorldExample": "Alexandria’s library gathered texts from many languages, creating a distinctive scholarly culture."
+      },
+      "links": {
+        "wikipediaUrl": "https://en.wikipedia.org/wiki/Hellenistic_period",
+        "youtubeSearchUrl": "https://www.youtube.com/results?search_query=Hellenistic%20World%20history%20explained"
+      }
+    },
+    {
+      "id": "history:ancient-trade-routes",
+      "title": "Ancient Trade Routes",
+      "stream": "history",
+      "pillar": "Ancient Civilizations",
+      "difficulty": 3,
+      "sequenceOrder": 17,
+      "summary": "Land and sea routes moved goods, technologies, diseases and beliefs across regions.",
+      "whyItConnects": "It explains cultural change as a product of connection rather than isolated invention.",
+      "deepDive": {
+        "introduction": "Trade networks linked distant societies long before modern globalization. Merchants carried not only goods but also techniques and ideas.",
+        "corePrinciples": [
+          "Trade diffuses technology and belief",
+          "Intermediaries profit from connectivity",
+          "Routes shift with political and environmental change"
+        ],
+        "keyTerms": [
+          {
+            "term": "Trade network",
+            "definition": "Linked routes of exchange"
+          },
+          {
+            "term": "Diffusion",
+            "definition": "Spread of practices between societies"
+          }
+        ],
+        "realWorldExample": "Buddhist ideas traveled along trade routes from India into Central and East Asia."
+      },
+      "links": {
+        "wikipediaUrl": "https://en.wikipedia.org/wiki/Trade_route",
+        "youtubeSearchUrl": "https://www.youtube.com/results?search_query=Ancient%20Trade%20Routes%20history%20explained"
+      }
+    },
+    {
+      "id": "history:classical-philosophy",
+      "title": "Classical Philosophy",
+      "stream": "history",
+      "pillar": "Ancient Civilizations",
+      "difficulty": 4,
+      "sequenceOrder": 18,
+      "summary": "Greek and Roman thinkers developed systematic accounts of ethics, politics and knowledge.",
+      "whyItConnects": "It provides concepts reused in medieval, early modern and contemporary thought.",
+      "deepDive": {
+        "introduction": "Classical philosophy turned questions about virtue and truth into disciplined arguments. Its vocabulary shaped later religious and political thought.",
+        "corePrinciples": [
+          "Philosophy distinguishes opinion from reasoned argument",
+          "Ethics asks about the good life",
+          "Political philosophy examines justice and order"
+        ],
+        "keyTerms": [
+          {
+            "term": "Stoicism",
+            "definition": "A philosophy of virtue and acceptance"
+          },
+          {
+            "term": "Aristotelianism",
+            "definition": "The tradition derived from Aristotle"
+          }
+        ],
+        "realWorldExample": "Stoic ideas about self-control influenced Roman elites and later European moral writing."
+      },
+      "links": {
+        "wikipediaUrl": "https://en.wikipedia.org/wiki/Ancient_philosophy",
+        "youtubeSearchUrl": "https://www.youtube.com/results?search_query=Classical%20Philosophy%20history%20explained"
+      }
+    },
+    {
+      "id": "history:silk-road",
+      "title": "Silk Road",
+      "stream": "history",
+      "pillar": "Post-Classical & Medieval World",
+      "difficulty": 3,
+      "sequenceOrder": 19,
+      "summary": "A network of overland and maritime routes connected East Asia, Central Asia and the Mediterranean.",
+      "whyItConnects": "It links ancient trade to medieval cultural exchange.",
+      "deepDive": {
+        "introduction": "The Silk Road was not one road but a shifting web of routes. It carried luxury goods alongside technologies, religions and artistic styles.",
+        "corePrinciples": [
+          "Networks depend on intermediaries and oasis cities",
+          "Goods move in stages rather than end to end",
+          "Cultural exchange accompanies commerce"
+        ],
+        "keyTerms": [
+          {
+            "term": "Caravanserai",
+            "definition": "An inn supporting long-distance traders"
+          },
+          {
+            "term": "Intermediary",
+            "definition": "A trader who relays goods between regions"
+          }
+        ],
+        "realWorldExample": "Paper-making technology traveled westward through trade contacts, eventually transforming record keeping in Europe."
+      },
+      "media": {
+        "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Silk_Road_map.jpg?width=960",
+        "caption": "Map of Silk Road routes",
+        "alt": "Historical map of the Silk Road"
+      },
+      "links": {
+        "wikipediaUrl": "https://en.wikipedia.org/wiki/Silk_Road",
+        "youtubeSearchUrl": "https://www.youtube.com/results?search_query=Silk%20Road%20history%20explained"
+      }
+    },
+    {
+      "id": "history:islamic-golden-age",
+      "title": "Islamic Golden Age",
+      "stream": "history",
+      "pillar": "Post-Classical & Medieval World",
+      "difficulty": 3,
+      "sequenceOrder": 20,
+      "summary": "Scholars in the Islamic world preserved, translated and extended classical learning.",
+      "whyItConnects": "It is a crucial bridge between ancient science and later European scholarship.",
+      "deepDive": {
+        "introduction": "Between the eighth and thirteenth centuries, centers such as Baghdad and Cairo supported translation and original work in mathematics, medicine and astronomy.",
+        "corePrinciples": [
+          "Translation moved knowledge across languages",
+          "Institutions supported scholarly communities",
+          "Original advances built on inherited texts"
+        ],
+        "keyTerms": [
+          {
+            "term": "House of Wisdom",
+            "definition": "A major translation and research center"
+          },
+          {
+            "term": "Algebra",
+            "definition": "A mathematical tradition refined in the Islamic world"
+          }
+        ],
+        "realWorldExample": "Al-Khwarizmi’s work systematized algebra and gave algebra its name."
+      },
+      "links": {
+        "wikipediaUrl": "https://en.wikipedia.org/wiki/Islamic_Golden_Age",
+        "youtubeSearchUrl": "https://www.youtube.com/results?search_query=Islamic%20Golden%20Age%20history%20explained"
+      }
+    },
+    {
+      "id": "history:feudal-europe",
+      "title": "Feudal Europe",
+      "stream": "history",
+      "pillar": "Post-Classical & Medieval World",
+      "difficulty": 3,
+      "sequenceOrder": 21,
+      "summary": "Landholding, military obligation and peasant labor organized medieval European society.",
+      "whyItConnects": "It explains the local power structures of medieval Europe.",
+      "deepDive": {
+        "introduction": "Feudal relationships linked lords and vassals through land and service. The system varied by region and coexisted with towns and markets.",
+        "corePrinciples": [
+          "Land was the primary source of wealth",
+          "Military service tied elites together",
+          "Peasant labor sustained manor economies"
+        ],
+        "keyTerms": [
+          {
+            "term": "Vassal",
+            "definition": "A person granted land in exchange for service"
+          },
+          {
+            "term": "Manor",
+            "definition": "A landed estate and its community"
+          }
+        ],
+        "realWorldExample": "A lord granted a fief to a knight in return for military support during campaign seasons."
+      },
+      "links": {
+        "wikipediaUrl": "https://en.wikipedia.org/wiki/Feudalism",
+        "youtubeSearchUrl": "https://www.youtube.com/results?search_query=Feudal%20Europe%20history%20explained"
+      }
+    },
+    {
+      "id": "history:tang-song-china",
+      "title": "Tang & Song China",
+      "stream": "history",
+      "pillar": "Post-Classical & Medieval World",
+      "difficulty": 3,
+      "sequenceOrder": 22,
+      "summary": "China saw commercial expansion, technological innovation and bureaucratic refinement.",
+      "whyItConnects": "It highlights a medieval world center often omitted from Eurocentric narratives.",
+      "deepDive": {
+        "introduction": "The Tang and Song dynasties supported cities, printing and examination systems. Economic growth transformed social mobility and state capacity.",
+        "corePrinciples": [
+          "Exam systems selected bureaucratic officials",
+          "Printing spread texts and ideas",
+          "Commercial cities reshaped social life"
+        ],
+        "keyTerms": [
+          {
+            "term": "Civil service examination",
+            "definition": "A merit-based selection system"
+          },
+          {
+            "term": "Woodblock printing",
+            "definition": "An early mass reproduction technology"
+          }
+        ],
+        "realWorldExample": "Song paper money and printed books reveal a sophisticated commercial and intellectual economy."
+      },
+      "links": {
+        "wikipediaUrl": "https://en.wikipedia.org/wiki/Song_dynasty",
+        "youtubeSearchUrl": "https://www.youtube.com/results?search_query=Tang%20%26%20Song%20China%20history%20explained"
+      }
+    },
+    {
+      "id": "history:byzantine-empire",
+      "title": "Byzantine Empire",
+      "stream": "history",
+      "pillar": "Post-Classical & Medieval World",
+      "difficulty": 3,
+      "sequenceOrder": 23,
+      "summary": "The eastern Roman Empire preserved classical learning and shaped Orthodox Christianity.",
+      "whyItConnects": "It connects Roman institutions to medieval and early modern eastern Europe.",
+      "deepDive": {
+        "introduction": "Constantinople remained a center of law, theology and commerce for centuries. Byzantine scholars preserved texts that later reached western Europe.",
+        "corePrinciples": [
+          "Roman legal traditions continued in the east",
+          "Religious authority intertwined with imperial power",
+          "Trade linked continents at the Bosporus"
+        ],
+        "keyTerms": [
+          {
+            "term": "Byzantium",
+            "definition": "The eastern Roman Empire"
+          },
+          {
+            "term": "Orthodox Christianity",
+            "definition": "The eastern Christian tradition"
+          }
+        ],
+        "realWorldExample": "Byzantine legal codices preserved Roman jurisprudence for later European scholars."
+      },
+      "links": {
+        "wikipediaUrl": "https://en.wikipedia.org/wiki/Byzantine_Empire",
+        "youtubeSearchUrl": "https://www.youtube.com/results?search_query=Byzantine%20Empire%20history%20explained"
+      }
+    },
+    {
+      "id": "history:mongol-empire",
+      "title": "Mongol Empire",
+      "stream": "history",
+      "pillar": "Post-Classical & Medieval World",
+      "difficulty": 4,
+      "sequenceOrder": 24,
+      "summary": "The Mongol conquests created the largest contiguous land empire and intensified exchange.",
+      "whyItConnects": "It dramatically reconnected Eurasian networks, for better and worse.",
+      "deepDive": {
+        "introduction": "Mongol rule combined military mobility with administrative adaptation. It facilitated exchange while also carrying devastating violence.",
+        "corePrinciples": [
+          "Mobile cavalry enabled rapid conquest",
+          "Conquest reshaped trade corridors",
+          "Local administration adapted to diverse peoples"
+        ],
+        "keyTerms": [
+          {
+            "term": "Pax Mongolica",
+            "definition": "A period of relative stability across Eurasia"
+          },
+          {
+            "term": "Khan",
+            "definition": "A Mongol ruler"
+          }
+        ],
+        "realWorldExample": "The Yam relay system moved messages and officials across enormous distances."
+      },
+      "links": {
+        "wikipediaUrl": "https://en.wikipedia.org/wiki/Mongol_Empire",
+        "youtubeSearchUrl": "https://www.youtube.com/results?search_query=Mongol%20Empire%20history%20explained"
+      }
+    },
+    {
+      "id": "history:medieval-universities",
+      "title": "Medieval Universities",
+      "stream": "history",
+      "pillar": "Post-Classical & Medieval World",
+      "difficulty": 3,
+      "sequenceOrder": 25,
+      "summary": "Formal universities emerged in medieval Europe as centers of law, theology and medicine.",
+      "whyItConnects": "It traces the institutional ancestry of modern scholarship.",
+      "deepDive": {
+        "introduction": "Universities grew from cathedral schools and guilds of masters. They created stable institutions for teaching, degrees and intellectual debate.",
+        "corePrinciples": [
+          "Corporate privileges protected scholars",
+          "Curriculum organized around recognized authorities",
+          "Debate trained rigorous argument"
+        ],
+        "keyTerms": [
+          {
+            "term": "Scholasticism",
+            "definition": "A method of rigorous dialectical reasoning"
+          },
+          {
+            "term": "Faculty",
+            "definition": "A guild-like body of teachers"
+          }
+        ],
+        "realWorldExample": "The University of Bologna became a center for the study of Roman law."
+      },
+      "links": {
+        "wikipediaUrl": "https://en.wikipedia.org/wiki/Medieval_university",
+        "youtubeSearchUrl": "https://www.youtube.com/results?search_query=Medieval%20Universities%20history%20explained"
+      }
+    },
+    {
+      "id": "history:renaissance",
+      "title": "Renaissance",
+      "stream": "history",
+      "pillar": "Early Modern Era",
+      "difficulty": 3,
+      "sequenceOrder": 26,
+      "summary": "A revival of classical learning reshaped art, literature and ideas about human potential.",
+      "whyItConnects": "It marks a transition toward early modern intellectual culture.",
+      "deepDive": {
+        "introduction": "The Renaissance revived classical texts while producing new artistic and literary forms. Patronage and city wealth shaped what could be created.",
+        "corePrinciples": [
+          "Humanism centered human experience and texts",
+          "Patronage shaped artistic production",
+          "New techniques changed visual representation"
+        ],
+        "keyTerms": [
+          {
+            "term": "Humanism",
+            "definition": "A scholarly focus on classical learning"
+          },
+          {
+            "term": "Perspective",
+            "definition": "A technique for depicting depth"
+          }
+        ],
+        "realWorldExample": "Florentine merchants funded works that combined classical themes with innovative perspective."
+      },
+      "media": {
+        "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Birth_of_Venus.jpg?width=960",
+        "caption": "A Renaissance painting by Botticelli",
+        "alt": "Renaissance painting of Venus"
+      },
+      "links": {
+        "wikipediaUrl": "https://en.wikipedia.org/wiki/Renaissance",
+        "youtubeSearchUrl": "https://www.youtube.com/results?search_query=Renaissance%20history%20explained"
+      }
+    },
+    {
+      "id": "history:age-of-discovery",
+      "title": "Age of Discovery",
+      "stream": "history",
+      "pillar": "Early Modern Era",
+      "difficulty": 3,
+      "sequenceOrder": 27,
+      "summary": "European maritime expansion connected continents through exploration, conquest and exchange.",
+      "whyItConnects": "It explains the emergence of truly global networks.",
+      "deepDive": {
+        "introduction": "Improved navigation and state-backed voyages expanded European reach. The consequences included colonization, demographic catastrophe and new global trade.",
+        "corePrinciples": [
+          "Maritime technology enabled long voyages",
+          "Competition drove state sponsorship",
+          "Exchange had unequal and often violent effects"
+        ],
+        "keyTerms": [
+          {
+            "term": "Columbian Exchange",
+            "definition": "Transfer of peoples, plants and diseases"
+          },
+          {
+            "term": "Navigation",
+            "definition": "The practice of determining position at sea"
+          }
+        ],
+        "realWorldExample": "The transfer of potatoes to Europe altered diets and population growth over subsequent centuries."
+      },
+      "links": {
+        "wikipediaUrl": "https://en.wikipedia.org/wiki/Age_of_Discovery",
+        "youtubeSearchUrl": "https://www.youtube.com/results?search_query=Age%20of%20Discovery%20history%20explained"
+      }
+    },
+    {
+      "id": "history:scientific-revolution",
+      "title": "Scientific Revolution",
+      "stream": "history",
+      "pillar": "Early Modern Era",
+      "difficulty": 4,
+      "sequenceOrder": 28,
+      "summary": "New methods and instruments transformed explanations of nature in early modern Europe.",
+      "whyItConnects": "It links intellectual history to the later authority of science.",
+      "deepDive": {
+        "introduction": "Thinkers such as Copernicus, Galileo and Newton reorganized knowledge about motion and the cosmos. Instruments and mathematics were central to this shift.",
+        "corePrinciples": [
+          "Observation and measurement gained authority",
+          "Mathematical models replaced qualitative accounts",
+          "Institutions gradually stabilized new methods"
+        ],
+        "keyTerms": [
+          {
+            "term": "Heliocentrism",
+            "definition": "A model with the sun at the center"
+          },
+          {
+            "term": "Empiricism",
+            "definition": "Knowledge based on observation"
+          }
+        ],
+        "realWorldExample": "Telescopic observations challenged older cosmological assumptions and supported new models."
+      },
+      "media": {
+        "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Galileo_telescope.jpg?width=960",
+        "caption": "Galileo’s telescope",
+        "alt": "Replica of Galileo’s telescope"
+      },
+      "links": {
+        "wikipediaUrl": "https://en.wikipedia.org/wiki/Scientific_Revolution",
+        "youtubeSearchUrl": "https://www.youtube.com/results?search_query=Scientific%20Revolution%20history%20explained"
+      }
+    },
+    {
+      "id": "history:reformation",
+      "title": "Protestant Reformation",
+      "stream": "history",
+      "pillar": "Early Modern Era",
+      "difficulty": 3,
+      "sequenceOrder": 29,
+      "summary": "Religious reform divided western Christianity and reshaped politics and literacy.",
+      "whyItConnects": "It shows how religious dispute transforms institutions and states.",
+      "deepDive": {
+        "introduction": "The Reformation challenged church authority and produced new denominations. Printing amplified Debate and rulers used religious change to consolidate power.",
+        "corePrinciples": [
+          "Printing accelerated the spread of ideas",
+          "Religious authority became contested",
+          "States used reform to strengthen autonomy"
+        ],
+        "keyTerms": [
+          {
+            "term": "Indulgences",
+            "definition": "Church grants claimed to reduce penance"
+          },
+          {
+            "term": "Denomination",
+            "definition": "A distinct religious organization"
+          }
+        ],
+        "realWorldExample": "Luther’s theses spread rapidly because printed pamphlets could circulate across cities."
+      },
+      "links": {
+        "wikipediaUrl": "https://en.wikipedia.org/wiki/Protestant_Reformation",
+        "youtubeSearchUrl": "https://www.youtube.com/results?search_query=Protestant%20Reformation%20history%20explained"
+      }
+    },
+    {
+      "id": "history:absolutism-and-statehood",
+      "title": "Absolutism & Statehood",
+      "stream": "history",
+      "pillar": "Early Modern Era",
+      "difficulty": 3,
+      "sequenceOrder": 30,
+      "summary": "Centralized monarchies built standing armies, bureaucracies and territorial states.",
+      "whyItConnects": "It explains the rise of the modern state before mass politics.",
+      "deepDive": {
+        "introduction": "Early modern rulers sought to concentrate authority. Warfare and finance drove the growth of administrative institutions.",
+        "corePrinciples": [
+          "Standing armies required regular taxation",
+          "Bureaucracy extended royal authority",
+          "Sovereignty became a explicit political concept"
+        ],
+        "keyTerms": [
+          {
+            "term": "Absolutism",
+            "definition": "Rule by a monarch with unchecked authority"
+          },
+          {
+            "term": "Sovereignty",
+            "definition": "Supreme authority within a territory"
+          }
+        ],
+        "realWorldExample": "France under Louis XIV used court culture and administration to centralize power."
+      },
+      "links": {
+        "wikipediaUrl": "https://en.wikipedia.org/wiki/Absolute_monarchy",
+        "youtubeSearchUrl": "https://www.youtube.com/results?search_query=Absolutism%20%26%20Statehood%20history%20explained"
+      }
+    },
+    {
+      "id": "history:industrial-revolution",
+      "title": "Industrial Revolution",
+      "stream": "history",
+      "pillar": "Modern & Contemporary History",
+      "difficulty": 3,
+      "sequenceOrder": 31,
+      "summary": "Mechanized production and fossil fuels transformed work, cities and global power.",
+      "whyItConnects": "It is the central rupture behind modern economic and social history.",
+      "deepDive": {
+        "introduction": "Industrialization began in Britain and spread unevenly. Factories, steam power and wage labor reshaped daily life and global trade.",
+        "corePrinciples": [
+          "Mechanization increased output per worker",
+          "Coal and steam enabled new energy regimes",
+          "Urbanization created new social problems"
+        ],
+        "keyTerms": [
+          {
+            "term": "Industrialization",
+            "definition": "Shift to machine-based manufacturing"
+          },
+          {
+            "term": "Proletariat",
+            "definition": "The wage-earning working class"
+          }
+        ],
+        "realWorldExample": "Textile mills concentrated workers around machines, changing family labor patterns and city growth."
+      },
+      "media": {
+        "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Industrial_Revolution.jpg?width=960",
+        "caption": "Industrial machinery in a factory",
+        "alt": "Illustration of early industrial machinery"
+      },
+      "links": {
+        "wikipediaUrl": "https://en.wikipedia.org/wiki/Industrial_Revolution",
+        "youtubeSearchUrl": "https://www.youtube.com/results?search_query=Industrial%20Revolution%20history%20explained"
+      }
+    },
+    {
+      "id": "history:french-revolution",
+      "title": "French Revolution",
+      "stream": "history",
+      "pillar": "Modern & Contemporary History",
+      "difficulty": 4,
+      "sequenceOrder": 32,
+      "summary": "Revolutionary upheaval in France reorganized citizenship, sovereignty and political conflict.",
+      "whyItConnects": "It created a template and a warning for modern political movements.",
+      "deepDive": {
+        "introduction": "The French Revolution combined fiscal crisis, popular mobilization and ideological conflict. Its outcomes reshaped Europe and political vocabulary.",
+        "corePrinciples": [
+          "Popular sovereignty challenged dynastic rule",
+          "Revolutionary coalitions shifted over time",
+          "War accelerated domestic transformation"
+        ],
+        "keyTerms": [
+          {
+            "term": "Sovereignty",
+            "definition": "Authority vested in the people or state"
+          },
+          {
+            "term": "Reign of Terror",
+            "definition": "A period of intense political repression"
+          }
+        ],
+        "realWorldExample": "The Declaration of the Rights of Man articulated universal claims while excluding many groups in practice."
+      },
+      "links": {
+        "wikipediaUrl": "https://en.wikipedia.org/wiki/French_Revolution",
+        "youtubeSearchUrl": "https://www.youtube.com/results?search_query=French%20Revolution%20history%20explained"
+      }
+    },
+    {
+      "id": "history:world-war-i",
+      "title": "World War I",
+      "stream": "history",
+      "pillar": "Modern & Contemporary History",
+      "difficulty": 4,
+      "sequenceOrder": 33,
+      "summary": "A global conflict of industrial warfare that collapsed empires and redrew borders.",
+      "whyItConnects": "It explains the origins of many twentieth-century political conflicts.",
+      "deepDive": {
+        "introduction": "The First World War combined alliance systems, imperial rivalry and industrialized killing. Its consequences destabilized old orders.",
+        "corePrinciples": [
+          "Alliance systems escalated a local crisis",
+          "Industrial warfare changed the scale of destruction",
+          "Total war mobilized civilian economies"
+        ],
+        "keyTerms": [
+          {
+            "term": "Total war",
+            "definition": "Mobilization of all societal resources"
+          },
+          {
+            "term": "Trench warfare",
+            "definition": "A dominant form of static combat"
+          }
+        ],
+        "realWorldExample": "The assassination at Sarajevo triggered a chain of declarations among interconnected alliances."
+      },
+      "links": {
+        "wikipediaUrl": "https://en.wikipedia.org/wiki/World_War_I",
+        "youtubeSearchUrl": "https://www.youtube.com/results?search_query=World%20War%20I%20history%20explained"
+      }
+    },
+    {
+      "id": "history:world-war-ii",
+      "title": "World War II",
+      "stream": "history",
+      "pillar": "Modern & Contemporary History",
+      "difficulty": 4,
+      "sequenceOrder": 34,
+      "summary": "A second global war combined ideological conflict, mass mobilization and genocide.",
+      "whyItConnects": "It established the postwar order and modern human rights framework.",
+      "deepDive": {
+        "introduction": "The Second World War spread across continents and oceans, involving civilians on an unprecedented scale. Its outcome created new institutions and rivalries.",
+        "corePrinciples": [
+          "Ideological conflict shaped wartime aims",
+          "Economic production decided prolonged campaigns",
+          "Genocide revealed the extremes of state power"
+        ],
+        "keyTerms": [
+          {
+            "term": "Blitzkrieg",
+            "definition": "A rapid, coordinated offensive strategy"
+          },
+          {
+            "term": "Holocaust",
+            "definition": "The Nazi genocide of European Jews"
+          }
+        ],
+        "realWorldExample": "Industrial output and logistical capacity determined whether fronts could be sustained."
+      },
+      "media": {
+        "url": "https://commons.wikimedia.org/wiki/Special:FilePath/WWII_map.jpg?width=960",
+        "caption": "Map of wartime alliances",
+        "alt": "Map of World War II theaters"
+      },
+      "links": {
+        "wikipediaUrl": "https://en.wikipedia.org/wiki/World_War_II",
+        "youtubeSearchUrl": "https://www.youtube.com/results?search_query=World%20War%20II%20history%20explained"
+      }
+    },
+    {
+      "id": "history:cold-war",
+      "title": "Cold War",
+      "stream": "history",
+      "pillar": "Modern & Contemporary History",
+      "difficulty": 4,
+      "sequenceOrder": 35,
+      "summary": "A decades-long rivalry between superpowers shaped alliances, conflicts and propaganda.",
+      "whyItConnects": "It explains the geopolitical structure of the late twentieth century.",
+      "deepDive": {
+        "introduction": "The Cold War was a conflict of competing systems fought through proxies, arms races and ideology. It shaped independence movements and regional wars.",
+        "corePrinciples": [
+          "Deterrence shaped strategic behavior",
+          "Proxy conflicts avoided direct superpower war",
+          "Ideology framed global competition"
+        ],
+        "keyTerms": [
+          {
+            "term": "Deterrence",
+            "definition": "Preventing attack through threat of retaliation"
+          },
+          {
+            "term": "Proxy war",
+            "definition": "Conflict fought through allied forces"
+          }
+        ],
+        "realWorldExample": "The Cuban Missile Crisis brought nuclear brinkmanship to a dangerous peak."
+      },
+      "media": {
+        "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Cold_War_map.jpg?width=960",
+        "caption": "Cold War alliance blocs",
+        "alt": "Map of Cold War alignments"
+      },
+      "links": {
+        "wikipediaUrl": "https://en.wikipedia.org/wiki/Cold_War",
+        "youtubeSearchUrl": "https://www.youtube.com/results?search_query=Cold%20War%20history%20explained"
+      }
+    },
+    {
+      "id": "history:decolonization",
+      "title": "Decolonization",
+      "stream": "history",
+      "pillar": "Modern & Contemporary History",
+      "difficulty": 4,
+      "sequenceOrder": 36,
+      "summary": "Colonial empires dissolved as newly independent states renegotiated power and identity.",
+      "whyItConnects": "It connects imperial history to contemporary global inequalities.",
+      "deepDive": {
+        "introduction": "Decolonization unfolded through negotiation, reform and armed struggle. Political independence did not automatically end economic dependence.",
+        "corePrinciples": [
+          "Nationalist movements built new political subjects",
+          "Colonial borders shaped later conflicts",
+          "Economic structures often persisted after independence"
+        ],
+        "keyTerms": [
+          {
+            "term": "Nationalism",
+            "definition": "Identification with an independent nation"
+          },
+          {
+            "term": "Neocolonialism",
+            "definition": "Continued indirect influence after independence"
+          }
+        ],
+        "realWorldExample": "Many new states retained export economies designed under colonial rule."
+      },
+      "links": {
+        "wikipediaUrl": "https://en.wikipedia.org/wiki/Decolonization",
+        "youtubeSearchUrl": "https://www.youtube.com/results?search_query=Decolonization%20history%20explained"
+      }
+    },
+    {
+      "id": "history:globalization",
+      "title": "Globalization",
+      "stream": "history",
+      "pillar": "Modern & Contemporary History",
+      "difficulty": 4,
+      "sequenceOrder": 37,
+      "summary": "Increasing integration of markets, communication and institutions links distant societies.",
+      "whyItConnects": "It extends historical exchange networks into the contemporary world.",
+      "deepDive": {
+        "introduction": "Globalization intensifies flows of goods, capital, people and information. It produces both convergence and new forms of inequality.",
+        "corePrinciples": [
+          "Digital networks accelerate cultural exchange",
+          "Supply chains distribute production globally",
+          "Governance struggles to keep pace with markets"
+        ],
+        "keyTerms": [
+          {
+            "term": "Supply chain",
+            "definition": "A network linking production stages"
+          },
+          {
+            "term": "Global governance",
+            "definition": "Institutions coordinating cross-border issues"
+          }
+        ],
+        "realWorldExample": "A single product may be designed, sourced, assembled and sold across several continents."
+      },
+      "links": {
+        "wikipediaUrl": "https://en.wikipedia.org/wiki/Globalization",
+        "youtubeSearchUrl": "https://www.youtube.com/results?search_query=Globalization%20history%20explained"
+      }
+    },
+    {
+      "id": "history:economic-history",
+      "title": "Economic History",
+      "stream": "history",
+      "pillar": "Thematic History",
+      "difficulty": 4,
+      "sequenceOrder": 38,
+      "summary": "Economic history studies production, exchange and distribution across long time spans.",
+      "whyItConnects": "It supplies a thematic lens on the material constraints of historical change.",
+      "deepDive": {
+        "introduction": "Economic historians combine records with theory to explain growth, crisis and inequality. They ask how institutions shape incentives over time.",
+        "corePrinciples": [
+          "Institutions affect long-run growth",
+          "Markets are socially and politically constructed",
+          "Crises reveal hidden vulnerabilities"
+        ],
+        "keyTerms": [
+          {
+            "term": "Gross domestic product",
+            "definition": "A measure of economic output"
+          },
+          {
+            "term": "Institution",
+            "definition": "A durable rule or organization"
+          }
+        ],
+        "realWorldExample": "Property rights and contract enforcement help explain why some regions attracted sustained investment."
+      },
+      "links": {
+        "wikipediaUrl": "https://en.wikipedia.org/wiki/Economic_history",
+        "youtubeSearchUrl": "https://www.youtube.com/results?search_query=Economic%20History%20history%20explained"
+      }
+    },
+    {
+      "id": "history:intellectual-history",
+      "title": "Intellectual History",
+      "stream": "history",
+      "pillar": "Thematic History",
+      "difficulty": 4,
+      "sequenceOrder": 39,
+      "summary": "Intellectual history traces ideas, arguments and vocabularies as they change over time.",
+      "whyItConnects": "It connects concepts to the social settings that make them meaningful.",
+      "deepDive": {
+        "introduction": "Ideas have histories. Intellectual historians track how concepts travel, mutate and acquire authority in different institutional contexts.",
+        "corePrinciples": [
+          "Concepts change meaning across contexts",
+          "Ideas circulate through institutions and media",
+          "Texts are read alongside their controversies"
+        ],
+        "keyTerms": [
+          {
+            "term": "Conceptual history",
+            "definition": "Study of how concepts change"
+          },
+          {
+            "term": "Canon",
+            "definition": "An accepted body of influential texts"
+          }
+        ],
+        "realWorldExample": "The meaning of liberty shifted as it was claimed by different political movements."
+      },
+      "links": {
+        "wikipediaUrl": "https://en.wikipedia.org/wiki/Intellectual_history",
+        "youtubeSearchUrl": "https://www.youtube.com/results?search_query=Intellectual%20History%20history%20explained"
+      }
+    },
+    {
+      "id": "history:historical-memory",
+      "title": "Historical Memory",
+      "stream": "history",
+      "pillar": "Thematic History",
+      "difficulty": 4,
+      "sequenceOrder": 40,
+      "summary": "Societies remember the past through monuments, rituals, education and public narrative.",
+      "whyItConnects": "It links historiography to identity and politics in the present.",
+      "deepDive": {
+        "introduction": "Collective memory is selective and contested. Public commemorations express present-day commitments as much as they recover the past.",
+        "corePrinciples": [
+          "Memory is selective and contested",
+          "Monuments encode political values",
+          "Archives shape what can be remembered"
+        ],
+        "keyTerms": [
+          {
+            "term": "Collective memory",
+            "definition": "Shared representations of the past"
+          },
+          {
+            "term": "Commemoration",
+            "definition": "Public acts of remembrance"
+          }
+        ],
+        "realWorldExample": "Debates over statues reveal competing interpretations of the same historical figure."
+      },
+      "links": {
+        "wikipediaUrl": "https://en.wikipedia.org/wiki/Collective_memory",
+        "youtubeSearchUrl": "https://www.youtube.com/results?search_query=Historical%20Memory%20history%20explained"
+      }
+    }
+  ],
+  "edges": [
+    {
+      "id": "history-dd-spine-1",
+      "source": "history:historiography",
+      "target": "history:primary-sources",
+      "kind": "prerequisite_of"
+    },
+    {
+      "id": "history-dd-spine-2",
+      "source": "history:primary-sources",
+      "target": "history:archaeology",
+      "kind": "prerequisite_of"
+    },
+    {
+      "id": "history-dd-spine-3",
+      "source": "history:archaeology",
+      "target": "history:chronology-and-calendars",
+      "kind": "prerequisite_of"
+    },
+    {
+      "id": "history-dd-spine-4",
+      "source": "history:chronology-and-calendars",
+      "target": "history:source-criticism",
+      "kind": "prerequisite_of"
+    },
+    {
+      "id": "history-dd-spine-5",
+      "source": "history:source-criticism",
+      "target": "history:paleolithic-foragers",
+      "kind": "prerequisite_of"
+    },
+    {
+      "id": "history-dd-spine-6",
+      "source": "history:paleolithic-foragers",
+      "target": "history:neolithic-revolution",
+      "kind": "prerequisite_of"
+    },
+    {
+      "id": "history-dd-spine-7",
+      "source": "history:neolithic-revolution",
+      "target": "history:agriculture-and-settlement",
+      "kind": "prerequisite_of"
+    },
+    {
+      "id": "history-dd-spine-8",
+      "source": "history:agriculture-and-settlement",
+      "target": "history:early-metalworking",
+      "kind": "prerequisite_of"
+    },
+    {
+      "id": "history-dd-spine-9",
+      "source": "history:early-metalworking",
+      "target": "history:written-record-origins",
+      "kind": "prerequisite_of"
+    },
+    {
+      "id": "history-dd-spine-10",
+      "source": "history:written-record-origins",
+      "target": "history:mesopotamia",
+      "kind": "prerequisite_of"
+    },
+    {
+      "id": "history-dd-spine-11",
+      "source": "history:mesopotamia",
+      "target": "history:ancient-egypt",
+      "kind": "prerequisite_of"
+    },
+    {
+      "id": "history-dd-spine-12",
+      "source": "history:ancient-egypt",
+      "target": "history:indus-valley",
+      "kind": "prerequisite_of"
+    },
+    {
+      "id": "history-dd-spine-13",
+      "source": "history:indus-valley",
+      "target": "history:classical-greece",
+      "kind": "prerequisite_of"
+    },
+    {
+      "id": "history-dd-spine-14",
+      "source": "history:classical-greece",
+      "target": "history:roman-empire",
+      "kind": "prerequisite_of"
+    },
+    {
+      "id": "history-dd-spine-15",
+      "source": "history:roman-empire",
+      "target": "history:hellenistic-world",
+      "kind": "prerequisite_of"
+    },
+    {
+      "id": "history-dd-spine-16",
+      "source": "history:hellenistic-world",
+      "target": "history:ancient-trade-routes",
+      "kind": "prerequisite_of"
+    },
+    {
+      "id": "history-dd-spine-17",
+      "source": "history:ancient-trade-routes",
+      "target": "history:classical-philosophy",
+      "kind": "prerequisite_of"
+    },
+    {
+      "id": "history-dd-spine-18",
+      "source": "history:classical-philosophy",
+      "target": "history:silk-road",
+      "kind": "prerequisite_of"
+    },
+    {
+      "id": "history-dd-spine-19",
+      "source": "history:silk-road",
+      "target": "history:islamic-golden-age",
+      "kind": "prerequisite_of"
+    },
+    {
+      "id": "history-dd-spine-20",
+      "source": "history:islamic-golden-age",
+      "target": "history:feudal-europe",
+      "kind": "prerequisite_of"
+    },
+    {
+      "id": "history-dd-spine-21",
+      "source": "history:feudal-europe",
+      "target": "history:tang-song-china",
+      "kind": "prerequisite_of"
+    },
+    {
+      "id": "history-dd-spine-22",
+      "source": "history:tang-song-china",
+      "target": "history:byzantine-empire",
+      "kind": "prerequisite_of"
+    },
+    {
+      "id": "history-dd-spine-23",
+      "source": "history:byzantine-empire",
+      "target": "history:mongol-empire",
+      "kind": "prerequisite_of"
+    },
+    {
+      "id": "history-dd-spine-24",
+      "source": "history:mongol-empire",
+      "target": "history:medieval-universities",
+      "kind": "prerequisite_of"
+    },
+    {
+      "id": "history-dd-spine-25",
+      "source": "history:medieval-universities",
+      "target": "history:renaissance",
+      "kind": "prerequisite_of"
+    },
+    {
+      "id": "history-dd-spine-26",
+      "source": "history:renaissance",
+      "target": "history:age-of-discovery",
+      "kind": "prerequisite_of"
+    },
+    {
+      "id": "history-dd-spine-27",
+      "source": "history:age-of-discovery",
+      "target": "history:scientific-revolution",
+      "kind": "prerequisite_of"
+    },
+    {
+      "id": "history-dd-spine-28",
+      "source": "history:scientific-revolution",
+      "target": "history:reformation",
+      "kind": "prerequisite_of"
+    },
+    {
+      "id": "history-dd-spine-29",
+      "source": "history:reformation",
+      "target": "history:absolutism-and-statehood",
+      "kind": "prerequisite_of"
+    },
+    {
+      "id": "history-dd-spine-30",
+      "source": "history:absolutism-and-statehood",
+      "target": "history:industrial-revolution",
+      "kind": "prerequisite_of"
+    },
+    {
+      "id": "history-dd-spine-31",
+      "source": "history:industrial-revolution",
+      "target": "history:french-revolution",
+      "kind": "prerequisite_of"
+    },
+    {
+      "id": "history-dd-spine-32",
+      "source": "history:french-revolution",
+      "target": "history:world-war-i",
+      "kind": "prerequisite_of"
+    },
+    {
+      "id": "history-dd-spine-33",
+      "source": "history:world-war-i",
+      "target": "history:world-war-ii",
+      "kind": "prerequisite_of"
+    },
+    {
+      "id": "history-dd-spine-34",
+      "source": "history:world-war-ii",
+      "target": "history:cold-war",
+      "kind": "prerequisite_of"
+    },
+    {
+      "id": "history-dd-spine-35",
+      "source": "history:cold-war",
+      "target": "history:decolonization",
+      "kind": "prerequisite_of"
+    },
+    {
+      "id": "history-dd-spine-36",
+      "source": "history:decolonization",
+      "target": "history:globalization",
+      "kind": "prerequisite_of"
+    },
+    {
+      "id": "history-dd-spine-37",
+      "source": "history:globalization",
+      "target": "history:economic-history",
+      "kind": "prerequisite_of"
+    },
+    {
+      "id": "history-dd-spine-38",
+      "source": "history:economic-history",
+      "target": "history:intellectual-history",
+      "kind": "prerequisite_of"
+    },
+    {
+      "id": "history-dd-spine-39",
+      "source": "history:intellectual-history",
+      "target": "history:historical-memory",
+      "kind": "prerequisite_of"
+    },
+    {
+      "id": "history-dd-extra-1",
+      "source": "history:source-criticism",
+      "target": "history:archaeology",
+      "kind": "application_of"
+    },
+    {
+      "id": "history-dd-extra-2",
+      "source": "history:neolithic-revolution",
+      "target": "history:agriculture-and-settlement",
+      "kind": "derived_from"
+    },
+    {
+      "id": "history-dd-extra-3",
+      "source": "history:early-metalworking",
+      "target": "history:mesopotamia",
+      "kind": "application_of"
+    },
+    {
+      "id": "history-dd-extra-4",
+      "source": "history:written-record-origins",
+      "target": "history:mesopotamia",
+      "kind": "prerequisite_of"
+    },
+    {
+      "id": "history-dd-extra-5",
+      "source": "history:classical-greece",
+      "target": "history:hellenistic-world",
+      "kind": "prerequisite_of"
+    },
+    {
+      "id": "history-dd-extra-6",
+      "source": "history:roman-empire",
+      "target": "history:byzantine-empire",
+      "kind": "derived_from"
+    },
+    {
+      "id": "history-dd-extra-7",
+      "source": "history:silk-road",
+      "target": "history:islamic-golden-age",
+      "kind": "application_of"
+    },
+    {
+      "id": "history-dd-extra-8",
+      "source": "history:islamic-golden-age",
+      "target": "history:scientific-revolution",
+      "kind": "derived_from"
+    },
+    {
+      "id": "history-dd-extra-9",
+      "source": "history:medieval-universities",
+      "target": "history:renaissance",
+      "kind": "prerequisite_of"
+    },
+    {
+      "id": "history-dd-extra-10",
+      "source": "history:industrial-revolution",
+      "target": "history:economic-history",
+      "kind": "application_of"
+    },
+    {
+      "id": "history-dd-extra-11",
+      "source": "history:world-war-ii",
+      "target": "history:historical-memory",
+      "kind": "derived_from"
+    },
+    {
+      "id": "history-dd-extra-12",
+      "source": "history:decolonization",
+      "target": "history:globalization",
+      "kind": "related_to"
+    },
+    {
+      "id": "history-dd-extra-13",
+      "source": "history:intellectual-history",
+      "target": "history:historical-memory",
+      "kind": "related_to"
+    }
+  ]
+}

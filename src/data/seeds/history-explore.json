@@ -1,0 +1,1325 @@
+{
+  "stream": "history",
+  "mode": "explore",
+  "title": "History · Explore",
+  "description": "A web of history connected to economics, geopolitics, science, medicine, memory and culture.",
+  "entryNodeId": "history:geopolitics",
+  "pillars": [
+    "Cross-Disciplinary Bridges",
+    "Thematic Lenses",
+    "Global Encounters"
+  ],
+  "nodes": [
+    {
+      "id": "history:geopolitics",
+      "title": "Geopolitics",
+      "stream": "history",
+      "pillar": "Cross-Disciplinary Bridges",
+      "difficulty": 4,
+      "summary": "Geography, resources and strategy shape the long-term behavior of states.",
+      "whyItConnects": "It connects historical borders to present-day conflicts and alliances.",
+      "deepDive": {
+        "introduction": "Geopolitical analysis reads politics through space and resources. Mountains, rivers and sea lanes create enduring constraints on power.",
+        "corePrinciples": [
+          "Geography shapes strategic options",
+          "Control of routes creates leverage"
+        ],
+        "keyTerms": [
+          {
+            "term": "Heartland",
+            "definition": "A strategically central interior region"
+          },
+          {
+            "term": "Chokepoint",
+            "definition": "A narrow passage controlling movement"
+          }
+        ],
+        "realWorldExample": "Control of the Bosporus gives influence over traffic between the Black Sea and the Mediterranean."
+      },
+      "media": {
+        "url": "https://commons.wikimedia.org/wiki/Special:FilePath/World_map.jpg?width=960",
+        "caption": "A map of global regions",
+        "alt": "World map used in geopolitical analysis"
+      },
+      "links": {
+        "wikipediaUrl": "https://en.wikipedia.org/wiki/Geopolitics",
+        "youtubeSearchUrl": "https://www.youtube.com/results?search_query=Geopolitics%20history%20explained"
+      }
+    },
+    {
+      "id": "history:behavioral-economics",
+      "title": "Behavioral Economics in History",
+      "stream": "history",
+      "pillar": "Cross-Disciplinary Bridges",
+      "difficulty": 3,
+      "summary": "Historical markets can be read through the same biases that shape modern decisions.",
+      "whyItConnects": "It connects psychological research to past economic behavior.",
+      "deepDive": {
+        "introduction": "Historical actors were not perfectly rational calculators. Framing, herd behavior and trust shaped past financial decisions.",
+        "corePrinciples": [
+          "Speculative booms reflect social contagion",
+          "Institutions shape which biases matter"
+        ],
+        "keyTerms": [
+          {
+            "term": "Speculation",
+            "definition": "Risky investment based on anticipated price moves"
+          },
+          {
+            "term": "Financial bubble",
+            "definition": "Prices far from underlying value"
+          }
+        ],
+        "realWorldExample": "The tulip mania of the 1630s shows how social expectations can detach prices from use."
+      },
+      "links": {
+        "wikipediaUrl": "https://en.wikipedia.org/wiki/Behavioral_economics",
+        "youtubeSearchUrl": "https://www.youtube.com/results?search_query=Behavioral%20Economics%20in%20History%20history%20explained"
+      }
+    },
+    {
+      "id": "history:history-of-science",
+      "title": "History of Science",
+      "stream": "history",
+      "pillar": "Cross-Disciplinary Bridges",
+      "difficulty": 4,
+      "summary": "Scientific ideas develop through instruments, institutions and changing standards of proof.",
+      "whyItConnects": "It connects intellectual history to the practices of modern research.",
+      "deepDive": {
+        "introduction": "Science has a history of methods as well as discoveries. Instruments, funding and communication networks determine what can be known.",
+        "corePrinciples": [
+          "Institutions stabilize methods",
+          "Instruments expand what can be observed"
+        ],
+        "keyTerms": [
+          {
+            "term": "Paradigm",
+            "definition": "A shared framework for research"
+          },
+          {
+            "term": "Instrumentation",
+            "definition": "Tools that extend observation"
+          }
+        ],
+        "realWorldExample": "The telescope turned astronomy into a discipline of increasingly precise measurement."
+      },
+      "links": {
+        "wikipediaUrl": "https://en.wikipedia.org/wiki/History_of_science",
+        "youtubeSearchUrl": "https://www.youtube.com/results?search_query=History%20of%20Science%20history%20explained"
+      }
+    },
+    {
+      "id": "history:environmental-history",
+      "title": "Environmental History",
+      "stream": "history",
+      "pillar": "Thematic Lenses",
+      "difficulty": 4,
+      "summary": "Human societies and environments co-evolve through climate, land use and resource choices.",
+      "whyItConnects": "It reframes historical change as ecological as well as political.",
+      "deepDive": {
+        "introduction": "Environmental history studies how people alter ecosystems and how those alterations feed back into society. Climate is an active historical agent.",
+        "corePrinciples": [
+          "Land use transforms landscapes",
+          "Climate shocks stress institutions"
+        ],
+        "keyTerms": [
+          {
+            "term": "Anthropocene",
+            "definition": "An era defined by human impact"
+          },
+          {
+            "term": "Ecological feedback",
+            "definition": "A return effect from environmental change"
+          }
+        ],
+        "realWorldExample": "Deforestation around ancient cities contributed to soil loss and shifting settlement patterns."
+      },
+      "media": {
+        "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Deforestation.jpg?width=960",
+        "caption": "A cleared forest landscape",
+        "alt": "Photograph of deforestation"
+      },
+      "links": {
+        "wikipediaUrl": "https://en.wikipedia.org/wiki/Environmental_history",
+        "youtubeSearchUrl": "https://www.youtube.com/results?search_query=Environmental%20History%20history%20explained"
+      }
+    },
+    {
+      "id": "history:urbanization",
+      "title": "Urbanization",
+      "stream": "history",
+      "pillar": "Thematic Lenses",
+      "difficulty": 3,
+      "summary": "Cities concentrate people, innovation, inequality and political pressure.",
+      "whyItConnects": "It links agricultural surplus to modern social problems.",
+      "deepDive": {
+        "introduction": "Cities are engines of exchange and innovation but also of crowding and hierarchy. Their histories reveal how societies organize density.",
+        "corePrinciples": [
+          "Density accelerates interaction",
+          "Infrastructure determines urban capacity"
+        ],
+        "keyTerms": [
+          {
+            "term": "Urbanization",
+            "definition": "Growth of cities and urban populations"
+          },
+          {
+            "term": "Sanitation",
+            "definition": "Systems protecting public health"
+          }
+        ],
+        "realWorldExample": "Nineteenth-century London required new sewer systems as population density outstripped older infrastructure."
+      },
+      "media": {
+        "url": "https://commons.wikimedia.org/wiki/Special:FilePath/City_skyline.jpg?width=960",
+        "caption": "A dense urban skyline",
+        "alt": "Photograph of a modern city"
+      },
+      "links": {
+        "wikipediaUrl": "https://en.wikipedia.org/wiki/Urbanization",
+        "youtubeSearchUrl": "https://www.youtube.com/results?search_query=Urbanization%20history%20explained"
+      }
+    },
+    {
+      "id": "history:migration",
+      "title": "Migration",
+      "stream": "history",
+      "pillar": "Global Encounters",
+      "difficulty": 3,
+      "summary": "Movement of people reshapes labor markets, cultures and political boundaries.",
+      "whyItConnects": "It connects local events to global demographic patterns.",
+      "deepDive": {
+        "introduction": "People have always moved in search of safety, work and opportunity. Migration changes both destinations and places of origin.",
+        "corePrinciples": [
+          "Push and pull factors combine",
+          "Diasporas maintain cross-border ties"
+        ],
+        "keyTerms": [
+          {
+            "term": "Diaspora",
+            "definition": "A dispersed community with shared origins"
+          },
+          {
+            "term": "Push factor",
+            "definition": "A condition driving people away"
+          }
+        ],
+        "realWorldExample": "Labor migration after the Second World War reshaped the demographics of many European cities."
+      },
+      "links": {
+        "wikipediaUrl": "https://en.wikipedia.org/wiki/Human_migration",
+        "youtubeSearchUrl": "https://www.youtube.com/results?search_query=Migration%20history%20explained"
+      }
+    },
+    {
+      "id": "history:epidemics",
+      "title": "Epidemics & Society",
+      "stream": "history",
+      "pillar": "Thematic Lenses",
+      "difficulty": 4,
+      "summary": "Disease outbreaks expose social vulnerabilities and reshape institutions over time.",
+      "whyItConnects": "It joins medical history to economic and political change.",
+      "deepDive": {
+        "introduction": "Epidemics are biological events with social causes and consequences. Trade routes, cities and inequality shape their spread.",
+        "corePrinciples": [
+          "Connectivity spreads pathogens",
+          "Public health requires trust and organization"
+        ],
+        "keyTerms": [
+          {
+            "term": "Quarantine",
+            "definition": "Isolation to limit disease spread"
+          },
+          {
+            "term": "Mortality",
+            "definition": "The number of deaths in a population"
+          }
+        ],
+        "realWorldExample": "The Black Death altered labor markets across Europe by sharply reducing the workforce."
+      },
+      "media": {
+        "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Plague_doctor.jpg?width=960",
+        "caption": "A historical plague doctor costume",
+        "alt": "Illustration of a plague doctor"
+      },
+      "links": {
+        "wikipediaUrl": "https://en.wikipedia.org/wiki/Epidemic",
+        "youtubeSearchUrl": "https://www.youtube.com/results?search_query=Epidemics%20%26%20Society%20history%20explained"
+      }
+    },
+    {
+      "id": "history:religion-and-power",
+      "title": "Religion & Power",
+      "stream": "history",
+      "pillar": "Thematic Lenses",
+      "difficulty": 4,
+      "summary": "Religious institutions legitimise authority and mobilize communities across centuries.",
+      "whyItConnects": "It connects belief systems to state formation and conflict.",
+      "deepDive": {
+        "introduction": "Religious institutions have been among the most durable organizers of human society. They can stabilize orders or challenge them.",
+        "corePrinciples": [
+          "Legitimacy often draws on sacred authority",
+          "Religious reform can destabilize states"
+        ],
+        "keyTerms": [
+          {
+            "term": "Theocracy",
+            "definition": "Rule by religious authority"
+          },
+          {
+            "term": "Secularization",
+            "definition": "Decline of religious influence in public life"
+          }
+        ],
+        "realWorldExample": "The Protestant Reformation weakened supranational religious authority and strengthened territorial states."
+      },
+      "links": {
+        "wikipediaUrl": "https://en.wikipedia.org/wiki/Religion_and_politics",
+        "youtubeSearchUrl": "https://www.youtube.com/results?search_query=Religion%20%26%20Power%20history%20explained"
+      }
+    },
+    {
+      "id": "history:art-and-patronage",
+      "title": "Art & Patronage",
+      "stream": "history",
+      "pillar": "Thematic Lenses",
+      "difficulty": 3,
+      "summary": "Artistic production reflects the interests of patrons, institutions and audiences.",
+      "whyItConnects": "It reveals how wealth and belief shape cultural expression.",
+      "deepDive": {
+        "introduction": "Works of art are historical evidence about the people who funded and viewed them. Patronage determines which styles and subjects flourish.",
+        "corePrinciples": [
+          "Patrons shape artistic themes",
+          "Markets change what art can be produced"
+        ],
+        "keyTerms": [
+          {
+            "term": "Patronage",
+            "definition": "Financial support for an artist"
+          },
+          {
+            "term": "Iconography",
+            "definition": "The study of visual symbols"
+          }
+        ],
+        "realWorldExample": "Renaissance banking families commissioned works that displayed both piety and status."
+      },
+      "links": {
+        "wikipediaUrl": "https://en.wikipedia.org/wiki/Art_patronage",
+        "youtubeSearchUrl": "https://www.youtube.com/results?search_query=Art%20%26%20Patronage%20history%20explained"
+      }
+    },
+    {
+      "id": "history:technology-and-war",
+      "title": "Technology & War",
+      "stream": "history",
+      "pillar": "Cross-Disciplinary Bridges",
+      "difficulty": 4,
+      "summary": "Military demand drives innovation while transforming the scale of conflict.",
+      "whyItConnects": "It connects invention and state power across centuries.",
+      "deepDive": {
+        "introduction": "War has repeatedly accelerated technological change. The same innovations reshape economies and civilian life after conflicts end.",
+        "corePrinciples": [
+          "State funding accelerates development",
+          "Diffusion spreads military technology widely"
+        ],
+        "keyTerms": [
+          {
+            "term": "Dual-use technology",
+            "definition": "Technology with civilian and military uses"
+          },
+          {
+            "term": "Arms race",
+            "definition": "Competitive military buildup"
+          }
+        ],
+        "realWorldExample": "Radar developed during the Second World War later transformed civil aviation and weather forecasting."
+      },
+      "links": {
+        "wikipediaUrl": "https://en.wikipedia.org/wiki/Military_technology",
+        "youtubeSearchUrl": "https://www.youtube.com/results?search_query=Technology%20%26%20War%20history%20explained"
+      }
+    },
+    {
+      "id": "history:printing-revolution",
+      "title": "Printing Revolution",
+      "stream": "history",
+      "pillar": "Cross-Disciplinary Bridges",
+      "difficulty": 3,
+      "summary": "Movable type lowered the cost of texts and transformed religion, science and politics.",
+      "whyItConnects": "It connects technology to the spread of ideas.",
+      "deepDive": {
+        "introduction": "Printing created new possibilities for standardization and debate. It amplified reform movements and changed how knowledge was preserved.",
+        "corePrinciples": [
+          "Cheap copies broaden readership",
+          "Standardized texts reduce variation"
+        ],
+        "keyTerms": [
+          {
+            "term": "Movable type",
+            "definition": "Reusable metal characters for printing"
+          },
+          {
+            "term": "Pamphlet",
+            "definition": "A short printed work"
+          }
+        ],
+        "realWorldExample": "Martin Luther’s short works circulated widely because printers could produce them quickly."
+      },
+      "media": {
+        "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Gutenberg_Bible.jpg?width=960",
+        "caption": "A page from the Gutenberg Bible",
+        "alt": "Page of an early printed book"
+      },
+      "links": {
+        "wikipediaUrl": "https://en.wikipedia.org/wiki/Printing_press",
+        "youtubeSearchUrl": "https://www.youtube.com/results?search_query=Printing%20Revolution%20history%20explained"
+      }
+    },
+    {
+      "id": "history:colonialism",
+      "title": "Colonialism",
+      "stream": "history",
+      "pillar": "Global Encounters",
+      "difficulty": 4,
+      "summary": "Colonial rule reorganized territories, labor and cultural hierarchies.",
+      "whyItConnects": "It explains many modern borders and inequalities.",
+      "deepDive": {
+        "introduction": "Colonialism joined conquest to sustained administration and settlement. Its effects continue through institutions and demographic patterns.",
+        "corePrinciples": [
+          "Extraction shaped colonial economies",
+          "Colonial borders often ignored local realities"
+        ],
+        "keyTerms": [
+          {
+            "term": "Colonialism",
+            "definition": "Control of another territory by a foreign power"
+          },
+          {
+            "term": "Extraction",
+            "definition": "Removal of resources for outside benefit"
+          }
+        ],
+        "realWorldExample": "Cash-crop economies created dependencies that persisted long after formal independence."
+      },
+      "links": {
+        "wikipediaUrl": "https://en.wikipedia.org/wiki/Colonialism",
+        "youtubeSearchUrl": "https://www.youtube.com/results?search_query=Colonialism%20history%20explained"
+      }
+    },
+    {
+      "id": "history:slavery",
+      "title": "Slavery in History",
+      "stream": "history",
+      "pillar": "Thematic Lenses",
+      "difficulty": 4,
+      "summary": "Forced labor systems have shaped economies, law and social hierarchy across many societies.",
+      "whyItConnects": "It confronts the ethical core of economic and social history.",
+      "deepDive": {
+        "introduction": "Slavery was not a marginal institution; it was central to many ancient and early modern economies. Its legacies remain deeply contested.",
+        "corePrinciples": [
+          "Forced labor underpinned major economies",
+          "Law defined and defended slave status"
+        ],
+        "keyTerms": [
+          {
+            "term": "Chattel slavery",
+            "definition": "Ownership of a person as property"
+          },
+          {
+            "term": "Emancipation",
+            "definition": "The freeing of enslaved people"
+          }
+        ],
+        "realWorldExample": "Atlantic plantation economies linked Africa, Europe and the Americas through coerced labor."
+      },
+      "links": {
+        "wikipediaUrl": "https://en.wikipedia.org/wiki/Slavery",
+        "youtubeSearchUrl": "https://www.youtube.com/results?search_query=Slavery%20in%20History%20history%20explained"
+      }
+    },
+    {
+      "id": "history:capitalism",
+      "title": "Capitalism",
+      "stream": "history",
+      "pillar": "Thematic Lenses",
+      "difficulty": 4,
+      "summary": "Capital accumulation, wage labor and markets organize modern production.",
+      "whyItConnects": "It supplies a central concept for economic and social history.",
+      "deepDive": {
+        "introduction": "Capitalism developed gradually through trade, finance and industrialization. Its forms vary across time and place.",
+        "corePrinciples": [
+          "Capital reinvestment drives expansion",
+          "Markets depend on legal and political frameworks"
+        ],
+        "keyTerms": [
+          {
+            "term": "Capital",
+            "definition": "Wealth used to produce more wealth"
+          },
+          {
+            "term": "Wage labor",
+            "definition": "Labor sold for payment"
+          }
+        ],
+        "realWorldExample": "Industrial factories combined capital investment with a large wage-earning workforce."
+      },
+      "links": {
+        "wikipediaUrl": "https://en.wikipedia.org/wiki/Capitalism",
+        "youtubeSearchUrl": "https://www.youtube.com/results?search_query=Capitalism%20history%20explained"
+      }
+    },
+    {
+      "id": "history:labor-movements",
+      "title": "Labor Movements",
+      "stream": "history",
+      "pillar": "Thematic Lenses",
+      "difficulty": 3,
+      "summary": "Workers organized to contest wages, conditions and political exclusion.",
+      "whyItConnects": "It connects industrialization to modern politics and law.",
+      "deepDive": {
+        "introduction": "Labor movements emerged from the conditions of industrial work. Unions and parties reshaped the balance between employers and workers.",
+        "corePrinciples": [
+          "Collective organization increases bargaining power",
+          "Strikes and legislation reshape labor markets"
+        ],
+        "keyTerms": [
+          {
+            "term": "Trade union",
+            "definition": "An organization of workers"
+          },
+          {
+            "term": "Collective bargaining",
+            "definition": "Negotiation between employers and workers"
+          }
+        ],
+        "realWorldExample": "Factory acts introduced limits on working hours after decades of campaigning."
+      },
+      "links": {
+        "wikipediaUrl": "https://en.wikipedia.org/wiki/Labour_movement",
+        "youtubeSearchUrl": "https://www.youtube.com/results?search_query=Labor%20Movements%20history%20explained"
+      }
+    },
+    {
+      "id": "history:feminist-history",
+      "title": "Feminist History",
+      "stream": "history",
+      "pillar": "Thematic Lenses",
+      "difficulty": 4,
+      "summary": "Feminist approaches recover womens experiences and question gendered assumptions in archives.",
+      "whyItConnects": "It changes both the questions and the evidence of historical research.",
+      "deepDive": {
+        "introduction": "Feminist historians ask how gender shaped power and everyday life. They also expose whose records were preserved and whose were ignored.",
+        "corePrinciples": [
+          "Archives reflect unequal power",
+          "Gender is a historical category"
+        ],
+        "keyTerms": [
+          {
+            "term": "Patriarchy",
+            "definition": "A system privileging male authority"
+          },
+          {
+            "term": "Gender",
+            "definition": "Socially constructed roles and identities"
+          }
+        ],
+        "realWorldExample": "Household account books can reveal womens economic roles absent from formal political records."
+      },
+      "links": {
+        "wikipediaUrl": "https://en.wikipedia.org/wiki/Feminist_history",
+        "youtubeSearchUrl": "https://www.youtube.com/results?search_query=Feminist%20History%20history%20explained"
+      }
+    },
+    {
+      "id": "history:oral-history",
+      "title": "Oral History",
+      "stream": "history",
+      "pillar": "Thematic Lenses",
+      "difficulty": 3,
+      "summary": "Recorded interviews preserve experience and memory outside written archives.",
+      "whyItConnects": "It expands the range of people whose past can be studied.",
+      "deepDive": {
+        "introduction": "Oral history captures testimony that written records omit. It requires careful interpretation because memory changes over time.",
+        "corePrinciples": [
+          "Memory is reconstructive",
+          "Interview context shapes testimony"
+        ],
+        "keyTerms": [
+          {
+            "term": "Oral history",
+            "definition": "Recorded personal testimony about the past"
+          },
+          {
+            "term": "Life history",
+            "definition": "A narrative of a whole life"
+          }
+        ],
+        "realWorldExample": "Interviews with factory workers document daily routines absent from company records."
+      },
+      "links": {
+        "wikipediaUrl": "https://en.wikipedia.org/wiki/Oral_history",
+        "youtubeSearchUrl": "https://www.youtube.com/results?search_query=Oral%20History%20history%20explained"
+      }
+    },
+    {
+      "id": "history:public-history",
+      "title": "Public History",
+      "stream": "history",
+      "pillar": "Thematic Lenses",
+      "difficulty": 3,
+      "summary": "Historians work outside academia in museums, archives, media and policy.",
+      "whyItConnects": "It links historical research to how societies present the past.",
+      "deepDive": {
+        "introduction": "Public history examines how the past is communicated to broad audiences. Exhibitions and documentaries are arguments in material form.",
+        "corePrinciples": [
+          "Audience shapes interpretation",
+          "Presentation is never neutral"
+        ],
+        "keyTerms": [
+          {
+            "term": "Museum studies",
+            "definition": "Study of museums and their practices"
+          },
+          {
+            "term": "Heritage",
+            "definition": "The past as presented in the present"
+          }
+        ],
+        "realWorldExample": "A museum exhibition chooses which objects to display and which stories to foreground."
+      },
+      "links": {
+        "wikipediaUrl": "https://en.wikipedia.org/wiki/Public_history",
+        "youtubeSearchUrl": "https://www.youtube.com/results?search_query=Public%20History%20history%20explained"
+      }
+    },
+    {
+      "id": "history:digital-humanities",
+      "title": "Digital Humanities",
+      "stream": "history",
+      "pillar": "Cross-Disciplinary Bridges",
+      "difficulty": 4,
+      "summary": "Computational methods analyze large textual and material datasets in historical research.",
+      "whyItConnects": "It connects history to data science and technology.",
+      "deepDive": {
+        "introduction": "Digital tools allow historians to work at scales impossible by reading alone. They also introduce new questions about bias in data.",
+        "corePrinciples": [
+          "Digitization changes what can be searched",
+          "Models encode assumptions about sources"
+        ],
+        "keyTerms": [
+          {
+            "term": "Text mining",
+            "definition": "Computational analysis of texts"
+          },
+          {
+            "term": "Metadata",
+            "definition": "Structured information about a source"
+          }
+        ],
+        "realWorldExample": "Analyzing thousands of newspapers reveals shifting vocabulary across decades."
+      },
+      "media": {
+        "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Digital_humanities.jpg?width=960",
+        "caption": "Digital analysis of historical texts",
+        "alt": "Visualization of text data"
+      },
+      "links": {
+        "wikipediaUrl": "https://en.wikipedia.org/wiki/Digital_humanities",
+        "youtubeSearchUrl": "https://www.youtube.com/results?search_query=Digital%20Humanities%20history%20explained"
+      }
+    },
+    {
+      "id": "history:archives-and-power",
+      "title": "Archives & Power",
+      "stream": "history",
+      "pillar": "Thematic Lenses",
+      "difficulty": 4,
+      "summary": "Archives are institutions that decide what evidence survives and who can access it.",
+      "whyItConnects": "It connects record keeping to social power.",
+      "deepDive": {
+        "introduction": "Archives are not neutral storehouses. Classification, funding and access rules shape which histories can be told.",
+        "corePrinciples": [
+          "Selection determines survival",
+          "Access rules shape knowledge"
+        ],
+        "keyTerms": [
+          {
+            "term": "Provenance",
+            "definition": "The origin of a record"
+          },
+          {
+            "term": "Appraisal",
+            "definition": "Deciding what to preserve"
+          }
+        ],
+        "realWorldExample": "Colonial archives often document officials far more thoroughly than local communities."
+      },
+      "links": {
+        "wikipediaUrl": "https://en.wikipedia.org/wiki/Archive",
+        "youtubeSearchUrl": "https://www.youtube.com/results?search_query=Archives%20%26%20Power%20history%20explained"
+      }
+    },
+    {
+      "id": "history:memory-politics",
+      "title": "Memory Politics",
+      "stream": "history",
+      "pillar": "Global Encounters",
+      "difficulty": 4,
+      "summary": "States and groups contest public narratives of the past to shape identity.",
+      "whyItConnects": "It links historical memory to contemporary conflict.",
+      "deepDive": {
+        "introduction": "Memory politics concerns whose interpretation becomes official. Monuments, textbooks and holidays are key arenas.",
+        "corePrinciples": [
+          "Commemoration legitimizes present claims",
+          "Competing memories can coexist uneasily"
+        ],
+        "keyTerms": [
+          {
+            "term": "Collective memory",
+            "definition": "Shared public representations of the past"
+          },
+          {
+            "term": "Revisionism",
+            "definition": "Reinterpretation of established narratives"
+          }
+        ],
+        "realWorldExample": "Disputes over textbook language reveal continuing conflict about a countrys wartime past."
+      },
+      "links": {
+        "wikipediaUrl": "https://en.wikipedia.org/wiki/Memory_politics",
+        "youtubeSearchUrl": "https://www.youtube.com/results?search_query=Memory%20Politics%20history%20explained"
+      }
+    },
+    {
+      "id": "history:nationalism",
+      "title": "Nationalism",
+      "stream": "history",
+      "pillar": "Global Encounters",
+      "difficulty": 4,
+      "summary": "Nationalism binds identity to a imagined political community and territory.",
+      "whyItConnects": "It explains both independence movements and exclusionary politics.",
+      "deepDive": {
+        "introduction": "Nationalism became a dominant force in modern history. It can mobilize liberation or justify domination.",
+        "corePrinciples": [
+          "Nations are imagined communities",
+          "Symbols create emotional attachment"
+        ],
+        "keyTerms": [
+          {
+            "term": "Nation-state",
+            "definition": "A state organized around a national identity"
+          },
+          {
+            "term": "Imagined community",
+            "definition": "A collective felt to be shared"
+          }
+        ],
+        "realWorldExample": "Flags, anthems and school curricula turn abstract belonging into lived identity."
+      },
+      "links": {
+        "wikipediaUrl": "https://en.wikipedia.org/wiki/Nationalism",
+        "youtubeSearchUrl": "https://www.youtube.com/results?search_query=Nationalism%20history%20explained"
+      }
+    },
+    {
+      "id": "history:diplomacy",
+      "title": "Diplomacy",
+      "stream": "history",
+      "pillar": "Global Encounters",
+      "difficulty": 3,
+      "summary": "Negotiation, representation and treaties manage relations between states.",
+      "whyItConnects": "It connects conflict history to the institutions that prevent or end wars.",
+      "deepDive": {
+        "introduction": "Diplomacy creates channels for bargaining under uncertainty. Protocols and institutions make commitments more credible.",
+        "corePrinciples": [
+          "Negotiators balance credibility and flexibility",
+          "Institutions reduce uncertainty"
+        ],
+        "keyTerms": [
+          {
+            "term": "Treaty",
+            "definition": "A formal agreement between states"
+          },
+          {
+            "term": "Diplomatic recognition",
+            "definition": "Acknowledging a state or government"
+          }
+        ],
+        "realWorldExample": "Congress systems reshaped European diplomacy after the Napoleonic Wars."
+      },
+      "links": {
+        "wikipediaUrl": "https://en.wikipedia.org/wiki/Diplomacy",
+        "youtubeSearchUrl": "https://www.youtube.com/results?search_query=Diplomacy%20history%20explained"
+      }
+    },
+    {
+      "id": "history:intelligence-history",
+      "title": "Intelligence History",
+      "stream": "history",
+      "pillar": "Cross-Disciplinary Bridges",
+      "difficulty": 4,
+      "summary": "Secret services and information systems have shaped decisions in war and peace.",
+      "whyItConnects": "It connects communication technology to state power.",
+      "deepDive": {
+        "introduction": "Intelligence history studies how information is gathered, interpreted and used. It reveals the gap between available evidence and decisions.",
+        "corePrinciples": [
+          "Information is filtered through institutions",
+          "Secrecy creates institutional bias"
+        ],
+        "keyTerms": [
+          {
+            "term": "Espionage",
+            "definition": "Covert collection of information"
+          },
+          {
+            "term": "Signal intelligence",
+            "definition": "Intercepted electronic communications"
+          }
+        ],
+        "realWorldExample": "Codebreaking during the Second World War shortened conflicts by revealing enemy plans."
+      },
+      "links": {
+        "wikipediaUrl": "https://en.wikipedia.org/wiki/Intelligence",
+        "youtubeSearchUrl": "https://www.youtube.com/results?search_query=Intelligence%20History%20history%20explained"
+      }
+    },
+    {
+      "id": "history:energy-history",
+      "title": "Energy History",
+      "stream": "history",
+      "pillar": "Thematic Lenses",
+      "difficulty": 4,
+      "summary": "Energy sources from wood to coal and oil structure economies and geopolitics.",
+      "whyItConnects": "It links technology and environment to long-run historical change.",
+      "deepDive": {
+        "introduction": "Every economy depends on energy flows. Transitions between energy sources alter labor, cities and global power.",
+        "corePrinciples": [
+          "Energy density shapes industry",
+          "Resource geography creates strategic dependence"
+        ],
+        "keyTerms": [
+          {
+            "term": "Energy transition",
+            "definition": "A shift in dominant energy sources"
+          },
+          {
+            "term": "Energy density",
+            "definition": "Energy stored per unit of fuel"
+          }
+        ],
+        "realWorldExample": "Coal powered industrial cities and gave advantages to countries with large deposits."
+      },
+      "links": {
+        "wikipediaUrl": "https://en.wikipedia.org/wiki/Energy_policy",
+        "youtubeSearchUrl": "https://www.youtube.com/results?search_query=Energy%20History%20history%20explained"
+      }
+    },
+    {
+      "id": "history:food-history",
+      "title": "Food History",
+      "stream": "history",
+      "pillar": "Thematic Lenses",
+      "difficulty": 3,
+      "summary": "Food systems reveal trade, class, agriculture and cultural identity.",
+      "whyItConnects": "It connects everyday life to large historical processes.",
+      "deepDive": {
+        "introduction": "What people eat is shaped by environment, technology and power. Food also communicates identity and status.",
+        "corePrinciples": [
+          "Preservation enables surplus and trade",
+          "Diets mark social difference"
+        ],
+        "keyTerms": [
+          {
+            "term": "Foodway",
+            "definition": "A cultures practices around food"
+          },
+          {
+            "term": "Preservation",
+            "definition": "Methods that extend food life"
+          }
+        ],
+        "realWorldExample": "Salted fish supported long voyages and distant trading posts."
+      },
+      "media": {
+        "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Spice_trade.jpg?width=960",
+        "caption": "Spices as trade goods",
+        "alt": "Photograph of spices"
+      },
+      "links": {
+        "wikipediaUrl": "https://en.wikipedia.org/wiki/Food_history",
+        "youtubeSearchUrl": "https://www.youtube.com/results?search_query=Food%20History%20history%20explained"
+      }
+    },
+    {
+      "id": "history:medicine-history",
+      "title": "History of Medicine",
+      "stream": "history",
+      "pillar": "Cross-Disciplinary Bridges",
+      "difficulty": 4,
+      "summary": "Medical ideas and practices change with technology, institutions and public expectations.",
+      "whyItConnects": "It connects science, health and social history.",
+      "deepDive": {
+        "introduction": "Medical history examines how societies explain illness and organize care. It joins intellectual change to everyday experience.",
+        "corePrinciples": [
+          "Disease categories change over time",
+          "Hospitals reshape medical authority"
+        ],
+        "keyTerms": [
+          {
+            "term": "Public health",
+            "definition": "Population-level health organization"
+          },
+          {
+            "term": "Nosology",
+            "definition": "Classification of diseases"
+          }
+        ],
+        "realWorldExample": "Germ theory transformed both treatment and ideas about cleanliness."
+      },
+      "links": {
+        "wikipediaUrl": "https://en.wikipedia.org/wiki/History_of_medicine",
+        "youtubeSearchUrl": "https://www.youtube.com/results?search_query=History%20of%20Medicine%20history%20explained"
+      }
+    },
+    {
+      "id": "history:education-history",
+      "title": "History of Education",
+      "stream": "history",
+      "pillar": "Thematic Lenses",
+      "difficulty": 3,
+      "summary": "Schools and universities reproduce social order while enabling mobility.",
+      "whyItConnects": "It connects intellectual life to institutions and inequality.",
+      "deepDive": {
+        "introduction": "Educational institutions transmit knowledge and values. Their histories reveal who was expected to learn and to what end.",
+        "corePrinciples": [
+          "Institutions select and sort",
+          "Curriculum reflects social priorities"
+        ],
+        "keyTerms": [
+          {
+            "term": "Curriculum",
+            "definition": "The planned content of education"
+          },
+          {
+            "term": "Literacy",
+            "definition": "The ability to read and write"
+          }
+        ],
+        "realWorldExample": "Mass schooling expanded literacy while also standardizing language and national identity."
+      },
+      "links": {
+        "wikipediaUrl": "https://en.wikipedia.org/wiki/History_of_education",
+        "youtubeSearchUrl": "https://www.youtube.com/results?search_query=History%20of%20Education%20history%20explained"
+      }
+    },
+    {
+      "id": "history:globalization-and-culture",
+      "title": "Globalization & Culture",
+      "stream": "history",
+      "pillar": "Global Encounters",
+      "difficulty": 4,
+      "summary": "Cultural forms travel through global networks and are remade locally.",
+      "whyItConnects": "It connects historical exchange to contemporary cultural hybridity.",
+      "deepDive": {
+        "introduction": "Globalization circulates music, food, fashion and ideas. Local communities adapt these forms rather than simply receiving them.",
+        "corePrinciples": [
+          "Hybridity is the norm, not the exception",
+          "Platforms shape cultural diffusion"
+        ],
+        "keyTerms": [
+          {
+            "term": "Cultural hybridity",
+            "definition": "Mixed cultural forms"
+          },
+          {
+            "term": "Translation",
+            "definition": "Movement of meaning across languages"
+          }
+        ],
+        "realWorldExample": "Regional cuisines incorporate ingredients and techniques introduced through centuries of trade."
+      },
+      "links": {
+        "wikipediaUrl": "https://en.wikipedia.org/wiki/Cultural_globalization",
+        "youtubeSearchUrl": "https://www.youtube.com/results?search_query=Globalization%20%26%20Culture%20history%20explained"
+      }
+    },
+    {
+      "id": "history:ancient-economy",
+      "title": "Ancient Economies",
+      "stream": "history",
+      "pillar": "Cross-Disciplinary Bridges",
+      "difficulty": 4,
+      "summary": "Early economies combined household production, taxation and long-distance exchange.",
+      "whyItConnects": "It links archaeology and economic history.",
+      "deepDive": {
+        "introduction": "Ancient economies differed sharply from modern markets. Records and artifacts reveal systems of obligation, trade and redistribution.",
+        "corePrinciples": [
+          "Households were key production units",
+          "States used taxation and redistribution"
+        ],
+        "keyTerms": [
+          {
+            "term": "Redistribution",
+            "definition": "Central collection and reallocation of goods"
+          },
+          {
+            "term": "Market",
+            "definition": "A setting for exchange"
+          }
+        ],
+        "realWorldExample": "Palace records in Bronze Age Greece document centralized storage and allocation."
+      },
+      "links": {
+        "wikipediaUrl": "https://en.wikipedia.org/wiki/Ancient_economic_history",
+        "youtubeSearchUrl": "https://www.youtube.com/results?search_query=Ancient%20Economies%20history%20explained"
+      }
+    },
+    {
+      "id": "history:historical-demography",
+      "title": "Historical Demography",
+      "stream": "history",
+      "pillar": "Thematic Lenses",
+      "difficulty": 4,
+      "summary": "Population structure and change are reconstructed from parish and census records.",
+      "whyItConnects": "It connects family history to economic and social trends.",
+      "deepDive": {
+        "introduction": "Demographers reconstruct past populations from imperfect records. Age, marriage and mortality patterns reveal long-term change.",
+        "corePrinciples": [
+          "Records must be corrected for undercounting",
+          "Family strategies respond to economic conditions"
+        ],
+        "keyTerms": [
+          {
+            "term": "Census",
+            "definition": "A systematic population count"
+          },
+          {
+            "term": "Life expectancy",
+            "definition": "Expected years of life at birth"
+          }
+        ],
+        "realWorldExample": "Parish registers allow historians to trace how harvest failures affected marriage ages."
+      },
+      "links": {
+        "wikipediaUrl": "https://en.wikipedia.org/wiki/Historical_demography",
+        "youtubeSearchUrl": "https://www.youtube.com/results?search_query=Historical%20Demography%20history%20explained"
+      }
+    },
+    {
+      "id": "history:law-and-society",
+      "title": "Law & Society",
+      "stream": "history",
+      "pillar": "Thematic Lenses",
+      "difficulty": 4,
+      "summary": "Legal systems express social values and shape behavior across centuries.",
+      "whyItConnects": "It connects political authority to everyday rules.",
+      "deepDive": {
+        "introduction": "Law is both an institution and a cultural text. Its history shows how societies define property, obligation and justice.",
+        "corePrinciples": [
+          "Legal rules change through conflict and reform",
+          "Implementation differs from formal text"
+        ],
+        "keyTerms": [
+          {
+            "term": "Common law",
+            "definition": "Law developed through judicial decisions"
+          },
+          {
+            "term": "Legal pluralism",
+            "definition": "Multiple legal systems in one society"
+          }
+        ],
+        "realWorldExample": "The spread of written codes made law more visible but not necessarily more equal."
+      },
+      "links": {
+        "wikipediaUrl": "https://en.wikipedia.org/wiki/Law_and_society",
+        "youtubeSearchUrl": "https://www.youtube.com/results?search_query=Law%20%26%20Society%20history%20explained"
+      }
+    }
+  ],
+  "edges": [
+    {
+      "id": "history-ex-ring-1",
+      "source": "history:geopolitics",
+      "target": "history:behavioral-economics",
+      "kind": "related_to"
+    },
+    {
+      "id": "history-ex-ring-2",
+      "source": "history:behavioral-economics",
+      "target": "history:history-of-science",
+      "kind": "related_to"
+    },
+    {
+      "id": "history-ex-ring-3",
+      "source": "history:history-of-science",
+      "target": "history:environmental-history",
+      "kind": "related_to"
+    },
+    {
+      "id": "history-ex-ring-4",
+      "source": "history:environmental-history",
+      "target": "history:urbanization",
+      "kind": "related_to"
+    },
+    {
+      "id": "history-ex-ring-5",
+      "source": "history:urbanization",
+      "target": "history:migration",
+      "kind": "related_to"
+    },
+    {
+      "id": "history-ex-ring-6",
+      "source": "history:migration",
+      "target": "history:epidemics",
+      "kind": "related_to"
+    },
+    {
+      "id": "history-ex-ring-7",
+      "source": "history:epidemics",
+      "target": "history:religion-and-power",
+      "kind": "related_to"
+    },
+    {
+      "id": "history-ex-ring-8",
+      "source": "history:religion-and-power",
+      "target": "history:art-and-patronage",
+      "kind": "related_to"
+    },
+    {
+      "id": "history-ex-ring-9",
+      "source": "history:art-and-patronage",
+      "target": "history:technology-and-war",
+      "kind": "related_to"
+    },
+    {
+      "id": "history-ex-ring-10",
+      "source": "history:technology-and-war",
+      "target": "history:printing-revolution",
+      "kind": "related_to"
+    },
+    {
+      "id": "history-ex-ring-11",
+      "source": "history:printing-revolution",
+      "target": "history:colonialism",
+      "kind": "related_to"
+    },
+    {
+      "id": "history-ex-ring-12",
+      "source": "history:colonialism",
+      "target": "history:slavery",
+      "kind": "related_to"
+    },
+    {
+      "id": "history-ex-ring-13",
+      "source": "history:slavery",
+      "target": "history:capitalism",
+      "kind": "related_to"
+    },
+    {
+      "id": "history-ex-ring-14",
+      "source": "history:capitalism",
+      "target": "history:labor-movements",
+      "kind": "related_to"
+    },
+    {
+      "id": "history-ex-ring-15",
+      "source": "history:labor-movements",
+      "target": "history:feminist-history",
+      "kind": "related_to"
+    },
+    {
+      "id": "history-ex-ring-16",
+      "source": "history:feminist-history",
+      "target": "history:oral-history",
+      "kind": "related_to"
+    },
+    {
+      "id": "history-ex-ring-17",
+      "source": "history:oral-history",
+      "target": "history:public-history",
+      "kind": "related_to"
+    },
+    {
+      "id": "history-ex-ring-18",
+      "source": "history:public-history",
+      "target": "history:digital-humanities",
+      "kind": "related_to"
+    },
+    {
+      "id": "history-ex-ring-19",
+      "source": "history:digital-humanities",
+      "target": "history:archives-and-power",
+      "kind": "related_to"
+    },
+    {
+      "id": "history-ex-ring-20",
+      "source": "history:archives-and-power",
+      "target": "history:memory-politics",
+      "kind": "related_to"
+    },
+    {
+      "id": "history-ex-ring-21",
+      "source": "history:memory-politics",
+      "target": "history:nationalism",
+      "kind": "related_to"
+    },
+    {
+      "id": "history-ex-ring-22",
+      "source": "history:nationalism",
+      "target": "history:diplomacy",
+      "kind": "related_to"
+    },
+    {
+      "id": "history-ex-ring-23",
+      "source": "history:diplomacy",
+      "target": "history:intelligence-history",
+      "kind": "related_to"
+    },
+    {
+      "id": "history-ex-ring-24",
+      "source": "history:intelligence-history",
+      "target": "history:energy-history",
+      "kind": "related_to"
+    },
+    {
+      "id": "history-ex-ring-25",
+      "source": "history:energy-history",
+      "target": "history:food-history",
+      "kind": "related_to"
+    },
+    {
+      "id": "history-ex-ring-26",
+      "source": "history:food-history",
+      "target": "history:medicine-history",
+      "kind": "related_to"
+    },
+    {
+      "id": "history-ex-ring-27",
+      "source": "history:medicine-history",
+      "target": "history:education-history",
+      "kind": "related_to"
+    },
+    {
+      "id": "history-ex-ring-28",
+      "source": "history:education-history",
+      "target": "history:globalization-and-culture",
+      "kind": "related_to"
+    },
+    {
+      "id": "history-ex-ring-29",
+      "source": "history:globalization-and-culture",
+      "target": "history:ancient-economy",
+      "kind": "related_to"
+    },
+    {
+      "id": "history-ex-ring-30",
+      "source": "history:ancient-economy",
+      "target": "history:historical-demography",
+      "kind": "related_to"
+    },
+    {
+      "id": "history-ex-ring-31",
+      "source": "history:historical-demography",
+      "target": "history:law-and-society",
+      "kind": "related_to"
+    },
+    {
+      "id": "history-ex-ring-32",
+      "source": "history:law-and-society",
+      "target": "history:geopolitics",
+      "kind": "related_to"
+    },
+    {
+      "id": "history-ex-extra-1",
+      "source": "history:geopolitics",
+      "target": "history:energy-history",
+      "kind": "related_to"
+    },
+    {
+      "id": "history-ex-extra-2",
+      "source": "history:geopolitics",
+      "target": "history:diplomacy",
+      "kind": "application_of"
+    },
+    {
+      "id": "history-ex-extra-3",
+      "source": "history:behavioral-economics",
+      "target": "history:capitalism",
+      "kind": "related_to"
+    },
+    {
+      "id": "history-ex-extra-4",
+      "source": "history:history-of-science",
+      "target": "history:medicine-history",
+      "kind": "related_to"
+    },
+    {
+      "id": "history-ex-extra-5",
+      "source": "history:environmental-history",
+      "target": "history:urbanization",
+      "kind": "related_to"
+    },
+    {
+      "id": "history-ex-extra-6",
+      "source": "history:migration",
+      "target": "history:globalization-and-culture",
+      "kind": "derived_from"
+    },
+    {
+      "id": "history-ex-extra-7",
+      "source": "history:epidemics",
+      "target": "history:historical-demography",
+      "kind": "application_of"
+    },
+    {
+      "id": "history-ex-extra-8",
+      "source": "history:printing-revolution",
+      "target": "history:education-history",
+      "kind": "application_of"
+    },
+    {
+      "id": "history-ex-extra-9",
+      "source": "history:colonialism",
+      "target": "history:slavery",
+      "kind": "related_to"
+    },
+    {
+      "id": "history-ex-extra-10",
+      "source": "history:capitalism",
+      "target": "history:labor-movements",
+      "kind": "derived_from"
+    },
+    {
+      "id": "history-ex-extra-11",
+      "source": "history:archives-and-power",
+      "target": "history:oral-history",
+      "kind": "related_to"
+    },
+    {
+      "id": "history-ex-extra-12",
+      "source": "history:memory-politics",
+      "target": "history:nationalism",
+      "kind": "application_of"
+    },
+    {
+      "id": "history-ex-extra-13",
+      "source": "history:intelligence-history",
+      "target": "history:technology-and-war",
+      "kind": "related_to"
+    },
+    {
+      "id": "history-ex-extra-14",
+      "source": "history:digital-humanities",
+      "target": "history:archives-and-power",
+      "kind": "application_of"
+    },
+    {
+      "id": "history-ex-extra-15",
+      "source": "history:ancient-economy",
+      "target": "history:law-and-society",
+      "kind": "related_to"
+    }
+  ]
+}
