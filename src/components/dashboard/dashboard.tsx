@@ -4,6 +4,8 @@ import { useCallback, useState } from 'react';
 import Link from 'next/link';
 import { useRouter } from 'next/navigation';
 import { RotateCcw } from 'lucide-react';
+import { SignOutButton } from '@/components/auth/sign-out-button';
+import type { SessionUser } from '@/lib/types/auth';
 import { randomConcept, type SearchEntry } from '@/data/seeds';
 import { useValora } from '@/lib/store/valora-context';
 import { STREAMS } from '@/lib/types';
@@ -18,7 +20,7 @@ interface Selection {
   topic?: { id: string; title: string };
 }
 
-export function Dashboard() {
+export function Dashboard({ user }: { user: SessionUser }) {
   const router = useRouter();
   const { resetJourney } = useValora();
   const [selection, setSelection] = useState<Selection | null>(null);
@@ -67,14 +69,21 @@ export function Dashboard() {
             </span>
           </div>
         </Link>
-        <button
-          type="button"
-          onClick={resetJourney}
-          className="border-line text-muted hover:text-ink flex min-h-[44px] shrink-0 items-center gap-2 rounded-lg border px-3 py-2 text-xs transition-colors"
-        >
-          <RotateCcw className="h-3.5 w-3.5" aria-hidden />
-          Reset journey
-        </button>
+        <div className="flex items-center gap-3">
+          <div className="hidden text-right sm:block">
+            <p className="text-xs font-medium text-ink">{user.name}</p>
+            <p className="text-[10px] text-muted">{user.email}</p>
+          </div>
+          <button
+            type="button"
+            onClick={resetJourney}
+            className="border-line text-muted hover:text-ink flex min-h-[44px] shrink-0 items-center gap-2 rounded-lg border px-3 py-2 text-xs transition-colors"
+          >
+            <RotateCcw className="h-3.5 w-3.5" aria-hidden />
+            Reset journey
+          </button>
+          <SignOutButton />
+        </div>
       </header>
 
       <section className="relative mx-auto flex max-w-4xl flex-col items-center px-4 pb-12 pt-12 text-center sm:px-6 sm:pb-16 sm:pt-16 md:pt-24">
@@ -111,7 +120,7 @@ export function Dashboard() {
       </section>
 
       <footer className="text-muted relative border-line border-t px-4 py-8 text-center text-[11px] sm:px-6 sm:text-xs">
-        VALORA MVP · All content lives in your browser · No account required
+        VALORA · Your learning progress is stored locally in this browser · Secure sign-in
       </footer>
 
       {selection && (

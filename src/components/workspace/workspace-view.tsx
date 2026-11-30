@@ -4,6 +4,7 @@ import { useCallback, useEffect, useMemo, useRef, useState } from 'react';
 import Link from 'next/link';
 import { useRouter, useSearchParams } from 'next/navigation';
 import { Compass, Layers, RotateCcw } from 'lucide-react';
+import { SignOutButton } from '@/components/auth/sign-out-button';
 import { getSeedPack } from '@/data/seeds';
 import { BufferManager } from '@/lib/engine/buffer-manager';
 import { ExploreTree, type ExploreNavigation } from '@/lib/engine/explore-tree';
@@ -317,7 +318,6 @@ export function WorkspaceView() {
             </p>
           </div>
         </div>
-
         <div className="flex shrink-0 items-center gap-1.5">
           <div
             role="group"
@@ -357,6 +357,7 @@ export function WorkspaceView() {
             <RotateCcw className="h-3.5 w-3.5" aria-hidden />
             <span className="hidden sm:inline">Reset</span>
           </button>
+          <SignOutButton />
         </div>
       </header>
 
