@@ -4,7 +4,7 @@ import {
   verify as verifySignature,
   type JsonWebKey as NodeJsonWebKey,
 } from 'node:crypto';
-import { NextRequest, NextResponse } from 'next/server';
+import { connection, NextRequest, NextResponse } from 'next/server';
 import { findOrCreateGoogleUser } from '@/lib/server/auth-db';
 import { getAppBaseUrl, setSessionCookie } from '@/lib/server/auth-http';
 
@@ -130,6 +130,10 @@ function loginError(request: NextRequest, code: string): NextResponse {
 }
 
 export async function GET(request: NextRequest) {
+  // The OAuth callback depends on query params and cookies; keep it out of the
+  // build-time prerender so local HTTP APP_URL values remain valid in dev builds.
+  await connection();
+
   const baseUrl = getAppBaseUrl(request);
   const code = request.nextUrl.searchParams.get('code');
   const state = request.nextUrl.searchParams.get('state');

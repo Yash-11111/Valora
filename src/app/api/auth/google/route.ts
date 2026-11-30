@@ -1,5 +1,5 @@
 import { randomBytes } from 'node:crypto';
-import { NextRequest, NextResponse } from 'next/server';
+import { connection, NextRequest, NextResponse } from 'next/server';
 import { getAppBaseUrl } from '@/lib/server/auth-http';
 
 
@@ -12,6 +12,10 @@ function googleRedirectUri(request: NextRequest): string {
 }
 
 export async function GET(request: NextRequest) {
+  // OAuth starts are request-specific; keep env checks and state generation out
+  // of the build-time prerender where local APP_URL values are intentionally HTTP.
+  await connection();
+
   const clientId = process.env.GOOGLE_CLIENT_ID?.trim();
   const clientSecret = process.env.GOOGLE_CLIENT_SECRET?.trim();
   const baseUrl = getAppBaseUrl(request);

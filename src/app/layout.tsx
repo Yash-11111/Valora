@@ -1,5 +1,5 @@
 import type { Metadata } from 'next';
-import { Newsreader, Plus_Jakarta_Sans } from 'next/font/google';
+import { Newsreader, Plus_Jakarta_Sans, Space_Grotesk, Syncopate } from 'next/font/google';
 import { ValoraProvider } from '@/lib/store/valora-context';
 import './globals.css';
 
@@ -13,6 +13,19 @@ const newsreader = Newsreader({
   subsets: ['latin'],
   display: 'swap',
   variable: '--font-newsreader',
+});
+
+const syncopate = Syncopate({
+  subsets: ['latin'],
+  display: 'swap',
+  weight: ['400', '700'],
+  variable: '--font-brand',
+});
+
+const spaceGrotesk = Space_Grotesk({
+  subsets: ['latin'],
+  display: 'swap',
+  variable: '--font-display',
 });
 
 const siteUrl = process.env.NEXT_PUBLIC_SITE_URL ?? 'http://localhost:3000';
@@ -53,7 +66,10 @@ export default function RootLayout({
   children: React.ReactNode;
 }>) {
   return (
-    <html lang="en" className={`${jakarta.variable} ${newsreader.variable}`}>
+    <html
+      lang="en"
+      className={`${jakarta.variable} ${newsreader.variable} ${syncopate.variable} ${spaceGrotesk.variable}`}
+    >
       <body className="min-h-screen bg-canvas text-ink antialiased">
         <ValoraProvider>{children}</ValoraProvider>
       </body>

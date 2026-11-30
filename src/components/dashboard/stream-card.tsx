@@ -34,7 +34,9 @@ export function StreamCard({ stream, onSelect }: Props) {
         </span>
         <ArrowUpRight className="text-muted group-hover:text-ink h-5 w-5 transition-colors" aria-hidden />
       </div>
-      <h2 className="relative mt-5 text-lg font-semibold tracking-tight sm:mt-6 sm:text-xl">{label}</h2>
+      <h2 className="font-brand relative mt-5 text-base font-bold uppercase tracking-[0.22em] sm:mt-6 sm:text-lg">
+        {label}
+      </h2>
       <p className="text-muted relative mt-2 min-h-10 text-sm leading-relaxed">{STREAM_HOOKS[stream]}</p>
       <div className="relative mt-5 flex items-center justify-between gap-2 border-t border-line pt-4 sm:mt-6">
         <span className="text-muted text-xs">{count} bundled concepts</span>

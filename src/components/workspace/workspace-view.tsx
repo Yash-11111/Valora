@@ -251,7 +251,7 @@ export function WorkspaceView() {
   if (!derived) {
     return (
       <main className="valora-dot-grid flex min-h-screen flex-col items-center justify-center gap-5 px-6 text-center">
-        <h1 className="text-2xl font-semibold">That journey isn’t bundled.</h1>
+        <h1 className="font-display text-2xl font-semibold">That journey isn’t bundled.</h1>
         <p className="text-muted max-w-md text-sm">
           Pick one of the four streams from the dashboard to begin.
         </p>
@@ -303,13 +303,12 @@ export function WorkspaceView() {
             aria-label="VALORA home"
             className="text-muted hover:text-ink -ml-1 flex min-h-[44px] shrink-0 items-center gap-2 rounded-lg px-1"
           >
-            <ValoraLogo size={30} decorative />
-            <span className="hidden text-sm font-bold tracking-[0.18em] sm:inline">VALORA</span>
+            <ValoraLogo size={28} decorative />
           </Link>
           <div className="min-w-0">
             <div className="flex min-w-0 items-center gap-2">
               <span className="h-2 w-2 shrink-0 rounded-full" style={{ backgroundColor: accent }} />
-              <span className="truncate text-sm font-semibold">
+              <span className="font-display truncate text-sm font-semibold">
                 {stream[0].toUpperCase() + stream.slice(1)}
               </span>
             </div>

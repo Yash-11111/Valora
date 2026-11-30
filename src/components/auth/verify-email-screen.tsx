@@ -49,12 +49,11 @@ export function VerifyEmailScreen({ token }: { token: string }) {
     <main className="valora-dot-grid relative flex min-h-screen items-center justify-center overflow-hidden px-5 py-12">
       <div className="pointer-events-none absolute inset-0 bg-[radial-gradient(ellipse_at_50%_0%,rgba(167,139,250,0.14),transparent_52%)]" />
       <section className="relative w-full max-w-md rounded-[26px] border border-line bg-panel/95 p-7 shadow-[0_30px_100px_rgba(0,0,0,0.35)] sm:p-10">
-        <div className="mb-7 flex items-center gap-3">
-          <ValoraLogo size={44} decorative />
-          <span className="text-sm font-bold tracking-[0.24em] text-ink">VALORA</span>
+        <div className="mb-7 flex items-center">
+          <ValoraLogo size={36} decorative />
         </div>
-        <p className="text-[11px] font-semibold uppercase tracking-[0.2em] text-psych">One last step</p>
-        <h1 className="mt-3 text-3xl font-semibold tracking-tight">Verify your email</h1>
+        <p className="font-brand text-[11px] font-bold uppercase tracking-[0.22em] text-psych">One last step</p>
+        <h1 className="font-display mt-3 text-3xl font-semibold tracking-tight">Verify your email</h1>
         <p className="mt-3 text-sm leading-6 text-muted">
           Confirm that you own this email address and create your password to activate your VALORA account. This link can only be used once and expires after 30 minutes.
         </p>

@@ -151,12 +151,11 @@ export function AuthScreen({
             <Link
               href="/"
               aria-label="VALORA home"
-              className="inline-flex min-h-[44px] items-center gap-3 rounded-lg text-sm font-bold tracking-[0.24em] text-ink"
+              className="inline-flex min-h-[44px] items-center rounded-lg text-ink"
             >
-              <ValoraLogo size={36} decorative />
-              VALORA
+              <ValoraLogo size={34} decorative />
             </Link>
-            <p className="mt-24 max-w-sm text-4xl font-semibold leading-[1.15] tracking-tight">
+            <p className="font-display mt-24 max-w-sm text-4xl font-semibold leading-[1.15] tracking-tight">
               Follow the thread of <span className="text-psych">understanding.</span>
             </p>
             <p className="mt-5 max-w-sm text-sm leading-7 text-muted">
@@ -186,16 +185,15 @@ export function AuthScreen({
               className="-ml-1 inline-flex min-h-[44px] items-center gap-3 rounded-lg px-1"
             >
               <ValoraLogo size={30} decorative />
-              <span className="text-sm font-bold tracking-[0.24em]">VALORA</span>
             </Link>
             <p className="mt-3 text-sm text-muted">Knowledge, as a living map.</p>
           </div>
 
           <div className="mb-8">
-            <p className="text-[11px] font-semibold uppercase tracking-[0.2em] text-psych">
+            <p className="font-brand text-[11px] font-bold uppercase tracking-[0.22em] text-psych">
               {mode === 'login' ? 'Welcome back' : 'Start your journey'}
             </p>
-            <h1 className="mt-3 text-3xl font-semibold tracking-tight">
+            <h1 className="font-display mt-3 text-3xl font-semibold tracking-tight">
               {mode === 'login' ? 'Sign in to VALORA' : 'Create your account'}
             </h1>
             <p className="mt-2 text-sm leading-6 text-muted">
