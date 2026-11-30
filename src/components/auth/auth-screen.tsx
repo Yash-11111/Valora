@@ -4,10 +4,22 @@ import { useEffect, useState } from 'react';
 import type { FormEvent } from 'react';
 import { useRouter } from 'next/navigation';
 import Link from 'next/link';
-import { ArrowRight, BookOpen, CheckCircle2, LoaderCircle, Mail, ShieldCheck } from 'lucide-react';
+import { ArrowRight, CheckCircle2, LoaderCircle, Mail, ShieldCheck } from 'lucide-react';
+import { ValoraLogo } from '@/components/brand/valora-logo';
 
 type AuthMode = 'login' | 'register';
 type Notice = { kind: 'success' | 'error'; message: string } | null;
+
+function GoogleMark() {
+  return (
+    <span
+      aria-hidden
+      className="bg-[conic-gradient(from_-45deg,#4285F4_0_25%,#34A853_25%_50%,#FBBC05_50%_75%,#EA4335_75%_100%)] bg-clip-text text-lg font-bold text-transparent"
+    >
+      G
+    </span>
+  );
+}
 
 const GOOGLE_ERRORS: Record<string, string> = {
   'google-not-configured': 'Google sign-in is not configured in this running environment. Set GOOGLE_CLIENT_ID and GOOGLE_CLIENT_SECRET, then restart the local server or redeploy Vercel.',
@@ -136,10 +148,12 @@ export function AuthScreen({
         <section className="relative hidden min-h-[680px] flex-col justify-between overflow-hidden border-r border-line p-10 lg:flex">
           <div className="pointer-events-none absolute inset-0 bg-[radial-gradient(circle_at_25%_35%,rgba(167,139,250,0.14),transparent_45%)]" />
           <div className="relative">
-            <Link href="/login" className="inline-flex items-center gap-3 text-sm font-bold tracking-[0.24em] text-ink">
-              <span className="flex h-9 w-9 items-center justify-center rounded-xl border border-psych/40 bg-psych/10 text-psych">
-                <BookOpen className="h-4 w-4" />
-              </span>
+            <Link
+              href="/"
+              aria-label="VALORA home"
+              className="inline-flex min-h-[44px] items-center gap-3 rounded-lg text-sm font-bold tracking-[0.24em] text-ink"
+            >
+              <ValoraLogo size={36} decorative />
               VALORA
             </Link>
             <p className="mt-24 max-w-sm text-4xl font-semibold leading-[1.15] tracking-tight">
@@ -153,7 +167,7 @@ export function AuthScreen({
           <div className="relative space-y-4">
             <div className="flex items-center gap-3 rounded-2xl border border-line bg-canvas/55 p-4">
               <span className="flex h-10 w-10 items-center justify-center rounded-xl bg-psych/10 text-psych">
-                <ShieldCheck className="h-5 w-5" />
+                <ShieldCheck className="h-5 w-5" aria-hidden />
               </span>
               <div>
                 <p className="text-sm font-medium">Your account, protected</p>
@@ -166,7 +180,14 @@ export function AuthScreen({
 
         <section className="flex min-h-[680px] flex-col justify-center px-6 py-10 sm:px-10 lg:px-12">
           <div className="mb-10 lg:hidden">
-            <p className="text-sm font-bold tracking-[0.24em]">VALORA</p>
+            <Link
+              href="/"
+              aria-label="VALORA home"
+              className="-ml-1 inline-flex min-h-[44px] items-center gap-3 rounded-lg px-1"
+            >
+              <ValoraLogo size={30} decorative />
+              <span className="text-sm font-bold tracking-[0.24em]">VALORA</span>
+            </Link>
             <p className="mt-3 text-sm text-muted">Knowledge, as a living map.</p>
           </div>
 
@@ -184,7 +205,11 @@ export function AuthScreen({
             </p>
           </div>
 
-          <div className="mb-6 grid grid-cols-2 rounded-xl border border-line bg-canvas p-1">
+          <div
+            role="group"
+            aria-label="Authentication mode"
+            className="mb-6 grid grid-cols-2 rounded-xl border border-line bg-canvas p-1"
+          >
             <button
               type="button"
               onClick={() => {
@@ -193,7 +218,8 @@ export function AuthScreen({
                 setNotice(null);
                 setVerificationPending(false);
               }}
-              className={`rounded-lg px-3 py-2.5 text-sm font-medium transition-colors ${mode === 'login' ? 'bg-panel text-ink shadow-sm' : 'text-muted hover:text-ink'}`}
+              aria-pressed={mode === 'login'}
+              className={`flex min-h-[44px] items-center justify-center rounded-lg px-3 text-sm font-medium transition-colors ${mode === 'login' ? 'bg-panel text-ink shadow-sm' : 'text-muted hover:text-ink'}`}
             >
               Sign in
             </button>
@@ -205,25 +231,34 @@ export function AuthScreen({
                 setNotice(null);
                 setVerificationPending(false);
               }}
-              className={`rounded-lg px-3 py-2.5 text-sm font-medium transition-colors ${mode === 'register' ? 'bg-panel text-ink shadow-sm' : 'text-muted hover:text-ink'}`}
+              aria-pressed={mode === 'register'}
+              className={`flex min-h-[44px] items-center justify-center rounded-lg px-3 text-sm font-medium transition-colors ${mode === 'register' ? 'bg-panel text-ink shadow-sm' : 'text-muted hover:text-ink'}`}
             >
               Create account
             </button>
           </div>
 
-          <a
-            href={googleEnabled ? '/api/auth/google' : undefined}
-            aria-disabled={!googleEnabled}
-            onClick={(event) => {
-              if (!googleEnabled) event.preventDefault();
-            }}
-            className={`flex h-12 items-center justify-center gap-3 rounded-xl border border-line bg-canvas text-sm font-medium transition-colors ${googleEnabled ? 'hover:border-muted hover:bg-white/[0.03]' : 'cursor-not-allowed opacity-50'}`}
-          >
-            <span className="bg-[conic-gradient(from_-45deg,#4285F4_0_25%,#34A853_25%_50%,#FBBC05_50%_75%,#EA4335_75%_100%)] bg-clip-text text-lg font-bold text-transparent">G</span>
-            {googleStatus === 'checking' ? 'Checking Google sign-in…' : 'Continue with Google'}
-          </a>
+          {googleEnabled ? (
+            <a
+              href="/api/auth/google"
+              className="flex min-h-[48px] items-center justify-center gap-3 rounded-xl border border-line bg-canvas text-sm font-medium transition-colors hover:border-muted hover:bg-white/[0.03]"
+            >
+              <GoogleMark />
+              Continue with Google
+            </a>
+          ) : (
+            <button
+              type="button"
+              disabled
+              aria-describedby={googleStatus === 'missing' ? 'google-status-hint' : undefined}
+              className="flex min-h-[48px] w-full cursor-not-allowed items-center justify-center gap-3 rounded-xl border border-line bg-canvas text-sm font-medium opacity-50"
+            >
+              <GoogleMark />
+              {googleStatus === 'checking' ? 'Checking Google sign-in…' : 'Continue with Google'}
+            </button>
+          )}
           {googleStatus === 'missing' && (
-            <p className="mt-2 text-center text-[11px] text-muted">
+            <p id="google-status-hint" className="mt-2 text-center text-[11px] text-muted">
               Missing server environment variable{googleMissing.length === 1 ? '' : 's'}: {googleMissing.join(', ')}. Add them to this environment and restart or redeploy.
             </p>
           )}
@@ -241,9 +276,10 @@ export function AuthScreen({
 
           <form onSubmit={submit} className="space-y-4">
             {mode === 'register' && (
-              <label className="block">
+              <label htmlFor="auth-name" className="block">
                 <span className="mb-2 block text-xs font-medium text-muted">Full name</span>
                 <input
+                  id="auth-name"
                   value={name}
                   onChange={(event) => setName(event.target.value)}
                   autoComplete="name"
@@ -255,11 +291,12 @@ export function AuthScreen({
                 />
               </label>
             )}
-            <label className="block">
+            <label htmlFor="auth-email" className="block">
               <span className="mb-2 block text-xs font-medium text-muted">Email address</span>
               <span className="relative block">
-                <Mail className="pointer-events-none absolute left-4 top-1/2 h-4 w-4 -translate-y-1/2 text-muted" />
+                <Mail className="pointer-events-none absolute left-4 top-1/2 h-4 w-4 -translate-y-1/2 text-muted" aria-hidden />
                 <input
+                  id="auth-email"
                   type="email"
                   value={email}
                   onChange={(event) => setEmail(event.target.value)}
@@ -272,9 +309,10 @@ export function AuthScreen({
               </span>
             </label>
             {mode === 'login' && (
-              <label className="block">
+              <label htmlFor="auth-password" className="block">
                 <span className="mb-2 block text-xs font-medium text-muted">Password</span>
                 <input
+                  id="auth-password"
                   type="password"
                   value={password}
                   onChange={(event) => setPassword(event.target.value)}
@@ -293,7 +331,7 @@ export function AuthScreen({
                 className={`rounded-xl border px-4 py-3 text-xs leading-5 ${notice.kind === 'error' ? 'border-rose-400/25 bg-rose-400/5 text-rose-200' : 'border-emerald-400/25 bg-emerald-400/5 text-emerald-200'}`}
               >
                 <div className="flex items-start gap-2">
-                  {notice.kind === 'success' && <CheckCircle2 className="mt-0.5 h-4 w-4 shrink-0" />}
+                  {notice.kind === 'success' && <CheckCircle2 className="mt-0.5 h-4 w-4 shrink-0" aria-hidden />}
                   <span>{notice.message}</span>
                 </div>
               </div>
@@ -304,7 +342,7 @@ export function AuthScreen({
                 type="button"
                 onClick={resendVerification}
                 disabled={resending}
-                className="text-xs font-semibold text-psych underline-offset-4 hover:underline disabled:opacity-50"
+                className="inline-flex min-h-[44px] items-center px-1 text-xs font-semibold text-psych underline-offset-4 hover:underline disabled:opacity-50"
               >
                 {resending ? 'Sending…' : 'Resend verification email'}
               </button>
@@ -315,9 +353,9 @@ export function AuthScreen({
               disabled={busy}
               className="flex h-12 w-full items-center justify-center gap-2 rounded-xl bg-psych px-4 text-sm font-semibold text-canvas transition-opacity hover:opacity-90 disabled:cursor-not-allowed disabled:opacity-60"
             >
-              {busy ? <LoaderCircle className="h-4 w-4 animate-spin" /> : null}
+              {busy ? <LoaderCircle className="h-4 w-4 animate-spin" aria-hidden /> : null}
               {busy ? 'Please wait…' : mode === 'login' ? 'Sign in' : 'Send verification email'}
-              {!busy && <ArrowRight className="h-4 w-4" />}
+              {!busy && <ArrowRight className="h-4 w-4" aria-hidden />}
             </button>
           </form>
 

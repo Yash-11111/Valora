@@ -50,6 +50,7 @@ Set these values in `.env.local`:
 | --- | --- |
 | `SESSION_SECRET` | Random secret of at least 32 characters used to sign JWT sessions. Required in production. |
 | `APP_URL` | Canonical public app origin. Use `http://localhost:3000` locally and `https://valora-pink.vercel.app` in Vercel Production. |
+| `NEXT_PUBLIC_SITE_URL` | Public origin for metadata and social preview images; defaults to `http://localhost:3000`. |
 | `MONGODB_URI` | MongoDB Atlas connection string used by Vercel Functions and optional local MongoDB development. |
 | `MONGODB_DB_NAME` | MongoDB database name; defaults to `valora`. |
 | `VALORA_DATABASE_PATH` | Local SQLite path when `MONGODB_URI` is not set; defaults to `.data/valora.sqlite`. Never use this as Vercel production storage. |
