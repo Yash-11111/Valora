@@ -8,6 +8,7 @@ import { setSessionCookie, getAppBaseUrl, jsonError } from '@/lib/server/auth-ht
 export async function GET(request: NextRequest) {
   const token = request.nextUrl.searchParams.get('token');
   const baseUrl = getAppBaseUrl(request);
+  if (!baseUrl) return jsonError('This server has no valid public URL configured.', 500);
   if (!token || token.length > 256) {
     return NextResponse.redirect(new URL('/login?error=invalid-verification-link', baseUrl));
   }

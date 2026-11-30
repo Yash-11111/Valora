@@ -48,7 +48,7 @@ Set these values in `.env.local`:
 
 | Variable | Purpose |
 | --- | --- |
-| `SESSION_SECRET` | Random secret of at least 32 characters used to sign JWT sessions. Required in production. |
+| `SESSION_SECRET` | Random secret of at least 32 characters used to sign JWT sessions. Required for Google sign-in in every environment. |
 | `APP_URL` | Canonical public app origin. Use `http://localhost:3000` locally and `https://valora-pink.vercel.app` in Vercel Production. |
 | `NEXT_PUBLIC_SITE_URL` | Public origin for metadata and social preview images; defaults to `http://localhost:3000`. |
 | `MONGODB_URI` | MongoDB Atlas connection string used by Vercel Functions and optional local MongoDB development. |
@@ -75,7 +75,7 @@ http://localhost:3000/api/auth/google/callback
 https://valora-pink.vercel.app/api/auth/google/callback
 ```
 
-Set the client ID, client secret, redirect URI, and `APP_URL` in the environment where the app is actually running (`.env.local` for local development; Vercel Environment Variables for deployed environments). The login page checks Google configuration at runtime through `/api/auth/google/status`, so changes take effect after restarting the local server or redeploying Vercel. For local development, use `GOOGLE_REDIRECT_URI=http://localhost:3000/api/auth/google/callback` and add that exact URI in Google Cloud Console. For Vercel Production, set `GOOGLE_REDIRECT_URI=https://valora-pink.vercel.app/api/auth/google/callback`, add that exact URI in Google Cloud Console, set the variables for the Production environment, and redeploy. If the Google OAuth consent screen is in Testing status, add the Google account you are signing in with under Test users. Google sign-in verifies the ID token's RS256 signature against Google's published keys, then checks its audience, issuer, expiry, nonce, and Google's `email_verified` claim before creating or linking an account.
+Set the client ID, client secret, redirect URI, `APP_URL`, and session secret in the environment where the app is actually running (`.env.local` for local development; Vercel Environment Variables for deployed environments). The login page checks Google configuration at runtime through `/api/auth/google/status`, so changes take effect after restarting the local server or redeploying Vercel. That endpoint returns `configured`/`ready`, `missing`, `issues`, and per-variable `checks` for all five required values; it never returns secret values. `APP_URL` is the canonical origin used for callback redirects, and `VERCEL_URL` is only a last-resort fallback so a preview deployment hostname cannot replace the production domain. For local development, use `GOOGLE_REDIRECT_URI=http://localhost:3000/api/auth/google/callback` and add that exact URI in Google Cloud Console. For Vercel Production, set `GOOGLE_REDIRECT_URI=https://valora-pink.vercel.app/api/auth/google/callback`, add that exact URI in Google Cloud Console, set the variables for the Production environment, and redeploy. If the Google OAuth consent screen is in Testing status, add the Google account you are signing in with under Test users. Google sign-in verifies the ID token's RS256 signature against Google's published keys, then checks its audience, issuer, expiry, nonce, and Google's `email_verified` claim before creating or linking an account.
 
 ## Deploying to Vercel (Production)
 

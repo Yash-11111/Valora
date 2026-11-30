@@ -1,14 +1,19 @@
 import { randomBytes } from 'node:crypto';
 import { connection, NextRequest, NextResponse } from 'next/server';
+import { getAuthEnvReadiness, getGoogleRedirectUri, isAuthProduction, sanitizeEnvValue } from '@/lib/server/auth-config';
 import { getAppBaseUrl } from '@/lib/server/auth-http';
+import { logAuthEvent } from '@/lib/server/auth-logger';
 
 
 const STATE_COOKIE = 'valora_google_state';
 const NONCE_COOKIE = 'valora_google_nonce';
 
-function googleRedirectUri(request: NextRequest): string {
-  const configured = process.env.GOOGLE_REDIRECT_URI?.trim();
-  return configured || new URL('/api/auth/google/callback', getAppBaseUrl(request)).toString();
+function loginRedirect(request: NextRequest, code: string): NextResponse {
+  const baseUrl = getAppBaseUrl(request);
+  if (!baseUrl) {
+    return NextResponse.json({ error: 'Google sign-in is unavailable on this server.' }, { status: 500 });
+  }
+  return NextResponse.redirect(new URL(`/login?error=${encodeURIComponent(code)}`, baseUrl));
 }
 
 export async function GET(request: NextRequest) {
@@ -16,19 +21,24 @@ export async function GET(request: NextRequest) {
   // of the build-time prerender where local APP_URL values are intentionally HTTP.
   await connection();
 
-  const clientId = process.env.GOOGLE_CLIENT_ID?.trim();
-  const clientSecret = process.env.GOOGLE_CLIENT_SECRET?.trim();
-  const baseUrl = getAppBaseUrl(request);
-
-  if (!clientId || !clientSecret) {
-    return NextResponse.redirect(new URL('/login?error=google-not-configured', baseUrl));
+  const readiness = getAuthEnvReadiness(request);
+  if (!readiness.ready) {
+    logAuthEvent('error', 'google.start_not_configured', { issues: readiness.issues });
+    return loginRedirect(request, 'google-not-configured');
   }
 
+  const redirectUri = getGoogleRedirectUri(request);
+  if (!redirectUri) {
+    logAuthEvent('error', 'google.start_origin_unresolved', {});
+    return loginRedirect(request, 'google-auth-failed');
+  }
+
+  const clientId = sanitizeEnvValue(process.env.GOOGLE_CLIENT_ID);
   const state = randomBytes(32).toString('base64url');
   const nonce = randomBytes(32).toString('base64url');
   const authorizationUrl = new URL('https://accounts.google.com/o/oauth2/v2/auth');
   authorizationUrl.searchParams.set('client_id', clientId);
-  authorizationUrl.searchParams.set('redirect_uri', googleRedirectUri(request));
+  authorizationUrl.searchParams.set('redirect_uri', redirectUri);
   authorizationUrl.searchParams.set('response_type', 'code');
   authorizationUrl.searchParams.set('scope', 'openid email profile');
   authorizationUrl.searchParams.set('state', state);
@@ -38,7 +48,7 @@ export async function GET(request: NextRequest) {
   const response = NextResponse.redirect(authorizationUrl);
   const cookieOptions = {
     httpOnly: true,
-    secure: process.env.NODE_ENV === 'production',
+    secure: isAuthProduction(),
     sameSite: 'lax' as const,
     path: '/api/auth/google',
     maxAge: 10 * 60,

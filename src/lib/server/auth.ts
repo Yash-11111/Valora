@@ -2,6 +2,7 @@ import { createHmac, randomBytes, scrypt as scryptCallback, timingSafeEqual, cre
 import { cookies } from 'next/headers';
 import { connection } from 'next/server';
 import { findUserById, type AuthUser } from './auth-db';
+import { getSessionSecretIssue, isAuthProduction, readSessionSecret } from './auth-config';
 import type { SessionUser } from '../types/auth';
 
 const SCRYPT_OPTIONS = { N: 16_384, r: 8, p: 1, maxmem: 64 * 1024 * 1024 };
@@ -26,12 +27,12 @@ interface SessionPayload extends SessionUser {
 }
 
 function getSessionSecret(): string {
-  const secret = process.env.SESSION_SECRET;
-  if (secret && secret.length >= 32 && secret !== 'replace-with-at-least-32-random-characters') {
-    return secret;
-  }
-  if (process.env.NODE_ENV === 'production') {
-    throw new Error('SESSION_SECRET must be configured with at least 32 characters.');
+  const configured = readSessionSecret();
+  if (configured) return configured;
+
+  const issue = getSessionSecretIssue();
+  if (isAuthProduction()) {
+    throw new Error(`SESSION_SECRET_${String(issue).toUpperCase().replace(/-/g, '_')}`);
   }
   return 'valora-local-development-secret-change-before-production-2026';
 }

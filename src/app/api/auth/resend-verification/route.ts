@@ -40,7 +40,9 @@ export async function POST(request: Request) {
       tokenHash,
       expiresAt: Date.now() + 30 * 60 * 1000,
     });
-    const url = new URL('/api/auth/verify-email', getAppBaseUrl(request));
+    const baseUrl = getAppBaseUrl(request);
+    if (!baseUrl) throw new Error('APP_ORIGIN_UNRESOLVED');
+    const url = new URL('/api/auth/verify-email', baseUrl);
     url.searchParams.set('token', token);
     const delivery = await sendVerificationEmail({
       email: pending.email,
@@ -54,6 +56,9 @@ export async function POST(request: Request) {
     });
   } catch (error) {
     console.error('Resending verification email failed:', error);
+    if (error instanceof Error && error.message === 'APP_ORIGIN_UNRESOLVED') {
+      return jsonError('This server has no valid public URL configured. Please try again later.', 500);
+    }
     if (error instanceof Error && error.message === 'EMAIL_PROVIDER_NOT_CONFIGURED') {
       return jsonError('Email verification is not configured on this server yet.', 503, 'EMAIL_NOT_CONFIGURED');
     }

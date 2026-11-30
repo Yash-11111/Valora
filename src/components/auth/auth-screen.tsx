@@ -22,11 +22,14 @@ function GoogleMark() {
 }
 
 const GOOGLE_ERRORS: Record<string, string> = {
-  'google-not-configured': 'Google sign-in is not configured in this running environment. Set GOOGLE_CLIENT_ID and GOOGLE_CLIENT_SECRET, then restart the local server or redeploy Vercel.',
+  'google-not-configured': 'Google sign-in is not fully configured on this server. Check the server environment variables and restart or redeploy.',
   'google-email-unverified': 'Google did not confirm ownership of this email address. Please use a verified Google account.',
-  'google-redirect-mismatch': 'Google OAuth redirect URI mismatch. Set GOOGLE_REDIRECT_URI to https://valora-pink.vercel.app/api/auth/google/callback and add that exact URL under Authorized redirect URIs in Google Cloud Console.',
+  'google-redirect-mismatch': 'Google rejected the redirect URI. Confirm GOOGLE_REDIRECT_URI matches the callback registered in Google Cloud Console.',
   'google-token-exchange-failed': 'Google rejected the OAuth code exchange. Check that the client ID, client secret, and redirect URI belong to the same Google OAuth Web application.',
   'google-id-token-invalid': 'Google returned an ID token that VALORA could not validate. Check the OAuth client ID and use a verified Google account.',
+  'google-session-unavailable': 'VALORA could not create a secure session. Ask the site owner to set SESSION_SECRET to at least 32 random characters and redeploy.',
+  'google-account-conflict': 'This Google email is already linked to a different VALORA account. Sign in with your existing method or contact support.',
+  'google-user-storage-failed': 'VALORA could not save your account right now. Please try again in a moment.',
   'google-auth-failed': 'Google sign-in could not be completed. Check the Google OAuth settings and try again.',
   'invalid-verification-link': 'This verification link is invalid. Request a new one below.',
   'verification-link-expired': 'This verification link has expired or was already used. Request a new one below.',
@@ -44,6 +47,8 @@ export function AuthScreen({
   const [password, setPassword] = useState('');
   const [googleStatus, setGoogleStatus] = useState<'checking' | 'ready' | 'missing' | 'error'>('checking');
   const [googleMissing, setGoogleMissing] = useState<string[]>([]);
+  const [googleIssues, setGoogleIssues] = useState<string[]>([]);
+  const googleSettings = Array.from(new Set([...googleMissing, ...googleIssues]));
   const googleEnabled = googleStatus === 'ready';
   const [busy, setBusy] = useState(false);
   const [resending, setResending] = useState(false);
@@ -61,12 +66,18 @@ export function AuthScreen({
     fetch('/api/auth/google/status', { cache: 'no-store' })
       .then(async (response) => {
         if (!response.ok) throw new Error('Could not check Google OAuth configuration');
-        return (await response.json()) as { configured?: boolean; missing?: string[] };
+        return (await response.json()) as {
+          configured?: boolean;
+          ready?: boolean;
+          missing?: string[];
+          issues?: string[];
+        };
       })
       .then((result) => {
         if (!active) return;
         setGoogleMissing(result.missing ?? []);
-        setGoogleStatus(result.configured ? 'ready' : 'missing');
+        setGoogleIssues(result.issues ?? []);
+        setGoogleStatus((result.ready ?? result.configured) ? 'ready' : 'missing');
       })
       .catch(() => {
         if (active) setGoogleStatus('error');
@@ -257,7 +268,7 @@ export function AuthScreen({
           )}
           {googleStatus === 'missing' && (
             <p id="google-status-hint" className="mt-2 text-center text-[11px] text-muted">
-              Missing server environment variable{googleMissing.length === 1 ? '' : 's'}: {googleMissing.join(', ')}. Add them to this environment and restart or redeploy.
+              Google sign-in settings need attention: {googleSettings.join(', ') || 'configuration unavailable'}. Fix them in this environment and restart or redeploy.
             </p>
           )}
           {googleStatus === 'error' && (
