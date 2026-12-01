@@ -5,10 +5,12 @@ import type { FormEvent } from 'react';
 import { useRouter } from 'next/navigation';
 import Link from 'next/link';
 import { ArrowRight, CheckCircle2, LoaderCircle, Mail, ShieldCheck } from 'lucide-react';
+import { safeNextPath } from '@/lib/auth-next';
 import { ValoraLogo } from '@/components/brand/valora-logo';
 
 type AuthMode = 'login' | 'register';
 type Notice = { kind: 'success' | 'error'; message: string } | null;
+type FieldErrors = { name?: string; email?: string; password?: string };
 
 function GoogleMark() {
   return (
@@ -21,7 +23,7 @@ function GoogleMark() {
   );
 }
 
-const GOOGLE_ERRORS: Record<string, string> = {
+const ERROR_MESSAGES: Record<string, string> = {
   'google-not-configured': 'Google sign-in is not fully configured on this server. Check the server environment variables and restart or redeploy.',
   'google-email-unverified': 'Google did not confirm ownership of this email address. Please use a verified Google account.',
   'google-redirect-mismatch': 'Google rejected the redirect URI. Confirm GOOGLE_REDIRECT_URI matches the callback registered in Google Cloud Console.',
@@ -33,18 +35,40 @@ const GOOGLE_ERRORS: Record<string, string> = {
   'google-auth-failed': 'Google sign-in could not be completed. Check the Google OAuth settings and try again.',
   'invalid-verification-link': 'This verification link is invalid. Request a new one below.',
   'verification-link-expired': 'This verification link has expired or was already used. Request a new one below.',
+  'ACCOUNT_EXISTS': 'An account already exists with this email. Sign in instead.',
+  'INVALID_CREDENTIALS': 'Email or password is incorrect.',
+  'PASSWORD_NOT_SET': 'This account uses Google sign-in. Continue with Google, or verify your email to add a password.',
+  'LOGIN_RATE_LIMITED': 'Too many sign-in attempts. Please wait 15 minutes and try again.',
+  'EMAIL_NOT_VERIFIED': 'Verify your email address before signing in.',
+  'EMAIL_DELIVERY_FAILED': 'We could not send the verification email. Please try again.',
+  'EMAIL_NOT_CONFIGURED': 'Email verification is not configured on this server yet.',
+  'VERIFICATION_RATE_LIMITED': 'A verification email was sent recently. Check your inbox and spam folder, or wait one minute.',
+  'GOOGLE_LINK_REQUIRES_EMAIL': 'This account uses Google sign-in. Continue with Google, or contact the site owner to enable email verification for password access.',
+  'GOOGLE_LINK_VERIFICATION_SENT': 'An account already exists with this email via Google. Use the verification link we sent to add a password securely.',
 };
+
+const RESEND_CODES = new Set([
+  'invalid-verification-link',
+  'verification-link-expired',
+  'EMAIL_NOT_VERIFIED',
+  'EMAIL_DELIVERY_FAILED',
+  'GOOGLE_LINK_VERIFICATION_SENT',
+]);
 
 export function AuthScreen({
   initialError,
+  nextPath = '/',
 }: {
   initialError?: string;
+  nextPath?: string;
 }) {
   const router = useRouter();
+  const destination = safeNextPath(nextPath);
   const [mode, setMode] = useState<AuthMode>('login');
   const [name, setName] = useState('');
   const [email, setEmail] = useState('');
   const [password, setPassword] = useState('');
+  const [fieldErrors, setFieldErrors] = useState<FieldErrors>({});
   const [googleStatus, setGoogleStatus] = useState<'checking' | 'ready' | 'missing' | 'error'>('checking');
   const [googleMissing, setGoogleMissing] = useState<string[]>([]);
   const [googleIssues, setGoogleIssues] = useState<string[]>([]);
@@ -54,11 +78,11 @@ export function AuthScreen({
   const [resending, setResending] = useState(false);
   const [notice, setNotice] = useState<Notice>(
     initialError
-      ? { kind: 'error', message: GOOGLE_ERRORS[initialError] ?? 'Something went wrong. Please try again.' }
+      ? { kind: 'error', message: ERROR_MESSAGES[initialError] ?? 'Something went wrong. Please try again.' }
       : null,
   );
   const [verificationPending, setVerificationPending] = useState(
-    Boolean(initialError?.includes('verification')),
+    Boolean(initialError && RESEND_CODES.has(initialError)),
   );
 
   useEffect(() => {
@@ -85,8 +109,35 @@ export function AuthScreen({
     return () => { active = false; };
   }, []);
 
+  function switchMode(nextMode: AuthMode) {
+    setMode(nextMode);
+    setPassword('');
+    setFieldErrors({});
+    setNotice(null);
+    setVerificationPending(false);
+  }
+
+  function validate(): boolean {
+    const errors: FieldErrors = {};
+    if (mode === 'register') {
+      const trimmedName = name.trim();
+      if (!trimmedName || trimmedName.length > 80) errors.name = 'Enter your name (1–80 characters).';
+    }
+    const normalizedEmail = email.trim().toLowerCase();
+    if (normalizedEmail.length > 254 || !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(normalizedEmail)) {
+      errors.email = 'Enter a valid email address.';
+    }
+    if (password.length < 8 || password.length > 128) {
+      errors.password = 'Your password must be between 8 and 128 characters.';
+    }
+    setFieldErrors(errors);
+    return Object.keys(errors).length === 0;
+  }
+
   async function submit(event: FormEvent<HTMLFormElement>) {
     event.preventDefault();
+    if (!validate()) return;
+
     setBusy(true);
     setNotice(null);
     setVerificationPending(false);
@@ -96,26 +147,37 @@ export function AuthScreen({
         method: 'POST',
         headers: { 'Content-Type': 'application/json' },
         body: JSON.stringify(
-          mode === 'register' ? { name, email } : { email, password },
+          mode === 'register'
+            ? { name: name.trim(), email: email.trim().toLowerCase(), password }
+            : { email: email.trim().toLowerCase(), password },
         ),
       });
-      const result = (await response.json()) as { message?: string; error?: string; code?: string };
+      const result = (await response.json()) as {
+        message?: string;
+        error?: string;
+        code?: string;
+        requiresVerification?: boolean;
+      };
+
+      if (result.requiresVerification) {
+        setVerificationPending(true);
+        setNotice({
+          kind: 'success',
+          message: result.message ?? ERROR_MESSAGES['GOOGLE_LINK_VERIFICATION_SENT'],
+        });
+        return;
+      }
 
       if (!response.ok) {
-        setNotice({ kind: 'error', message: result.error ?? 'We could not complete that request.' });
-        if (result.code === 'EMAIL_NOT_VERIFIED' || result.code === 'EMAIL_DELIVERY_FAILED') {
-          setVerificationPending(true);
-        }
+        const message = result.code && ERROR_MESSAGES[result.code]
+          ? ERROR_MESSAGES[result.code]
+          : result.error ?? 'We could not complete that request.';
+        setNotice({ kind: 'error', message });
+        if (result.code && RESEND_CODES.has(result.code)) setVerificationPending(true);
         return;
       }
 
-      if (mode === 'register') {
-        setVerificationPending(true);
-        setNotice({ kind: 'success', message: result.message ?? 'Check your inbox to verify your email.' });
-        return;
-      }
-
-      router.replace('/');
+      router.replace(destination);
       router.refresh();
     } catch {
       setNotice({ kind: 'error', message: 'Unable to reach VALORA. Check your connection and try again.' });
@@ -135,14 +197,16 @@ export function AuthScreen({
       const response = await fetch('/api/auth/resend-verification', {
         method: 'POST',
         headers: { 'Content-Type': 'application/json' },
-        body: JSON.stringify({ email }),
+        body: JSON.stringify({ email: email.trim().toLowerCase() }),
       });
-      const result = (await response.json()) as { message?: string; error?: string };
+      const result = (await response.json()) as { message?: string; error?: string; code?: string };
       setNotice({
         kind: response.ok ? 'success' : 'error',
         message: response.ok
           ? result.message ?? 'If an unverified account exists, a new email has been sent.'
-          : result.error ?? 'We could not send another verification email.',
+          : result.code && ERROR_MESSAGES[result.code]
+            ? ERROR_MESSAGES[result.code]
+            : result.error ?? 'We could not send another verification email.',
       });
     } catch {
       setNotice({ kind: 'error', message: 'Unable to reach VALORA. Please try again.' });
@@ -150,6 +214,8 @@ export function AuthScreen({
       setResending(false);
     }
   }
+
+  const googleHref = `/api/auth/google?next=${encodeURIComponent(destination)}`;
 
   return (
     <main className="valora-dot-grid relative flex min-h-screen items-center justify-center overflow-hidden px-5 py-12 md:px-8">
@@ -181,7 +247,7 @@ export function AuthScreen({
               </span>
               <div>
                 <p className="text-sm font-medium">Your account, protected</p>
-                <p className="mt-1 text-xs text-muted">Verified email and secure sign-in.</p>
+                <p className="mt-1 text-xs text-muted">Secure sign-in with scrypt-hashed passwords.</p>
               </div>
             </div>
             <p className="text-[11px] tracking-wide text-muted">KNOWLEDGE, AS A LIVING MAP.</p>
@@ -210,46 +276,13 @@ export function AuthScreen({
             <p className="mt-2 text-sm leading-6 text-muted">
               {mode === 'login'
                 ? 'Continue exploring your map of knowledge.'
-                : 'We will email you a verification link. Open it to set your password and activate your account.'}
+                : 'Use any email address. Your account is ready as soon as you sign up.'}
             </p>
-          </div>
-
-          <div
-            role="group"
-            aria-label="Authentication mode"
-            className="mb-6 grid grid-cols-2 rounded-xl border border-line bg-canvas p-1"
-          >
-            <button
-              type="button"
-              onClick={() => {
-                setMode('login');
-                setPassword('');
-                setNotice(null);
-                setVerificationPending(false);
-              }}
-              aria-pressed={mode === 'login'}
-              className={`flex min-h-[44px] items-center justify-center rounded-lg px-3 text-sm font-medium transition-colors ${mode === 'login' ? 'bg-panel text-ink shadow-sm' : 'text-muted hover:text-ink'}`}
-            >
-              Sign in
-            </button>
-            <button
-              type="button"
-              onClick={() => {
-                setMode('register');
-                setPassword('');
-                setNotice(null);
-                setVerificationPending(false);
-              }}
-              aria-pressed={mode === 'register'}
-              className={`flex min-h-[44px] items-center justify-center rounded-lg px-3 text-sm font-medium transition-colors ${mode === 'register' ? 'bg-panel text-ink shadow-sm' : 'text-muted hover:text-ink'}`}
-            >
-              Create account
-            </button>
           </div>
 
           {googleEnabled ? (
             <a
-              href="/api/auth/google"
+              href={googleHref}
               className="flex min-h-[48px] items-center justify-center gap-3 rounded-xl border border-line bg-canvas text-sm font-medium transition-colors hover:border-muted hover:bg-white/[0.03]"
             >
               <GoogleMark />
@@ -283,7 +316,32 @@ export function AuthScreen({
             <span className="h-px flex-1 bg-line" />
           </div>
 
-          <form onSubmit={submit} className="space-y-4">
+          <div
+            role="group"
+            aria-label="Authentication mode"
+            className="mb-6 grid grid-cols-2 rounded-xl border border-line bg-canvas p-1"
+          >
+            <button
+              type="button"
+              onClick={() => switchMode('login')}
+              aria-pressed={mode === 'login'}
+              disabled={busy}
+              className={`flex min-h-[44px] items-center justify-center rounded-lg px-3 text-sm font-medium transition-colors disabled:opacity-60 ${mode === 'login' ? 'bg-panel text-ink shadow-sm' : 'text-muted hover:text-ink'}`}
+            >
+              Sign in
+            </button>
+            <button
+              type="button"
+              onClick={() => switchMode('register')}
+              aria-pressed={mode === 'register'}
+              disabled={busy}
+              className={`flex min-h-[44px] items-center justify-center rounded-lg px-3 text-sm font-medium transition-colors disabled:opacity-60 ${mode === 'register' ? 'bg-panel text-ink shadow-sm' : 'text-muted hover:text-ink'}`}
+            >
+              Create account
+            </button>
+          </div>
+
+          <form onSubmit={submit} className="space-y-4" noValidate>
             {mode === 'register' && (
               <label htmlFor="auth-name" className="block">
                 <span className="mb-2 block text-xs font-medium text-muted">Full name</span>
@@ -293,11 +351,16 @@ export function AuthScreen({
                   onChange={(event) => setName(event.target.value)}
                   autoComplete="name"
                   required
-                  minLength={2}
                   maxLength={80}
+                  disabled={busy}
+                  aria-invalid={Boolean(fieldErrors.name)}
+                  aria-describedby={fieldErrors.name ? 'auth-name-error' : undefined}
                   placeholder="Your name"
-                  className="h-12 w-full rounded-xl border border-line bg-canvas px-4 text-sm outline-none transition-colors placeholder:text-muted/60 focus:border-psych"
+                  className="h-12 w-full rounded-xl border border-line bg-canvas px-4 text-sm outline-none transition-colors placeholder:text-muted/60 focus:border-psych disabled:opacity-60"
                 />
+                {fieldErrors.name && (
+                  <span id="auth-name-error" className="mt-1 block text-xs text-rose-200">{fieldErrors.name}</span>
+                )}
               </label>
             )}
             <label htmlFor="auth-email" className="block">
@@ -312,31 +375,43 @@ export function AuthScreen({
                   autoComplete="email"
                   required
                   maxLength={254}
+                  disabled={busy}
+                  aria-invalid={Boolean(fieldErrors.email)}
+                  aria-describedby={fieldErrors.email ? 'auth-email-error' : undefined}
                   placeholder="you@example.com"
-                  className="h-12 w-full rounded-xl border border-line bg-canvas pl-11 pr-4 text-sm outline-none transition-colors placeholder:text-muted/60 focus:border-psych"
+                  className="h-12 w-full rounded-xl border border-line bg-canvas pl-11 pr-4 text-sm outline-none transition-colors placeholder:text-muted/60 focus:border-psych disabled:opacity-60"
                 />
               </span>
+              {fieldErrors.email && (
+                <span id="auth-email-error" className="mt-1 block text-xs text-rose-200">{fieldErrors.email}</span>
+              )}
             </label>
-            {mode === 'login' && (
-              <label htmlFor="auth-password" className="block">
-                <span className="mb-2 block text-xs font-medium text-muted">Password</span>
-                <input
-                  id="auth-password"
-                  type="password"
-                  value={password}
-                  onChange={(event) => setPassword(event.target.value)}
-                  autoComplete="current-password"
-                  required
-                  maxLength={128}
-                  placeholder="Your password"
-                  className="h-12 w-full rounded-xl border border-line bg-canvas px-4 text-sm outline-none transition-colors placeholder:text-muted/60 focus:border-psych"
-                />
-              </label>
-            )}
+            <label htmlFor="auth-password" className="block">
+              <span className="mb-2 block text-xs font-medium text-muted">Password</span>
+              <input
+                id="auth-password"
+                type="password"
+                value={password}
+                onChange={(event) => setPassword(event.target.value)}
+                autoComplete={mode === 'register' ? 'new-password' : 'current-password'}
+                required
+                minLength={8}
+                maxLength={128}
+                disabled={busy}
+                aria-invalid={Boolean(fieldErrors.password)}
+                aria-describedby={fieldErrors.password ? 'auth-password-error' : undefined}
+                placeholder={mode === 'register' ? 'At least 8 characters' : 'Your password'}
+                className="h-12 w-full rounded-xl border border-line bg-canvas px-4 text-sm outline-none transition-colors placeholder:text-muted/60 focus:border-psych disabled:opacity-60"
+              />
+              {fieldErrors.password && (
+                <span id="auth-password-error" className="mt-1 block text-xs text-rose-200">{fieldErrors.password}</span>
+              )}
+            </label>
 
             {notice && (
               <div
                 role={notice.kind === 'error' ? 'alert' : 'status'}
+                aria-live={notice.kind === 'error' ? 'assertive' : 'polite'}
                 className={`rounded-xl border px-4 py-3 text-xs leading-5 ${notice.kind === 'error' ? 'border-rose-400/25 bg-rose-400/5 text-rose-200' : 'border-emerald-400/25 bg-emerald-400/5 text-emerald-200'}`}
               >
                 <div className="flex items-start gap-2">
@@ -350,7 +425,7 @@ export function AuthScreen({
               <button
                 type="button"
                 onClick={resendVerification}
-                disabled={resending}
+                disabled={resending || busy}
                 className="inline-flex min-h-[44px] items-center px-1 text-xs font-semibold text-psych underline-offset-4 hover:underline disabled:opacity-50"
               >
                 {resending ? 'Sending…' : 'Resend verification email'}
@@ -363,14 +438,14 @@ export function AuthScreen({
               className="flex h-12 w-full items-center justify-center gap-2 rounded-xl bg-psych px-4 text-sm font-semibold text-canvas transition-opacity hover:opacity-90 disabled:cursor-not-allowed disabled:opacity-60"
             >
               {busy ? <LoaderCircle className="h-4 w-4 animate-spin" aria-hidden /> : null}
-              {busy ? 'Please wait…' : mode === 'login' ? 'Sign in' : 'Send verification email'}
+              {busy ? 'Please wait…' : mode === 'login' ? 'Sign in' : 'Create account'}
               {!busy && <ArrowRight className="h-4 w-4" aria-hidden />}
             </button>
           </form>
 
           <p className="mt-7 text-center text-[11px] leading-5 text-muted">
             {mode === 'register'
-              ? 'We will only activate your account after you verify that you own this email address.'
+              ? 'Passwords are hashed with scrypt. Use personal, college, work, or custom-domain email addresses.'
               : 'Your learning progress remains stored locally in this browser.'}
           </p>
         </section>

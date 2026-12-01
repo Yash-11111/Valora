@@ -1,13 +1,19 @@
 import { NextResponse } from 'next/server';
 import { createSessionToken, SESSION_COOKIE, SESSION_MAX_AGE_SECONDS } from './auth';
-import { resolveAppOrigin } from './auth-config';
+import { isAuthProduction, resolveAppOrigin } from './auth-config';
+import type { AuthUser } from './auth-db-types';
+import { publicAuthUser } from './auth-db-types';
 import { logAuthEvent } from './auth-logger';
 import type { SessionUser } from '../types/auth';
+
+export function publicUser(user: AuthUser): ReturnType<typeof publicAuthUser> {
+  return publicAuthUser(user);
+}
 
 export function setSessionCookie(response: NextResponse, user: SessionUser): void {
   response.cookies.set(SESSION_COOKIE, createSessionToken(user), {
     httpOnly: true,
-    secure: process.env.NODE_ENV === 'production',
+    secure: isAuthProduction(),
     sameSite: 'lax',
     path: '/',
     maxAge: SESSION_MAX_AGE_SECONDS,
@@ -17,7 +23,7 @@ export function setSessionCookie(response: NextResponse, user: SessionUser): voi
 export function clearSessionCookie(response: NextResponse): void {
   response.cookies.set(SESSION_COOKIE, '', {
     httpOnly: true,
-    secure: process.env.NODE_ENV === 'production',
+    secure: isAuthProduction(),
     sameSite: 'lax',
     path: '/',
     maxAge: 0,

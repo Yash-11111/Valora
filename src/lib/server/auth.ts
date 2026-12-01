@@ -1,20 +1,12 @@
-import { createHmac, randomBytes, scrypt as scryptCallback, timingSafeEqual, createHash } from 'node:crypto';
+import { createHmac, randomBytes, timingSafeEqual, createHash } from 'node:crypto';
 import { cookies } from 'next/headers';
 import { connection } from 'next/server';
 import { findUserById, type AuthUser } from './auth-db';
 import { getSessionSecretIssue, isAuthProduction, readSessionSecret } from './auth-config';
 import type { SessionUser } from '../types/auth';
 
-const SCRYPT_OPTIONS = { N: 16_384, r: 8, p: 1, maxmem: 64 * 1024 * 1024 };
+export { hashPassword, verifyPassword, DUMMY_PASSWORD_HASH } from './password';
 
-function deriveScrypt(password: string, salt: Buffer, keyLength: number): Promise<Buffer> {
-  return new Promise((resolve, reject) => {
-    scryptCallback(password, salt, keyLength, SCRYPT_OPTIONS, (error, derivedKey) => {
-      if (error) reject(error);
-      else resolve(derivedKey as Buffer);
-    });
-  });
-}
 export const SESSION_COOKIE = 'valora_session';
 export const SESSION_MAX_AGE_SECONDS = 60 * 60 * 24 * 7;
 const SESSION_ISSUER = 'valora';
@@ -109,30 +101,8 @@ export async function getCurrentUser(): Promise<SessionUser | null> {
   if (!payload) return null;
 
   const user = await findUserById(payload.id);
-  if (!user || !user.emailVerifiedAt) return null;
+  if (!user || !user.emailVerified) return null;
   return { id: user.id, email: user.email, name: user.name };
-}
-
-export async function hashPassword(password: string): Promise<string> {
-  const salt = randomBytes(16);
-  const derived = await deriveScrypt(password, salt, 64);
-  return `scrypt$16384$8$1$${salt.toString('base64url')}$${derived.toString('base64url')}`;
-}
-
-export async function verifyPassword(password: string, storedHash: string): Promise<boolean> {
-  const [algorithm, n, r, p, saltPart, hashPart] = storedHash.split('$');
-  if (algorithm !== 'scrypt' || n !== '16384' || r !== '8' || p !== '1' || !saltPart || !hashPart) {
-    return false;
-  }
-
-  try {
-    const salt = Buffer.from(saltPart, 'base64url');
-    const expected = Buffer.from(hashPart, 'base64url');
-    const actual = await deriveScrypt(password, salt, expected.length);
-    return expected.length === actual.length && timingSafeEqual(expected, actual);
-  } catch {
-    return false;
-  }
 }
 
 export function createVerificationToken(): { token: string; tokenHash: string } {

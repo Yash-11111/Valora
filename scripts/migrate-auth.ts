@@ -21,9 +21,34 @@ async function main() {
   try {
     await client.connect();
     const database = client.db(process.env.MONGODB_DB_NAME?.trim() || 'valora');
+    const users = database.collection('users');
+
+    // Backfill fields added after the original Google-only schema. These run
+    // sequentially so broader fallbacks cannot overwrite a more specific one.
+    await users.updateMany(
+      { authProviders: { $exists: false }, passwordHash: { $type: 'string' }, googleSub: { $type: 'string' } },
+      { $set: { authProviders: ['google', 'password'] } },
+    );
+    await users.updateMany(
+      { authProviders: { $exists: false }, passwordHash: { $type: 'string' } },
+      { $set: { authProviders: ['password'] } },
+    );
+    await users.updateMany(
+      { authProviders: { $exists: false }, googleSub: { $type: 'string' } },
+      { $set: { authProviders: ['google'] } },
+    );
+    await users.updateMany({ authProviders: { $exists: false } }, { $set: { authProviders: [] } });
+    await users.updateMany(
+      { emailVerified: { $exists: false }, emailVerifiedAt: { $type: 'number' } },
+      { $set: { emailVerified: true } },
+    );
+    await users.updateMany({ emailVerified: { $exists: false } }, { $set: { emailVerified: false } });
 
     await Promise.all([
-      database.collection('users').createIndex({ email: 1 }, { unique: true, name: 'uniq_users_email' }),
+      users.createIndex(
+        { email: 1 },
+        { unique: true, name: 'uniq_users_email_ci', collation: { locale: 'en', strength: 2 } },
+      ),
       database.collection('users').createIndex(
         { googleSub: 1 },
         {

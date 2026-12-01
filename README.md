@@ -1,6 +1,6 @@
 # VALORA
 
-VALORA is a deterministic visual knowledge explorer and adaptive learning app. It ships four bundled streams — Psychology, History, Science, and Technology — with interactive graphs, guided reading, and learner state that stays in the browser. User accounts are supported through email verification, Google sign-in, and JWT sessions.
+VALORA is a deterministic visual knowledge explorer and adaptive learning app. It ships four bundled streams — Psychology, History, Science, and Technology — with interactive graphs, guided reading, and learner state that stays in the browser. User accounts are supported through immediate email/password sign-up for any email domain, Google sign-in, and JWT sessions.
 
 ## Highlights
 
@@ -11,7 +11,7 @@ VALORA is a deterministic visual knowledge explorer and adaptive learning app. I
 - **Rich local content:** 8 zod-validated seed packs with summaries, connections, long-form deep dives, key terms, real-world examples, optional Wikimedia metadata, and canonical Wikipedia/YouTube links.
 - **Graceful search:** autocomplete over bundled concepts; unknown topics show nearby matches and Surprise Me instead of fabricated placeholders.
 - **Persistent progress:** visited nodes, understood nodes, bookmarks, paper preference, active stream/mode, and revealed frontier are saved to `localStorage`.
-- **Account security:** password sign-in with scrypt hashing, one-time email verification links, Google OAuth, login-attempt throttling, and signed JWTs in HTTP-only cookies.
+- **Account security:** email/password sign-up and sign-in with scrypt hashing, optional Google OAuth, one-time verification links for linking a password to an existing Google account, login-attempt throttling, and signed JWTs in HTTP-only cookies.
 - **Future-ready boundary:** `src/lib/expansion/` isolates the local provider behind an async `expandSubgraph()` API so an LLM-backed provider can be swapped in later without touching the UI.
 
 ## Stack
@@ -48,14 +48,14 @@ Set these values in `.env.local`:
 
 | Variable | Purpose |
 | --- | --- |
-| `SESSION_SECRET` | Random secret of at least 32 characters used to sign JWT sessions. Required for Google sign-in in every environment. |
+| `SESSION_SECRET` | Random secret of at least 32 characters used to sign JWT sessions. Required in production for both password and Google sign-in. |
 | `APP_URL` | Canonical public app origin. Use `http://localhost:3000` locally and `https://valora-pink.vercel.app` in Vercel Production. |
 | `NEXT_PUBLIC_SITE_URL` | Public origin for metadata and social preview images; defaults to `http://localhost:3000`. |
 | `MONGODB_URI` | MongoDB Atlas connection string used by Vercel Functions and optional local MongoDB development. |
 | `MONGODB_DB_NAME` | MongoDB database name; defaults to `valora`. |
 | `VALORA_DATABASE_PATH` | Local SQLite path when `MONGODB_URI` is not set; defaults to `.data/valora.sqlite`. Never use this as Vercel production storage. |
-| `RESEND_API_KEY` | Resend API key used to send email verification links. |
-| `RESEND_FROM_EMAIL` | Sender address on a domain verified with Resend. |
+| `RESEND_API_KEY` | Resend API key used only when a Google-only account requests a password link. |
+| `RESEND_FROM_EMAIL` | Sender address on a domain verified with Resend; used only for Google account linking. |
 | `GOOGLE_CLIENT_ID` | Google OAuth 2.0 client ID. |
 | `GOOGLE_CLIENT_SECRET` | Google OAuth 2.0 client secret. |
 | `GOOGLE_REDIRECT_URI` | Must exactly match the authorized redirect URI in Google Cloud Console. |
@@ -66,7 +66,9 @@ Generate a session secret with:
 openssl rand -base64 32
 ```
 
-For initial Resend testing without a custom domain, set `RESEND_FROM_EMAIL` to `VALORA <onboarding@resend.dev>`. Resend only allows this testing sender to deliver to the email address associated with your Resend account; it cannot send to arbitrary users. For public registration, verify a domain in Resend and change the sender to an address on that domain. In development only, if the Resend values are absent, the verification URL is printed to the server terminal so the flow can be tested. Production registration fails closed when email delivery is not configured. The link expires after 30 minutes; users confirm the link and choose their password on the verification page. Email registration does not create a user record or accept a password until that confirmation succeeds. The token is consumed only after the user submits that page, so email security scanners that prefetch links do not activate accounts.
+Email/password registration is immediate: VALORA validates the name, normalizes the email to lowercase, scrypt-hashes the password, creates the account, and returns the same signed HTTP-only session cookie used by Google sign-in. Any domain is accepted, including college (`.ac.in`, `.edu`), Outlook/Microsoft 365, organization, and custom domains. The `/api/auth/me` endpoint reports the current session for both sign-in methods, and `/api/auth/logout` clears it.
+
+Resend is only needed when someone tries to register a password for an address that already exists as a Google-only account. In that case VALORA does **not** set a password from the form alone; it sends a one-time verification link to prove ownership of the address before linking the password. If the Resend values are absent, development prints the link in the server terminal. The link expires after 30 minutes and is consumed only when the verification page is submitted, so email security scanners that prefetch links cannot set a password.
 
 To enable Google sign-in, create an OAuth 2.0 **Web application** client in Google Cloud Console. Add both redirect URIs when testing locally and in production:
 
@@ -89,13 +91,13 @@ The deployed app must use a persistent database. Vercel Functions do not provide
    - `MONGODB_DB_NAME`: `valora` (or your chosen database name).
    - `SESSION_SECRET`: a unique random secret of at least 32 characters (`openssl rand -base64 32`).
    - `APP_URL`: `https://valora-pink.vercel.app`.
-   - `RESEND_API_KEY` and `RESEND_FROM_EMAIL`: use a sender domain verified in Resend.
+   - `RESEND_API_KEY` and `RESEND_FROM_EMAIL`: optional, but required to let Google-only accounts add a password; use a sender domain verified in Resend.
    - `GOOGLE_CLIENT_ID` and `GOOGLE_CLIENT_SECRET`: your Google OAuth web-client credentials.
    - `GOOGLE_REDIRECT_URI`: `https://valora-pink.vercel.app/api/auth/google/callback`.
 
 4. In Google Cloud Console, add `https://valora-pink.vercel.app/api/auth/google/callback` under **Authorized redirect URIs**. Keep the localhost URI as a separate entry for local development.
 5. Redeploy the Vercel project. The `npm run build` script connects to MongoDB and creates the required unique, lookup, and TTL indexes before `next build`. A Vercel production build intentionally fails if `MONGODB_URI` is missing, rather than silently using ephemeral SQLite storage.
-6. After deployment, test registration, email verification, password login, Google login, and logout on the production domain.
+6. After deployment, test email/password registration and login, `/api/auth/me`, Google login, Google-only password linking (if Resend is configured), and logout on the production domain.
 
 For local development, leave `MONGODB_URI` empty to use SQLite. To test MongoDB locally, add your Atlas connection string to `.env.local` and run `npm run db:migrate` once to create indexes. Never commit `.env.local` or expose database/OAuth secrets in client-side variables.
 
@@ -223,7 +225,7 @@ VALORA writes two browser keys:
 
 Both keys are parsed with `safeParse`: corrupt JSON or schema mismatches are removed so a bad record cannot wedge the app, while valid records have unknown/duplicate IDs pruned (canonical IDs for learner state; canonical plus virtual stream/cluster IDs for graph state) and the cleaned value is written back. Writes and cross-tab `storage` events notify subscribers only when the snapshot actually changes, avoiding redundant renders.
 
-In local development, authentication data is stored in `.data/valora.sqlite` by default. On Vercel, accounts, pending email verifications, and login-attempt records are stored in MongoDB Atlas. The session is a seven-day HS256 JWT held in a Secure (production), HTTP-only, same-site cookie; passwords are scrypt-hashed, verification tokens are stored only as SHA-256 hashes, and password sign-in is throttled after repeated failures.
+In local development, authentication data is stored in `.data/valora.sqlite` by default. On Vercel, accounts, pending Google account-linking verifications, and login-attempt records are stored in MongoDB Atlas. The session is a seven-day HS256 JWT held in a Secure (production), HTTP-only, same-site cookie; passwords are scrypt-hashed with a random per-user salt, verification tokens are stored only as SHA-256 hashes, invalid credentials use a timing-safe dummy hash, and password sign-in is throttled after repeated failures. Password hashes are never returned by auth endpoints or emitted by structured auth logs.
 
 **Reset journey** and **New journey** clear both keys and return to the dashboard. If storage is unavailable, the app continues with in-memory state.
 

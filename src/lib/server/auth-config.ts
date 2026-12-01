@@ -43,6 +43,10 @@ export function isAuthProduction(): boolean {
   return process.env.NODE_ENV === 'production';
 }
 
+export function getAuthStorageKind(): 'mongodb' | 'sqlite' {
+  return process.env.MONGODB_URI?.trim() ? 'mongodb' : 'sqlite';
+}
+
 /**
  * Normalizes common copy/paste artifacts from environment values without
  * guessing at the value's meaning. Markdown links use their target, and

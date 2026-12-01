@@ -1,5 +1,6 @@
 import { randomBytes } from 'node:crypto';
 import { connection, NextRequest, NextResponse } from 'next/server';
+import { safeNextPath } from '@/lib/auth-next';
 import { getAuthEnvReadiness, getGoogleRedirectUri, isAuthProduction, sanitizeEnvValue } from '@/lib/server/auth-config';
 import { getAppBaseUrl } from '@/lib/server/auth-http';
 import { logAuthEvent } from '@/lib/server/auth-logger';
@@ -7,6 +8,7 @@ import { logAuthEvent } from '@/lib/server/auth-logger';
 
 const STATE_COOKIE = 'valora_google_state';
 const NONCE_COOKIE = 'valora_google_nonce';
+const NEXT_COOKIE = 'valora_google_next';
 
 function loginRedirect(request: NextRequest, code: string): NextResponse {
   const baseUrl = getAppBaseUrl(request);
@@ -55,5 +57,6 @@ export async function GET(request: NextRequest) {
   };
   response.cookies.set(STATE_COOKIE, state, cookieOptions);
   response.cookies.set(NONCE_COOKIE, nonce, cookieOptions);
+  response.cookies.set(NEXT_COOKIE, safeNextPath(request.nextUrl.searchParams.get('next')), cookieOptions);
   return response;
 }

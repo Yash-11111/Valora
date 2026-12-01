@@ -5,14 +5,22 @@ import {
   type JsonWebKey as NodeJsonWebKey,
 } from 'node:crypto';
 import { connection, NextRequest, NextResponse } from 'next/server';
+import { safeNextPath } from '@/lib/auth-next';
 import { findOrCreateGoogleUser } from '@/lib/server/auth-db';
-import { getGoogleRedirectUri, getSessionSecretIssue, isAuthProduction, sanitizeEnvValue } from '@/lib/server/auth-config';
+import {
+  getAuthStorageKind,
+  getGoogleRedirectUri,
+  getSessionSecretIssue,
+  isAuthProduction,
+  sanitizeEnvValue,
+} from '@/lib/server/auth-config';
 import { getAppBaseUrl, setSessionCookie } from '@/lib/server/auth-http';
 import { logAuthEvent } from '@/lib/server/auth-logger';
 
 
 const STATE_COOKIE = 'valora_google_state';
 const NONCE_COOKIE = 'valora_google_nonce';
+const NEXT_COOKIE = 'valora_google_next';
 
 interface GoogleTokenInfo {
   aud?: string | string[];
@@ -152,6 +160,7 @@ function clearGoogleCookies(response: NextResponse): void {
   };
   response.cookies.set(STATE_COOKIE, '', options);
   response.cookies.set(NONCE_COOKIE, '', options);
+  response.cookies.set(NEXT_COOKIE, '', options);
 }
 
 function loginError(request: NextRequest, code: string, baseUrl: string | null): NextResponse {
@@ -185,10 +194,6 @@ function mongoErrorCode(error: unknown): string | null {
   if (!error || typeof error !== 'object' || !('code' in error)) return null;
   const code = (error as { code?: unknown }).code;
   return typeof code === 'number' || typeof code === 'string' ? String(code).slice(0, 32) : null;
-}
-
-function storageKind(): string {
-  return process.env.MONGODB_URI?.trim() ? 'mongodb' : 'sqlite';
 }
 
 export async function GET(request: NextRequest) {
@@ -318,12 +323,13 @@ export async function GET(request: NextRequest) {
       reason: conflict ? 'account_conflict' : 'storage_error',
       errorName: errorName(error),
       mongoCode: mongoErrorCode(error),
-      database: storageKind(),
+      database: getAuthStorageKind(),
     });
     return loginError(request, conflict ? 'google-account-conflict' : 'google-user-storage-failed', baseUrl);
   }
 
-  const response = NextResponse.redirect(new URL('/', baseUrl));
+  const nextPath = safeNextPath(request.cookies.get(NEXT_COOKIE)?.value);
+  const response = NextResponse.redirect(new URL(nextPath, baseUrl));
   clearGoogleCookies(response);
   try {
     setSessionCookie(response, user);
@@ -335,6 +341,6 @@ export async function GET(request: NextRequest) {
     return loginError(request, 'google-session-unavailable', baseUrl);
   }
 
-  logAuthEvent('info', 'google.sign_in_succeeded', { database: storageKind() });
+  logAuthEvent('info', 'google.sign_in_succeeded', { database: getAuthStorageKind() });
   return response;
 }

@@ -3,7 +3,11 @@ import { dirname, resolve } from 'node:path';
 import { randomUUID } from 'node:crypto';
 import { DatabaseSync } from 'node:sqlite';
 
-import type { AuthUser } from './auth-db-types';
+import {
+  normalizeAuthProviders,
+  type AuthProvider,
+  type AuthUser,
+} from './auth-db-types';
 
 interface UserRow {
   id: string;
@@ -11,8 +15,11 @@ interface UserRow {
   name: string;
   password_hash: string | null;
   google_sub: string | null;
+  auth_providers: string | null;
+  email_verified: number | null;
   email_verified_at: number | null;
   created_at: number;
+  updated_at?: number;
 }
 
 interface PendingRegistrationRow {
@@ -69,10 +76,31 @@ database.exec(`
     ON login_attempts(attempt_key, attempted_at);
 `);
 
-// Add the delivery timestamp to existing local databases created by older versions.
+// Add columns introduced after the original local schema without losing data.
 const pendingColumns = database.prepare('PRAGMA table_info(pending_registrations)').all() as Array<{ name: string }>;
 if (!pendingColumns.some((column) => column.name === 'last_sent_at')) {
   database.exec('ALTER TABLE pending_registrations ADD COLUMN last_sent_at INTEGER');
+}
+
+const userColumns = database.prepare('PRAGMA table_info(users)').all() as Array<{ name: string }>;
+if (!userColumns.some((column) => column.name === 'auth_providers')) {
+  database.exec('ALTER TABLE users ADD COLUMN auth_providers TEXT');
+}
+if (!userColumns.some((column) => column.name === 'email_verified')) {
+  database.exec('ALTER TABLE users ADD COLUMN email_verified INTEGER');
+}
+database.exec(
+  'UPDATE users SET email_verified = CASE WHEN email_verified_at IS NOT NULL THEN 1 ELSE 0 END WHERE email_verified IS NULL',
+);
+
+function readProviders(row: UserRow): string[] | undefined {
+  if (!row.auth_providers) return undefined;
+  try {
+    const parsed = JSON.parse(row.auth_providers) as unknown;
+    return Array.isArray(parsed) ? (parsed.filter((item) => typeof item === 'string') as string[]) : undefined;
+  } catch {
+    return undefined;
+  }
 }
 
 function mapUser(row: UserRow | undefined): AuthUser | null {
@@ -83,15 +111,28 @@ function mapUser(row: UserRow | undefined): AuthUser | null {
     name: row.name,
     passwordHash: row.password_hash,
     googleSub: row.google_sub,
+    authProviders: normalizeAuthProviders({
+      providers: readProviders(row),
+      passwordHash: row.password_hash,
+      googleSub: row.google_sub,
+    }),
+    emailVerified: row.email_verified == null ? row.email_verified_at != null : Boolean(row.email_verified),
     emailVerifiedAt: row.email_verified_at,
     createdAt: row.created_at,
+    updatedAt: Number(row.updated_at ?? row.created_at),
   };
+}
+
+function isUniqueConstraintError(error: unknown): boolean {
+  const code = error && typeof error === 'object' && 'code' in error ? String((error as { code?: unknown }).code) : '';
+  const message = error instanceof Error ? error.message : '';
+  return code.startsWith('SQLITE_CONSTRAINT') || /UNIQUE constraint failed/i.test(message);
 }
 
 export function findUserByEmail(email: string): AuthUser | null {
   const row = database
     .prepare('SELECT * FROM users WHERE email = ?')
-    .get(email) as unknown as UserRow | undefined;
+    .get(email.trim().toLowerCase()) as unknown as UserRow | undefined;
   return mapUser(row);
 }
 
@@ -102,16 +143,46 @@ export function findUserById(id: string): AuthUser | null {
   return mapUser(row);
 }
 
-export function createVerifiedEmailUser(input: { email: string; name: string; passwordHash: string }): AuthUser {
+function insertPasswordUser(input: {
+  email: string;
+  name: string;
+  passwordHash: string;
+  errorCode: string;
+}): AuthUser {
   const now = Date.now();
   const id = randomUUID();
-  database
-    .prepare(
-      `INSERT INTO users (id, email, name, password_hash, email_verified_at, created_at, updated_at)
-       VALUES (?, ?, ?, ?, ?, ?, ?)`,
-    )
-    .run(id, input.email, input.name, input.passwordHash, now, now, now);
+  const providers: AuthProvider[] = ['password'];
+
+  try {
+    database
+      .prepare(
+        `INSERT INTO users
+           (id, email, name, password_hash, google_sub, auth_providers, email_verified, email_verified_at, created_at, updated_at)
+         VALUES (?, ?, ?, ?, NULL, ?, 1, ?, ?, ?)`,
+      )
+      .run(
+        id,
+        input.email.trim().toLowerCase(),
+        input.name,
+        input.passwordHash,
+        JSON.stringify(providers),
+        now,
+        now,
+        now,
+      );
+  } catch (error) {
+    if (isUniqueConstraintError(error)) throw new Error(input.errorCode);
+    throw error;
+  }
   return findUserById(id)!;
+}
+
+export function createVerifiedEmailUser(input: { email: string; name: string; passwordHash: string }): AuthUser {
+  return insertPasswordUser({ ...input, errorCode: 'EMAIL_ALREADY_EXISTS' });
+}
+
+export function createPasswordUser(input: { email: string; name: string; passwordHash: string }): AuthUser {
+  return insertPasswordUser({ ...input, errorCode: 'EMAIL_ALREADY_EXISTS' });
 }
 
 export function replacePendingRegistration(input: {
@@ -176,16 +247,23 @@ export function consumeVerificationToken(tokenHash: string, passwordHash: string
 
     const existing = findUserByEmail(pending.email);
     if (existing) {
-      if (!existing.emailVerifiedAt) {
-        database
-          .prepare('UPDATE users SET email_verified_at = ?, updated_at = ? WHERE id = ?')
-          .run(Date.now(), Date.now(), existing.id);
-      }
-      if (!existing.passwordHash) {
-        database
-          .prepare('UPDATE users SET password_hash = ?, updated_at = ? WHERE id = ?')
-          .run(passwordHash, Date.now(), existing.id);
-      }
+      const now = Date.now();
+      const providers = normalizeAuthProviders({
+        providers: existing.authProviders,
+        passwordHash: existing.passwordHash ?? passwordHash,
+        googleSub: existing.googleSub,
+      });
+      database
+        .prepare(
+          `UPDATE users
+           SET password_hash = COALESCE(password_hash, ?),
+               email_verified = 1,
+               email_verified_at = COALESCE(email_verified_at, ?),
+               auth_providers = ?,
+               updated_at = ?
+           WHERE id = ?`,
+        )
+        .run(passwordHash, now, JSON.stringify(providers), now, existing.id);
       const updated = findUserById(existing.id);
       database.exec('COMMIT');
       return updated;
@@ -235,22 +313,41 @@ export function findOrCreateGoogleUser(input: {
     if (existingEmailUser.googleSub && existingEmailUser.googleSub !== input.googleSub) {
       throw new Error('GOOGLE_ACCOUNT_CONFLICT');
     }
+    const providers = normalizeAuthProviders({
+      providers: existingEmailUser.authProviders,
+      passwordHash: existingEmailUser.passwordHash,
+      googleSub: input.googleSub,
+    });
     database
       .prepare(
         `UPDATE users
-         SET google_sub = ?, email_verified_at = COALESCE(email_verified_at, ?), updated_at = ?
+         SET google_sub = ?,
+             auth_providers = ?,
+             email_verified = 1,
+             email_verified_at = COALESCE(email_verified_at, ?),
+             updated_at = ?
          WHERE id = ?`,
       )
-      .run(input.googleSub, now, now, existingEmailUser.id);
+      .run(input.googleSub, JSON.stringify(providers), now, now, existingEmailUser.id);
     return findUserById(existingEmailUser.id)!;
   }
 
   const id = randomUUID();
   database
     .prepare(
-      `INSERT INTO users (id, email, name, google_sub, email_verified_at, created_at, updated_at)
-       VALUES (?, ?, ?, ?, ?, ?, ?)`,
+      `INSERT INTO users
+         (id, email, name, google_sub, auth_providers, email_verified, email_verified_at, created_at, updated_at)
+       VALUES (?, ?, ?, ?, ?, 1, ?, ?, ?)`,
     )
-    .run(id, input.email, input.name, input.googleSub, now, now, now);
+    .run(
+      id,
+      input.email.trim().toLowerCase(),
+      input.name,
+      input.googleSub,
+      JSON.stringify(['google'] as AuthProvider[]),
+      now,
+      now,
+      now,
+    );
   return findUserById(id)!;
 }

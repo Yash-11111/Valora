@@ -1,6 +1,10 @@
 import { randomUUID } from 'node:crypto';
 import { MongoClient, type Document, type Db } from 'mongodb';
-import type { AuthUser } from './auth-db-types';
+import {
+  normalizeAuthProviders,
+  type AuthProvider,
+  type AuthUser,
+} from './auth-db-types';
 export type { AuthUser } from './auth-db-types';
 
 interface UserDocument extends Document {
@@ -9,9 +13,11 @@ interface UserDocument extends Document {
   name: string;
   passwordHash: string | null;
   googleSub: string | null;
+  authProviders?: AuthProvider[];
+  emailVerified?: boolean;
   emailVerifiedAt: number | null;
   createdAt: number;
-  updatedAt: number;
+  updatedAt?: number;
 }
 
 interface PendingRegistrationDocument extends Document {
@@ -88,14 +94,22 @@ function shouldUseMongoDB(): boolean {
 
 function mapUser(document: UserDocument | null | undefined): AuthUser | null {
   if (!document) return null;
+  const emailVerifiedAt = document.emailVerifiedAt == null ? null : Number(document.emailVerifiedAt);
   return {
     id: document._id,
     email: document.email,
     name: document.name,
     passwordHash: document.passwordHash,
     googleSub: document.googleSub,
-    emailVerifiedAt: document.emailVerifiedAt == null ? null : Number(document.emailVerifiedAt),
+    authProviders: normalizeAuthProviders({
+      providers: document.authProviders,
+      passwordHash: document.passwordHash,
+      googleSub: document.googleSub,
+    }),
+    emailVerified: document.emailVerified ?? emailVerifiedAt != null,
+    emailVerifiedAt,
     createdAt: Number(document.createdAt),
+    updatedAt: Number(document.updatedAt ?? document.createdAt),
   };
 }
 
@@ -118,6 +132,38 @@ export async function findUserById(id: string): Promise<AuthUser | null> {
   if (!shouldUseMongoDB()) return withLocalDatabase((database) => database.findUserById(id));
   const { users } = await getCollections();
   return mapUser(await users.findOne({ _id: id }));
+}
+
+export async function createPasswordUser(input: {
+  email: string;
+  name: string;
+  passwordHash: string;
+}): Promise<AuthUser> {
+  if (!shouldUseMongoDB()) return withLocalDatabase((database) => database.createPasswordUser(input));
+
+  const { users } = await getCollections();
+  const email = input.email.trim().toLowerCase();
+  const now = Date.now();
+  const user: UserDocument = {
+    _id: randomUUID(),
+    email,
+    name: input.name,
+    passwordHash: input.passwordHash,
+    googleSub: null,
+    authProviders: ['password'],
+    emailVerified: true,
+    emailVerifiedAt: now,
+    createdAt: now,
+    updatedAt: now,
+  };
+
+  try {
+    await users.insertOne(user);
+    return mapUser(user)!;
+  } catch (error) {
+    if (isDuplicateKeyError(error)) throw new Error('EMAIL_ALREADY_EXISTS');
+    throw error;
+  }
 }
 
 export async function replacePendingRegistration(input: {
@@ -193,7 +239,15 @@ async function finishEmailVerification(
   passwordHash: string,
   now: number,
 ): Promise<AuthUser> {
-  const fields: Partial<UserDocument> = { updatedAt: now };
+  const fields: Partial<UserDocument> = {
+    updatedAt: now,
+    emailVerified: true,
+    authProviders: normalizeAuthProviders({
+      providers: existing.authProviders,
+      passwordHash: existing.passwordHash ?? passwordHash,
+      googleSub: existing.googleSub,
+    }),
+  };
   if (existing.emailVerifiedAt == null) fields.emailVerifiedAt = now;
   if (existing.passwordHash == null) fields.passwordHash = passwordHash;
   await users.updateOne({ _id: existing._id }, { $set: fields });
@@ -238,6 +292,8 @@ export async function consumeVerificationToken(
     name: pending.name,
     passwordHash,
     googleSub: null,
+    authProviders: ['password'],
+    emailVerified: true,
     emailVerifiedAt: now,
     createdAt: now,
     updatedAt: now,
@@ -295,7 +351,16 @@ async function linkGoogleIdentity(
     throw new Error('GOOGLE_ACCOUNT_CONFLICT');
   }
 
-  const fields: Partial<UserDocument> = { googleSub, updatedAt: now };
+  const fields: Partial<UserDocument> = {
+    googleSub,
+    updatedAt: now,
+    emailVerified: true,
+    authProviders: normalizeAuthProviders({
+      providers: existing.authProviders,
+      passwordHash: existing.passwordHash,
+      googleSub,
+    }),
+  };
   if (existing.emailVerifiedAt == null) fields.emailVerifiedAt = now;
   await users.updateOne(
     { _id: existing._id, $or: [{ googleSub: null }, { googleSub }] },
@@ -336,6 +401,8 @@ export async function findOrCreateGoogleUser(input: {
     name: input.name,
     passwordHash: null,
     googleSub: input.googleSub,
+    authProviders: ['google'],
+    emailVerified: true,
     emailVerifiedAt: now,
     createdAt: now,
     updatedAt: now,

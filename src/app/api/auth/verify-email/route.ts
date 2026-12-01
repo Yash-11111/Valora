@@ -2,7 +2,7 @@ import { createHash } from 'node:crypto';
 import { NextRequest, NextResponse } from 'next/server';
 import { consumeVerificationToken, findPendingRegistrationByTokenHash } from '@/lib/server/auth-db';
 import { hashPassword } from '@/lib/server/auth';
-import { setSessionCookie, getAppBaseUrl, jsonError } from '@/lib/server/auth-http';
+import { setSessionCookie, getAppBaseUrl, jsonError, publicUser } from '@/lib/server/auth-http';
 
 
 export async function GET(request: NextRequest) {
@@ -47,7 +47,7 @@ export async function POST(request: Request) {
     return jsonError('This verification link has expired or was already used. Request a new one.', 410, 'VERIFICATION_LINK_EXPIRED');
   }
 
-  const response = NextResponse.json({ success: true });
+  const response = NextResponse.json({ success: true, user: publicUser(user), authenticated: true });
   setSessionCookie(response, user);
   return response;
 }
