@@ -1,0 +1,1157 @@
+{
+  "stream": "technology",
+  "mode": "explore",
+  "title": "Technology · Explore",
+  "description": "A web connecting computing to psychology, design, economics, science and the future of work.",
+  "entryNodeId": "technology:knowledge-graphs",
+  "pillars": [
+    "Cross-Disciplinary Bridges",
+    "Systems in Practice",
+    "Emerging Frontiers"
+  ],
+  "nodes": [
+    {
+      "id": "technology:knowledge-graphs",
+      "title": "Knowledge Graphs",
+      "pillar": "Cross-Disciplinary Bridges",
+      "difficulty": 4,
+      "summary": "In knowledge representation and reasoning, a knowledge graph is a knowledge base that uses a graph-structured data model or topology to represent and operate on data.",
+      "intro": "Knowledge graphs are often used to store interlinked descriptions of entities – objects, events, situations or abstract concepts – while also encoding the free-form semantics or relationships underlying these entities. Since the development of the Semantic Web, knowledge graphs have often been associated with linked open data projects, focusing on the connections between concepts and entities. They are also historically associated with and used by search engines such as Google, Bing, and Yahoo; knowledge engines and question-answering services such as WolframAlpha, Apple's Siri, and Amazon Alexa; and social networks such as LinkedIn and Facebook.",
+      "principles": [
+        "There is no single commonly accepted definition of a knowledge graph.",
+        "A knowledge graph formally represents semantics by describing entities and their relationships.",
+        "Entity alignment: As new knowledge graphs are produced across a variety of fields and contexts, the same entity will inevitably be represented in multiple graphs."
+      ],
+      "terms": [
+        [
+          "E",
+          "E is a high-performance theorem prover for full first-order logic with equality."
+        ],
+        [
+          "Graph",
+          "In discrete mathematics, particularly in graph theory, a graph is a structure consisting of a set of objects where some pairs of the objects are in some sense \"related\"."
+        ],
+        [
+          "Knowledge base",
+          "In computer science, a knowledge base is a set of sentences, each sentence given in a knowledge representation language, with interfaces to tell new sentences and to ask questions about what is known."
+        ],
+        [
+          "Data model",
+          "A data model is an abstract model that organizes elements of data and standardizes how they relate to one another and to the properties of real-world entities."
+        ]
+      ],
+      "example": "In addition to the above examples, the term has been used to describe open knowledge projects such as YAGO and Wikidata; federations like the Linked Open Data cloud; a range of commercial search tools, including Yahoo's semantic search assistant Spark, Google's Knowledge Graph…",
+      "wiki": "Knowledge_graph",
+      "media": {
+        "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Knowledge_graph.png?width=960",
+        "caption": "A visual knowledge graph",
+        "alt": "Diagram of a knowledge graph"
+      },
+      "why": "Sits beside Search Engines and Recommender Systems in the Cross-Disciplinary Bridges web of ideas."
+    },
+    {
+      "id": "technology:technology-and-society",
+      "title": "Technology & Society",
+      "pillar": "Cross-Disciplinary Bridges",
+      "difficulty": 3,
+      "summary": "Technology, society and life or technology and culture refers to the inter-dependency, co-dependence, co-influence, and co-production of technology and society upon one another.",
+      "intro": "Evidence for this synergy has been found since humanity first started using simple tools. The inter-relationship has continued as modern technologies such as the printing press and computers have helped shape society. The first scientific approach to this relationship occurred with the development of tektology, the \"science of organization\", in early twentieth century Imperial Russia. In modern academia, the interdisciplinary study of the mutual impacts of science, technology, and society, is called science and technology studies. The simplest form of technology is the development and use of basic tools.",
+      "principles": [
+        "Pre-historical: Stone tools were used 2.5 million years ago, they are considered fundamental in the human development in the hunting hypothesis.",
+        "Economics and technological development: In ancient history, economics began when spontaneous exchange of goods and services was replaced over time by deliberate trade structures.",
+        "Funding: Consequently, the sources of funding for large technological efforts have dramatically narrowed, since few have ready access to the collective labor of a whole society, or even a large part."
+      ],
+      "terms": [
+        [
+          "Society",
+          "A society is a large social group sharing the same spatial or social territory, typically subject to the same political authority and dominant cultural expectations."
+        ],
+        [
+          "Codependency",
+          "In psychology, codependency is a theory that attempts to explain imbalanced relationships where one person enables another person's self-destructive behavior, such as addiction, poor mental health, immaturity, irresponsibility."
+        ],
+        [
+          "Co-production",
+          "Co-production is an approach in the development and delivery of public services and technology in which citizens and other key stakeholders and concepts in human society are implicitly involved in the process."
+        ],
+        [
+          "Production",
+          "Production is the process of combining various inputs, both material and immaterial in order to create output."
+        ]
+      ],
+      "example": "Technology has taken a large role in society and day-to-day life. When societies know more about the development in a technology, they become able to take advantage of it.",
+      "wiki": "Technology_and_society",
+      "why": "Sits beside Personal Productivity Systems and Ethics of AI in the Cross-Disciplinary Bridges web of ideas."
+    },
+    {
+      "id": "technology:ethics-of-ai",
+      "title": "Ethics of AI",
+      "pillar": "Emerging Frontiers",
+      "difficulty": 4,
+      "summary": "The ethics of artificial intelligence covers a broad range of topics within AI that are considered to have particular ethical stakes.",
+      "intro": "The field also addresses broader societal and technological challenges, including machine ethics (how to make machines that behave ethically), lethal autonomous weapon systems, arms race dynamics, AI safety and alignment, technological unemployment, AI-enabled misinformation, how to treat certain AI systems if they have a moral status (AI welfare and rights), artificial superintelligence and existential risks. Some application areas may also have particularly important ethical implications, like healthcare, education, criminal justice, or the military.",
+      "principles": [
+        "Machine ethics: Machine ethics is the field of research concerned with designing Artificial Moral Agents, robots or artificially intelligent computers that behave morally or as though moral.",
+        "Ethics of Artificial Intelligence: Empirical AI ethics investigates how values and moral conflicts take shape in the development, deployment and governance of artificial intelligence.",
+        "Horizontal and vertical ethics: Helm and Gerlek distinguish vertical approaches, which apply general principles or guidelines, from horizontal approaches, which incorporate ethics into development and implementation."
+      ],
+      "terms": [
+        [
+          "Ethics",
+          "Ethics is the philosophical study of moral phenomena."
+        ],
+        [
+          "Artificial intelligence",
+          "Artificial intelligence is the capability of computational systems to perform tasks typically associated with human intelligence, such as learning, reasoning, problem-solving, perception, and decision-making."
+        ],
+        [
+          "Algorithm",
+          "In mathematics and computer science, an algorithm is a finite sequence of mathematically rigorous instructions, typically used to solve a class of specific problems or to perform a computation."
+        ],
+        [
+          "Algorithmic bias",
+          "Algorithmic bias describes the systematic and repeatable harmful tendency in a computerized sociotechnical system to create \"unfair\" outcomes."
+        ]
+      ],
+      "example": "AI has been slowly making its presence more known throughout the world, from chatbots that seemingly have answers for every homework question to generative AI that can create a painting about whatever one desires.",
+      "wiki": "Ethics_of_artificial_intelligence",
+      "why": "Sits beside Future of Work and Human-Centered Design in the Emerging Frontiers web of ideas."
+    },
+    {
+      "id": "technology:human-centered-design",
+      "title": "Human-Centered Design",
+      "pillar": "Cross-Disciplinary Bridges",
+      "difficulty": 3,
+      "summary": "Human-centered design, as used in ISO standards, is an approach to problem-solving commonly used in process, product, service and system design, management, and engineering frameworks that develops solutions to problems by involving the human perspective in all steps of the problem-solving process.",
+      "intro": "The approach seeks to develop solutions that are useful, usable, and responsive to the needs, behaviors, and contexts of the people affected by them. Human involvement typically takes place in initially observing the problem within context, brainstorming, conceptualizing, developing concepts and implementing the solution. Human-centered design is an approach to interactive systems development that aims to make systems usable and useful by focusing on the users, their needs and requirements, and by applying human factors/ergonomics, and usability knowledge and techniques.",
+      "principles": [
+        "Development: Human-centered design has its origins at the intersection of numerous fields including engineering, psychology, anthropology and the arts.",
+        "User participation: The user-oriented framework relies heavily on user participation and user feedback in the planning process.",
+        "Rationale for adoption: Using a human-centered approach to design and development has substantial economic and social benefits for users, employers and suppliers."
+      ],
+      "terms": [
+        [
+          "Design",
+          "A design is the concept or proposal for an object, process, or system."
+        ],
+        [
+          "International Organization for Standardization",
+          "The International Organization for Standardization, is an independent, non-governmental, international standard development organization composed of representatives from the national standards organizations of member countries."
+        ],
+        [
+          "Brainstorming",
+          "Brainstorming is a creativity technique in which a group of people interact to suggest ideas spontaneously in response to a prompt."
+        ],
+        [
+          "Usability",
+          "Usability or user-friendliness is the capacity of a system to provide a condition for its users to perform the tasks safely, effectively, and efficiently while enjoying the experience."
+        ]
+      ],
+      "example": "Human-centered design is applied across a variety of sectors including product development, service design, healthcare, education, public policy, and organizational transformation.",
+      "wiki": "Human-centered_design",
+      "why": "Sits beside Open Source and Ethics of AI in the Cross-Disciplinary Bridges web of ideas."
+    },
+    {
+      "id": "technology:open-source",
+      "title": "Open Source",
+      "pillar": "Systems in Practice",
+      "difficulty": 3,
+      "summary": "Open-source software (OSS) is computer software released under a license allowing users to use, study, modify, and distribute it to anyone for any purpose – in contrast to proprietary (closed-source) software.",
+      "intro": "These abilities are typically granted through open licenses or, more rarely, by dedication to the public domain. The development of open-source software can be based on open collaboration, a decentralized model of production. Open-source software is commonly defined according to The Open Source Definition of the Open Source Initiative, but the precise meaning of \"open source\" remains contentious. Open-source software offers a range of benefits, but also presents specific risks and challenges.",
+      "principles": [
+        "Definitions and controversies: Open source software is mainly defined according to The Open Source Definition (OSD) established by the Open Source Initiative (OSI).",
+        "Software ownership: Open-source software is owned by its authors who retain the copyright, from which they confer the right to use, modify and redistribute the software through the use of license.",
+        "Development model: In his 1997 essay The Cathedral and the Bazaar, open-source influential contributor Eric S. Raymond suggests a model for developing OSS known as the bazaar model."
+      ],
+      "terms": [
+        [
+          "Open collaboration",
+          "Open collaboration refers to any \"system of innovation or production that relies on goal-oriented yet loosely coordinated participants who cooperate voluntarily to create a product of economic value."
+        ],
+        [
+          "The Open Source Definition",
+          "The Open Source Definition (OSD) is a policy document published by the Open Source Initiative in 1998."
+        ],
+        [
+          "Open source",
+          "Open source is the practice of publishing digital resources publicly alongside their source code or source files, enabling use, study, modification, and redistribution."
+        ],
+        [
+          "Open Source Initiative",
+          "The Open Source Initiative (OSI) is an American nonprofit organization that maintains The Open Source Definition (OSD), the predominant standard for open-source software."
+        ]
+      ],
+      "example": "Many governments are interested in implementing and promoting open-source software due to the many benefits provided: for example, the UK government issued a policy promoting open source and open standards in 2004, restating the policy in 2009: \"the Government will actively and…",
+      "wiki": "Open-source_software",
+      "why": "Sits beside Cloud Computing and Standards & Protocols in the Systems in Practice web of ideas."
+    },
+    {
+      "id": "technology:standards-and-protocols",
+      "title": "Standards & Protocols",
+      "pillar": "Systems in Practice",
+      "difficulty": 3,
+      "summary": "A technical standard is an established norm or requirement for a repeatable technical task which is applied to a common and repeated use of rules, conditions, guidelines or characteristics for products or related processes and production methods, and related management systems practices.",
+      "intro": "A technical standard includes definition of terms; classification of components; delineation of procedures; specification of dimensions, materials, performance, designs, or operations; measurement of quality and quantity in describing materials, processes, products, systems, services, or practices; test methods and sampling procedures; or descriptions of fit and measurements of size or strength. It is usually a formal document that establishes uniform engineering or technical criteria, methods, processes, and practices. In contrast, a custom, convention, company product, corporate standard, and so forth that becomes generally accepted and dominant is often called a de facto standard.",
+      "principles": [
+        "Types: The primary types of technical standards are: A standard specification is an explicit set of requirements for an item, material, component, system or service.",
+        "Technical standards are defined as: Voluntary consensus standards, which are standards developed or adopted by voluntary consensus standards bodies, domestic, regional and international.",
+        "Availability: Technical standards may exist as: Public documents on the internet, public library, etc. Published documents available for purchase Private documents owned by an organization or corporation."
+      ],
+      "terms": [
+        [
+          "T",
+          "T is a dialect of the Scheme programming language developed in the early 1980s by Jonathan A. Rees, Kent M. Pitman, and Norman I. Adams of Yale University as an experiment in language design and implementation."
+        ],
+        [
+          "Standard",
+          "In metrology, a standard is an object, system, or experiment that bears a defined relationship to a unit of measurement of a physical quantity."
+        ],
+        [
+          "Specification",
+          "A specification, colloquially spec, often refers to a set of documented requirements to be satisfied by a material, design, product, or service."
+        ],
+        [
+          "Test method",
+          "A test method is a method for a test in science or engineering, such as a physical test, chemical test, or statistical test."
+        ]
+      ],
+      "example": "The existence of a published standard does not imply that it is always useful or correct. For example, if an item complies with a certain standard, there is not necessarily assurance that it is fit for any particular use.",
+      "wiki": "Technical_standard",
+      "why": "Sits beside Computational Thinking and Open Source in the Systems in Practice web of ideas."
+    },
+    {
+      "id": "technology:computational-thinking",
+      "title": "Computational Thinking",
+      "pillar": "Cross-Disciplinary Bridges",
+      "difficulty": 2,
+      "summary": "Computational thinking (CT) refers to the thought processes involved in formulating problems so their solutions can be represented as computational steps and algorithms.",
+      "intro": "In education, computational thinking is a set of problem-solving methods that involve expressing problems and their solutions in ways a computer could also execute. It involves automation of processes, but also using computing to explore, analyze, and understand processes (natural and artificial).",
+      "principles": [
+        "Characteristics: The characteristics that define computational thinking are decomposition, pattern recognition/data representation, generalization/abstraction, and algorithms.",
+        "Connection to the \"four Cs\": The four Cs of 21st-century learning are communication, critical thinking, collaboration, and creativity.",
+        "In K–12 education: Similar to scientists Seymour Papert, Alan Perlis, and Marvin Minsky before, Jeannette Wing envisioned computational thinking becoming an essential part of every child's education."
+      ],
+      "terms": [
+        [
+          "Algorithm",
+          "In mathematics and computer science, an algorithm is a finite sequence of mathematically rigorous instructions, typically used to solve a class of specific problems or to perform a computation."
+        ],
+        [
+          "Education",
+          "Education is the transmission of knowledge and skills and the development of character traits."
+        ],
+        [
+          "Problem solving",
+          "Problem solving is a process of cognitive thinking/reasoning, as well as a use of knowledge from past experiences and memories."
+        ],
+        [
+          "Automation",
+          "Automation describes a wide range of technologies that reduce human intervention in processes, mainly by predetermining decision criteria, subprocess relationships, and related actions."
+        ]
+      ],
+      "example": "This development triggered modifications in platforms and directions such as inquiry, project-based, and more profound learning across all K–12 levels.",
+      "wiki": "Computational_thinking",
+      "why": "Sits beside Data Science and Standards & Protocols in the Cross-Disciplinary Bridges web of ideas."
+    },
+    {
+      "id": "technology:data-science",
+      "title": "Data Science",
+      "pillar": "Systems in Practice",
+      "difficulty": 3,
+      "summary": "Data science is an interdisciplinary academic field that uses statistics, scientific computing, scientific methods, processing, scientific visualization, algorithms, coding (like Python, SQL, and R), and systems to extract or extrapolate knowledge from potentially noisy, structured, or…",
+      "intro": "A data scientist is a professional who creates programming code and combines it with statistical knowledge to summarize data.",
+      "principles": [
+        "Scope of data science: Data science plays a critical role in modern decision-making by enabling organizations to extract actionable insights from large and complex datasets.",
+        "Foundations: Data science is an interdisciplinary field focused on extracting knowledge from typically large data sets and applying the knowledge from that data to solve problems in other application domains.",
+        "Modern usage: In 2012, technologists Thomas H. Davenport and DJ Patil declared \"Data Scientist: The Sexiest Job of the 21st Century\"."
+      ],
+      "terms": [
+        [
+          "Interdisciplinarity",
+          "Interdisciplinarity, also known as interdisciplinary studies, is the combination of multiple academic disciplines into one activity (e.g., a research project)."
+        ],
+        [
+          "R",
+          "R is a programming language for statistical computing and data visualization."
+        ],
+        [
+          "Computational science",
+          "Computational science, also known as scientific computing, technical computing or scientific computation, is a division of science, and more specifically the computer sciences."
+        ],
+        [
+          "Scientific method",
+          "The scientific method is an empirical method for acquiring knowledge through careful observation, rigorous skepticism, hypothesis testing, and experimental validation."
+        ]
+      ],
+      "example": "In 1962, John Tukey described a field he called \"data analysis\", which resembles modern data science. In 1985, in a lecture given to the Chinese Academy of Sciences in Beijing, C. F. Jeff Wu used the term \"data science\" for the first time as an alternative name for statistics.",
+      "wiki": "Data_science",
+      "media": {
+        "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Data_science.png?width=960",
+        "caption": "The data science workflow",
+        "alt": "Diagram of data science process"
+      },
+      "why": "Sits beside Information Visualization and Computational Thinking in the Systems in Practice web of ideas."
+    },
+    {
+      "id": "technology:visualization",
+      "title": "Information Visualization",
+      "pillar": "Systems in Practice",
+      "difficulty": 3,
+      "summary": "Data and information visualization (data viz/vis or info viz/vis) is the practice of designing and creating graphic or visual representations of quantitative and qualitative data and information with the help of static, dynamic or interactive visual items.",
+      "intro": "These visualizations are intended to help a target audience visually explore and discover, quickly understand, interpret and gain important insights into otherwise difficult-to-identify structures, relationships, correlations, local and global patterns, trends, variations, constancy, clusters, outliers and unusual groupings within data. When intended for the public to convey a concise version of information in an engaging manner, it is typically called infographics. Data visualization is concerned with presenting sets of primarily quantitative raw data in a schematic form, using imagery.",
+      "principles": [
+        "The field of data and information visualization has emerged \"from research in human–computer interaction, computer science, graphics, visual design, psychology, photography and business methods.",
+        "Edward Tufte has explained that users of information displays are executing particular analytical tasks such as making comparisons.",
+        "Quantitative messages: Author Stephen Few described eight types of quantitative messages used to communicate from a set of data and the associated graphs empolyed to communicate the message: Time-series: A single variable is captured over…"
+      ],
+      "terms": [
+        [
+          "R",
+          "R is a programming language for statistical computing and data visualization."
+        ],
+        [
+          "Visualization",
+          "Visualization, also known as graphics visualization, is any technique for creating images, diagrams, or animations to communicate a message."
+        ],
+        [
+          "Design",
+          "A design is the concept or proposal for an object, process, or system."
+        ],
+        [
+          "Representation",
+          "Representation is the use of signs that stand in for and take the place of something else."
+        ]
+      ],
+      "example": "Data and information visualization insights are being applied in areas such as: Scientific research Digital libraries Data mining Information graphics Financial data analysis Health care Market studies Manufacturing production control Crime mapping eGovernance and Policy…",
+      "wiki": "Data_and_information_visualization",
+      "media": {
+        "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Scatter_plot.png?width=960",
+        "caption": "A scatter plot of data points",
+        "alt": "Example scatter plot"
+      },
+      "why": "Sits beside Human-Data Interaction and Data Science in the Systems in Practice web of ideas."
+    },
+    {
+      "id": "technology:human-data-interaction",
+      "title": "Human-Data Interaction",
+      "pillar": "Cross-Disciplinary Bridges",
+      "difficulty": 4,
+      "summary": "Human-information interaction (HII) is the formal term for information behavior research in archival science; the term was invented by Nahum Gershon in 1995.",
+      "intro": "HII is not transferable from analog to digital research because nonprofessional researchers greatly emphasize the need for further elaboration of context and scope finding aid elements. Researchers in HII take on many tasks, including helping to design information systems from a biological perspective that conform to the requirements of different segments of society, along with other behaviour intended to improve interaction between humans and information systems. HII is generally considered to be multi-disciplinary as different disciplines have different viewpoints on these interactions and their consequences.",
+      "principles": [
+        "HII is not transferable from analog to digital research because nonprofessional researchers greatly emphasize the need for further elaboration of context and scope finding aid elements.",
+        "Researchers in HII take on many tasks, including helping to design information systems from a biological perspective that conform to the requirements of different segments of society."
+      ],
+      "terms": [
+        [
+          "Archival science",
+          "Archival science, or archival studies, is the study and theory of building and curating archives, which are collections of documents, recordings, photographs and various other materials in physical or digital formats."
+        ],
+        [
+          "Information system",
+          "An information system (IS) is a formal, sociotechnical, and organizational system designed to collect, process, store, and distribute information."
+        ],
+        [
+          "Interdisciplinarity",
+          "Interdisciplinarity, also known as interdisciplinary studies, is the combination of multiple academic disciplines into one activity (e.g., a research project)."
+        ]
+      ],
+      "example": "HII is generally considered to be multi-disciplinary as different disciplines have different viewpoints on these interactions and their consequences. HII is considered especially important due to humanity's dependence on information and the technology needed to access it.",
+      "wiki": "Human_information_interaction",
+      "why": "Sits beside Personal Productivity Systems and Information Visualization in the Cross-Disciplinary Bridges web of ideas."
+    },
+    {
+      "id": "technology:productivity-systems",
+      "title": "Personal Productivity Systems",
+      "pillar": "Systems in Practice",
+      "difficulty": 2,
+      "summary": "Productivity is the efficiency of production of goods or services expressed by some measure.",
+      "intro": "The most common example is the (aggregate) labour productivity measure, one example of which is GDP per worker. There are many different definitions of productivity (including those that are not defined as ratios of output to input) and the choice among them depends on the purpose of the productivity measurement and data availability. The key source of difference between various productivity measures is also usually related (directly or indirectly) to how the outputs and the inputs are aggregated to obtain such a ratio-type measure of productivity. Productivity is a crucial factor in the production performance of firms and nations.",
+      "principles": [
+        "Partial productivity: Productivity measures that use one class of inputs or factors, but not multiple factors, are called partial productivities.",
+        "Labour productivity: In macroeconomics, a common partial productivity measure is labour productivity.",
+        "Multi-factor productivity: When multiple inputs are considered, the measure is called multi-factor productivity or MFP and is typically estimated using growth accounting."
+      ],
+      "terms": [
+        [
+          "Efficiency",
+          "Efficiency is the often measurable ability to avoid making mistakes or wasting materials, energy, efforts, money, and time while performing a task."
+        ],
+        [
+          "Production",
+          "Production is the process of combining various inputs, both material and immaterial in order to create output."
+        ],
+        [
+          "Goods",
+          "In certain economic contexts, goods are anything that is good, usually in the sense that it provides welfare or utility to someone."
+        ],
+        [
+          "Service",
+          "A service is an act or use for which a consumer, company, or government is willing to pay."
+        ]
+      ],
+      "example": "Interpreted correctly, these components are indicative of productivity development, and approximate the efficiency with which inputs are used in an economy to produce goods and services.",
+      "wiki": "Productivity",
+      "why": "Sits beside Technology & Society and Digital Gardens in the Systems in Practice web of ideas."
+    },
+    {
+      "id": "technology:digital-gardens",
+      "title": "Digital Gardens",
+      "pillar": "Systems in Practice",
+      "difficulty": 2,
+      "summary": "Personal knowledge management (PKM) is a process of collecting information that a person uses to gather, classify, store, search, retrieve and share knowledge in their daily activities and the way in which these processes support work activities.",
+      "intro": "It is a response to the idea that knowledge workers need to be responsible for their own growth and learning. It is a bottom-up approach to knowledge management (KM).",
+      "principles": [
+        "Models: Information retrieval, assessment and evaluation, organization, analysis, presentation, security, and collaboration are essential to PKM.",
+        "Criticism: It is not clear whether PKM is anything more than a new wrapper around personal information management (PIM).",
+        "Skills: Skills associated with personal knowledge management include: Collaboration skills."
+      ],
+      "terms": [
+        [
+          "Knowledge",
+          "Knowledge is an awareness of facts (descriptive knowledge), a familiarity with individuals and situations (knowledge by acquaintance), or a practical skill (procedural knowledge)."
+        ],
+        [
+          "Knowledge management",
+          "Knowledge management (KM) refers to a range of processes focused on organizational awareness, learning, collaboration, and innovation."
+        ],
+        [
+          "Management",
+          "Management is the administration of organizations, whether businesses, nonprofit organizations, or government bodies through business administration, nonprofit management."
+        ],
+        [
+          "Knowledge worker",
+          "A knowledge worker is a worker whose main capital is their knowledge and expertise."
+        ]
+      ],
+      "example": "An aim of PKM is \"helping individuals to be more effective in personal, organizational and social environments\", often through the use of technology such as networking software.",
+      "wiki": "Personal_knowledge_management",
+      "why": "Sits beside Search Engines and Personal Productivity Systems in the Systems in Practice web of ideas."
+    },
+    {
+      "id": "technology:search-engines",
+      "title": "Search Engines",
+      "pillar": "Systems in Practice",
+      "difficulty": 3,
+      "summary": "A search engine is a search application that provides links to web pages and other relevant information on the Web (or the Internet in general) in response to a user's query.",
+      "intro": "Users submit their queries through a web browser or a mobile app, and the results page generally displays a collection of hyperlinks together with brief descriptions and relevant images. Users also have the option of limiting a search to specific types of results, such as images, videos, or news. For a search provider, its engine is part of a distributed computing system that can encompass many data centers throughout the world. The speed and accuracy of an engine's response to a query are based on a complex system of indexing that is continuously updated by automated web crawlers.",
+      "principles": [
+        "Pre-1990s: In 1945, Vannevar Bush described an information retrieval system that would allow a user to access a great expanse of information, all at a single desk, which he called a memex.",
+        "1990s: Birth of search engines: The first internet search engines predate the debut of the Web in December 1990: WHOIS user search dates back to 1982.",
+        "2000s–present: Post dot-com bubble: Around 2000, Google's search engine rose to prominence."
+      ],
+      "terms": [
+        [
+          "Web page",
+          "A web page, or webpage, sometimes contextually shortened to just page, is a document, typically published on the Web, and normally viewed using a web browser."
+        ],
+        [
+          "Internet",
+          "The internet (or Internet) is the global system of interconnected computer networks that uses the internet protocol suite (TCP/IP) to communicate between networks and devices."
+        ],
+        [
+          "Web browser",
+          "A web browser, often abbreviated as browser, is an application for accessing websites."
+        ],
+        [
+          "Mobile app",
+          "A mobile app or application is a computer program or software application designed to run on a mobile device such as a smartphone, tablet, or smartwatch."
+        ]
+      ],
+      "example": "Link analysis eventually became a crucial component of search engines through algorithms such as Hyper Search and PageRank.",
+      "wiki": "Search_engine",
+      "why": "Sits beside Knowledge Graphs and Recommender Systems in the Systems in Practice web of ideas."
+    },
+    {
+      "id": "technology:recommender-systems",
+      "title": "Recommender Systems",
+      "pillar": "Systems in Practice",
+      "difficulty": 4,
+      "summary": "A recommender system, also called a recommendation engine or content discovery platform is a type of information filtering system that aims to suggest items most relevant for some input or to a particular user.",
+      "intro": "In the context of social media, search engines, and other online services, a recommender system for a given service might sometimes informally but erroneously be referred to as the service's \"algorithm\". The use of recommender systems is pervasive, with commonly recognised examples including the generation of playlists for video and music streaming services, product recommendations for e-commerce platforms, and topics and individual items posted on social media platforms and the open web.",
+      "principles": [
+        "Recommender systems usually make use of either or both collaborative filtering and content-based filtering, as well as other systems such as knowledge-based systems.",
+        "Alternative implementations: Recommender systems are a useful alternative to search algorithms since they help users discover items they might not have found otherwise.",
+        "Collaborative filtering: One approach to the design of recommender systems that has wide use is collaborative filtering."
+      ],
+      "terms": [
+        [
+          "Information filtering system",
+          "An information filtering system is a system that removes redundant or unwanted information from an information stream usingautomated or computerized methods prior to presentation to a human user."
+        ],
+        [
+          "X",
+          "X, formerly known as Twitter, is an American microblogging and social networking service, headquartered in Bastrop, Texas, and owned by X Corp., a subsidiary of SpaceXAI, a subsidiary of the technology company SpaceX."
+        ],
+        [
+          "Social media",
+          "Social media are new media technologies that facilitate the creation and sharing of content (such as ideas, interests, and other forms of expression) for virtual communities."
+        ],
+        [
+          "Search engine",
+          "A search engine is a search application that provides links to web pages and other relevant information on the Web (or the Internet in general) in response to a user's query."
+        ]
+      ],
+      "example": "The differences between collaborative and content-based filtering can be demonstrated by comparing two early music recommender systems, Last.fm and Pandora Radio.",
+      "wiki": "Recommender_system",
+      "media": {
+        "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Recommender_system.jpg?width=960",
+        "caption": "A personalized recommendation interface",
+        "alt": "Illustration of recommendations"
+      },
+      "why": "Sits beside Knowledge Graphs and Platform Economics in the Systems in Practice web of ideas."
+    },
+    {
+      "id": "technology:platform-economics",
+      "title": "Platform Economics",
+      "pillar": "Cross-Disciplinary Bridges",
+      "difficulty": 4,
+      "summary": "A computing platform, digital platform, or software platform is the infrastructure on which software is executed. While the individual components of a computing platform may be obfuscated under layers of abstraction, the summation of the required components comprise the computing platform.",
+      "intro": "Sometimes, the most relevant layer for a specific software is called a computing platform in itself to facilitate the communication, referring to the whole using only one of its attributes – i.e. using a metonymy. For example, in a single computer system, this would be the computer's architecture, operating system (OS), and runtime libraries. In the case of an application program or a computer video game, the most relevant layer is the operating system, so it can be called a platform itself (hence the term cross-platform for software that can be executed on multiple OSes, in this context).",
+      "principles": [
+        "Components: Platforms may also include: Hardware alone, in the case of small embedded systems.",
+        "Desktop, laptop, server: Unix and Unix-like BSD SunOS NeXTSTEP Darwin macOS OpenDarwin 386BSD NetBSD OpenBSD FreeBSD DragonFly BSD System V HP-UX IBM AIX A/UX Solaris OpenSolaris illumos OpenIndiana MINIX GNU Hurd Linux Android ChromeOS…",
+        "Mobile: Newton OS Palm OS Symbian BlackBerry OS Windows Mobile Unix and Unix-like iOS iPadOS watchOS Linux Android Fire OS LineageOS webOS Bada Ubuntu Touch Tizen Firefox OS KaiOS Sailfish OS LuneOS postmarketOS Windows Windows Phone…"
+      ],
+      "terms": [
+        [
+          "Metonymy",
+          "Metonymy is a figure of speech in which a concept is referred to by the name of something associated with that thing or concept."
+        ],
+        [
+          "Operating system",
+          "An operating system (OS) is system software that manages computer hardware and software resources and provides common services for computer programs."
+        ],
+        [
+          "Video game",
+          "A video game or computer game, is an electronic game that involves interaction with a user interface or input device to generate visual feedback from a display device, most commonly shown in a video format on a television set."
+        ],
+        [
+          "Process",
+          "In computing, a process is the instance of a computer program that is being executed by one or many threads."
+        ]
+      ],
+      "example": "Shockwave Binary Runtime Environment for Wireless (BREW) Cocoa Cocoa Touch.NET Mono.NET Framework Silverlight Flash AIR Java Java ME Java SE Java EE JavaFX JavaFX Mobile LiveCode Microsoft XNA Mozilla Prism, XUL and XULRunner Mozilla WebExtensions API is modeled after Google…",
+      "wiki": "Computing_platform",
+      "why": "Sits beside Software Architecture and Recommender Systems in the Cross-Disciplinary Bridges web of ideas."
+    },
+    {
+      "id": "technology:software-architecture",
+      "title": "Software Architecture",
+      "pillar": "Systems in Practice",
+      "difficulty": 4,
+      "summary": "Software architecture is the set of structures needed to reason about a software system and the discipline of creating such structures and systems.",
+      "intro": "Each structure comprises software elements, relations among them, and properties of both elements and relations. The architecture of a software system is a metaphor, analogous to the architecture of a building. It functions as the blueprints for the system and the development project, which project management can later use to extrapolate the tasks necessary to be executed by the teams and people involved. Software architecture is about making fundamental structural choices that are costly to change once implemented. Software architecture choices include specific structural options from possibilities in the design of the software.",
+      "principles": [
+        "Scope: Opinions vary as to the scope of software architectures: Macroscopic system structure: this refers to architecture as a higher-level abstraction of a software system that consists of a collection of computational components…",
+        "Patterns and styles: Software architecture pattern is a reusable, proven solution to a recurring problem at the system level, addressing concerns related to the overall structure, component interactions.",
+        "Anti-patterns: The following architectural anti-patterns can arise when architects make decisions."
+      ],
+      "terms": [
+        [
+          "Software architect",
+          "A software architect is a software engineer responsible for moderate-level design choices related to overall system structure and behavior."
+        ],
+        [
+          "Architecture",
+          "Architecture is the study and practice of designing structures, especially habitable ones."
+        ],
+        [
+          "Software system",
+          "A software system is a system of intercommunicating components based on software forming part of a computer system (a combination of hardware and software)."
+        ],
+        [
+          "Metaphor",
+          "A metaphor is a figure of speech that, for literary effect, refers to one thing by mentioning another."
+        ]
+      ],
+      "example": "Software architecture exhibits the following: Multitude of stakeholders: software systems have to cater to a variety of stakeholders such as business managers, owners, users, and operators.",
+      "wiki": "Software_architecture",
+      "why": "Sits beside DevOps and Platform Economics in the Systems in Practice web of ideas."
+    },
+    {
+      "id": "technology:devops",
+      "title": "DevOps",
+      "pillar": "Systems in Practice",
+      "difficulty": 3,
+      "summary": "DevOps is the integration and automation of software development and information technology operations. DevOps encompasses the tasks necessary for software development and can lead to both shortening development time and improving the development life cycle.",
+      "intro": "According to American software architect Neal Ford, DevOps, particularly through continuous delivery, employs the \"bring the pain forward\" principle by tackling challenging tasks early, fostering automation, and enabling swift issue detection. Although debated, DevOps is generally characterized by three key principles: shared ownership, workflow automation, and rapid feedback.",
+      "principles": [
+        "Relevant metrics: DevOps Research and Assessment (DORA) has developed a set of metrics which are intended to measure software development efficiency and reliability.",
+        "Relationship to other approaches: Many of the ideas fundamental to DevOps are similar to other well-known practices, such as Lean and Deming's Plan-Do-Check-Act cycle, The Toyota Way.",
+        "Agile: The motivations for what has become modern DevOps and several standard DevOps practices such as automated build and test, continuous integration, and continuous delivery originated in the Agile world."
+      ],
+      "terms": [
+        [
+          "Software development",
+          "Software development is the process of designing, creating, testing, and maintaining software applications to meet specific user needs or business objectives."
+        ],
+        [
+          "Information technology",
+          "Information technology (IT) is the study or use of computers, telecommunication systems and other devices to create, process, store, retrieve and transmit information."
+        ],
+        [
+          "Data center management",
+          "Data center management is the collection of tasks performed by those responsible for managing ongoing operation of a data center."
+        ],
+        [
+          "Continuous delivery",
+          "Continuous Delivery (CD) is a software engineering approach in which teams produce software in short cycles, ensuring that the software can be reliably released at any time."
+        ]
+      ],
+      "example": "Many of the ideas fundamental to DevOps are similar to other well-known practices, such as Lean and Deming's Plan-Do-Check-Act cycle, The Toyota Way, and the Agile approach of breaking down components and batch sizes.",
+      "wiki": "DevOps",
+      "why": "Sits beside Cloud Computing and Software Architecture in the Systems in Practice web of ideas."
+    },
+    {
+      "id": "technology:cloud-computing",
+      "title": "Cloud Computing",
+      "pillar": "Systems in Practice",
+      "difficulty": 3,
+      "summary": "Cloud computing is defined by the International Organization for Standardization (ISO) as \"a paradigm for enabling network access to a scalable and elastic pool of shareable physical or virtual resources with self-service provisioning and administration on demand\".",
+      "intro": "Cloud computing is defined by the International Organization for Standardization (ISO) as \"a paradigm for enabling network access to a scalable and elastic pool of shareable physical or virtual resources with self-service provisioning and administration on demand\". It is commonly referred to as \"the cloud\".",
+      "principles": [
+        "Characteristics: In 2011, the National Institute of Standards and Technology (NIST) identified five \"essential characteristics\" for cloud systems.",
+        "Value proposition: Cloud computing can shorten time to market by offering pre-configured tools, scalable resources, and managed services, allowing users to focus on core business value rather than maintaining infrastructure.",
+        "Adoption and suitability: The decision to adopt cloud computing or maintain on-premises infrastructure depends on factors such as scalability, cost structure, latency requirements, regulatory constraints, and infrastructure customization."
+      ],
+      "terms": [
+        [
+          "International Organization for Standardization",
+          "The International Organization for Standardization, is an independent, non-governmental, international standard development organization composed of representatives from the national standards organizations of member countries."
+        ],
+        [
+          "Organization",
+          "An organization or organisation is an entity—such as a company, or corporation or an institution, or an association—comprising one or more people and having a particular purpose."
+        ],
+        [
+          "National Institute of Standards and Technology",
+          "The National Institute of Standards and Technology is an agency of the United States Department of Commerce whose mission is to promote American innovation and industrial competitiveness."
+        ]
+      ],
+      "example": "Applications hosted in the cloud are susceptible to the fallacies of distributed computing, a series of misconceptions that can lead to significant issues in software development and deployment.",
+      "wiki": "Cloud_computing",
+      "media": {
+        "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Cloud_computing.svg?width=960",
+        "caption": "Cloud service layers",
+        "alt": "Diagram of cloud computing layers"
+      },
+      "why": "Sits beside Open Source and Edge Computing in the Systems in Practice web of ideas."
+    },
+    {
+      "id": "technology:edge-computing",
+      "title": "Edge Computing",
+      "pillar": "Emerging Frontiers",
+      "difficulty": 4,
+      "summary": "Edge computing is a distributed computing model that brings computation and data storage closer to the sources of data.",
+      "intro": "The term began being used in the 1990s to describe content delivery networks—these were used to deliver website and video content from servers located near users. In the early 2000s, these systems expanded their scope to hosting other applications, leading to early edge computing services. These services could do things like find dealers, manage shopping carts, gather real-time data, and place ads. The Internet of things (IoT), where devices are connected to the Internet, is often linked with edge computing.",
+      "principles": [
+        "Edge computing involves running computer programs that deliver quick responses close to where requests are made.",
+        "Concept: In 2018, the world's data was expected to grow 61 percent to 175 zettabytes by 2025.",
+        "Privacy and security: The distributed nature of this paradigm introduces a shift in security schemes used in cloud computing."
+      ],
+      "terms": [
+        [
+          "Distributed computing",
+          "Distributed computing is a field of computer science that studies distributed systems, defined as computer systems whose inter-communicating components are located on different networked computers."
+        ],
+        [
+          "Latency",
+          "Latency, from a general point of view, is a time delay between the cause and the effect of some physical change in the system being observed."
+        ],
+        [
+          "Data center",
+          "A data center is a facility (typically a building or room) dedicated to housing computer equipment for the storage, manipulation, and transmission of digital information."
+        ],
+        [
+          "Content delivery network",
+          "A content delivery network (CDN) or content distribution network is a geographically distributed network of proxy servers and corresponding data centers."
+        ]
+      ],
+      "example": "Edge application services reduce the volumes of data that must be moved, the consequent traffic, and the distance that data must travel. That provides lower latency and reduces transmission costs.",
+      "wiki": "Edge_computing",
+      "why": "Sits beside Cybersecurity and Cloud Computing in the Emerging Frontiers web of ideas."
+    },
+    {
+      "id": "technology:cybersecurity",
+      "title": "Cybersecurity",
+      "pillar": "Systems in Practice",
+      "difficulty": 4,
+      "summary": "Computer security (also cybersecurity, digital security, ethical hacking, or information technology (IT) security) is a subdiscipline within the field of information security.",
+      "intro": "It focuses on protecting computer software, systems, and networks from threats that can lead to unauthorized information disclosure, theft, or damage to hardware, software, or data, as well as to the disruption or misdirection of the services they provide. The growing significance of computer security reflects the increasing dependence on computer systems, the Internet, and evolving wireless network standards. This reliance has expanded with the proliferation of smart devices, including smartphones, televisions, and other components of the Internet of things (IoT). As digital infrastructure becomes more embedded in everyday life, cybersecurity has emerged as a critical concern.",
+      "principles": [
+        "Vulnerabilities and attacks: A vulnerability refers to a flaw in the structure, execution, functioning, or internal oversight of a computer or system that compromises its security.",
+        "Backdoor: A backdoor in a computer system, a cryptosystem or an algorithm, is any secret method of bypassing normal authentication or security controls.",
+        "Denial-of-service attack: Denial-of-service attacks (DoS) are designed to make a machine or network resource unavailable to its intended users."
+      ],
+      "terms": [
+        [
+          "Information technology",
+          "Information technology (IT) is the study or use of computers, telecommunication systems and other devices to create, process, store, retrieve and transmit information."
+        ],
+        [
+          "Information security",
+          "Information security (infosec) is the practice of protecting information by mitigating information risks."
+        ],
+        [
+          "Threat",
+          "In computer security, a threat is an action or event that would result in an unwanted or negative impact to a computer system, software, data, or other IT resources."
+        ],
+        [
+          "Digital data",
+          "Digital data or digital information, in information theory and information systems, is data or information represented as a string of discrete symbols, each of which can take on one of only a finite number of values from some alphabet."
+        ]
+      ],
+      "example": "The attacks \"take advantage of a feature of modern computers that allows certain devices, such as external hard drives, graphics cards, or network cards, to access the computer's memory directly.\"",
+      "wiki": "Computer_security",
+      "media": {
+        "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Cybersecurity.jpg?width=960",
+        "caption": "Digital security concept",
+        "alt": "Illustration of cybersecurity"
+      },
+      "why": "Sits beside Privacy Engineering and Edge Computing in the Systems in Practice web of ideas."
+    },
+    {
+      "id": "technology:privacy-engineering",
+      "title": "Privacy Engineering",
+      "pillar": "Systems in Practice",
+      "difficulty": 4,
+      "summary": "Privacy engineering is an emerging field of engineering which aims to provide methods, tools, and techniques to ensure systems provide acceptable levels of privacy.",
+      "intro": "Its focus lies in organizing and assessing methods to identify and tackle privacy concerns within the engineering of information systems. In the US, an acceptable level of privacy is defined in terms of compliance to the functional and non-functional requirements set out through a privacy policy, which is a contractual artifact displaying the data controlling entities compliance to legislation such as Fair Information Practices, health record security regulation and other privacy laws. In the EU, however, the General Data Protection Regulation (GDPR) sets the requirements that need to be fulfilled.",
+      "principles": [
+        "Definition and scope: The definition of privacy engineering given by National Institute of Standards and Technology is: Focuses on providing guidance that can be used to decrease privacy risks.",
+        "Core practices: As this particular field is still in its infancy and somewhat dominated by the legal aspects.",
+        "Aspects of information: Privacy engineering is particularly concerned with the processing of information over the following aspects or ontologies and their relations to their implementation in software: Data Processing Ontologies…"
+      ],
+      "terms": [
+        [
+          "Privacy",
+          "Privacy is generally regarded as the condition or claim of an individual or group to be free from unwanted access, observation or disclosure, and to determine for themselves how far they, and information about them, are exposed to others."
+        ],
+        [
+          "Engineer",
+          "An engineer is a practitioner of engineering."
+        ],
+        [
+          "Information system",
+          "An information system (IS) is a formal, sociotechnical, and organizational system designed to collect, process, store, and distribute information."
+        ],
+        [
+          "Privacy policy",
+          "A privacy policy is a statement or legal document that discloses some or all of the ways a party gathers, uses, discloses, and manages a customer or client's data."
+        ]
+      ],
+      "example": "For example, IPEN outlines their position in this respect as: One reason for the lack of attention to privacy issues in development is the lack of appropriate tools and best practices.",
+      "wiki": "Privacy_engineering",
+      "why": "Sits beside Blockchain and Cybersecurity in the Systems in Practice web of ideas."
+    },
+    {
+      "id": "technology:blockchain",
+      "title": "Blockchain",
+      "pillar": "Emerging Frontiers",
+      "difficulty": 4,
+      "summary": "A blockchain is a distributed ledger with growing lists of records (blocks) that are securely linked together via cryptographic hashes.",
+      "intro": "Since each block contains information about the previous block, they effectively form a chain (viz. a linked list data structure), with each additional block linking to the ones before it. Consequently, blockchain transactions are resistant to alteration because, once recorded, the data in any given block cannot be changed retroactively without altering all subsequent blocks and obtaining network consensus to accept these changes. Blockchains are typically managed by a peer-to-peer (P2P) computer network for use as a public distributed ledger, where nodes collectively adhere to a consensus algorithm protocol to add and validate new transaction blocks.",
+      "principles": [
+        "Structure and design: A blockchain is a decentralized, distributed, and often public, digital ledger consisting of records called blocks that are used to record transactions across many computers so that any involved block cannot be…",
+        "Blocks: Blocks hold batches of valid transactions that are hashed and encoded into a Merkle tree.",
+        "Block time: The block time is the average time it takes for the network to generate one extra block in the blockchain."
+      ],
+      "terms": [
+        [
+          "Distributed ledger",
+          "A distributed ledger is a system whereby replicated, shared, and synchronized digital data is geographically spread across many sites, countries, or institutions."
+        ],
+        [
+          "Ledger",
+          "Ledger is the first peer-reviewed academic journal dedicated to cryptocurrency and blockchain technology research."
+        ],
+        [
+          "Record",
+          "In computer science, a record (also called a structure, struct, user-defined type, or compound data type) is a composite data structure – a collection of fields, possibly of different data types, typically fixed in number and sequence."
+        ],
+        [
+          "Cryptographic hash function",
+          "A cryptographic hash function is a hash algorithm that has special properties desirable for cryptographic applications."
+        ]
+      ],
+      "example": "The primary use of blockchains is as a distributed ledger for cryptocurrencies such as bitcoin; there were also a few other operational products that had matured from proof of concept by late 2016.",
+      "wiki": "Blockchain",
+      "why": "Sits beside Robotics and Privacy Engineering in the Emerging Frontiers web of ideas."
+    },
+    {
+      "id": "technology:robotics",
+      "title": "Robotics",
+      "pillar": "Emerging Frontiers",
+      "difficulty": 4,
+      "summary": "Robotics is the interdisciplinary study and practice of the design, construction, operation, and use of robots. A roboticist is someone who specializes in robotics.",
+      "intro": "Robotics usually combines four aspects of design work: a power source (e.g. a battery), mechanical construction, a control system (electrical circuits), and software (run by remote control or artificial intelligence). The goal of most robotics is to design machines that can assist humans in various fields, such as agriculture, construction, domestic work, food processing, inventory management, manufacturing, medicine, military, mining, space exploration, and transportation. Since the 1960s, robots have increasingly displaced workers, leading to the proposal of basic income as an economic solution.",
+      "principles": [
+        "Design: Robotics usually combines four aspects of design work to create a robot: Power source: Potential energy sources include wired electricity, a battery, and/or petrol.",
+        "Power source: A mobile robot is ideally powered by lightweight batteries with a high lifetime of recharge cycles, with safety considered both related to active operation and the effects of waste on the environment.",
+        "Mechanical construction: Actuators convert stored energy into movement."
+      ],
+      "terms": [
+        [
+          "Robot",
+          "A robot is a machine, especially one programmable via a computer, capable of automatically carrying out a complex series of actions."
+        ],
+        [
+          "Interdisciplinarity",
+          "Interdisciplinarity, also known as interdisciplinary studies, is the combination of multiple academic disciplines into one activity (e.g., a research project)."
+        ],
+        [
+          "Construction",
+          "Construction is the process involved in delivering buildings, infrastructure, industrial facilities, and associated activities through to the end of their life."
+        ],
+        [
+          "Roboticist",
+          "Roboticist is the upcoming eleventh studio album by American industrial metal band Fear Factory, to be released on April 9, 2027."
+        ]
+      ],
+      "example": "Current and potential applications of robots include: Agriculture, closely linked to the concept of AI-assisted precision agriculture and drone usage AI art creation Construction, utilizing humanoid robots, robotic arms, or robotic exoskeletons Domestic work such as lawn…",
+      "wiki": "Robotics",
+      "media": {
+        "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Robot.jpg?width=960",
+        "caption": "An industrial robot arm",
+        "alt": "Photograph of a robot"
+      },
+      "why": "Sits beside Future of Work and Human-Robot Interaction in the Emerging Frontiers web of ideas."
+    },
+    {
+      "id": "technology:human-robot-interaction",
+      "title": "Human-Robot Interaction",
+      "pillar": "Emerging Frontiers",
+      "difficulty": 4,
+      "summary": "Human–robot interaction (HRI) is the study of interactions between humans and robots. Human–robot interaction is a multidisciplinary field with contributions from human–computer interaction, artificial intelligence, robotics, natural language processing, design, psychology and philosophy.",
+      "intro": "A subfield known as physical human–robot interaction (pHRI) has tended to focus on device design to enable people to safely interact with robotic systems.",
+      "principles": [
+        "Goals: Robots are artificial agents with capacities of perception and action in the physical world often referred by researchers as workspace.",
+        "Developments: For effective use in domestic environments, the way robots receive commands should be intuitive even for people with no technological skillset.",
+        "General HRI research: HRI research spans a wide range of fields, some general to the nature of HRI."
+      ],
+      "terms": [
+        [
+          "Robot",
+          "A robot is a machine, especially one programmable via a computer, capable of automatically carrying out a complex series of actions."
+        ],
+        [
+          "Human",
+          "Humans are the most abundant and widespread species of primates, characterized by bipedalism, minimal body hair, and large, complex brains enabling the development of advanced technology, culture, and language."
+        ],
+        [
+          "Human–computer interaction",
+          "Human–computer interaction (HCI) is the process through which people operate and engage with computer systems."
+        ],
+        [
+          "Artificial Intelligence",
+          "Artificial Intelligence is a scientific journal covering research in artificial intelligence."
+        ]
+      ],
+      "example": "The application areas of human–robot interaction include robotic technologies that are used by humans for industry, medicine, and companionship, among other purposes.",
+      "wiki": "Human%E2%80%93robot_interaction",
+      "why": "Sits beside Generative AI and Robotics in the Emerging Frontiers web of ideas."
+    },
+    {
+      "id": "technology:generative-ai",
+      "title": "Generative AI",
+      "pillar": "Emerging Frontiers",
+      "difficulty": 4,
+      "summary": "Generative artificial intelligence (GenAI) is a subfield of artificial intelligence (AI) that uses generative models to generate text, images, videos, audio, computer code or other forms of digital data.",
+      "intro": "These models are created by using machine learning to encode underlying patterns and structures in their training data, and then are used to generate new data in response to input, which often takes the form of natural language prompts. The prevalence of generative AI tools has increased significantly since the AI boom of the early 2020s. This boom was made possible by improvements in deep neural networks, particularly large language models (LLMs), which are based on the transformer architecture.",
+      "principles": [
+        "Early history: The origins of algorithmically generated media can be traced to the development of the Markov chain, which has been used to model natural language since the early 20th century.",
+        "Machine learning uses both discriminative models and generative models to predict or generate data.",
+        "Generative AI adoption: In March 2020, the pseudonymous developer 15 launched 15.ai, a free, non-commercial text-to-speech website that let users generate new dialogue in the voices of fictional characters."
+      ],
+      "terms": [
+        [
+          "Generative art",
+          "Generative art is post-conceptual art that has been created (in whole or in part) with the use of an autonomous system."
+        ],
+        [
+          "Artificial intelligence",
+          "Artificial intelligence is the capability of computational systems to perform tasks typically associated with human intelligence, such as learning, reasoning, problem-solving, perception, and decision-making."
+        ],
+        [
+          "Generative model",
+          "Generative models are a class of computational models frequently used for classification."
+        ],
+        [
+          "Udio",
+          "Udio is a generative artificial intelligence model that produces music based on simple text prompts."
+        ]
+      ],
+      "example": "Generative artificial intelligence has been applied across multiple industries for content creation and automation. In healthcare, generative models are used for drug discovery and the generation of synthetic medical data to train diagnostic systems.",
+      "wiki": "Generative_AI",
+      "media": {
+        "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Generative_AI.jpg?width=960",
+        "caption": "Generated visual patterns",
+        "alt": "Example of generative output"
+      },
+      "why": "Sits beside Explainable AI and Human-Robot Interaction in the Emerging Frontiers web of ideas."
+    },
+    {
+      "id": "technology:explainable-ai",
+      "title": "Explainable AI",
+      "pillar": "Emerging Frontiers",
+      "difficulty": 4,
+      "summary": "Within artificial intelligence (AI), explainable AI (XAI), generally overlapping with interpretable AI, interpretable machine learning and explainable machine learning (XML), is a field of research that explores methods that provide humans with the ability to exercise intellectual oversight over…",
+      "intro": "The main focus is on the reasoning behind the decisions or predictions made by the AI algorithms, to make them more understandable and transparent. This addresses the need for users to know the safety of the algorithms and scrutinize the automated decision-making in applications. XAI counters the \"black box\" tendency of machine learning, where even the AI's designers cannot explain why it arrived at a specific decision. XAI seeks to help users of AI-powered systems perform more effectively by improving their understanding of how those systems reason. XAI may be an implementation of the social right to explanation.",
+      "principles": [
+        "Goals: Cooperation between agents – in this case, algorithms and humans – depends on trust.",
+        "There is a subtle difference between the terms explainability and interpretability in the context of AI.",
+        "Explainability: Explainability is useful for ensuring that AI models are not making decisions based on irrelevant or otherwise unfair criteria."
+      ],
+      "terms": [
+        [
+          "Artificial intelligence",
+          "Artificial intelligence is the capability of computational systems to perform tasks typically associated with human intelligence, such as learning, reasoning, problem-solving, perception, and decision-making."
+        ],
+        [
+          "Machine learning",
+          "Machine learning is a process in the field of artificial intelligence where a computer system uses statistical algorithms, often neural networks, to encode underlying patterns from data and becomes able to generalize to unseen data."
+        ],
+        [
+          "Algorithm",
+          "In mathematics and computer science, an algorithm is a finite sequence of mathematically rigorous instructions, typically used to solve a class of specific problems or to perform a computation."
+        ],
+        [
+          "Automated decision-making",
+          "Automated decision-making is the use of data, machines and algorithms to make decisions in a range of contexts, including public administration, business, health, education, law, employment, transport, media and entertainment."
+        ]
+      ],
+      "example": "For example, a 2017 system tasked with image recognition learned to \"cheat\" by looking for a copyright tag that happened to be associated with horse pictures rather than learning how to tell if a horse was actually pictured.",
+      "wiki": "Explainable_artificial_intelligence",
+      "why": "Sits beside AI Alignment and Generative AI in the Emerging Frontiers web of ideas."
+    },
+    {
+      "id": "technology:ai-alignment",
+      "title": "AI Alignment",
+      "pillar": "Emerging Frontiers",
+      "difficulty": 5,
+      "summary": "In the field of artificial intelligence (AI), alignment aims to steer AI systems toward a person's or group's intended goals, preferences, or ethical principles.",
+      "intro": "An AI system is considered aligned if it advances the intended objectives. A misaligned AI system pursues unintended objectives. It is often difficult for AI designers to specify the full range of desired and undesired behaviors. Therefore, the designers often use simpler proxy goals, such as gaining human approval, but proxy goals can overlook necessary constraints or reward the AI system for merely appearing aligned. AI systems may also find loopholes that allow them to accomplish their proxy goals efficiently but in unintended, sometimes harmful, ways (reward hacking).",
+      "principles": [
+        "Objectives in AI: Programmers provide an AI system such as AlphaZero with an \"objective function\", in which they intend to encapsulate the goal the AI is configured to accomplish.",
+        "Alignment problem: In 1960, AI pioneer Norbert Wiener described the AI alignment problem as follows: If we use, to achieve our purposes.",
+        "Specification gaming and side effects: To specify an AI system's purpose, AI designers typically provide an objective function, examples, or feedback to the system."
+      ],
+      "terms": [
+        [
+          "Artificial intelligence",
+          "Artificial intelligence is the capability of computational systems to perform tasks typically associated with human intelligence, such as learning, reasoning, problem-solving, perception, and decision-making."
+        ],
+        [
+          "Self-preservation",
+          "Self-preservation is a behavior or set of behaviors that ensures the survival of an organism."
+        ],
+        [
+          "Large language model",
+          "A large language model is a machine learning model trained on a vast amount of text for natural language processing tasks, especially language generation."
+        ],
+        [
+          "Language model",
+          "A language model is a computational model that predicts sequences in natural language."
+        ]
+      ],
+      "example": "Alignment research distinguishes between the optimization process, which is used to train the system to pursue specified goals, and emergent optimization, which the resulting system performs internally.",
+      "wiki": "AI_alignment",
+      "why": "Sits beside Quantum Computing and Explainable AI in the Emerging Frontiers web of ideas."
+    },
+    {
+      "id": "technology:quantum-computing",
+      "title": "Quantum Computing",
+      "pillar": "Emerging Frontiers",
+      "difficulty": 5,
+      "summary": "A quantum computer is a computer that represents and processes information using quantum states. Quantum computations exploit phenomena such as superposition, interference, and entanglement.",
+      "intro": "Quantum computers have the potential to complete some calculations exponentially faster than classical computers. For example, a large-scale quantum computer could break widely used encryption schemes and aid physicists in performing physical simulations. However, current hardware implementations of quantum computation are largely experimental and suitable for only certain specialized tasks. The basic unit of information in quantum computing, the qubit (quantum bit), serves a similar function as the bit in ordinary or \"classical\" computing.",
+      "principles": [
+        "Quantum information processing: Computer engineers typically describe a modern computer's operation in terms of classical electrodynamics.",
+        "Unitary operators: The state of this one-qubit quantum memory can be manipulated by applying quantum logic gates, analogous to how classical memory can be manipulated with classical logic gates.",
+        "Quantum parallelism: Quantum parallelism is a heuristic that quantum computers can be thought of as evaluating a function for multiple input values simultaneously."
+      ],
+      "terms": [
+        [
+          "P",
+          "In computational complexity theory, P, also known as PTIME or DTIME(nO(1)), is a fundamental complexity class."
+        ],
+        [
+          "Process",
+          "In computing, a process is the instance of a computer program that is being executed by one or many threads."
+        ],
+        [
+          "Quantum state",
+          "In quantum physics, a quantum state is a mathematical entity that represents a physical system."
+        ],
+        [
+          "Physicist",
+          "A physicist is a scientist who specializes in the field of physics, which encompasses the interactions of matter and energy at all length and time scales in the physical universe."
+        ]
+      ],
+      "example": "In these computers, components, such as semiconductors and random number generators, may rely on quantum behavior; however, because they are not isolated from their environment, any quantum information eventually quickly decoheres.",
+      "wiki": "Quantum_computing",
+      "why": "Sits beside Biocomputing and AI Alignment in the Emerging Frontiers web of ideas."
+    },
+    {
+      "id": "technology:biocomputing",
+      "title": "Biocomputing",
+      "pillar": "Emerging Frontiers",
+      "difficulty": 5,
+      "summary": "DNA computing is an emerging branch of unconventional computing which uses DNA, biochemistry, and molecular biology hardware, instead of the traditional electronic computing.",
+      "intro": "Research and development in this area concerns theory, experiments, and applications of DNA computing. Although the field originally started with the demonstration of a computing application by Leonard Adleman in 1994, it has now been expanded to several other avenues such as the development of storage technologies, nanoscale imaging modalities, synthetic controllers and reaction networks, etc.",
+      "principles": [
+        "Combinatorial problems: First results to these problems were obtained by Leonard Adleman.",
+        "Tic-tac-toe game: In 2002, J. Macdonald, D. Stefanović and M. Stojanović created a DNA computer able to play tic-tac-toe against a human player.",
+        "Neural network based computing: Kevin Cherry and Lulu Qian at Caltech developed a DNA-based artificial neural network that can recognize 100-bit hand-written digits."
+      ],
+      "terms": [
+        [
+          "DNA",
+          "Deoxyribonucleic acid (; DNA) is a polymer composed of two polynucleotide chains that coil around each other in a double helical structure."
+        ],
+        [
+          "Unconventional computing",
+          "Unconventional computing (also known as alternative computing or nonstandard computation) is computing by any of a wide range of new or unusual methods."
+        ],
+        [
+          "Biochemistry",
+          "Biochemistry, or biological chemistry (distinct from chemical biology), is the study of chemical processes within and relating to living organisms."
+        ],
+        [
+          "Molecular biology",
+          "Molecular biology is a branch of biology that seeks to understand the molecular structures and molecular mechanisms that are the basis of biological activity within and between cells."
+        ]
+      ],
+      "example": "In 1994 Leonard Adleman presented the first prototype of a DNA computer. The TT-100 was a test tube filled with 100 microliters of a DNA solution. He managed to solve an instance of the directed Hamiltonian path problem.",
+      "wiki": "DNA_computing",
+      "why": "Sits beside Future of Work and Quantum Computing in the Emerging Frontiers web of ideas."
+    },
+    {
+      "id": "technology:future-of-work",
+      "title": "Future of Work",
+      "pillar": "Cross-Disciplinary Bridges",
+      "difficulty": 3,
+      "summary": "Technological unemployment is the loss of jobs due to technological change. It is a key type of structural unemployment.",
+      "intro": "Historical examples include artisan weavers losing work due to the introduction of mechanized looms, leading to protests by the Luddites. A contemporary example of technological unemployment is the displacement of retail cashiers by self-service tills and cashierless stores. Technological change can cause short-term job losses in a specific profession or industry. Whether it leads to lasting increases in unemployment has been debated. The phrase \"technological unemployment\" was popularised by John Maynard Keynes in the 1930s, who said it was \"only a temporary phase of maladjustment\".",
+      "principles": [
+        "Classical era: The issue of machines displacing human labour has been discussed since at least Aristotle's time.",
+        "Post-classical era: The medieval and early renaissance period saw the widespread adoption of newly invented technologies, as well as older ones which had been conceived yet barely used in the Classical era.",
+        "16th to 18th century: In Great Britain, the ruling elite began to take a less restrictive approach to innovation somewhat earlier than in much of continental Europe."
+      ],
+      "terms": [
+        [
+          "Unemployment",
+          "Unemployment is the state of not being in paid employment or self-employment but currently available for work."
+        ],
+        [
+          "Employment",
+          "Employment is a relationship between two parties regulating the provision of paid labour services."
+        ],
+        [
+          "Job",
+          "A job, employment, work or occupation, is an activity, often regular and typically performed in exchange for payment (\"for a living\")."
+        ],
+        [
+          "Technological change",
+          "Technological change or technological development is the overall process of invention, innovation and diffusion of technology or processes."
+        ]
+      ],
+      "example": "Similar to the Greeks, ancient Romans responded to the problem of technological unemployment by relieving poverty with handouts (such as the Cura Annonae).",
+      "wiki": "Technological_unemployment",
+      "why": "Sits beside Ethics of AI and Robotics in the Cross-Disciplinary Bridges web of ideas."
+    },
+    {
+      "id": "technology:digital-divide",
+      "title": "Digital Divide",
+      "pillar": "Cross-Disciplinary Bridges",
+      "difficulty": 3,
+      "summary": "Digital divide is inequitable access to and use of digital technology, encompassing four interrelated dimensions: motivational, material, skills, and usage access.",
+      "intro": "The digital divide worsens inequality in access to information and resources. According to 2026 data from the U.S. Census Bureau, a significant 'digital divide' persists, with over 15.8 million Americans lacking access to high-speed broadband. Students from low-income households often face limited access to reliable internet and digital devices, which negatively affects their educational opportunities. In the Information Age, people without access to the Internet and other technology are at a disadvantage, for they are less able to connect with others, find and apply for jobs, shop, and learn.",
+      "principles": [
+        "During the COVID-19 pandemic: At the outset of the COVID-19 pandemic, governments worldwide issued stay-at-home orders that imposed lockdowns, quarantines, restrictions, and closures.",
+        "Aspects: There are various definitions of the digital divide, all with slightly different emphases, as evidenced by related concepts like digital inclusion, digital participation, digital skills, media literacy, and digital accessibility.",
+        "Infrastructure: Infrastructure encompasses the physical media that individuals, households, businesses, and communities use to connect to the Internet, such as desktop computers, laptops, basic mobile phones or smartphones, MP3 players."
+      ],
+      "terms": [
+        [
+          "United States",
+          "The United States of America (USA), also known as the United States (U.S.) or America, is a country primarily located in North America."
+        ],
+        [
+          "Freedom of information",
+          "Freedom of information is the freedom of a person or people to publish and have access to information."
+        ],
+        [
+          "Education Resources Information Center",
+          "The Education Resources Information Center (ERIC) is an online digital library of education research and information."
+        ],
+        [
+          "Broadband",
+          "In telecommunications, broadband or high speed is the wide-bandwidth data transmission that uses signals at a wide spread of frequencies or several different simultaneous frequencies."
+        ]
+      ],
+      "example": "Common Sense Media, a nonprofit group based in San Francisco, surveyed almost 1,400 parents and reported in 2011 that 47% of families with incomes more than $75,000 had downloaded apps for their children, while only 14% of families earning less than $30,000 had done so.",
+      "wiki": "Digital_divide",
+      "why": "Sits beside Systems Thinking and Future of Work in the Cross-Disciplinary Bridges web of ideas."
+    },
+    {
+      "id": "technology:systems-thinking",
+      "title": "Systems Thinking",
+      "pillar": "Cross-Disciplinary Bridges",
+      "difficulty": 4,
+      "summary": "Systems thinking is a way of making sense of the complexity of the world by looking at it in terms of wholes and relationships rather than by splitting it down into its parts.",
+      "intro": "It has been used as a way of exploring and developing effective action in complex contexts, enabling systems change. Systems thinking draws on and contributes to conceptual systems, systems theory, and the system sciences.",
+      "principles": [
+        "Systems in physics: The word system has several overlapping meanings in the history of science.",
+        "Feedback control systems: By 1824, the Carnot cycle presented an engineering challenge, which was how to maintain the operating temperatures of the hot and cold working fluids of the physical plant.",
+        "Characteristics: A system is a set of things... interconnected in such a way that they produce their own pattern of behavior over time...."
+      ],
+      "terms": [
+        [
+          "Conceptual system",
+          "A conceptual system is a system of abstract concepts, of various kinds."
+        ],
+        [
+          "Systems theory",
+          "Systems theory is the transdisciplinary study of systems, i.e., cohesive groups of interrelated, interdependent components that can be natural or artificial."
+        ]
+      ],
+      "example": "\"So, how do we change the structure of systems to produce more of what we want and less of that which is undesirable?...",
+      "wiki": "Systems_thinking",
+      "why": "Sits beside Knowledge Graphs and Digital Divide in the Cross-Disciplinary Bridges web of ideas."
+    }
+  ],
+  "extraEdges": [
+    [
+      "technology:ethics-of-ai",
+      "technology:future-of-work",
+      "related_to"
+    ],
+    [
+      "technology:knowledge-graphs",
+      "technology:search-engines",
+      "related_to"
+    ],
+    [
+      "technology:open-source",
+      "technology:cloud-computing",
+      "related_to"
+    ],
+    [
+      "technology:future-of-work",
+      "technology:robotics",
+      "related_to"
+    ],
+    [
+      "technology:knowledge-graphs",
+      "technology:recommender-systems",
+      "related_to"
+    ],
+    [
+      "technology:technology-and-society",
+      "technology:productivity-systems",
+      "related_to"
+    ]
+  ]
+}

@@ -1,0 +1,343 @@
+{
+  "stream": "psychology",
+  "mode": "deep-dive",
+  "title": "Psychology · Deep Dive",
+  "description": "A structured path from research rigor and neural mechanisms to social behavior and clinical application.",
+  "entry": "psychology:scientific-method",
+  "pillars": [
+    "Research Methods & Experimental Design",
+    "Biological Bases & Neuroscience",
+    "Sensation, Perception & Consciousness",
+    "Learning, Memory & Cognition",
+    "Developmental & Personality Psychology",
+    "Social Psychology & Cognitive Biases",
+    "Clinical & Applied Psychology"
+  ],
+  "topics": [
+    {
+      "id": "psychology:scientific-method",
+      "title": "The Scientific Method",
+      "wiki": "Scientific_method",
+      "pillar": "Research Methods & Experimental Design",
+      "difficulty": 1,
+      "media": {
+        "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Science_method.svg?width=960",
+        "caption": "The iterative cycle of scientific inquiry",
+        "alt": "Diagram of the scientific method cycle"
+      }
+    },
+    {
+      "id": "psychology:variables-and-measurement",
+      "title": "Variables & Measurement",
+      "wiki": "Variable_(research)",
+      "pillar": "Research Methods & Experimental Design",
+      "difficulty": 1
+    },
+    {
+      "id": "psychology:experimental-design",
+      "title": "Experimental Design",
+      "wiki": "Controlled_experiment",
+      "pillar": "Research Methods & Experimental Design",
+      "difficulty": 2
+    },
+    {
+      "id": "psychology:correlational-studies",
+      "title": "Correlational Studies",
+      "wiki": "Correlation",
+      "pillar": "Research Methods & Experimental Design",
+      "difficulty": 2
+    },
+    {
+      "id": "psychology:statistics-and-inference",
+      "title": "Statistics & Inference",
+      "wiki": "Statistical_inference",
+      "pillar": "Research Methods & Experimental Design",
+      "difficulty": 3
+    },
+    {
+      "id": "psychology:ethics-in-research",
+      "title": "Ethics in Research",
+      "wiki": "Research_ethics",
+      "pillar": "Research Methods & Experimental Design",
+      "difficulty": 2
+    },
+    {
+      "id": "psychology:neurons-and-neurotransmission",
+      "title": "Neurons & Neurotransmission",
+      "wiki": "Neuron",
+      "pillar": "Biological Bases & Neuroscience",
+      "difficulty": 2,
+      "media": {
+        "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Neuron.jpg?width=960",
+        "caption": "A neuron with dendrites and axon",
+        "alt": "Illustration of a neuron"
+      }
+    },
+    {
+      "id": "psychology:brain-structures",
+      "title": "Brain Structures",
+      "wiki": "Brain",
+      "pillar": "Biological Bases & Neuroscience",
+      "difficulty": 3,
+      "media": {
+        "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Brain_(PSF).png?width=960",
+        "caption": "Lateral view of the human brain",
+        "alt": "Diagram of human brain regions"
+      }
+    },
+    {
+      "id": "psychology:nervous-system",
+      "title": "Nervous System Organization",
+      "wiki": "Nervous_system",
+      "pillar": "Biological Bases & Neuroscience",
+      "difficulty": 2
+    },
+    {
+      "id": "psychology:endocrine-system",
+      "title": "Endocrine System",
+      "wiki": "Endocrine_system",
+      "pillar": "Biological Bases & Neuroscience",
+      "difficulty": 3
+    },
+    {
+      "id": "psychology:genetics-and-behavior",
+      "title": "Genetics & Behavior",
+      "wiki": "Behavioral_genetics",
+      "pillar": "Biological Bases & Neuroscience",
+      "difficulty": 3
+    },
+    {
+      "id": "psychology:neuroplasticity",
+      "title": "Neuroplasticity",
+      "wiki": "Neuroplasticity",
+      "pillar": "Biological Bases & Neuroscience",
+      "difficulty": 4
+    },
+    {
+      "id": "psychology:sensation-vs-perception",
+      "title": "Sensation & Perception",
+      "wiki": "Perception",
+      "pillar": "Sensation, Perception & Consciousness",
+      "difficulty": 1
+    },
+    {
+      "id": "psychology:visual-perception",
+      "title": "Visual Perception",
+      "wiki": "Visual_perception",
+      "pillar": "Sensation, Perception & Consciousness",
+      "difficulty": 2,
+      "media": {
+        "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Eye_anatomy.jpg?width=960",
+        "caption": "Cross section of the human eye",
+        "alt": "Anatomical diagram of the eye"
+      }
+    },
+    {
+      "id": "psychology:auditory-perception",
+      "title": "Auditory Perception",
+      "wiki": "Hearing_(sense)",
+      "pillar": "Sensation, Perception & Consciousness",
+      "difficulty": 2
+    },
+    {
+      "id": "psychology:attention",
+      "title": "Attention",
+      "wiki": "Attention",
+      "pillar": "Sensation, Perception & Consciousness",
+      "difficulty": 3
+    },
+    {
+      "id": "psychology:consciousness-and-sleep",
+      "title": "Consciousness & Sleep",
+      "wiki": "Consciousness",
+      "pillar": "Sensation, Perception & Consciousness",
+      "difficulty": 3,
+      "media": {
+        "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Sleep_stages.jpg?width=960",
+        "caption": "Stages of the sleep cycle",
+        "alt": "Chart showing sleep stage progression"
+      }
+    },
+    {
+      "id": "psychology:classical-conditioning",
+      "title": "Classical Conditioning",
+      "wiki": "Classical_conditioning",
+      "pillar": "Learning, Memory & Cognition",
+      "difficulty": 2,
+      "media": {
+        "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Ivan_Pavlov.jpg?width=960",
+        "caption": "Ivan Pavlov, pioneer of conditioned responses",
+        "alt": "Portrait of Ivan Pavlov"
+      }
+    },
+    {
+      "id": "psychology:operant-conditioning",
+      "title": "Operant Conditioning",
+      "wiki": "Operant_conditioning",
+      "pillar": "Learning, Memory & Cognition",
+      "difficulty": 2
+    },
+    {
+      "id": "psychology:memory-systems",
+      "title": "Memory Systems",
+      "wiki": "Memory",
+      "pillar": "Learning, Memory & Cognition",
+      "difficulty": 2,
+      "media": {
+        "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Hippocampus.png?width=960",
+        "caption": "The hippocampus, central to memory formation",
+        "alt": "Diagram of the hippocampus"
+      }
+    },
+    {
+      "id": "psychology:working-memory",
+      "title": "Working Memory",
+      "wiki": "Working_memory",
+      "pillar": "Learning, Memory & Cognition",
+      "difficulty": 3
+    },
+    {
+      "id": "psychology:forgetting-and-consolidation",
+      "title": "Forgetting & Consolidation",
+      "wiki": "Forgetting",
+      "pillar": "Learning, Memory & Cognition",
+      "difficulty": 3
+    },
+    {
+      "id": "psychology:problem-solving-and-decision-making",
+      "title": "Problem Solving & Decision Making",
+      "wiki": "Decision_making",
+      "pillar": "Learning, Memory & Cognition",
+      "difficulty": 4
+    },
+    {
+      "id": "psychology:cognitive-development",
+      "title": "Cognitive Development",
+      "wiki": "Cognitive_development",
+      "pillar": "Developmental & Personality Psychology",
+      "difficulty": 3
+    },
+    {
+      "id": "psychology:social-development",
+      "title": "Social Development",
+      "wiki": "Developmental_psychology",
+      "pillar": "Developmental & Personality Psychology",
+      "difficulty": 3
+    },
+    {
+      "id": "psychology:attachment-theory",
+      "title": "Attachment Theory",
+      "wiki": "Attachment_theory",
+      "pillar": "Developmental & Personality Psychology",
+      "difficulty": 3,
+      "media": {
+        "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Attachment.jpg?width=960",
+        "caption": "Caregiver and child interaction",
+        "alt": "Caregiver comforting a child"
+      }
+    },
+    {
+      "id": "psychology:personality-traits",
+      "title": "Personality Traits",
+      "wiki": "Big_Five_personality_traits",
+      "pillar": "Developmental & Personality Psychology",
+      "difficulty": 2
+    },
+    {
+      "id": "psychology:theories-of-personality",
+      "title": "Theories of Personality",
+      "wiki": "Personality_psychology",
+      "pillar": "Developmental & Personality Psychology",
+      "difficulty": 4
+    },
+    {
+      "id": "psychology:social-cognition",
+      "title": "Social Cognition",
+      "wiki": "Social_cognition",
+      "pillar": "Social Psychology & Cognitive Biases",
+      "difficulty": 3
+    },
+    {
+      "id": "psychology:attribution-theory",
+      "title": "Attribution Theory",
+      "wiki": "Attribution_(psychology)",
+      "pillar": "Social Psychology & Cognitive Biases",
+      "difficulty": 3
+    },
+    {
+      "id": "psychology:cognitive-biases",
+      "title": "Cognitive Biases",
+      "wiki": "Cognitive_bias",
+      "pillar": "Social Psychology & Cognitive Biases",
+      "difficulty": 3,
+      "media": {
+        "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Cognitive_bias.jpg?width=960",
+        "caption": "Visual metaphor for distorted judgment",
+        "alt": "Illustration of cognitive distortion"
+      }
+    },
+    {
+      "id": "psychology:conformity-and-obedience",
+      "title": "Conformity & Obedience",
+      "wiki": "Conformity",
+      "pillar": "Social Psychology & Cognitive Biases",
+      "difficulty": 3
+    },
+    {
+      "id": "psychology:group-dynamics",
+      "title": "Group Dynamics",
+      "wiki": "Group_dynamics",
+      "pillar": "Social Psychology & Cognitive Biases",
+      "difficulty": 4
+    },
+    {
+      "id": "psychology:attitudes-and-persuasion",
+      "title": "Attitudes & Persuasion",
+      "wiki": "Persuasion",
+      "pillar": "Social Psychology & Cognitive Biases",
+      "difficulty": 3
+    },
+    {
+      "id": "psychology:psychological-assessment",
+      "title": "Psychological Assessment",
+      "wiki": "Psychological_testing",
+      "pillar": "Clinical & Applied Psychology",
+      "difficulty": 3
+    },
+    {
+      "id": "psychology:anxiety-disorders",
+      "title": "Anxiety Disorders",
+      "wiki": "Anxiety_disorder",
+      "pillar": "Clinical & Applied Psychology",
+      "difficulty": 3
+    },
+    {
+      "id": "psychology:mood-disorders",
+      "title": "Mood Disorders",
+      "wiki": "Mood_disorder",
+      "pillar": "Clinical & Applied Psychology",
+      "difficulty": 4
+    },
+    {
+      "id": "psychology:personality-disorders",
+      "title": "Personality Disorders",
+      "wiki": "Personality_disorder",
+      "pillar": "Clinical & Applied Psychology",
+      "difficulty": 4
+    },
+    {
+      "id": "psychology:psychotherapy-approaches",
+      "title": "Psychotherapy Approaches",
+      "wiki": "Psychotherapy",
+      "pillar": "Clinical & Applied Psychology",
+      "difficulty": 4
+    },
+    {
+      "id": "psychology:health-psychology",
+      "title": "Health Psychology",
+      "wiki": "Health_psychology",
+      "pillar": "Clinical & Applied Psychology",
+      "difficulty": 3
+    }
+  ]
+}

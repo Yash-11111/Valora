@@ -1,0 +1,348 @@
+{
+  "stream": "history",
+  "mode": "deep-dive",
+  "title": "History · Deep Dive",
+  "description": "A chronological spine from source criticism to globalization, with thematic lenses on power and ideas.",
+  "entry": "history:historiography",
+  "pillars": [
+    "Historiography & Primary Sources",
+    "Prehistory & Neolithic Revolution",
+    "Ancient Civilizations",
+    "Post-Classical & Medieval World",
+    "Early Modern Era",
+    "Modern & Contemporary History",
+    "Thematic History"
+  ],
+  "topics": [
+    {
+      "id": "history:historiography",
+      "title": "Historiography",
+      "wiki": "Historiography",
+      "pillar": "Historiography & Primary Sources",
+      "difficulty": 2
+    },
+    {
+      "id": "history:primary-sources",
+      "title": "Primary Sources",
+      "wiki": "Primary_source",
+      "pillar": "Historiography & Primary Sources",
+      "difficulty": 1,
+      "media": {
+        "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Rosetta_Stone.JPG?width=960",
+        "caption": "The Rosetta Stone enabled decipherment",
+        "alt": "Photograph of the Rosetta Stone"
+      }
+    },
+    {
+      "id": "history:archaeology",
+      "title": "Archaeology",
+      "wiki": "Archaeology",
+      "pillar": "Historiography & Primary Sources",
+      "difficulty": 2
+    },
+    {
+      "id": "history:chronology-and-calendars",
+      "title": "Chronology & Calendars",
+      "wiki": "Chronology",
+      "pillar": "Historiography & Primary Sources",
+      "difficulty": 2
+    },
+    {
+      "id": "history:source-criticism",
+      "title": "Source Criticism",
+      "wiki": "Source_criticism",
+      "pillar": "Historiography & Primary Sources",
+      "difficulty": 3
+    },
+    {
+      "id": "history:paleolithic-foragers",
+      "title": "Paleolithic Foragers",
+      "wiki": "Paleolithic",
+      "pillar": "Prehistory & Neolithic Revolution",
+      "difficulty": 2
+    },
+    {
+      "id": "history:neolithic-revolution",
+      "title": "Neolithic Revolution",
+      "wiki": "Neolithic_Revolution",
+      "pillar": "Prehistory & Neolithic Revolution",
+      "difficulty": 2,
+      "media": {
+        "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Neolithic_house.jpg?width=960",
+        "caption": "A reconstructed Neolithic settlement",
+        "alt": "Model of an early farming village"
+      }
+    },
+    {
+      "id": "history:agriculture-and-settlement",
+      "title": "Agriculture & Settlement",
+      "wiki": "Agriculture",
+      "pillar": "Prehistory & Neolithic Revolution",
+      "difficulty": 2
+    },
+    {
+      "id": "history:early-metalworking",
+      "title": "Early Metalworking",
+      "wiki": "Bronze_Age",
+      "pillar": "Prehistory & Neolithic Revolution",
+      "difficulty": 2
+    },
+    {
+      "id": "history:written-record-origins",
+      "title": "Origins of Written Records",
+      "wiki": "Writing",
+      "pillar": "Prehistory & Neolithic Revolution",
+      "difficulty": 3
+    },
+    {
+      "id": "history:mesopotamia",
+      "title": "Mesopotamia",
+      "wiki": "Mesopotamia",
+      "pillar": "Ancient Civilizations",
+      "difficulty": 3
+    },
+    {
+      "id": "history:ancient-egypt",
+      "title": "Ancient Egypt",
+      "wiki": "Ancient_Egypt",
+      "pillar": "Ancient Civilizations",
+      "difficulty": 3,
+      "media": {
+        "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Great_Pyramid_of_Giza.jpg?width=960",
+        "caption": "The Great Pyramid at Giza",
+        "alt": "Photograph of the Great Pyramid"
+      }
+    },
+    {
+      "id": "history:indus-valley",
+      "title": "Indus Valley Civilization",
+      "wiki": "Indus_Valley_Civilization",
+      "pillar": "Ancient Civilizations",
+      "difficulty": 3
+    },
+    {
+      "id": "history:classical-greece",
+      "title": "Classical Greece",
+      "wiki": "Classical_Athens",
+      "pillar": "Ancient Civilizations",
+      "difficulty": 3,
+      "media": {
+        "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Parthenon.jpg?width=960",
+        "caption": "The Parthenon on the Acropolis",
+        "alt": "Photograph of the Parthenon"
+      }
+    },
+    {
+      "id": "history:roman-empire",
+      "title": "Roman Empire",
+      "wiki": "Roman_Empire",
+      "pillar": "Ancient Civilizations",
+      "difficulty": 3
+    },
+    {
+      "id": "history:hellenistic-world",
+      "title": "Hellenistic World",
+      "wiki": "Hellenistic_period",
+      "pillar": "Ancient Civilizations",
+      "difficulty": 3
+    },
+    {
+      "id": "history:ancient-trade-routes",
+      "title": "Ancient Trade Routes",
+      "wiki": "Trade_route",
+      "pillar": "Ancient Civilizations",
+      "difficulty": 3
+    },
+    {
+      "id": "history:classical-philosophy",
+      "title": "Classical Philosophy",
+      "wiki": "Ancient_philosophy",
+      "pillar": "Ancient Civilizations",
+      "difficulty": 4
+    },
+    {
+      "id": "history:silk-road",
+      "title": "Silk Road",
+      "wiki": "Silk_Road",
+      "pillar": "Post-Classical & Medieval World",
+      "difficulty": 3,
+      "media": {
+        "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Silk_Road_map.jpg?width=960",
+        "caption": "Map of Silk Road routes",
+        "alt": "Historical map of the Silk Road"
+      }
+    },
+    {
+      "id": "history:islamic-golden-age",
+      "title": "Islamic Golden Age",
+      "wiki": "Islamic_Golden_Age",
+      "pillar": "Post-Classical & Medieval World",
+      "difficulty": 3
+    },
+    {
+      "id": "history:feudal-europe",
+      "title": "Feudal Europe",
+      "wiki": "Feudalism",
+      "pillar": "Post-Classical & Medieval World",
+      "difficulty": 3
+    },
+    {
+      "id": "history:tang-song-china",
+      "title": "Tang & Song China",
+      "wiki": "Song_dynasty",
+      "pillar": "Post-Classical & Medieval World",
+      "difficulty": 3
+    },
+    {
+      "id": "history:byzantine-empire",
+      "title": "Byzantine Empire",
+      "wiki": "Byzantine_Empire",
+      "pillar": "Post-Classical & Medieval World",
+      "difficulty": 3
+    },
+    {
+      "id": "history:mongol-empire",
+      "title": "Mongol Empire",
+      "wiki": "Mongol_Empire",
+      "pillar": "Post-Classical & Medieval World",
+      "difficulty": 4
+    },
+    {
+      "id": "history:medieval-universities",
+      "title": "Medieval Universities",
+      "wiki": "Medieval_university",
+      "pillar": "Post-Classical & Medieval World",
+      "difficulty": 3
+    },
+    {
+      "id": "history:renaissance",
+      "title": "Renaissance",
+      "wiki": "Renaissance",
+      "pillar": "Early Modern Era",
+      "difficulty": 3,
+      "media": {
+        "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Birth_of_Venus.jpg?width=960",
+        "caption": "A Renaissance painting by Botticelli",
+        "alt": "Renaissance painting of Venus"
+      }
+    },
+    {
+      "id": "history:age-of-discovery",
+      "title": "Age of Discovery",
+      "wiki": "Age_of_Discovery",
+      "pillar": "Early Modern Era",
+      "difficulty": 3
+    },
+    {
+      "id": "history:scientific-revolution",
+      "title": "Scientific Revolution",
+      "wiki": "Scientific_Revolution",
+      "pillar": "Early Modern Era",
+      "difficulty": 4,
+      "media": {
+        "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Galileo_telescope.jpg?width=960",
+        "caption": "Galileo’s telescope",
+        "alt": "Replica of Galileo’s telescope"
+      }
+    },
+    {
+      "id": "history:reformation",
+      "title": "Protestant Reformation",
+      "wiki": "Protestant_Reformation",
+      "pillar": "Early Modern Era",
+      "difficulty": 3
+    },
+    {
+      "id": "history:absolutism-and-statehood",
+      "title": "Absolutism & Statehood",
+      "wiki": "Absolute_monarchy",
+      "pillar": "Early Modern Era",
+      "difficulty": 3
+    },
+    {
+      "id": "history:industrial-revolution",
+      "title": "Industrial Revolution",
+      "wiki": "Industrial_Revolution",
+      "pillar": "Modern & Contemporary History",
+      "difficulty": 3,
+      "media": {
+        "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Industrial_Revolution.jpg?width=960",
+        "caption": "Industrial machinery in a factory",
+        "alt": "Illustration of early industrial machinery"
+      }
+    },
+    {
+      "id": "history:french-revolution",
+      "title": "French Revolution",
+      "wiki": "French_Revolution",
+      "pillar": "Modern & Contemporary History",
+      "difficulty": 4
+    },
+    {
+      "id": "history:world-war-i",
+      "title": "World War I",
+      "wiki": "World_War_I",
+      "pillar": "Modern & Contemporary History",
+      "difficulty": 4
+    },
+    {
+      "id": "history:world-war-ii",
+      "title": "World War II",
+      "wiki": "World_War_II",
+      "pillar": "Modern & Contemporary History",
+      "difficulty": 4,
+      "media": {
+        "url": "https://commons.wikimedia.org/wiki/Special:FilePath/WWII_map.jpg?width=960",
+        "caption": "Map of wartime alliances",
+        "alt": "Map of World War II theaters"
+      }
+    },
+    {
+      "id": "history:cold-war",
+      "title": "Cold War",
+      "wiki": "Cold_War",
+      "pillar": "Modern & Contemporary History",
+      "difficulty": 4,
+      "media": {
+        "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Cold_War_map.jpg?width=960",
+        "caption": "Cold War alliance blocs",
+        "alt": "Map of Cold War alignments"
+      }
+    },
+    {
+      "id": "history:decolonization",
+      "title": "Decolonization",
+      "wiki": "Decolonization",
+      "pillar": "Modern & Contemporary History",
+      "difficulty": 4
+    },
+    {
+      "id": "history:globalization",
+      "title": "Globalization",
+      "wiki": "Globalization",
+      "pillar": "Modern & Contemporary History",
+      "difficulty": 4
+    },
+    {
+      "id": "history:economic-history",
+      "title": "Economic History",
+      "wiki": "Economic_history",
+      "pillar": "Thematic History",
+      "difficulty": 4
+    },
+    {
+      "id": "history:intellectual-history",
+      "title": "Intellectual History",
+      "wiki": "Intellectual_history",
+      "pillar": "Thematic History",
+      "difficulty": 4
+    },
+    {
+      "id": "history:historical-memory",
+      "title": "Historical Memory",
+      "wiki": "Collective_memory",
+      "pillar": "Thematic History",
+      "difficulty": 4
+    }
+  ]
+}

@@ -21,26 +21,34 @@
       "pillar": "Historiography & Primary Sources",
       "difficulty": 2,
       "sequenceOrder": 1,
-      "summary": "Historiography studies how accounts of the past are constructed, revised and contested.",
-      "whyItConnects": "It establishes the methods needed before interpreting any historical claim.",
+      "summary": "Historiography is the study of the methods used by historians in developing history as an academic discipline. By extension, the term historiography is any body of historical work on a particular subject.",
+      "whyItConnects": "The starting point of the Historiography & Primary Sources path; leads into Primary Sources.",
       "deepDive": {
-        "introduction": "History is not a fixed record but an ongoing argument about evidence. Historiography examines which questions are asked, whose voices survive and how narratives change.",
+        "introduction": "The historiography of a specific topic covers how historians have studied that topic by using particular sources, techniques of research, and theoretical approaches to the interpretation of documentary sources. Scholars discuss historiography by topic—such as the historiography of the United Kingdom, of WWII, of the pre-Columbian Americas, of early Islam, and of China—and different approaches to the work and the genres of history, such as political history and social history. Beginning in the nineteenth century, the development of academic history produced a great corpus of historiographic literature.",
         "corePrinciples": [
-          "Historical narratives depend on available evidence",
-          "Interpretations change as questions and values change",
-          "Silences in the archive are historically meaningful"
+          "Antiquity: Understanding the past appears to be a universal human need, and the \"telling of history\" has emerged independently in civilizations around the world.",
+          "Greece: The earliest known systematic historical thought and methodologies emerged in ancient Greece and the wider Greek world.",
+          "Rome: The Romans adopted the Greek tradition, writing at first in Greek, but eventually chronicling their history in a freshly non-Greek language."
         ],
         "keyTerms": [
           {
-            "term": "Historiography",
-            "definition": "The study of how history is written"
+            "term": "Historian",
+            "definition": "A historian is a scholar who studies and writes about the past and is regarded as an authority on it."
           },
           {
-            "term": "Primary source",
-            "definition": "Evidence created during the period studied"
+            "term": "China",
+            "definition": "China, officially the People's Republic of China (PRC), is a country in East Asia."
+          },
+          {
+            "term": "Political history",
+            "definition": "Political history is the narrative and survey of political events, ideas, movements, organizations of governments, voters, parties, and leaders."
+          },
+          {
+            "term": "Social history",
+            "definition": "Social history, often called history from below, is a field of history that looks at the lived experience of the past."
           }
         ],
-        "realWorldExample": "Views of the Middle Ages shifted from decline narratives to accounts of continuity once economic records were re-examined."
+        "realWorldExample": "The tradition of logography in Archaic Greece preceded the full narrative form of historiography, in which logographers such as Hecataeus of Miletus provided prose compilations about places in geography and peoples in an early form of cultural anthropology, as well as speeches used in courts of law."
       },
       "links": {
         "wikipediaUrl": "https://en.wikipedia.org/wiki/Historiography",
@@ -54,26 +62,34 @@
       "pillar": "Historiography & Primary Sources",
       "difficulty": 1,
       "sequenceOrder": 2,
-      "summary": "Letters, records, artifacts and testimony provide direct traces of past activity.",
-      "whyItConnects": "Primary evidence is the raw material from which historical interpretations are built.",
+      "summary": "In the study of history as an academic discipline, a primary source (also called an original source) is an artifact, document, diary, manuscript, autobiography, recording, or any other source of information that was created at the time under study.",
+      "whyItConnects": "Builds on Historiography and leads into Archaeology.",
       "deepDive": {
-        "introduction": "Primary sources are remnants of the period under study. They are invaluable but incomplete, shaped by the purposes of those who created and preserved them.",
+        "introduction": "It serves as an original source of information about the topic. Similar definitions can be used in library science and other areas of scholarship, although different fields have somewhat different definitions. In journalism, a primary source can be a person with direct knowledge of a situation, or a document written by such a person. Primary sources are distinguished from secondary sources, which interpret, analyze, or otherwise comment on primary sources. Generally, accounts written after the fact with the benefit of hindsight are secondary. A secondary source may also be a primary source depending on how it is used.",
         "corePrinciples": [
-          "Provenance determines what a source can support",
-          "Survival bias distorts the surviving record",
-          "Sources must be read for intention as well as content"
+          "Classifying sources: Many sources can be considered either primary or secondary, depending on the context in which they are examined.",
+          "Other fields: Though the terms primary source and secondary source have often been used when discussing ideas and matters related to historiography, it can also be applied to many other fields.",
+          "Finding primary sources: Although many primary sources remain in private hands, others are located in archives, libraries, museums, historical societies, and special collections."
         ],
         "keyTerms": [
           {
-            "term": "Provenance",
-            "definition": "The origin and chain of custody of a source"
+            "term": "Artifact",
+            "definition": "An artifact or artefact is a general term for an item made or given shape by humans, such as a tool or a work of art, especially an object of archaeological interest."
           },
           {
-            "term": "Archive",
-            "definition": "A collection of preserved records"
+            "term": "Document",
+            "definition": "A document is a written, drawn, presented, or memorialized representation of thought, often the manifestation of non-fictional, as well as fictional, content."
+          },
+          {
+            "term": "Diary",
+            "definition": "A diary is a written or audiovisual memorable record, with discrete entries arranged by date reporting on what has happened over the course of a day or other period."
+          },
+          {
+            "term": "Manuscript",
+            "definition": "A manuscript is any text written by hand as opposed to mechanically printed or reproduced using automated printing technologies."
           }
         ],
-        "realWorldExample": "A royal decree reveals elite priorities more reliably than it reveals how ordinary subjects experienced the policy."
+        "realWorldExample": "For example, if a document refers to the contents of a previous but undiscovered letter, that document may be considered \"primary\", since it is the closest known thing to an original source; but if the letter is later found, it may then be considered \"secondary\"."
       },
       "media": {
         "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Rosetta_Stone.JPG?width=960",
@@ -92,26 +108,34 @@
       "pillar": "Historiography & Primary Sources",
       "difficulty": 2,
       "sequenceOrder": 3,
-      "summary": "Archaeology reconstructs past lifeways from material remains and excavation contexts.",
-      "whyItConnects": "It extends historical evidence into periods and societies without written records.",
+      "summary": "Archaeology or archeology is the study of human activity through the recovery and analysis of material culture. The archaeological record consists of artifacts, architecture, biofacts or ecofacts, sites, and cultural landscapes.",
+      "whyItConnects": "Builds on Primary Sources and leads into Chronology & Calendars.",
       "deepDive": {
-        "introduction": "Artifacts do not speak for themselves; their meaning comes from context. Archaeology combines excavation, dating and comparison to interpret material patterns.",
+        "introduction": "Archaeology can be considered both a social science and a branch of the humanities. It is usually considered a rigorous specialized sub academic discipline of anthropology (in North America – the four-field approach), but may also be classified as part history or geography. The discipline involves surveying, excavation and eventually analysis of data collected, to learn more about the past. In broad scope, archaeology relies on cross-disciplinary research. Archaeologists study human prehistory and history from the development of the first stone tools at Lomekwi in East Africa 3.3 million years ago up until recent decades.",
         "corePrinciples": [
-          "Context gives artifacts meaning",
-          "Stratigraphy establishes relative chronology",
-          "Material evidence can correct textual bias"
+          "First instances of archaeology: In Ancient Mesopotamia, a foundation deposits the Akkadian Empire ruler Naram-Sin was discovered and analysed by King Nabonidus, c. 550 BC, who is thus known as the first archaeologist.",
+          "Antiquarians: The science of archaeology grew out of the older multi-disciplinary study known as antiquarianism.",
+          "First excavations: Among the first sites to undergo archaeological excavation were Stonehenge and other megalithic monuments in England."
         ],
         "keyTerms": [
           {
-            "term": "Stratigraphy",
-            "definition": "Layering of deposits used for dating"
+            "term": "Human",
+            "definition": "Humans are the most abundant and widespread species of primates, characterized by bipedalism, minimal body hair, and large, complex brains enabling the development of advanced technology, culture, and language."
           },
           {
-            "term": "Artifact",
-            "definition": "A human-made object of historical interest"
+            "term": "Analysis",
+            "definition": "Analysis (pl.: analyses) is the process of breaking a complex topic or substance into smaller parts in order to gain a better understanding of it."
+          },
+          {
+            "term": "Material culture",
+            "definition": "Material culture is culture manifested by the physical objects and architecture of a society."
+          },
+          {
+            "term": "Culture",
+            "definition": "Culture is a concept that encompasses the social behavior, institutions, and norms found in human societies, as well as the knowledge, beliefs, arts, laws, customs, capabilities, attitudes, and habits of the individuals in these groups."
           }
         ],
-        "realWorldExample": "Grave goods can reveal trade connections when no written account of those exchanges survives."
+        "realWorldExample": "The systematic application of stratigraphy to archaeology first occurred during excavations of prehistorical and Bronze Age sites."
       },
       "links": {
         "wikipediaUrl": "https://en.wikipedia.org/wiki/Archaeology",
@@ -125,26 +149,34 @@
       "pillar": "Historiography & Primary Sources",
       "difficulty": 2,
       "sequenceOrder": 4,
-      "summary": "Dating systems organize events and reveal how societies understood time.",
-      "whyItConnects": "Chronology supplies the scaffolding on which historical causal stories depend.",
+      "summary": "Chronology (from Latin chronologia, from Ancient Greek χρόνος, chrónos, 'time'; and -λογία, -logia) is the science of arranging events in their order of occurrence in time, such as in a timeline or other sequence of events.",
+      "whyItConnects": "Builds on Archaeology and leads into Source Criticism.",
       "deepDive": {
-        "introduction": " Historians must place events in order before explaining them. Calendars encode political, religious and astronomical assumptions about time.",
+        "introduction": "It is also \"the determination of the actual temporal sequence of past events\". Chronology is part of periodization. It is also part of the discipline of history, including Earth history, the earth sciences, and study of the geologic time scale.",
         "corePrinciples": [
-          "Relative and absolute dating serve different purposes",
-          "Calendar reforms express political authority",
-          "Era names encode historical judgment"
+          "Related fields: Chronology is the science of locating historical events in time.",
+          "Calendar and era: The familiar terms calendar and era concern two complementary fundamental concepts of chronology.",
+          "Ab Urbe condita era: Ab Urbe condita is Latin for \"from the founding of the City (Rome)\", traditionally set in 753 BC."
         ],
         "keyTerms": [
           {
-            "term": "Relative dating",
-            "definition": "Establishing sequence without exact years"
+            "term": "Latin",
+            "definition": "Latin (lingua Latina or Latinum) is a classical language belonging to the Italic branch of the Indo-European languages."
           },
           {
-            "term": "Absolute dating",
-            "definition": "Assigning a specific date or range"
+            "term": "Time",
+            "definition": "Time is the continuous progression of existence that occurs in an apparently irreversible succession from the past, through the present, and into the future."
+          },
+          {
+            "term": "Event",
+            "definition": "In philosophy, events are particulars in time or instantiations of properties in objects."
+          },
+          {
+            "term": "Timeline",
+            "definition": "A timeline is a list of events displayed in chronological order."
           }
         ],
-        "realWorldExample": "The adoption of the Gregorian calendar shifted dates across Europe and reveals the link between timekeeping and state power."
+        "realWorldExample": "Dendrochronology is used in turn as a calibration reference for radiocarbon dating curves."
       },
       "links": {
         "wikipediaUrl": "https://en.wikipedia.org/wiki/Chronology",
@@ -158,26 +190,34 @@
       "pillar": "Historiography & Primary Sources",
       "difficulty": 3,
       "sequenceOrder": 5,
-      "summary": "Source criticism tests authenticity, bias and context before evidence is used.",
-      "whyItConnects": "It converts raw traces into trustworthy evidence.",
+      "summary": "Source criticism (or information evaluation) is the process of evaluating an information source, i.e.: a document, a person, a speech, a fingerprint, a photo, an observation, or anything used in order to obtain knowledge.",
+      "whyItConnects": "Builds on Chronology & Calendars and leads into Paleolithic Foragers.",
       "deepDive": {
-        "introduction": "A source must be interrogated before it is trusted. Criticism asks who made it, for whom, why and how it survived to the present.",
+        "introduction": "In relation to a given purpose, a given information source may be more or less valid, reliable or relevant. Broadly, \"source criticism\" is the interdisciplinary study of how information sources are evaluated for given tasks.",
         "corePrinciples": [
-          "External criticism tests authenticity",
-          "Internal criticism tests meaning and reliability",
-          "Corroboration reduces dependence on one account"
+          "Meaning: Problems in translation: The Danish word kildekritik, like the Norwegian word kildekritikk and the Swedish word källkritik.",
+          "Principles: The following principles are from two Scandinavian textbooks on source criticism, written by the historians Olden-Jørgensen and Thurén: Human sources may be relics or narratives.",
+          "Levels of generality: Some principles of source criticism are universal, other principles are specific for certain kinds of information sources."
         ],
         "keyTerms": [
           {
-            "term": "Corroboration",
-            "definition": "Confirming a claim with independent sources"
+            "term": "Academic dishonesty",
+            "definition": "Academic dishonesty, academic misconduct, academic fraud and academic integrity are related concepts that refer to various actions on the part of students that go against the expected norms of a school."
           },
           {
-            "term": "Bias",
-            "definition": "A systematic tilt in perspective or selection"
+            "term": "Academic journal",
+            "definition": "An academic journal or scholarly journal is a periodical publication in which scholarship relating to a particular academic discipline is published."
+          },
+          {
+            "term": "Ad hominem",
+            "definition": "Ad hominem, short for argumentum ad hominem, is a rhetorical tactic of attacking the character, motive, or some other attribute of the person making an argument rather than the substance of the argument itself."
+          },
+          {
+            "term": "Alexander Pope",
+            "definition": "Alexander Pope was an English poet, translator, and satirist of the Enlightenment era who is considered one of the most prominent English poets of the early 18th century."
           }
         ],
-        "realWorldExample": "A battlefield report is compared with enemy accounts and logistical records before casualties are estimated."
+        "realWorldExample": "In this context source criticism is studied from a broader perspective than just, for example, history, classical philology, or biblical studies (but there, too, it has more recently received new attention)."
       },
       "links": {
         "wikipediaUrl": "https://en.wikipedia.org/wiki/Source_criticism",
@@ -191,26 +231,34 @@
       "pillar": "Prehistory & Neolithic Revolution",
       "difficulty": 2,
       "sequenceOrder": 6,
-      "summary": "Mobile hunter-gatherer societies adapted to changing climates over tens of thousands of years.",
-      "whyItConnects": "It establishes the long baseline before settled agriculture.",
+      "summary": "The Paleolithic ( PAY-lee-oh-LITH-ik, PAL-ee-), or Old Stone Age, is a period in human prehistory distinguished by the original development of stone tools.",
+      "whyItConnects": "Builds on Source Criticism and leads into Neolithic Revolution.",
       "deepDive": {
-        "introduction": "For most of human history, people lived in small mobile groups. Their technologies and social arrangements were shaped by ecological variability.",
+        "introduction": "It represents almost the entire period of human prehistoric technology, extending from the earliest known use of stone tools by hominins, c. 3.3 million years ago, to the end of the Pleistocene, c. 11,650 cal BP. The Paleolithic Age in Europe preceded the Mesolithic Age, although the date of the transition varies geographically by several thousand years. During the Paleolithic Age, hominins grouped together in small societies such as bands and subsisted by gathering plants, fishing, and hunting or scavenging wild animals. The Paleolithic Age is characterized by the use of knapped stone tools, although at the time humans also used wood and bone tools.",
         "corePrinciples": [
-          "Mobility responds to seasonal resources",
-          "Tool traditions encode learned knowledge",
-          "Climate shifts reshaped migration routes"
+          "Paleogeography and climate: The Paleolithic overlaps with the Pleistocene epoch of geologic time.",
+          "Paleolithic people: Nearly all of our knowledge of Paleolithic people and way of life comes from archaeology and ethnographic comparisons to modern hunter-gatherer cultures such as the!Kung San who live similarly to their Paleolithic…",
+          "Homo erectus: At the beginning of the Paleolithic, hominins were found primarily in eastern Africa, east of the Great Rift Valley."
         ],
         "keyTerms": [
           {
-            "term": "Paleolithic",
-            "definition": "The Old Stone Age"
+            "term": "Stone Age",
+            "definition": "The Stone Age was a broad prehistoric period during which stone was widely used to make stone tools with an edge, a point, or a percussion surface."
           },
           {
-            "term": "Foraging",
-            "definition": "Collecting wild plant and animal foods"
+            "term": "Prehistory",
+            "definition": "Prehistory, sometimes referred to as pre-literary history, is the period of human history between the first known use of stone tools by hominins c. 3.3 million years ago and the beginning of recorded history with the invention of writing…"
+          },
+          {
+            "term": "Stone tool",
+            "definition": "Stone tools have been used throughout human history but are most closely associated with prehistoric cultures and in particular those of the Stone Age."
+          },
+          {
+            "term": "Prehistoric technology",
+            "definition": "Prehistoric technology is technology that predates recorded history."
           }
         ],
-        "realWorldExample": "Cave art and portable tools reveal symbolic behavior and technical planning far earlier than written records."
+        "realWorldExample": "Fire was used by the Lower Paleolithic hominins Homo erectus and Homo ergaster as early as 300,000 to 1.5 million years ago and possibly even earlier by the early Lower Paleolithic (Oldowan) hominin Homo habilis or by robust Australopithecines such as Paranthropus."
       },
       "links": {
         "wikipediaUrl": "https://en.wikipedia.org/wiki/Paleolithic",
@@ -224,26 +272,34 @@
       "pillar": "Prehistory & Neolithic Revolution",
       "difficulty": 2,
       "sequenceOrder": 7,
-      "summary": "The transition to farming and settlement transformed population, labor and social structure.",
-      "whyItConnects": "It is the foundational transformation behind later civilizations.",
+      "summary": "The Neolithic Revolution, also known as the First Agricultural Revolution, was the wide-scale transition of many human cultures during the Neolithic period in Afro-Eurasia from a lifestyle of hunting and gathering to one of agriculture and settlement, making an increasingly large population…",
+      "whyItConnects": "Builds on Paleolithic Foragers and leads into Agriculture & Settlement.",
       "deepDive": {
-        "introduction": "Agriculture emerged independently in several regions. It increased food production but also introduced new burdens such as storage, disease and inequality.",
+        "introduction": "These settled communities permitted humans to observe and experiment with plants, learning how they grew and developed. This new knowledge led to the domestication of plants into crops. Archaeological data indicate that the domestication of various types of plants and animals happened in separate locations worldwide, starting in the geological epoch of the Holocene 11,700 years ago, after the end of the last Ice Age. It was humankind's first historically verifiable transition to agriculture. The Neolithic Revolution greatly narrowed the diversity of foods available, resulting in a decrease in the quality of human nutrition compared with that obtained previously from hunting and foraging.",
         "corePrinciples": [
-          "Domestication changed both plants and people",
-          "Sedentism enabled accumulation of goods",
-          "Surpluses supported specialized labor"
+          "Agricultural transition: The term 'neolithic revolution' was invented by V. Gordon Childe in his book Man Makes Himself (1936).",
+          "Crops: Once agriculture started gaining momentum, around 9000 BP, human activity resulted in the selective breeding of cereal grasses, and not simply of those that favoured greater caloric returns through larger seeds.",
+          "Livestock: When hunter-gathering began to be replaced by sedentary food production it became more efficient to keep animals close at hand."
         ],
         "keyTerms": [
           {
-            "term": "Domestication",
-            "definition": "Selective breeding of plants and animals"
+            "term": "Neolithic",
+            "definition": "The Neolithic, or New Stone Age, is an archaeological period, the final division of the Stone Age in Asia, Europe and Africa."
           },
           {
-            "term": "Sedentism",
-            "definition": "Living permanently in one place"
+            "term": "Evolution",
+            "definition": "Evolution is the change in the heritable characteristics of biological populations over successive generations."
+          },
+          {
+            "term": "Culture",
+            "definition": "Culture is a concept that encompasses the social behavior, institutions, and norms found in human societies, as well as the knowledge, beliefs, arts, laws, customs, capabilities, attitudes, and habits of the individuals in these groups."
+          },
+          {
+            "term": "Afro-Eurasia",
+            "definition": "Afro-Eurasia (also known as Afroeurasia, and Eurafrasia) is a landmass, occasionally described as a supercontinent, comprising the continents of Africa, Asia, and Europe."
           }
         ],
-        "realWorldExample": "Early farming villages in the Fertile Crescent grew into larger settlements as stored grain supported non-farming specialists."
+        "realWorldExample": "The term \"Neolithic\" is not customarily used in describing cultures in the Americas."
       },
       "media": {
         "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Neolithic_house.jpg?width=960",
@@ -262,26 +318,34 @@
       "pillar": "Prehistory & Neolithic Revolution",
       "difficulty": 2,
       "sequenceOrder": 8,
-      "summary": "Farming systems and permanent settlements reshaped land use, health and community organization.",
-      "whyItConnects": "It explains the material basis of early towns and states.",
+      "summary": "Agriculture is the practice of cultivating the soil, planting, raising, and harvesting both food and non-food crops, as well as livestock production.",
+      "whyItConnects": "Builds on Neolithic Revolution and leads into Early Metalworking.",
       "deepDive": {
-        "introduction": "Settled agriculture required investments in land and water. Those investments created new forms of property and new vulnerabilities to harvest failure.",
+        "introduction": "Broader definitions also include forestry and aquaculture. Agriculture was a key factor in the rise of sedentary human civilization, whereby farming of domesticated plants and animals created food surpluses that enabled people to live in the cities. While humans started gathering grains at least 105,000 years ago, nascent farmers only began planting them around 11,500 years ago. Sheep, goats, pigs, and cattle were domesticated around 10,000 years ago. Plants were independently cultivated in at least 11 regions of the world. In the 20th century, industrial agriculture based on large-scale monocultures came to dominate agricultural output.",
         "corePrinciples": [
-          "Irrigation demands coordinated labor",
-          "Storage creates both security and inequality",
-          "Disease spread increased in dense settlements"
+          "Civilizations: In the Middle East, the Sumerians started to live in villages from about 8000 BC, relying on the Tigris and Euphrates rivers and a canal system for irrigation.",
+          "Revolution: In the Middle Ages, compared to the Roman period, agriculture in Western Europe became more focused on self-sufficiency.",
+          "Types: Pastoralism involves managing domesticated animals."
         ],
         "keyTerms": [
           {
-            "term": "Irrigation",
-            "definition": "Controlled supply of water to farmland"
+            "term": "Plant",
+            "definition": "Plants are the eukaryotic organisms that constitute the kingdom Plantae."
           },
           {
-            "term": "Surplus",
-            "definition": "Production beyond immediate consumption"
+            "term": "Harvest",
+            "definition": "Harvesting is the process of collecting plants, animals, or fish as food, especially the process of gathering mature crops, and \"the harvest\" also refers to the collected crops."
+          },
+          {
+            "term": "Food",
+            "definition": "Food is any substance that is consumed by an organism for nutritional support."
+          },
+          {
+            "term": "Crop",
+            "definition": "A crop is a plant or plant product harvested for human use."
           }
         ],
-        "realWorldExample": "Canal systems in Mesopotamia required collective maintenance, encouraging organized local authority."
+        "realWorldExample": "Thanks to the exchange with the Al-Andalus where the Arab Agricultural Revolution was underway, European agriculture transformed, with improved techniques and the diffusion of crop plants, including the introduction of sugar, rice, cotton and fruit trees (such as the orange)."
       },
       "links": {
         "wikipediaUrl": "https://en.wikipedia.org/wiki/Agriculture",
@@ -295,26 +359,34 @@
       "pillar": "Prehistory & Neolithic Revolution",
       "difficulty": 2,
       "sequenceOrder": 9,
-      "summary": "Copper, bronze and iron technologies altered tools, warfare and long-distance exchange.",
-      "whyItConnects": "It links material innovation to changing power and trade networks.",
+      "summary": "The Bronze Age is an archaeological and anthropological term defining a phase in the development of material culture among ancient societies in Asia, the Near East and Europe.",
+      "whyItConnects": "Builds on Agriculture & Settlement and leads into Origins of Written Records.",
       "deepDive": {
-        "introduction": "Metallurgy spread through learned craft traditions. Each metal demanded new sources, new techniques and new forms of specialized labor.",
+        "introduction": "An ancient civilisation or culture is deemed part of the Bronze Age if it either produced bronze by smelting its own copper and alloying it with tin, arsenic, or other metals, or traded other items for bronze from producing areas elsewhere. The Bronze Age is the middle principal period of the three-age system, following the Stone Age and preceding the Iron Age. Conceived as a global era, the Bronze Age follows the Neolithic (\"New Stone\") period, with a transition period between the two known as the Chalcolithic (\"Copper-Stone\") Age.",
         "corePrinciples": [
-          "Alloys improve on pure metals",
-          "Ore sources shape trade geography",
-          "Metal tools change agricultural and military capacity"
+          "Near East: West Asia and the Near East were the first regions to enter the Bronze Age, beginning with the rise of the Mesopotamian civilization of Sumer in the mid-4th millennium BC.",
+          "Anatolia: The Hittite Empire was established during the 18th century BC in Hattusa, northern Anatolia.",
+          "Early Bronze dynasties: In Ancient Egypt, the Bronze Age began in the Protodynastic Period c. 3150 BC."
         ],
         "keyTerms": [
           {
-            "term": "Bronze Age",
-            "definition": "A period defined by bronze technology"
+            "term": "Bronze",
+            "definition": "Bronze is an alloy consisting primarily of copper, commonly with about 12–12.5% tin and often with the addition of other metals and sometimes non-metals or metalloids."
           },
           {
-            "term": "Alloy",
-            "definition": "A mixture of metals with improved properties"
+            "term": "Archaeology",
+            "definition": "Archaeology or archeology is the study of human activity through the recovery and analysis of material culture."
+          },
+          {
+            "term": "Anthropology",
+            "definition": "Anthropology is the scientific study of humanity that crosses biology and sociology, concerned with human behavior, human biology, cultures, societies, and linguistics, in both the present and past, including archaic humans."
+          },
+          {
+            "term": "Material culture",
+            "definition": "Material culture is culture manifested by the physical objects and architecture of a society."
           }
         ],
-        "realWorldExample": "Tin needed for bronze had limited sources, forcing communities into long-distance exchange networks."
+        "realWorldExample": "Bronze Age civilisations gained a technological advantage due to bronze's harder and more durable properties than other metals available at the time."
       },
       "links": {
         "wikipediaUrl": "https://en.wikipedia.org/wiki/Bronze_Age",
@@ -328,26 +400,34 @@
       "pillar": "Prehistory & Neolithic Revolution",
       "difficulty": 3,
       "sequenceOrder": 10,
-      "summary": "Writing first served accounting and administration before becoming a medium of literature and law.",
-      "whyItConnects": "It marks the threshold between prehistory and recorded history.",
+      "summary": "Writing is the act of creating a persistent, usually visual representation of language on a surface. As a structured system of communication, writing is also known as written language.",
+      "whyItConnects": "Builds on Early Metalworking and leads into Mesopotamia.",
       "deepDive": {
-        "introduction": "Early writing systems emerged from practical needs to track goods and obligations. Over time they became tools of law, memory and cultural identity.",
+        "introduction": "Historically, written languages have emerged as a way to record corresponding spoken languages. A particular set of symbols, called a script, as well as the rules by which they encode a particular spoken language, is known as a writing system. In some rare cases, writing may be tactile rather than visual. The cognitive and social activity of writing involves neuropsychological and physical processes whose physical output is also called writing (or a text): a series of physically inscribed, mechanically transferred, or digitally represented symbols. Reading is the activity of encountering a text and construing its symbols. Literacy is the ability of reading and writing.",
         "corePrinciples": [
-          "Record keeping precedes literary writing",
-          "Writing enables centralized administration",
-          "Scripts spread through trade and conquest"
+          "Any instance of writing involves a complex interaction among available tools, intentions, cultural customs, cognitive routines, genres, tacit and explicit knowledge, and the constraints and limitations of the systems used.",
+          "Motivations and purposes: Historically, writing emerged to address the needs of societies growing in economic and social complexity.",
+          "Business and finance: Writing permeates everyday commerce."
         ],
         "keyTerms": [
           {
-            "term": "Cuneiform",
-            "definition": "An early writing system of Mesopotamia"
+            "term": "Language",
+            "definition": "Language is a structured system of communication that consists of grammar and vocabulary."
           },
           {
-            "term": "Scribe",
-            "definition": "A trained professional writer"
+            "term": "Communication",
+            "definition": "Communication is commonly defined as the transmission of information."
+          },
+          {
+            "term": "Spoken language",
+            "definition": "A spoken language is a structured system of communication that is produced with speech, sometimes specifically also called an oral language or vocal language to differentiate it from written language and possibly from sign language."
+          },
+          {
+            "term": "Symbol",
+            "definition": "A symbol is a mark, sign, or word that indicates, signifies, or is understood as representing an idea, object, relationship, or mathematical formula."
           }
         ],
-        "realWorldExample": "Clay tablets from Uruk document grain and livestock, showing how administration drove early literacy."
+        "realWorldExample": "Some professions are typically associated with writing, such as literary authors, journalists, and technical writers, but writing is pervasive in most modern forms of work, civic participation, household management, and leisure activities."
       },
       "links": {
         "wikipediaUrl": "https://en.wikipedia.org/wiki/Writing",
@@ -361,26 +441,34 @@
       "pillar": "Ancient Civilizations",
       "difficulty": 3,
       "sequenceOrder": 11,
-      "summary": "City-states and empires between two rivers developed law, writing and urban administration.",
-      "whyItConnects": "It provides one of the earliest models of urban civilization.",
+      "summary": "Mesopotamia is a historical region of West Asia situated within the Tigris–Euphrates river system, in the northern part of the Fertile Crescent.",
+      "whyItConnects": "Builds on Origins of Written Records and leads into Ancient Egypt.",
       "deepDive": {
-        "introduction": "Mesopotamian societies built institutions for managing water, trade and conflict. Their legal and literary traditions shaped later Near Eastern cultures.",
+        "introduction": "It corresponds roughly to the territory of modern Iraq. Just beyond it lies southwestern Iran, where the region transitions into the Iranian plateau, marking the shift from the Arab world to Iran. Mesopotamia is the site of the earliest developments of the Neolithic Revolution from around 10,000 BC. It has been identified as having \"inspired some of the most important developments in human history, including the invention of the wheel, the planting of the first cereal crops, the development of cursive script, mathematics, astronomy, and agriculture.\" It is recognised as the cradle of some of the world's earliest civilizations.",
         "corePrinciples": [
-          "City-states competed and allied",
-          "Written law codified social hierarchy",
-          "River management shaped political authority"
+          "Present: In the broader sense, the historical region of Mesopotamia also includes parts of present-day Iran (southwest), Turkey (southeast), Syria (northeast), and Kuwait.",
+          "Geography: Mesopotamia encompasses the land between the Euphrates and Tigris rivers, both of which have their headwaters in the neighboring Armenian highlands.",
+          "Periodization: Pre- and protohistory Pre-Pottery Neolithic A Pre-Pottery Neolithic B Jarmo Hassuna Samarra Halaf cultures Ubaid period Uruk period Jemdet Nasr period Early Bronze Age Early Dynastic period Akkadian Empire Third Dynasty of…"
         ],
         "keyTerms": [
           {
-            "term": "City-state",
-            "definition": "An independent urban polity"
+            "term": "Historical region",
+            "definition": "Historical regions are geographical regions that had a cultural, ethnic, linguistic, or political significance as distinct entities at some point in recorded history, regardless of latter-day borders and administrative divisions."
           },
           {
-            "term": "Code of Hammurabi",
-            "definition": "An early written legal collection"
+            "term": "West Asia",
+            "definition": "West Asia (also called Western Asia or Southwest Asia) is the westernmost region of Asia."
+          },
+          {
+            "term": "Tigris",
+            "definition": "The Tigris ( TY-griss; see below) is the eastern of the two great rivers that define Mesopotamia, the other being the Euphrates."
+          },
+          {
+            "term": "Tigris–Euphrates river system",
+            "definition": "The Tigris–Euphrates river system is a large river system in West Asia that flows into the Persian Gulf."
           }
         ],
-        "realWorldExample": "The Code of Hammurabi uses public law to project royal authority and define social obligations."
+        "realWorldExample": "Early settlers of fertile land in Mesopotamia used wooden plows to soften the soil before planting crops such as barley, onions, grapes, turnips, and apples."
       },
       "links": {
         "wikipediaUrl": "https://en.wikipedia.org/wiki/Mesopotamia",
@@ -394,26 +482,34 @@
       "pillar": "Ancient Civilizations",
       "difficulty": 3,
       "sequenceOrder": 12,
-      "summary": "Egyptian state power centered on the Nile, divine kingship and monumental construction.",
-      "whyItConnects": "It shows how geography and belief sustain long-lived political orders.",
+      "summary": "Ancient Egypt was a cradle of civilization concentrated along the lower reaches of the Nile River in the eastern part of North Africa.",
+      "whyItConnects": "Builds on Mesopotamia and leads into Indus Valley Civilization.",
       "deepDive": {
-        "introduction": "The Nile floods enabled predictable agriculture, supporting a centralized state. Egyptian religion linked cosmic order to royal authority.",
+        "introduction": "The history of ancient Egypt unfolded as a series of stable kingdoms interspersed by the \"Intermediate Periods\" of relative instability. These stable kingdoms existed in one of three periods: the Old Kingdom of the Early Bronze Age; the Middle Kingdom of the Middle Bronze Age; or the New Kingdom of the Late Bronze Age. The pinnacle of ancient Egyptian power was achieved during the New Kingdom, which extended its rule to much of Nubia and a considerable portion of the Levant. After this period, Egypt entered an era of slow decline.",
         "corePrinciples": [
-          "Nile rhythms structured the economy",
-          "Pharaohs combined political and religious roles",
-          "Monuments projected state capacity"
+          "Predynastic period: In Predynastic and Early Dynastic times, the Egyptian climate was much less arid than it is today.",
+          "Early Dynastic Period (c. 3150–2686 BC): The Early Dynastic Period was approximately contemporary to the early Sumerian-Akkadian civilization of Mesopotamia and of ancient Elam.",
+          "Old Kingdom: Major advances in architecture, art, and technology were made during the Old Kingdom, fueled by the increased agricultural productivity and resulting population growth, made possible by a well-developed central administration."
         ],
         "keyTerms": [
           {
-            "term": "Pharaoh",
-            "definition": "The ruler of ancient Egypt"
+            "term": "Egypt",
+            "definition": "Egypt, officially the Arab Republic of Egypt, is a country spanning the northeast corner of Africa and southwest corner of Asia via the Sinai Peninsula."
           },
           {
-            "term": "Ma’at",
-            "definition": "The principle of order and balance"
+            "term": "Cradle of civilization",
+            "definition": "A cradle of civilization is a location and a culture from which each of the earliest human civilizations developed independently of each other and subsequently emerged."
+          },
+          {
+            "term": "Nile",
+            "definition": "The Nile is a major north-flowing river in northeast Africa which empties into the Mediterranean Sea."
+          },
+          {
+            "term": "North Africa",
+            "definition": "North Africa, also known as Northern Africa, is a region encompassing the northern portion of the African continent."
           }
         ],
-        "realWorldExample": "The pyramids required organized labor and resources, demonstrating the administrative reach of the early state."
+        "realWorldExample": "When Tuthmosis III died in 1425 BC, Egypt had an empire extending from Niya in north west Syria to the Fourth Cataract of the Nile in Nubia, cementing loyalties and opening access to critical imports such as bronze and wood."
       },
       "media": {
         "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Great_Pyramid_of_Giza.jpg?width=960",
@@ -432,29 +528,37 @@
       "pillar": "Ancient Civilizations",
       "difficulty": 3,
       "sequenceOrder": 13,
-      "summary": "A highly urbanized South Asian civilization with planned cities and extensive trade.",
-      "whyItConnects": "It complicates the idea that early statehood followed a single pattern.",
+      "summary": "The Indus Valley Civilisation (IVC), also known as the Indus Civilisation was a Bronze Age civilisation in the northwestern regions of South Asia, lasting from 3300 BCE to 1300 BCE, and in its mature form from 2600 BCE to 1900 BCE.",
+      "whyItConnects": "Builds on Ancient Egypt and leads into Classical Greece.",
       "deepDive": {
-        "introduction": "Indus cities show careful urban planning and standardized weights, yet their political structure remains debated because the script is undeciphered.",
+        "introduction": "Together with ancient Egypt and Mesopotamia, it was one of the three early civilisations of the Near East and South Asia; of the three, it was the most widespread: it spanned much of Pakistan, northwestern India, and northeast Afghanistan. The civilisation flourished in the alluvial plain of the Indus River and along a system of perennial monsoon-fed rivers that once coursed in the vicinity of the Ghaggar-Hakra, a seasonal river in northwest India and eastern Pakistan. The term Harappan is also applied to the Indus Civilisation, after its type site Harappa, the first to be excavated early in the 20th century in what was then the Punjab province of British India and is now Punjab, Pakistan.",
         "corePrinciples": [
-          "Urban planning implies coordinated authority",
-          "Standardization supports trade",
-          "Undeciphered script limits interpretation"
+          "Extent: The Indus Valley Civilisation was roughly contemporary with the other riverine civilisations of the ancient world: Ancient Egypt along the Nile, Mesopotamia in the lands watered by the Euphrates and the Tigris.",
+          "Discovery and history of excavation: The first modern accounts of the ruins of the Indus civilisation are those of Charles Masson, a deserter from the East India Company's army.",
+          "Chronology: The cities of the ancient Indus had \"social hierarchies, their writing system, their large planned cities and their long-distance trade [which] mark them to archaeologists as a full-fledged 'civilisation.' The mature phase of…"
         ],
         "keyTerms": [
           {
-            "term": "Harappa",
-            "definition": "A major Indus Valley site"
+            "term": "Indus River",
+            "definition": "The Indus is a transboundary river of Asia and a trans-Himalayan river of South and Central Asia."
           },
           {
-            "term": "Urban planning",
-            "definition": "Deliberate organization of city space"
+            "term": "Civilization",
+            "definition": "A civilization or civilisation is any complex society characterized by the development of the state, urbanization, and standardized symbolic systems of communication, namely writing systems.."
+          },
+          {
+            "term": "Bronze Age",
+            "definition": "The Bronze Age is an archaeological and anthropological term defining a phase in the development of material culture among ancient societies in Asia, the Near East and Europe."
+          },
+          {
+            "term": "South Asia",
+            "definition": "South Asia is the southern sub-region of Asia that is defined in both geographical and ethnic-cultural terms."
           }
         ],
-        "realWorldExample": "Grid-planned streets and drainage systems at Mohenjo-daro indicate sophisticated municipal coordination."
+        "realWorldExample": "Indus Valley sites have been found most often on rivers, but also on the ancient seacoast, for example, Balakot (Kot Bala), and on islands, for example, Dholavira."
       },
       "links": {
-        "wikipediaUrl": "https://en.wikipedia.org/wiki/Indus_Valley_Civilization",
+        "wikipediaUrl": "https://en.wikipedia.org/wiki/Indus_Valley_Civilisation",
         "youtubeSearchUrl": "https://www.youtube.com/results?search_query=Indus%20Valley%20Civilization%20history%20explained"
       }
     },
@@ -465,26 +569,34 @@
       "pillar": "Ancient Civilizations",
       "difficulty": 3,
       "sequenceOrder": 14,
-      "summary": "Greek city-states developed distinctive political institutions, philosophy and artistic traditions.",
-      "whyItConnects": "It supplies key concepts for later political and intellectual history.",
+      "summary": "Athens (Ancient Greek: Ἀθῆναι, Athênai) was a prominent polis (city-state) of ancient Greece, located in the peninsula of Attica. Athenian democracy was established in 508 BC and remained in place for almost two centuries except for a few brief interruptions.",
+      "whyItConnects": "Builds on Indus Valley Civilization and leads into Roman Empire.",
       "deepDive": {
-        "introduction": "Greek poleis experimented with oligarchy, democracy and empire. Their debates about citizenship and knowledge remained influential for centuries.",
+        "introduction": "During the Classical period, Athens was a centre for the arts, learning, and philosophy, and is widely referred to as a cradle of Western civilization largely due to the impact of its cultural and political achievements. Ten years after its victory at Marathon, Athens formed an alliance with Sparta and other Greek city-states, which defeated the invading Achaemenid Empire at Salamis and Plataea. In the aftermath of the Second Persian invasion of Greece during the 470s, Athens led by Cimon established hegemony over a wide range of other Greek polities around the Aegean, known as the Delian League, reaching its peak of power in the 450s and 440s BC during the age of Pericles.",
         "corePrinciples": [
-          "Polis identity shaped civic life",
-          "Democracy depended on citizen participation",
-          "Philosophy questioned traditional authority"
+          "Earlier History and Archaic period: The earliest evidence for human habitation in Athens dates back to the Neolithic period.",
+          "Athenian democracy: Hippias, son of Peisistratus, had ruled Athens jointly with his brother, Hipparchus, from the death of Peisistratus in about 527.",
+          "Persian Wars and rise of Athens: In 499 BC, Athens sent troops to aid the Ionian Greeks of Asia Minor who were rebelling against the Persian Empire."
         ],
         "keyTerms": [
           {
-            "term": "Polis",
-            "definition": "A Greek city-state"
+            "term": "Athens",
+            "definition": "Athens is the capital and largest city of Greece."
           },
           {
-            "term": "Democracy",
-            "definition": "Rule by the citizen body"
+            "term": "Polis",
+            "definition": "A polis (pl.: poleis) is an Ancient Greek city-state."
+          },
+          {
+            "term": "Ancient Greece",
+            "definition": "Ancient Greece was an ancient civilization existing from the Greek Dark Ages of the 12th–9th centuries BC to the end of classical antiquity."
+          },
+          {
+            "term": "Attica",
+            "definition": "Attica, or the Attic Peninsula, is a historical region that encompasses the entire Athens metropolitan area, which consists of the city of Athens, the capital of Greece and the core city of the metropolitan area."
           }
         ],
-        "realWorldExample": "Athenian assembly decisions show both the promise and limits of direct democracy in a slaveholding society."
+        "realWorldExample": "The 7th and 6th centuries BC saw the establishment of legal codes, such as those by Draco and Solon, as well as the rule of tyrant Peisistratus."
       },
       "media": {
         "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Parthenon.jpg?width=960",
@@ -503,26 +615,34 @@
       "pillar": "Ancient Civilizations",
       "difficulty": 3,
       "sequenceOrder": 15,
-      "summary": "Rome built a Mediterranean empire through law, military organization and infrastructure.",
-      "whyItConnects": "It created administrative and legal models that outlived the empire.",
+      "summary": "The Roman Empire was a state that dominated the Mediterranean sea and much of Europe, Western Asia, and North Africa during the classical period.",
+      "whyItConnects": "Builds on Classical Greece and leads into Hellenistic World.",
       "deepDive": {
-        "introduction": "Rome transformed from a city-state into a vast empire. Its roads, law and citizenship policies integrated diverse populations.",
+        "introduction": "The Roman Republic had previously conquered most of these territories, which later came under permanent single-person rule following Octavian's rise to power and the establishment of the Augustan Principate in 27 BC. By the late 3rd century AD, the empire had been divided many times. The Western Roman Empire collapsed in 476 AD, whereas the Eastern Roman Empire (also known as the Byzantine Empire) persisted until the fall of Constantinople in 1453. By 100 BC, the city of Rome had expanded its rule from the Italian peninsula to most of the Mediterranean and beyond.",
         "corePrinciples": [
-          "Infrastructure enabled military and commercial integration",
-          "Roman law became a lasting institutional legacy",
-          "Citizenship gradually expanded"
+          "Transition from Republic to Empire: Rome had begun expanding shortly after the founding of the Roman Republic in the 6th century BC, though not outside the Italian Peninsula until the 3rd century BC.",
+          "Pax Romana: The 200 years that began with Augustus's rule are traditionally regarded as the Pax Romana (\"Roman Peace\").",
+          "The Western Roman Empire began to disintegrate in the early 5th century."
         ],
         "keyTerms": [
           {
-            "term": "Pax Romana",
-            "definition": "A long period of relative stability"
+            "term": "Empire",
+            "definition": "An empire is a group of territories controlled by a monarch or a supreme central authority."
           },
           {
-            "term": "Roman law",
-            "definition": "A legal tradition developed over centuries"
+            "term": "As",
+            "definition": "The as, occasionally assarius, was a bronze, and later copper, coin used during the Roman Republic and Roman Empire."
+          },
+          {
+            "term": "Dominate",
+            "definition": "The Dominate was a period traditionally used to describe the Roman Empire beginning with the reign of Emperor Diocletian (c. AD 284)."
+          },
+          {
+            "term": "Mediterranean Sea",
+            "definition": "The Mediterranean Sea is an intercontinental sea situated between Europe, Asia, and Africa."
           }
         ],
-        "realWorldExample": "A network of roads allowed rapid troop movement and sustained trade across provinces."
+        "realWorldExample": "In addition to annexing large regions, the Romans directly altered their geography, for example cutting down entire forests."
       },
       "links": {
         "wikipediaUrl": "https://en.wikipedia.org/wiki/Roman_Empire",
@@ -536,26 +656,34 @@
       "pillar": "Ancient Civilizations",
       "difficulty": 3,
       "sequenceOrder": 16,
-      "summary": "Alexander’s conquests spread Greek culture across a vast, culturally blended world.",
-      "whyItConnects": "It connects classical Greece to later Mediterranean and Asian societies.",
+      "summary": "In classical antiquity, the Hellenistic period covers the time in Greek, Eastern Mediterranean and West Asian history following Classical Greece, between the death of Alexander the Great in 323 BC and the death of Cleopatra VII in 30 BC, in which all these regions were under the influence of Greek…",
+      "whyItConnects": "Builds on Roman Empire and leads into Ancient Trade Routes.",
       "deepDive": {
-        "introduction": "Hellenistic kingdoms combined Greek institutions with local traditions. Cities became centers of learning and commerce across continents.",
+        "introduction": "After the military campaigns of Alexander the Great, the subsequent conquest of the Achaemenid Empire in 330 BC, its disintegration shortly thereafter in the Partition of Babylon and subsequent Wars of the Diadochi, Greek kingdoms were established throughout West Asia (Seleucid Empire, Kingdom of Pergamon), Northeast Africa (Ptolemaic Kingdom) and South Asia (Greco–Bactrian Kingdom, Indo-Greek Kingdom). This resulted in an influx of Greek colonists and the export of Greek culture and language to these new realms, a breadth spanning as far as modern-day India.",
         "corePrinciples": [
-          "Conquest produced cultural hybridity",
-          "New cities linked trade and scholarship",
-          "Local traditions persisted under Greek rule"
+          "Literary works: While a few fragments exist, there are no complete surviving historical works that date to the hundred years following Alexander's death.",
+          "Inscriptions: Inscriptions on stone or metal were commonly erected throughout the Greek world for public display, a practice which originated well before the time of Alexander the Great.",
+          "Papyri: Papyrus served as the predominant medium for handwritten documents across the Hellenistic world, though its production was confined to Egypt."
         ],
         "keyTerms": [
           {
-            "term": "Hellenistic",
-            "definition": "Greek-influenced culture after Alexander"
+            "term": "Classical antiquity",
+            "definition": "Classical antiquity, also known as the classical era, classical period, classical age, or simply antiquity, is the period of cultural European history between the 8th century BC and the 5th century AD."
           },
           {
-            "term": "Alexandria",
-            "definition": "A major center of learning"
+            "term": "Eastern Mediterranean",
+            "definition": "The Eastern Mediterranean is a loosely delimited region comprising the easternmost portion of the Mediterranean Sea, as well as the adjoining land—often defined as the countries around the Levantine Sea."
+          },
+          {
+            "term": "Mediterranean Sea",
+            "definition": "The Mediterranean Sea is an intercontinental sea situated between Europe, Asia, and Africa."
+          },
+          {
+            "term": "Asia",
+            "definition": "Asia is the largest continent in the world by both land area and population."
           }
         ],
-        "realWorldExample": "Alexandria’s library gathered texts from many languages, creating a distinctive scholarly culture."
+        "realWorldExample": "The works of the major Hellenistic historians Hieronymus of Cardia (who worked under Alexander, Antigonus I and other successors), Duris of Samos and Phylarchus, which were used by surviving sources, are all lost."
       },
       "links": {
         "wikipediaUrl": "https://en.wikipedia.org/wiki/Hellenistic_period",
@@ -569,26 +697,34 @@
       "pillar": "Ancient Civilizations",
       "difficulty": 3,
       "sequenceOrder": 17,
-      "summary": "Land and sea routes moved goods, technologies, diseases and beliefs across regions.",
-      "whyItConnects": "It explains cultural change as a product of connection rather than isolated invention.",
+      "summary": "A trade route is a logistical network identified as a series of pathways and stoppages used for the commercial transport of cargo. Ancient trade routes were long-distance networks used in the ancient world to exchange goods, ideas, cultures, and technologies between civilizations.",
+      "whyItConnects": "Builds on Hellenistic World and leads into Classical Philosophy.",
       "deepDive": {
-        "introduction": "Trade networks linked distant societies long before modern globalization. Merchants carried not only goods but also techniques and ideas.",
+        "introduction": "The term can also be used to refer to trade over land or water. Allowing goods to reach distant markets, a single trade route contains long-distance arteries, which may further be connected to smaller networks of commercial and noncommercial transportation routes. Among notable trade routes was the Amber Road, which served as a dependable network for long-distance trade. Maritime trade along the Spice Route became prominent during the Middle Ages, when nations resorted to military means for control of this influential route. During the Middle Ages, organizations such as the Hanseatic League, aimed at protecting interests of the merchants and trade became increasingly prominent.",
         "corePrinciples": [
-          "Trade diffuses technology and belief",
-          "Intermediaries profit from connectivity",
-          "Routes shift with political and environmental change"
+          "Early development: Long-distance trade routes were developed in the Chalcolithic period.",
+          "Maritime trade: Navigation was known in Sumer between the 4th and the 3rd millennium BCE.",
+          "Visible trade routes: The peninsula of Anatolia lay on the commercial land routes to Europe from Asia as well as the sea route from the Mediterranean to the Black Sea."
         ],
         "keyTerms": [
           {
-            "term": "Trade network",
-            "definition": "Linked routes of exchange"
+            "term": "Goods",
+            "definition": "In certain economic contexts, goods are anything that is good, usually in the sense that it provides welfare or utility to someone."
           },
           {
-            "term": "Diffusion",
-            "definition": "Spread of practices between societies"
+            "term": "Market",
+            "definition": "In economics, a market is any structure that allows buyers and sellers to exchange goods, services and information."
+          },
+          {
+            "term": "Amber",
+            "definition": "Amber is fossilized tree resin."
+          },
+          {
+            "term": "Amber Road",
+            "definition": "The Amber Road was an ancient trade route for the transfer of amber from coastal areas of the North Sea and the Baltic Sea to the Mediterranean Sea."
           }
         ],
-        "realWorldExample": "Buddhist ideas traveled along trade routes from India into Central and East Asia."
+        "realWorldExample": "Maritime trade began with safer coastal trade and evolved with the manipulation of the monsoon winds, soon resulting in trade crossing boundaries such as the Arabian Sea and the Bay of Bengal."
       },
       "links": {
         "wikipediaUrl": "https://en.wikipedia.org/wiki/Trade_route",
@@ -602,26 +738,26 @@
       "pillar": "Ancient Civilizations",
       "difficulty": 4,
       "sequenceOrder": 18,
-      "summary": "Greek and Roman thinkers developed systematic accounts of ethics, politics and knowledge.",
-      "whyItConnects": "It provides concepts reused in medieval, early modern and contemporary thought.",
+      "summary": "This page lists some links to ancient philosophy, namely philosophical thought extending as far as early post-classical history (c. 600 CE).",
+      "whyItConnects": "Builds on Ancient Trade Routes and leads into Silk Road.",
       "deepDive": {
-        "introduction": "Classical philosophy turned questions about virtue and truth into disciplined arguments. Its vocabulary shaped later religious and political thought.",
+        "introduction": "This page lists some links to ancient philosophy, namely philosophical thought extending as far as early post-classical history (c. 600 CE).",
         "corePrinciples": [
-          "Philosophy distinguishes opinion from reasoned argument",
-          "Ethics asks about the good life",
-          "Political philosophy examines justice and order"
+          "Genuine philosophical thought, depending upon original individual insights, arose in many cultures roughly contemporaneously.",
+          "Pre-Socratic philosophers: Milesian School Thales Anaximander Anaximenes of Miletus Pythagoreans Pythagoras Philolaus Alcmaeon of Croton Archytas Heraclitus Eleatic School Xenophanes Parmenides Zeno of Elea Melissus of Samos Pluralists…",
+          "Classical Greek philosophers: Socrates Euclid of Megara Antisthenes Aristippus Plato Speusippus Diogenes of Sinope Xenocrates Aristotle Stilpo Theophrastus"
         ],
         "keyTerms": [
           {
-            "term": "Stoicism",
-            "definition": "A philosophy of virtue and acceptance"
+            "term": "Philosophy",
+            "definition": "Philosophy is a systematic study of general and fundamental questions concerning topics like existence, knowledge, mind, reason, language, and value."
           },
           {
-            "term": "Aristotelianism",
-            "definition": "The tradition derived from Aristotle"
+            "term": "Post-classical history",
+            "definition": "In world history, post-classical history refers to the period from about 500 CE to about 1450 or 1500 CE, roughly corresponding to the European Middle Ages following the decline of the Western Roman Empire."
           }
         ],
-        "realWorldExample": "Stoic ideas about self-control influenced Roman elites and later European moral writing."
+        "realWorldExample": "The intellectual society of this era was characterized by itinerant scholars, who were often employed by various state rulers as advisers on the methods of government, war, and diplomacy."
       },
       "links": {
         "wikipediaUrl": "https://en.wikipedia.org/wiki/Ancient_philosophy",
@@ -635,26 +771,34 @@
       "pillar": "Post-Classical & Medieval World",
       "difficulty": 3,
       "sequenceOrder": 19,
-      "summary": "A network of overland and maritime routes connected East Asia, Central Asia and the Mediterranean.",
-      "whyItConnects": "It links ancient trade to medieval cultural exchange.",
+      "summary": "The Silk Road was a network of Asian trade routes active from the second century BCE until the mid-15th century. Spanning over 6,400 km (4,000 mi) on land, it played a central role in facilitating economic, cultural, political, and religious interactions between the Eastern and Western worlds.",
+      "whyItConnects": "Builds on Classical Philosophy and leads into Islamic Golden Age.",
       "deepDive": {
-        "introduction": "The Silk Road was not one road but a shifting web of routes. It carried luxury goods alongside technologies, religions and artistic styles.",
+        "introduction": "The name \"Silk Road\" was coined in the late 19th century, but some 20th- and 21st-century historians instead prefer the term Silk Routes, on the grounds that it more accurately describes the intricate web of land and sea routes connecting Central, East, South, Southeast, and West Asia as well as East Africa and Southern Europe. The Silk Road derives its name from the highly lucrative trade of silk textiles that were primarily produced in China. The network began with the expansion of the Han dynasty (202 BCE – 220 CE) into Central Asia around 114 BCE, through the missions and explorations of the Chinese imperial envoy Zhang Qian, which brought the region under unified control.",
         "corePrinciples": [
-          "Networks depend on intermediaries and oasis cities",
-          "Goods move in stages rather than end to end",
-          "Cultural exchange accompanies commerce"
+          "Name and contested significance: The Silk Road derives its name from the lucrative trade in silk, first developed in China, and a major reason for the connection of trade routes into an extensive transcontinental network.",
+          "Routes: Two important Silk Road paths from Merv went through Nisa and Sarakhs.",
+          "Northern route: The northern route started at Chang'an (now called Xi'an), an ancient capital of China that was moved further east during the Later Han to Luoyang."
         ],
         "keyTerms": [
           {
-            "term": "Caravanserai",
-            "definition": "An inn supporting long-distance traders"
+            "term": "Silk",
+            "definition": "Silk is a natural protein fiber, some forms of which can be woven or knitted into textiles."
           },
           {
-            "term": "Intermediary",
-            "definition": "A trader who relays goods between regions"
+            "term": "Asia",
+            "definition": "Asia is the largest continent in the world by both land area and population."
+          },
+          {
+            "term": "Trade",
+            "definition": "Trade is the act by which people take something of value (such as products, resources, or money) in exchange for something of value they give."
+          },
+          {
+            "term": "Trade route",
+            "definition": "A trade route is a logistical network identified as a series of pathways and stoppages used for the commercial transport of cargo."
           }
         ],
-        "realWorldExample": "Paper-making technology traveled westward through trade contacts, eventually transforming record keeping in Europe."
+        "realWorldExample": "He notes that traditional authors discussing east–west trade such as Marco Polo and Edward Gibbon never labelled any route a \"silk\" one in particular."
       },
       "media": {
         "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Silk_Road_map.jpg?width=960",
@@ -673,26 +817,34 @@
       "pillar": "Post-Classical & Medieval World",
       "difficulty": 3,
       "sequenceOrder": 20,
-      "summary": "Scholars in the Islamic world preserved, translated and extended classical learning.",
-      "whyItConnects": "It is a crucial bridge between ancient science and later European scholarship.",
+      "summary": "The Islamic Golden Age was a period of cultural flourishing in the history of Islam, dated from the 8th century CE to the 14th century.",
+      "whyItConnects": "Builds on Silk Road and leads into Feudal Europe.",
       "deepDive": {
-        "introduction": "Between the eighth and thirteenth centuries, centers such as Baghdad and Cairo supported translation and original work in mathematics, medicine and astronomy.",
+        "introduction": "The institution attracted scholars from across the Muslim world to translate the classical knowledge of the known world into Arabic. In addition to Baghdad, the intellectual and cultural activity also flourished in other urban centers of the medieval Islamic world, including Cairo, and Umayyad Córdoba (capital of Al-Andalus), as well as Damascus, Nishapur, Samarkand, Ghazni, Kairouan, and Fez, and in later centuries, Nasrid Granada. The period is said to have ended with the collapse of the Abbasid caliphate following the Mongol invasions and the Siege of Baghdad in 1258. Select scholars extend the end of the golden age to around 1350, thereby including the Timurid Renaissance.",
         "corePrinciples": [
-          "Translation moved knowledge across languages",
-          "Institutions supported scholarly communities",
-          "Original advances built on inherited texts"
+          "Religious influence: The various Quranic injunctions, which place values on education and emphasize the importance of acquiring knowledge may have played a vital role in influencing the Muslims of this age in their search for knowledge…",
+          "Government sponsorship: The Islamic Empire heavily patronized scholars.",
+          "Openness to diverse influences: During this period, the Muslims showed a strong interest in assimilating the scientific knowledge of the civilizations that had been conquered."
         ],
         "keyTerms": [
           {
-            "term": "House of Wisdom",
-            "definition": "A major translation and research center"
+            "term": "Islam",
+            "definition": "Islam is an Abrahamic, monotheistic religion based on the Quran and the teachings of Muhammad, followed by an estimated 2 billion worldwide adherents called Muslims."
           },
           {
-            "term": "Algebra",
-            "definition": "A mathematical tradition refined in the Islamic world"
+            "term": "Golden age",
+            "definition": "A golden age is a period considered the peak in the history of a country or people, a time period when the greatest achievements were made."
+          },
+          {
+            "term": "History of Islam",
+            "definition": "The history of Islam is believed, by historians, to have originated with the Islamic prophet Muhammad's mission in Mecca and Medina at the start of the 7th century CE."
+          },
+          {
+            "term": "Abbasid Caliphate",
+            "definition": "The Abbasid Caliphate or Abbasid Empire was the third Islamic caliphate, ruled by the Abbasid dynasty."
           }
         ],
-        "realWorldExample": "Al-Khwarizmi’s work systematized algebra and gave algebra its name."
+        "realWorldExample": "Muslims distinguished disciplines inherited from pre-Islamic civilizations, such as philosophy and medicine, which they called \"sciences of the ancients\" or \"rational sciences\", from Islamic religious sciences."
       },
       "links": {
         "wikipediaUrl": "https://en.wikipedia.org/wiki/Islamic_Golden_Age",
@@ -706,26 +858,34 @@
       "pillar": "Post-Classical & Medieval World",
       "difficulty": 3,
       "sequenceOrder": 21,
-      "summary": "Landholding, military obligation and peasant labor organized medieval European society.",
-      "whyItConnects": "It explains the local power structures of medieval Europe.",
+      "summary": "Feudalism, also known as the feudal system, was a combination of various customs and systems that flourished in medieval Europe from the 9th to 15th centuries.",
+      "whyItConnects": "Builds on Islamic Golden Age and leads into Tang & Song China.",
       "deepDive": {
-        "introduction": "Feudal relationships linked lords and vassals through land and service. The system varied by region and coexisted with towns and markets.",
+        "introduction": "Broadly defined, it was a way of structuring society around relationships derived from the holding of land in exchange for service or labour. The classic definition, by François Louis Ganshof (1944), describes a set of reciprocal legal and military obligations of the warrior nobility and revolved around the key concepts of lords, vassals, and fiefs. A broader definition, as described by Marc Bloch (1939), includes not only the obligations of the warrior nobility but the obligations of all three estates of the realm: the nobility, the clergy, and the peasantry, all of whom were bound by a system of manorialism; this is sometimes referred to as a \"feudal society\".",
         "corePrinciples": [
-          "Land was the primary source of wealth",
-          "Military service tied elites together",
-          "Peasant labor sustained manor economies"
+          "The adjective feudal was in use by at least 1406, and the noun feudalism was in use by the end of the 18th century, paralleling the French féodalité.",
+          "Classic feudalism: The classic François Louis Ganshof version of feudalism describes a set of reciprocal legal and military obligations of the warrior nobility based on the key concepts of lords, vassals, and fiefs.",
+          "Vassalage: Before a lord could grant land (a fief) to someone, he had to make that person a vassal."
         ],
         "keyTerms": [
           {
-            "term": "Vassal",
-            "definition": "A person granted land in exchange for service"
+            "term": "Feudal",
+            "definition": "Feudal can refer to: Feudalism Feudal, Saskatchewan, a village in Saskatchewan, Canada Feudal, boardgame by Avalon Hill/Hasbro Corporation Feudal baron and prescriptive barony Demesne History of Japan#Feudal Japan Feudal land tenure"
           },
           {
-            "term": "Manor",
-            "definition": "A landed estate and its community"
+            "term": "Society",
+            "definition": "A society is a large social group sharing the same spatial or social territory, typically subject to the same political authority and dominant cultural expectations."
+          },
+          {
+            "term": "Open Library",
+            "definition": "Open Library is an online project intended to create \"one web page for every book ever published\"."
+          },
+          {
+            "term": "François Louis Ganshof",
+            "definition": "François Louis Ganshof (14 March 1895 – 26 July 1980) was a Belgian medievalist."
           }
         ],
-        "realWorldExample": "A lord granted a fief to a knight in return for military support during campaign seasons."
+        "realWorldExample": "He also took it as a paradigm for understanding the power-relationships between capitalists and wage-labourers in his own time: \"in pre-capitalist systems it was obvious that most people did not control their own destiny—under feudalism, for instance, serfs had to work for their lords."
       },
       "links": {
         "wikipediaUrl": "https://en.wikipedia.org/wiki/Feudalism",
@@ -739,26 +899,34 @@
       "pillar": "Post-Classical & Medieval World",
       "difficulty": 3,
       "sequenceOrder": 22,
-      "summary": "China saw commercial expansion, technological innovation and bureaucratic refinement.",
-      "whyItConnects": "It highlights a medieval world center often omitted from Eurocentric narratives.",
+      "summary": "The Song dynasty ( SUUNG) was an imperial dynasty of China that ruled from 960 to 1279. The dynasty was founded by Emperor Taizu of Song, who usurped the throne of the Later Zhou dynasty and went on to conquer the rest of the Ten Kingdoms, ending the Five Dynasties and Ten Kingdoms period.",
+      "whyItConnects": "Builds on Feudal Europe and leads into Byzantine Empire.",
       "deepDive": {
-        "introduction": "The Tang and Song dynasties supported cities, printing and examination systems. Economic growth transformed social mobility and state capacity.",
+        "introduction": "The Song often came into conflict with the contemporaneous Liao, Western Xia, and Jin dynasties in northern China. After retreating to southern China following attacks by the Jin dynasty, the Song was eventually conquered by the Mongol-led Yuan dynasty. The dynasty's history is divided into two periods: during the Northern Song (北宋; 960–1127), the capital was in the northern city of Bianjing (now Kaifeng) and the dynasty controlled most of what is now East China. The Southern Song (南宋; 1127–1279) comprised the period following the loss of control over the northern half of Song territory to the Jurchen-led Jin dynasty in the Jin–Song wars.",
         "corePrinciples": [
-          "Exam systems selected bureaucratic officials",
-          "Printing spread texts and ideas",
-          "Commercial cities reshaped social life"
+          "Northern Song, 960–1127: After usurping the throne of the Later Zhou dynasty, Emperor Taizu of Song (r.",
+          "Southern Song, 1127–1279: Although weakened and pushed south beyond the Huai River, the Southern Song found new ways to bolster its strong economy and defend itself against the Jin dynasty.",
+          "Culture and society: The Song dynasty was an era of administrative sophistication and complex social organization."
         ],
         "keyTerms": [
           {
-            "term": "Civil service examination",
-            "definition": "A merit-based selection system"
+            "term": "Song",
+            "definition": "Song was an ancient Chinese state during the Zhou dynasty with its capital at Shangqiu."
           },
           {
-            "term": "Woodblock printing",
-            "definition": "An early mass reproduction technology"
+            "term": "China",
+            "definition": "China, officially the People's Republic of China (PRC), is a country in East Asia."
+          },
+          {
+            "term": "Emperor Taizu of Song",
+            "definition": "Emperor Taizu of Song (21 March 927 – 14 November 976), personal name Zhao Kuangyin, courtesy name Yuanlang, was the founding emperor of the Song dynasty of China."
+          },
+          {
+            "term": "Later Zhou",
+            "definition": "Zhou, known as the Later Zhou in historiography, was a short-lived Chinese imperial dynasty and the last of the Five Dynasties that controlled most of northern China during the Five Dynasties and Ten Kingdoms period."
           }
         ],
-        "realWorldExample": "Song paper money and printed books reveal a sophisticated commercial and intellectual economy."
+        "realWorldExample": "The Song Dynasty used the term “jijian” to characterize male homosexual practices, where the “ji” in the term was used to characterize a man receiving sexual acts."
       },
       "links": {
         "wikipediaUrl": "https://en.wikipedia.org/wiki/Song_dynasty",
@@ -772,26 +940,34 @@
       "pillar": "Post-Classical & Medieval World",
       "difficulty": 3,
       "sequenceOrder": 23,
-      "summary": "The eastern Roman Empire preserved classical learning and shaped Orthodox Christianity.",
-      "whyItConnects": "It connects Roman institutions to medieval and early modern eastern Europe.",
+      "summary": "The Byzantine Empire, also known as the Eastern Roman Empire, was the continuation of the Eastern part of the Roman Empire centred on Constantinople during late antiquity and the Middle Ages.",
+      "whyItConnects": "Builds on Tang & Song China and leads into Mongol Empire.",
       "deepDive": {
-        "introduction": "Constantinople remained a center of law, theology and commerce for centuries. Byzantine scholars preserved texts that later reached western Europe.",
+        "introduction": "Having survived the fall of the Western Roman Empire in the 5th century AD, it endured until the fall of Constantinople to the Ottoman Empire in 1453. The term 'Byzantine Empire' was coined only after its demise; its citizens used the term 'Roman Empire' and called themselves 'Romans'. During the early centuries of the Roman Empire, the western provinces were Latinised, but the eastern parts kept their Hellenistic culture. Constantine I (r. 324–337) legalised Christianity and founded the new Eastern capital of Constantinople. Theodosius I (r. 379–395) made Christianity the state religion and Greek gradually replaced Latin for official use.",
         "corePrinciples": [
-          "Roman legal traditions continued in the east",
-          "Religious authority intertwined with imperial power",
-          "Trade linked continents at the Bosporus"
+          "Nomenclature: The empire's inhabitants, today generally known as Byzantines, regarded themselves as Romans (in Greek, Ῥωμαῖοι or Romaioi).",
+          "Start date: Given the significant overlap in historiographical periodisations of Late Roman history, late antiquity, and Byzantine history, there is no consensus on a foundation date for the Byzantine Empire.",
+          "Between the 3rd and 1st centuries BC, the Roman Republic established hegemony over the eastern Mediterranean, while its government developed into the one-person rule of an emperor."
         ],
         "keyTerms": [
           {
-            "term": "Byzantium",
-            "definition": "The eastern Roman Empire"
+            "term": "Byzantine",
+            "definition": "The Byzantine Empire was the medieval Eastern Roman Empire, that evolved after the fall of the Western Roman Empire in the 5th century and fell in the 15th century."
           },
           {
-            "term": "Orthodox Christianity",
-            "definition": "The eastern Christian tradition"
+            "term": "Empire",
+            "definition": "An empire is a group of territories controlled by a monarch or a supreme central authority."
+          },
+          {
+            "term": "Roman Empire",
+            "definition": "The Roman Empire was a state that dominated the Mediterranean sea and much of Europe, Western Asia, and North Africa during the classical period."
+          },
+          {
+            "term": "Constantinople",
+            "definition": "Constantinople, the modern Istanbul, was the capital of the Roman Empire and Byzantine Empire from 330 until its takeover by the Ottoman Empire in 1453."
           }
         ],
-        "realWorldExample": "Byzantine legal codices preserved Roman jurisprudence for later European scholars."
+        "realWorldExample": "The adjective \"Byzantine\", derived from Byzantion (Byzantium in Latin), the name of the Greek settlement Constantinople was established on, was only used to describe the inhabitants of the city; it did not refer to the empire, called Rhomanía (Ῥωμανία or \"Romanland\") by its citizens."
       },
       "links": {
         "wikipediaUrl": "https://en.wikipedia.org/wiki/Byzantine_Empire",
@@ -805,26 +981,34 @@
       "pillar": "Post-Classical & Medieval World",
       "difficulty": 4,
       "sequenceOrder": 24,
-      "summary": "The Mongol conquests created the largest contiguous land empire and intensified exchange.",
-      "whyItConnects": "It dramatically reconnected Eurasian networks, for better and worse.",
+      "summary": "The Mongol Empire was the largest contiguous empire in history.",
+      "whyItConnects": "Builds on Byzantine Empire and leads into Medieval Universities.",
       "deepDive": {
-        "introduction": "Mongol rule combined military mobility with administrative adaptation. It facilitated exchange while also carrying devastating violence.",
+        "introduction": "The empire emerged from the unification of several nomadic tribes in the Mongol heartland under the leadership of Temüjin, known by the title of Genghis Khan (c. 1162–1227), whom a council proclaimed as the ruler of all Mongols in 1206. The empire grew rapidly under his rule and that of his descendants, who sent out invading armies in every direction. The vast transcontinental empire connected the East with the West, and the Pacific to the Mediterranean, in an enforced Pax Mongolica, allowing the exchange of trade, technologies, commodities, and ideologies across Eurasia.",
         "corePrinciples": [
-          "Mobile cavalry enabled rapid conquest",
-          "Conquest reshaped trade corridors",
-          "Local administration adapted to diverse peoples"
+          "Name: The Mongol Empire is also referred to as the \"Mongolian Empire\" or the \"Mongol World Empire\" in some English sources.",
+          "Early organization: At a kurultai (assembly) in 1206, the shaman Teb Tenggeri proclaimed Temüjin khan of the \"Great Mongol Nation\" (Yeke Mongghol Ulus).",
+          "Push into Central Asia: Genghis quickly came into conflict with the Jin dynasty of the Jurchens and the Western Xia of the Tanguts in northern China."
         ],
         "keyTerms": [
           {
-            "term": "Pax Mongolica",
-            "definition": "A period of relative stability across Eurasia"
+            "term": "Open Library",
+            "definition": "Open Library is an online project intended to create \"one web page for every book ever published\"."
           },
           {
-            "term": "Khan",
-            "definition": "A Mongol ruler"
+            "term": "Empire",
+            "definition": "An empire is a group of territories controlled by a monarch or a supreme central authority."
+          },
+          {
+            "term": "Mongolia",
+            "definition": "Mongolia is a landlocked country in East Asia."
+          },
+          {
+            "term": "East Asia",
+            "definition": "East Asia is a geocultural region of Asia."
           }
         ],
-        "realWorldExample": "The Yam relay system moved messages and officials across enormous distances."
+        "realWorldExample": "Abaqa sought foreign alliances, such as attempting to form a Franco-Mongol alliance against the Egyptian Mamluks."
       },
       "links": {
         "wikipediaUrl": "https://en.wikipedia.org/wiki/Mongol_Empire",
@@ -838,26 +1022,34 @@
       "pillar": "Post-Classical & Medieval World",
       "difficulty": 3,
       "sequenceOrder": 25,
-      "summary": "Formal universities emerged in medieval Europe as centers of law, theology and medicine.",
-      "whyItConnects": "It traces the institutional ancestry of modern scholarship.",
+      "summary": "A medieval university was a corporation organized during the Middle Ages for the purposes of higher education.",
+      "whyItConnects": "Builds on Mongol Empire and leads into Renaissance.",
       "deepDive": {
-        "introduction": "Universities grew from cathedral schools and guilds of masters. They created stable institutions for teaching, degrees and intellectual debate.",
+        "introduction": "These universities evolved from much older Christian cathedral schools and monastic schools, and it is difficult to define the exact date when they became true universities, though the lists of studia generalia for higher education in Europe held by the Vatican are a useful guide. The word universitas originally applied only to the scholastic guilds—that is, the corporation of students and masters—within the studium, and it was always modified, as universitas magistrorum, universitas scholarium, or universitas magistrorum et scholarium.",
         "corePrinciples": [
-          "Corporate privileges protected scholars",
-          "Curriculum organized around recognized authorities",
-          "Debate trained rigorous argument"
+          "Antecedents: The university is generally regarded as a formal institution that has its origin in the Medieval Christian setting in Europe.",
+          "Establishment: Hastings Rashdall set out the modern understanding of the medieval origins of European universities, noting that the earliest universities emerged spontaneously as \"a scholastic Guild.",
+          "Characteristics: Initially medieval universities did not have physical facilities such as the campus of a modern university."
         ],
         "keyTerms": [
           {
-            "term": "Scholasticism",
-            "definition": "A method of rigorous dialectical reasoning"
+            "term": "University",
+            "definition": "A university (from Latin universitas 'a whole') is an institution of tertiary education and research which awards academic degrees in several academic disciplines."
           },
           {
-            "term": "Faculty",
-            "definition": "A guild-like body of teachers"
+            "term": "Corporation",
+            "definition": "A corporation or body corporate is an individual or other entity such as a company that has been authorized by the state to act as a single entity and recognized as such in law for certain purposes."
+          },
+          {
+            "term": "Higher education",
+            "definition": "Higher education, also called post-secondary education, third-level or tertiary education, is an optional final stage of formal learning that occurs after completion of secondary education."
+          },
+          {
+            "term": "Theology",
+            "definition": "Theology is the study of religious belief from a religious perspective, with a focus on the nature of divinity and the history behind religion."
           }
         ],
-        "realWorldExample": "The University of Bologna became a center for the study of Roman law."
+        "realWorldExample": "Initially medieval universities did not have physical facilities such as the campus of a modern university."
       },
       "links": {
         "wikipediaUrl": "https://en.wikipedia.org/wiki/Medieval_university",
@@ -871,26 +1063,34 @@
       "pillar": "Early Modern Era",
       "difficulty": 3,
       "sequenceOrder": 26,
-      "summary": "A revival of classical learning reshaped art, literature and ideas about human potential.",
-      "whyItConnects": "It marks a transition toward early modern intellectual culture.",
+      "summary": "The Renaissance was a European period of history and cultural movement taking place at the end of the Middle Ages and the beginning of the Early modern era.",
+      "whyItConnects": "Builds on Medieval Universities and leads into Age of Discovery.",
       "deepDive": {
-        "introduction": "The Renaissance revived classical texts while producing new artistic and literary forms. Patronage and city wealth shaped what could be created.",
+        "introduction": "It is variously defined as covering the 15th and 16th centuries or, more broadly, as lasting from the 16th century to the 17th century. It was characterized by the European rediscovery and revival of the literary, philosophical, and artistic achievements of classical antiquity. Associated with great change in art, architecture, politics, literature, exploration and technology, the Renaissance was first centered in the Republic of Florence, then spread to the rest of Italy and later throughout Europe.",
         "corePrinciples": [
-          "Humanism centered human experience and texts",
-          "Patronage shaped artistic production",
-          "New techniques changed visual representation"
+          "Period: The Renaissance began in Italy during the crisis of the Late Middle Ages.",
+          "Italian Renaissance: The beginnings of the period—the early Renaissance of the 15th century and the Italian Proto-Renaissance from around 1250 or 1300—overlap considerably with the Late Middle Ages, conventionally dated to c. 1350–1500.",
+          "The Renaissance was a cultural movement that profoundly affected European intellectual life in the early modern period."
         ],
         "keyTerms": [
           {
-            "term": "Humanism",
-            "definition": "A scholarly focus on classical learning"
+            "term": "Cultural movement",
+            "definition": "A cultural movement is a shared effort by loosely affiliated individuals to change the way others in society think by disseminating ideas through various art forms and making intentional choices in daily life."
           },
           {
-            "term": "Perspective",
-            "definition": "A technique for depicting depth"
+            "term": "Early modern period",
+            "definition": "The early modern period, c. 1500 – c. 1800, is a historical period with divisions based primarily on the history of Europe and the broader concept of modernity."
+          },
+          {
+            "term": "Modern era",
+            "definition": "The modern era, or the modern period, is considered the current historical period of human history."
+          },
+          {
+            "term": "Classical antiquity",
+            "definition": "Classical antiquity, also known as the classical era, classical period, classical age, or simply antiquity, is the period of cultural European history between the 8th century BC and the 5th century AD."
           }
         ],
-        "realWorldExample": "Florentine merchants funded works that combined classical themes with innovative perspective."
+        "realWorldExample": "According to Poliakov, the use of ethnic origin myths are first used by Renaissance humanists \"in the service of a new born chauvinism\"."
       },
       "media": {
         "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Birth_of_Venus.jpg?width=960",
@@ -909,26 +1109,34 @@
       "pillar": "Early Modern Era",
       "difficulty": 3,
       "sequenceOrder": 27,
-      "summary": "European maritime expansion connected continents through exploration, conquest and exchange.",
-      "whyItConnects": "It explains the emergence of truly global networks.",
+      "summary": "The Age of Discovery (c. 1418 – c. 1620), also known as the Age of Exploration, was part of the early modern period and overlapped with the Age of Sail.",
+      "whyItConnects": "Builds on Renaissance and leads into Scientific Revolution.",
       "deepDive": {
-        "introduction": "Improved navigation and state-backed voyages expanded European reach. The consequences included colonization, demographic catastrophe and new global trade.",
+        "introduction": "It was a period from approximately the 15th to the 17th century, during which seafarers from European countries explored, colonized, and conquered regions across the globe. The Age of Discovery was a transformative period when previously isolated parts of the world became connected to form the world-system, and laid the groundwork for globalization. The extensive overseas exploration, particularly the opening of maritime routes to the East Indies and European colonization of the Americas by the Portuguese and Spaniards, later joined by the English, French, and Dutch, spurred international global trade.",
         "corePrinciples": [
-          "Maritime technology enabled long voyages",
-          "Competition drove state sponsorship",
-          "Exchange had unequal and often violent effects"
+          "Concept: The concept of discovery has been scrutinized, critically highlighting the history of the core term of this periodization.",
+          "The Portuguese began systematically exploring the Atlantic coast of Africa in 1418, under the sponsorship of Prince Henry the Navigator.",
+          "Rise of European trade: After the fall of the Western Roman Empire largely severed the connection between Europe and lands further east, Christian Europe was largely a backwater compared to the Muslim world."
         ],
         "keyTerms": [
           {
-            "term": "Columbian Exchange",
-            "definition": "Transfer of peoples, plants and diseases"
+            "term": "Discovery",
+            "definition": "Discovery is the act of detecting something new, or something previously unrecognized as meaningful."
           },
           {
-            "term": "Navigation",
-            "definition": "The practice of determining position at sea"
+            "term": "Age of Exploration",
+            "definition": "The Age of Exploration was a period in European world exploring that lead to European global colonization."
+          },
+          {
+            "term": "Exploration",
+            "definition": "Exploration is the process of exploring, an activity which has some expectation of discovery."
+          },
+          {
+            "term": "Early modern period",
+            "definition": "The early modern period, c. 1500 – c. 1800, is a historical period with divisions based primarily on the history of Europe and the broader concept of modernity."
           }
         ],
-        "realWorldExample": "The transfer of potatoes to Europe altered diets and population growth over subsequent centuries."
+        "realWorldExample": "Its understanding and use, has been discussed as being framed and used for colonial ventures, discrimination and exploitation, by combining it with concepts such as the frontier (as in Frontier Thesis) and manifest destiny, up to the contemporary age of space exploration."
       },
       "links": {
         "wikipediaUrl": "https://en.wikipedia.org/wiki/Age_of_Discovery",
@@ -942,26 +1150,34 @@
       "pillar": "Early Modern Era",
       "difficulty": 4,
       "sequenceOrder": 28,
-      "summary": "New methods and instruments transformed explanations of nature in early modern Europe.",
-      "whyItConnects": "It links intellectual history to the later authority of science.",
+      "summary": "The Scientific Revolution of the 16th and 17th centuries in Europe was an irreversible break with the natural philosophy that had preceded it, fundamentally changing how the natural world was investigated and understood.",
+      "whyItConnects": "Builds on Age of Discovery and leads into Protestant Reformation.",
       "deepDive": {
-        "introduction": "Thinkers such as Copernicus, Galileo and Newton reorganized knowledge about motion and the cosmos. Instruments and mathematics were central to this shift.",
+        "introduction": "The New Science that emerged departed from previous Greek conceptions and traditions, was more mechanistic in its worldview and more integrated with mathematics, and was focused on the acquisition and interpretation of new evidence. The Scientific Revolution is a convenient boundary between ancient thought and modern science. While the period is frequently said to have begun in 1543 with the printings of De humani corporis fabrica (On the Workings of the Human Body) by Andreas Vesalius and De Revolutionibus (On the Revolutions of the Heavenly Spheres) by Nicolaus Copernicus, the SN 1572 supernova has also been suggested as its beginning.",
         "corePrinciples": [
-          "Observation and measurement gained authority",
-          "Mathematical models replaced qualitative accounts",
-          "Institutions gradually stabilized new methods"
+          "Significance: The period saw a fundamental transformation in scientific ideas across mathematics, physics, astronomy, and biology in institutions supporting scientific investigation and in the more widely held picture of the universe.",
+          "Medieval Translations: According to historians Thomas Kuhn and Edward Grant, the Scientific Revolution - carried out by scholars who used Latin as a common language - was built upon the foundation of translations.",
+          "Christianity: In Science and the Modern World, Alfred North Whitehead argued that modern science inherited a \"faith\" in the power of human reason from medieval scholastics."
         ],
         "keyTerms": [
           {
-            "term": "Heliocentrism",
-            "definition": "A model with the sun at the center"
+            "term": "Natural philosophy",
+            "definition": "Natural philosophy, philosophy of nature, or experimental philosophy, until the late modern period, was the systematic and research-based study of nature and the physical universe, while ignoring any supernatural influence."
           },
           {
-            "term": "Empiricism",
-            "definition": "Knowledge based on observation"
+            "term": "De Humani Corporis Fabrica Libri Septem",
+            "definition": "De Humani Corporis Fabrica Libri Septem (Latin, \"On the Fabric of the Human Body in Seven Books\") is a set of books on human anatomy written by Andreas Vesalius."
+          },
+          {
+            "term": "Andreas Vesalius",
+            "definition": "Andries van Wezel, Latinized as Andreas Vesalius, was an anatomist and physician who wrote De Humani Corporis Fabrica Libri Septem."
+          },
+          {
+            "term": "Nicolaus Copernicus",
+            "definition": "Nicolaus Copernicus (19 February 1473 – 24 May 1543) was a Renaissance polymath who formulated a model of the universe that placed the Sun rather than Earth at its center."
           }
         ],
-        "realWorldExample": "Telescopic observations challenged older cosmological assumptions and supported new models."
+        "realWorldExample": "Despite his influence on scientific methodology, he rejected correct novel theories such as William Gilbert's magnetism, Copernicus's heliocentrism, and Kepler's laws of planetary motion."
       },
       "media": {
         "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Galileo_telescope.jpg?width=960",
@@ -980,29 +1196,37 @@
       "pillar": "Early Modern Era",
       "difficulty": 3,
       "sequenceOrder": 29,
-      "summary": "Religious reform divided western Christianity and reshaped politics and literacy.",
-      "whyItConnects": "It shows how religious dispute transforms institutions and states.",
+      "summary": "The Reformation, also known as the Protestant Reformation or the European Reformation, was a major theological movement in Western Christianity in 16th-century Europe that posed a religious and political challenge to the papacy and the authority of the Catholic Church hierarchy.",
+      "whyItConnects": "Builds on Scientific Revolution and leads into Absolutism & Statehood.",
       "deepDive": {
-        "introduction": "The Reformation challenged church authority and produced new denominations. Printing amplified Debate and rulers used religious change to consolidate power.",
+        "introduction": "Towards the end of the Renaissance, the Reformation marked the beginning of Protestantism. It is considered one of the events that signified the end of the Middle Ages and the beginning of the early modern period in Europe. The Reformation is usually dated from Martin Luther's publication of the Ninety-five Theses in 1517, which gave birth to Lutheranism. Prior to Martin Luther and other Protestant Reformers, there were earlier reform movements within Western Christianity. The end of the Reformation era is disputed among modern scholars.",
         "corePrinciples": [
-          "Printing accelerated the spread of ideas",
-          "Religious authority became contested",
-          "States used reform to strengthen autonomy"
+          "Calamities: Europe experienced a period of dreadful calamities from the early 14th century.",
+          "Lay community: Historian John Bossy emphasized that \"medieval Christianity had been fundamentally concerned with the creation and maintenance of peace in a violent world. 'Christianity' in medieval Europe denoted neither an ideology nor…",
+          "Clergy: Western Christianity displayed a remarkable unity."
         ],
         "keyTerms": [
           {
-            "term": "Indulgences",
-            "definition": "Church grants claimed to reduce penance"
+            "term": "Protestantism",
+            "definition": "Protestantism is a form of Christianity that originated in the Protestant Reformation."
           },
           {
-            "term": "Denomination",
-            "definition": "A distinct religious organization"
+            "term": "Christ",
+            "definition": "Christ, used by Christians as both a name and a title, unambiguously refers to Jesus."
+          },
+          {
+            "term": "Christianity",
+            "definition": "Christianity is an Abrahamic, monotheistic religion based on the Bible and the teachings of Jesus."
+          },
+          {
+            "term": "Pope",
+            "definition": "The pope is the bishop of Rome and the head of the worldwide Catholic Church."
           }
         ],
-        "realWorldExample": "Luther’s theses spread rapidly because printed pamphlets could circulate across cities."
+        "realWorldExample": "Reformation also spread through the activities of enthusiastic preachers such as Johannes Oecolampadius (d."
       },
       "links": {
-        "wikipediaUrl": "https://en.wikipedia.org/wiki/Protestant_Reformation",
+        "wikipediaUrl": "https://en.wikipedia.org/wiki/Reformation",
         "youtubeSearchUrl": "https://www.youtube.com/results?search_query=Protestant%20Reformation%20history%20explained"
       }
     },
@@ -1013,26 +1237,34 @@
       "pillar": "Early Modern Era",
       "difficulty": 3,
       "sequenceOrder": 30,
-      "summary": "Centralized monarchies built standing armies, bureaucracies and territorial states.",
-      "whyItConnects": "It explains the rise of the modern state before mass politics.",
+      "summary": "Absolute monarchy is a form of monarchy in which the sovereign is the sole source of political power, unconstrained by constitutions, legislatures or other checks on their authority.",
+      "whyItConnects": "Builds on Protestant Reformation and leads into Industrial Revolution.",
       "deepDive": {
-        "introduction": "Early modern rulers sought to concentrate authority. Warfare and finance drove the growth of administrative institutions.",
+        "introduction": "Throughout history, there have been many examples of absolute monarchs, with some famous examples including Louis XIV and Frederick the Great. The number of absolute monarchies in the world varies but most datasets agree that Brunei, Eswatini, Oman, Qatar, and Saudi Arabia are absolute monarchies, while others include Bahrain, Bhutan, Jordan, Kuwait, Liechtenstein, Monaco, Morocco, Tonga, Vatican City and the United Arab Emirates.",
         "corePrinciples": [
-          "Standing armies required regular taxation",
-          "Bureaucracy extended royal authority",
-          "Sovereignty became a explicit political concept"
+          "Ottoman Empire: In the Ottoman Empire, the Sultan wielded absolute power over the state through heavenly mandates reflected in their titles, such as \"Shadow of God on Earth\".",
+          "East Asia: Throughout Imperial China, many emperors and one empress (Wu Zetian) wielded absolute power through the Mandate of Heaven.",
+          "The Americas: In pre-Columbian America, the Inca Empire was ruled by a Sapa Inca, who was considered the son of Inti, the sun god and absolute ruler over the people and nation."
         ],
         "keyTerms": [
           {
-            "term": "Absolutism",
-            "definition": "Rule by a monarch with unchecked authority"
+            "term": "Monarch",
+            "definition": "A monarch is the head of state of a monarchy."
           },
           {
-            "term": "Sovereignty",
-            "definition": "Supreme authority within a territory"
+            "term": "Monarchy",
+            "definition": "A monarchy is a hereditary form of government in which political power is legally passed on to the family members of the monarch, a head of state who rules for life."
+          },
+          {
+            "term": "Sovereign",
+            "definition": "Sovereign is a title that can be applied to the highest leader in various categories."
+          },
+          {
+            "term": "Power",
+            "definition": "Power in international relations is defined as the ability of a state to direct the actions of another state."
           }
         ],
-        "realWorldExample": "France under Louis XIV used court culture and administration to centralize power."
+        "realWorldExample": "In the Ottoman Empire, the Sultan wielded absolute power over the state through heavenly mandates reflected in their titles, such as \"Shadow of God on Earth\"."
       },
       "links": {
         "wikipediaUrl": "https://en.wikipedia.org/wiki/Absolute_monarchy",
@@ -1046,26 +1278,34 @@
       "pillar": "Modern & Contemporary History",
       "difficulty": 3,
       "sequenceOrder": 31,
-      "summary": "Mechanized production and fossil fuels transformed work, cities and global power.",
-      "whyItConnects": "It is the central rupture behind modern economic and social history.",
+      "summary": "The Industrial Revolution, sometimes called the First Industrial Revolution in contrast to the subsequent Second Industrial Revolution, was a transitional period of the global economy toward more widespread, efficient and stable manufacturing processes, succeeding the Second Agricultural Revolution.",
+      "whyItConnects": "Builds on Absolutism & Statehood and leads into French Revolution.",
       "deepDive": {
-        "introduction": "Industrialization began in Britain and spread unevenly. Factories, steam power and wage labor reshaped daily life and global trade.",
+        "introduction": "Beginning in Great Britain around 1760, the Industrial Revolution had spread to continental Europe and the United States by about 1840. Economic historians agree that the onset of the Industrial Revolution is the most important event in human history, comparable only to the adoption of agriculture for material advancement. This transition included going from hand production methods to machines; new chemical manufacturing and iron production processes; the increasing use of water power and steam power; the development of machine tools; and rise of the mechanised factory system. Output greatly increased, and the result was an unprecedented rise in population and population growth.",
         "corePrinciples": [
-          "Mechanization increased output per worker",
-          "Coal and steam enabled new energy regimes",
-          "Urbanization created new social problems"
+          "Enabling factors: Several factors enabled industrialisation: high agricultural productivity, such as reflected in the British Agricultural Revolution, to provide excess manpower and food; managerial and entrepreneurial skills.",
+          "Important technological developments: The commencement of the Industrial Revolution is closely linked to a small number of innovations, beginning in the second half of the 18th century.",
+          "British textile industry: In 1750, Britain imported 2.5 million pounds of raw cotton, most of which was spun and woven by the cottage industry in Lancashire."
         ],
         "keyTerms": [
           {
-            "term": "Industrialization",
-            "definition": "Shift to machine-based manufacturing"
+            "term": "Second Industrial Revolution",
+            "definition": "The Second Industrial Revolution, also known as the Technological Revolution, was a phase of rapid scientific discovery, standardization, mass production and industrialization from the late 19th century into the early 20th century."
           },
           {
-            "term": "Proletariat",
-            "definition": "The wage-earning working class"
+            "term": "World economy",
+            "definition": "The world economy or global economy is the economy of all humans in the world, referring to the global economic system, which includes all economic activities conducted both within and between nations, including production, consumption."
+          },
+          {
+            "term": "British Agricultural Revolution",
+            "definition": "The British Agricultural Revolution, or Second Agricultural Revolution, was an unprecedented increase in agricultural production in Britain arising from increases in the productivity of labour and land between the mid-17th and late 19th…"
+          },
+          {
+            "term": "Great Britain",
+            "definition": "Great Britain is an island in the North Atlantic Ocean off the north-west coast of continental Europe, consisting of the countries England, Scotland and Wales, which comprise most of the United Kingdom."
           }
         ],
-        "realWorldExample": "Textile mills concentrated workers around machines, changing family labor patterns and city growth."
+        "realWorldExample": "Shortly before the Industrial Revolution, an improvement was made in the production of steel, which was an expensive commodity and used only where iron would not do, such as for cutting edge tools and springs."
       },
       "media": {
         "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Industrial_Revolution.jpg?width=960",
@@ -1084,26 +1324,34 @@
       "pillar": "Modern & Contemporary History",
       "difficulty": 4,
       "sequenceOrder": 32,
-      "summary": "Revolutionary upheaval in France reorganized citizenship, sovereignty and political conflict.",
-      "whyItConnects": "It created a template and a warning for modern political movements.",
+      "summary": "The French Revolution was a period resulting in the political and societal changes in France that began with the Estates General of 1789 and ended with the Coup of 18 Brumaire on 9 November 1799.",
+      "whyItConnects": "Builds on Industrial Revolution and leads into World War I.",
       "deepDive": {
-        "introduction": "The French Revolution combined fiscal crisis, popular mobilization and ideological conflict. Its outcomes reshaped Europe and political vocabulary.",
+        "introduction": "Many of the revolution's ideas are considered fundamental principles of liberal democracy, and its values remain central to modern French political discourse. It was caused by a combination of social, political, and economic factors which the existing regime proved unable to manage. Financial crisis and widespread social distress led to the convocation of the Estates General in May 1789, its first meeting since February 1614. The representatives of the Third Estate broke away and re-constituted themselves as a National Assembly in June.",
         "corePrinciples": [
-          "Popular sovereignty challenged dynastic rule",
-          "Revolutionary coalitions shifted over time",
-          "War accelerated domestic transformation"
+          "Causes: The French Revolution resulted from multiple long-term and short-term factors, culminating in a social, economic, financial and political crisis in the late 1780s.",
+          "Financial and political crisis: France faced a series of budgetary crises during the 18th century as revenues failed to keep pace with expenditure.",
+          "Estates-General of 1789: The Catholic Church in France was wealthy, owning nearly 10% of all land, as well as receiving annual tithes."
         ],
         "keyTerms": [
           {
-            "term": "Sovereignty",
-            "definition": "Authority vested in the people or state"
+            "term": "Revolution",
+            "definition": "In political science, a revolution (Latin: revolutio, 'a turn around') is a rapid, fundamental transformation of a society's class, state, ethnic, or religious structures."
           },
           {
-            "term": "Reign of Terror",
-            "definition": "A period of intense political repression"
+            "term": "Open Library",
+            "definition": "Open Library is an online project intended to create \"one web page for every book ever published\"."
+          },
+          {
+            "term": "France",
+            "definition": "France, officially the French Republic, is a country primarily located in Western Europe."
+          },
+          {
+            "term": "Estates General",
+            "definition": "In France under the ancien régime, the Estates General or States-General was a legislative and consultative assembly of the different classes (or estates) of French subjects."
           }
         ],
-        "realWorldExample": "The Declaration of the Rights of Man articulated universal claims while excluding many groups in practice."
+        "realWorldExample": "At the same time, the American Revolution and the European revolts of the 1780s inspired public debate on issues such as patriotism, liberty, equality, and democracy."
       },
       "links": {
         "wikipediaUrl": "https://en.wikipedia.org/wiki/French_Revolution",
@@ -1117,26 +1365,34 @@
       "pillar": "Modern & Contemporary History",
       "difficulty": 4,
       "sequenceOrder": 33,
-      "summary": "A global conflict of industrial warfare that collapsed empires and redrew borders.",
-      "whyItConnects": "It explains the origins of many twentieth-century political conflicts.",
+      "summary": "World War I, or the First World War (28 July 1914 – 11 November 1918), also known as the Great War, was a global conflict between two coalitions: the Allies (or Entente) and the Central Powers.",
+      "whyItConnects": "Builds on French Revolution and leads into World War II.",
       "deepDive": {
-        "introduction": "The First World War combined alliance systems, imperial rivalry and industrialized killing. Its consequences destabilized old orders.",
+        "introduction": "One of the deadliest conflicts in history, World War I caused 15 to 22 million deaths, including those resulting from war crimes and genocides. The war also contributed to the spread of the Spanish flu pandemic. The conflict saw important developments in weaponry, including machine guns, artillery, aircraft, chemical weapons and tanks. The causes of World War I included the rise of the German Empire, which disturbed the long-standing balance of power in Europe and the exacerbation of imperial rivalries, as reflected in new alliances and an arms race between the great powers.",
         "corePrinciples": [
-          "Alliance systems escalated a local crisis",
-          "Industrial warfare changed the scale of destruction",
-          "Total war mobilized civilian economies"
+          "Names: Before World War II, the events of 1914–1918 were commonly referred to as the Great War or simply the World War.",
+          "Political and military alliances: For much of the 19th century, the major European powers maintained a tenuous balance of power, known as the Concert of Europe.",
+          "Arms race: German economic and industrial strength continued to expand rapidly post-1871."
         ],
         "keyTerms": [
           {
-            "term": "Total war",
-            "definition": "Mobilization of all societal resources"
+            "term": "World war",
+            "definition": "A world war is an international conflict that involves most or all of the world's major powers."
           },
           {
-            "term": "Trench warfare",
-            "definition": "A dominant form of static combat"
+            "term": "The First World War",
+            "definition": "The First World War was a global conflict lasting from 1914 to 1918."
+          },
+          {
+            "term": "Great War",
+            "definition": "The Great War is a title that refers to World War I. It may also refer to:"
+          },
+          {
+            "term": "Coalition",
+            "definition": "A coalition is formed when two or more people or groups temporarily work together to achieve a common goal."
           }
         ],
-        "realWorldExample": "The assassination at Sarajevo triggered a chain of declarations among interconnected alliances."
+        "realWorldExample": "The result was that even countries which benefited from the Balkan Wars, such as Serbia and Greece, felt cheated of their \"rightful gains\", while for Austria it demonstrated the apparent indifference with which other powers viewed their concerns, including Germany."
       },
       "links": {
         "wikipediaUrl": "https://en.wikipedia.org/wiki/World_War_I",
@@ -1150,26 +1406,34 @@
       "pillar": "Modern & Contemporary History",
       "difficulty": 4,
       "sequenceOrder": 34,
-      "summary": "A second global war combined ideological conflict, mass mobilization and genocide.",
-      "whyItConnects": "It established the postwar order and modern human rights framework.",
+      "summary": "World War II, or the Second World War (1 September 1939 – 2 September 1945), was a global conflict between two coalitions: the Allies and the Axis powers.",
+      "whyItConnects": "Builds on World War I and leads into Cold War.",
       "deepDive": {
-        "introduction": "The Second World War spread across continents and oceans, involving civilians on an unprecedented scale. Its outcome created new institutions and rivalries.",
+        "introduction": "Nearly all of the world's countries were involved, with many engaging in total war on an unprecedented scale. World War II was the deadliest conflict in history, causing the deaths of 60 to 75 million people, a majority of whom were civilians. Millions died as a result of massacres, starvation, disease and genocides. After the Allied victory, Germany, Austria, Japan and Korea were occupied, and German and Japanese leaders were tried for war crimes. The causes of World War II included unresolved tensions in the aftermath of World War I and the rise of fascism in Europe and militarism in Japan.",
         "corePrinciples": [
-          "Ideological conflict shaped wartime aims",
-          "Economic production decided prolonged campaigns",
-          "Genocide revealed the extremes of state power"
+          "Start and end dates: Most historians agree that World War II began with the German invasion of Poland on 1 September 1939 and the British and French declarations of war on Germany two days later.",
+          "Aftermath of World War I: World War I radically altered the European political map.",
+          "Germany and Italy: The German Empire dissolved in the German revolution of 1918–1919, and a democratic government, later known as the Weimar Republic, was created."
         ],
         "keyTerms": [
           {
-            "term": "Blitzkrieg",
-            "definition": "A rapid, coordinated offensive strategy"
+            "term": "World War I",
+            "definition": "World War I, or the First World War, also known as the Great War, was a global conflict between two coalitions: the Allies and the Central Powers."
           },
           {
-            "term": "Holocaust",
-            "definition": "The Nazi genocide of European Jews"
+            "term": "The Second World War",
+            "definition": "The Second World War is a 2012 narrative history of World War II by the British historian Antony Beevor."
+          },
+          {
+            "term": "World war",
+            "definition": "A world war is an international conflict that involves most or all of the world's major powers."
+          },
+          {
+            "term": "Axis powers",
+            "definition": "The Axis powers, originally called the Rome–Berlin Axis and later, the Rome–Berlin–Tokyo Axis, was the military coalition which initiated World War II and fought against the Allies."
           }
         ],
-        "realWorldExample": "Industrial output and logistical capacity determined whether fronts could be sustained."
+        "realWorldExample": "Aircraft were used for reconnaissance, as fighters, bombers, and ground-support, and each role developed considerably."
       },
       "media": {
         "url": "https://commons.wikimedia.org/wiki/Special:FilePath/WWII_map.jpg?width=960",
@@ -1188,26 +1452,34 @@
       "pillar": "Modern & Contemporary History",
       "difficulty": 4,
       "sequenceOrder": 35,
-      "summary": "A decades-long rivalry between superpowers shaped alliances, conflicts and propaganda.",
-      "whyItConnects": "It explains the geopolitical structure of the late twentieth century.",
+      "summary": "The Cold War was a period of international geopolitical rivalry between the United States (US) and the Soviet Union (USSR) and their respective allies, the capitalist Western Bloc and communist Eastern Bloc.",
+      "whyItConnects": "Builds on World War II and leads into Decolonization.",
       "deepDive": {
-        "introduction": "The Cold War was a conflict of competing systems fought through proxies, arms races and ideology. It shaped independence movements and regional wars.",
+        "introduction": "It began in the aftermath of the Second World War and ended with the dissolution of the Soviet Union in 1991. The term cold war is used because there was no direct fighting between the two superpowers, though each supported opposing sides in regional conflicts known as proxy wars. In addition to the struggle for ideological and economic influence and an arms race in both conventional and nuclear weapons, the Cold War was expressed through technological rivalries such as the Space Race, espionage, propaganda campaigns, embargoes and sports diplomacy.",
         "corePrinciples": [
-          "Deterrence shaped strategic behavior",
-          "Proxy conflicts avoided direct superpower war",
-          "Ideology framed global competition"
+          "In February 1946, George F. Kennan's \"Long Telegram\" from Moscow to Washington helped to articulate the US government's increasingly hard line against the Soviets, which would become the basis for US strategy toward the Soviet Union.",
+          "In early 1947, France, Britain and the United States unsuccessfully attempted to reach an agreement with the Soviet Union for a plan envisioning an economically self-sufficient Germany.",
+          "Espionage: All major powers engaged in espionage, using a great variety of spies, double agents, moles, and new technologies such as the tapping of telephone cables."
         ],
         "keyTerms": [
           {
-            "term": "Deterrence",
-            "definition": "Preventing attack through threat of retaliation"
+            "term": ".su",
+            "definition": ".su is an Internet country code top-level domain (ccTLD) that was designated for the Soviet Union on 19 September 1990."
           },
           {
-            "term": "Proxy war",
-            "definition": "Conflict fought through allied forces"
+            "term": "ABCANZ Armies",
+            "definition": "ABCANZ Armies is a program aimed at optimizing interoperability and standardization of training and equipment between the armies of Australia, Canada, New Zealand, the United Kingdom, and the United States."
+          },
+          {
+            "term": "ALSIB",
+            "definition": "ALSIB was the Soviet portion of the air route from the Territory of Alaska to Siberia, moving Lend-Lease aircraft from the Northwest Staging Route."
+          },
+          {
+            "term": "ANZUK",
+            "definition": "ANZUK was a tripartite force formed by Australia, New Zealand, and the United Kingdom to defend the Asian Pacific region after the United Kingdom withdrew forces from the east of Suez in the early 1970s."
           }
         ],
-        "realWorldExample": "The Cuban Missile Crisis brought nuclear brinkmanship to a dangerous peak."
+        "realWorldExample": "The Partial Nuclear Test Ban Treaty was signed on August 5, 1963, by the United States, the Soviet Union, and over 100 other nations. This treaty banned nuclear weapons tests in the atmosphere, outer space, and underwater, restricting such tests to underground environments."
       },
       "media": {
         "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Cold_War_map.jpg?width=960",
@@ -1226,26 +1498,34 @@
       "pillar": "Modern & Contemporary History",
       "difficulty": 4,
       "sequenceOrder": 36,
-      "summary": "Colonial empires dissolved as newly independent states renegotiated power and identity.",
-      "whyItConnects": "It connects imperial history to contemporary global inequalities.",
+      "summary": "Decolonization is the ending of colonialism, the latter being the process whereby imperial nations establish and dominate foreign territories, often overseas.",
+      "whyItConnects": "Builds on Cold War and leads into Globalization.",
       "deepDive": {
-        "introduction": "Decolonization unfolded through negotiation, reform and armed struggle. Political independence did not automatically end economic dependence.",
+        "introduction": "The meanings and applications of the term are disputed. Some scholars of decolonization focus especially on independence movements in the colonies and the collapse of global colonial empires. As a movement to establish independence for colonized territories from their respective metropoles, decolonization began in 1775 with the American Revolution in North America against the British Empire. The Napoleonic Wars in the 19th century saw the French colonial empire, the Spanish Empire, and Portugal face decolonization with the Haitian Revolution, the Spanish American wars of independence, and the independence of Brazil from Portugal.",
         "corePrinciples": [
-          "Nationalist movements built new political subjects",
-          "Colonial borders shaped later conflicts",
-          "Economic structures often persisted after independence"
+          "Scope: According to David Strang, decolonization is achieved through the attainment of sovereign statehood with de jure recognition by the international community or through full incorporation into an existing sovereign state.",
+          "By area: In the two hundred years following the American Revolutionary War in 1783, 165 colonies have gained independence from Western imperial powers.",
+          "American Revolution: Great Britain's Thirteen North American colonies were the first to declare independence, forming the United States of America in 1776, and defeating Britain in the Revolutionary War."
         ],
         "keyTerms": [
           {
-            "term": "Nationalism",
-            "definition": "Identification with an independent nation"
+            "term": "Colonization",
+            "definition": "Colonization or colonisation is defined as \"the act or process of sending people to live in and govern another country\"."
           },
           {
-            "term": "Neocolonialism",
-            "definition": "Continued indirect influence after independence"
+            "term": "Colonialism",
+            "definition": "Colonialism is the practice of extending and maintaining political, social, economic, and cultural domination over a territory and its people by another people in pursuit of interests defined in an often distant metropole."
+          },
+          {
+            "term": "Independence",
+            "definition": "Independence is a condition of a nation, country, or state, in which residents and population, or some portion thereof, exercise self-government, and usually sovereignty, over its territory."
+          },
+          {
+            "term": "Colonial empire",
+            "definition": "A colonial empire is a state engaging in colonization, and possibly establishing or maintaining colonies, infused with some form of coloniality and colonialism."
           }
         ],
-        "realWorldExample": "Many new states retained export economies designed under colonial rule."
+        "realWorldExample": "In some instances, decolonization efforts ran counter to other concerns, such as the rapid increase of antisemitism in Algeria in the course of the nation's resistance to French rule."
       },
       "links": {
         "wikipediaUrl": "https://en.wikipedia.org/wiki/Decolonization",
@@ -1259,26 +1539,34 @@
       "pillar": "Modern & Contemporary History",
       "difficulty": 4,
       "sequenceOrder": 37,
-      "summary": "Increasing integration of markets, communication and institutions links distant societies.",
-      "whyItConnects": "It extends historical exchange networks into the contemporary world.",
+      "summary": "Globalization is the process of increasing interdependence and integration among the economies, markets, societies, and cultures of different countries worldwide.",
+      "whyItConnects": "Builds on Decolonization and leads into Economic History.",
       "deepDive": {
-        "introduction": "Globalization intensifies flows of goods, capital, people and information. It produces both convergence and new forms of inequality.",
+        "introduction": "It can be attributed to a series of factors, including the reduction of barriers to international trade, the liberalization of capital movements, the development of transportation infrastructure, and the advancement of information and communication technologies. The term globalization first appeared in the early 20th century, but came into popular use in the 1990s to describe the growing international connectivity of the post–Cold War world. Large-scale globalization began in the 1820s, and in the late 19th century and early 20th century drove a rapid expansion in the connectivity of the world's economies and cultures.",
         "corePrinciples": [
-          "Digital networks accelerate cultural exchange",
-          "Supply chains distribute production globally",
-          "Governance struggles to keep pace with markets"
+          "Archaic: The phrase \"Archaic globalization\" conventionally refers to a phase in the history of globalization including globalizing events and developments from the time of the earliest civilizations until roughly the 1600s CE.",
+          "Early modern: \"Early modern\" or \"proto-globalization\" covers a period of the history of globalization roughly spanning the years between 1600 and 1800.",
+          "Modern: According to economic historians Kevin O'Rourke, Leandro Prados de la Escosura and Guillaume Daudin."
         ],
         "keyTerms": [
           {
-            "term": "Supply chain",
-            "definition": "A network linking production stages"
+            "term": "Systems theory",
+            "definition": "Systems theory is the transdisciplinary study of systems, i.e., cohesive groups of interrelated, interdependent components that can be natural or artificial."
           },
           {
-            "term": "Global governance",
-            "definition": "Institutions coordinating cross-border issues"
+            "term": "Market",
+            "definition": "In economics, a market is any structure that allows buyers and sellers to exchange goods, services and information."
+          },
+          {
+            "term": "Society",
+            "definition": "A society is a large social group sharing the same spatial or social territory, typically subject to the same political authority and dominant cultural expectations."
+          },
+          {
+            "term": "Culture",
+            "definition": "Culture is a concept that encompasses the social behavior, institutions, and norms found in human societies, as well as the knowledge, beliefs, arts, laws, customs, capabilities, attitudes, and habits of the individuals in these groups."
           }
         ],
-        "realWorldExample": "A single product may be designed, sourced, assembled and sold across several continents."
+        "realWorldExample": "Globalization in this period was decisively shaped by nineteenth-century imperialism and colonialism such as in Africa and Asia."
       },
       "links": {
         "wikipediaUrl": "https://en.wikipedia.org/wiki/Globalization",
@@ -1292,26 +1580,34 @@
       "pillar": "Thematic History",
       "difficulty": 4,
       "sequenceOrder": 38,
-      "summary": "Economic history studies production, exchange and distribution across long time spans.",
-      "whyItConnects": "It supplies a thematic lens on the material constraints of historical change.",
+      "summary": "Economic history is the study of history using methodological tools from economics or with a special attention to economic phenomena.",
+      "whyItConnects": "Builds on Globalization and leads into Intellectual History.",
       "deepDive": {
-        "introduction": "Economic historians combine records with theory to explain growth, crisis and inequality. They ask how institutions shape incentives over time.",
+        "introduction": "The field can encompass a wide variety of topics, including equality, finance, technology, labour, and business. It emphasizes historicizing the economy itself, analyzing it as a dynamic entity, and providing insights into how it is structured and conceived. Using both quantitative data and qualitative sources, economic historians emphasize understanding the historical context in which major economic events take place. They often focus on the institutional dynamics of systems of production, labor, and capital, as well as the economy's impact on society, culture, and language.",
         "corePrinciples": [
-          "Institutions affect long-run growth",
-          "Markets are socially and politically constructed",
-          "Crises reveal hidden vulnerabilities"
+          "Early history of the discipline: Arnold Toynbee made the case for combining economics and history in his study of the Industrial Revolution, saying, \"I believe economics today is much too dissociated from history.",
+          "The past three decades have witnessed the widespread closure of separate economic history departments and programmes in the UK and the integration of the discipline into either history or economics departments.",
+          "Academic journals and societies: The first journal specializing in economic history was The Economic History Review, founded in 1927 as the main publication of the Economic History Society."
         ],
         "keyTerms": [
           {
-            "term": "Gross domestic product",
-            "definition": "A measure of economic output"
+            "term": "Economics",
+            "definition": "Economics is a social science that studies the production, distribution, and consumption of goods and services."
+          },
+          {
+            "term": "Historical method",
+            "definition": "Historical method is the collection of techniques and guidelines that historians use to research and write histories of the past."
           },
           {
             "term": "Institution",
-            "definition": "A durable rule or organization"
+            "definition": "An institution is a humanly devised structure of rules and norms that shape and constrain social behavior."
+          },
+          {
+            "term": "Quantitative research",
+            "definition": "Quantitative research is a research strategy that focuses on quantifying the collection and analysis of data."
           }
         ],
-        "realWorldExample": "Property rights and contract enforcement help explain why some regions attracted sustained investment."
+        "realWorldExample": "Economics teaches us to look for the right facts when reading history and makes matters such as the introduction of enclosures, machinery, or new currencies more intelligible."
       },
       "links": {
         "wikipediaUrl": "https://en.wikipedia.org/wiki/Economic_history",
@@ -1325,26 +1621,34 @@
       "pillar": "Thematic History",
       "difficulty": 4,
       "sequenceOrder": 39,
-      "summary": "Intellectual history traces ideas, arguments and vocabularies as they change over time.",
-      "whyItConnects": "It connects concepts to the social settings that make them meaningful.",
+      "summary": "Intellectual history, or the history of ideas, is the study of the history of human thought and of intellectuals, people who conceptualize, discuss, write about, and concern themselves with ideas.",
+      "whyItConnects": "Builds on Economic History and leads into Historical Memory.",
       "deepDive": {
-        "introduction": "Ideas have histories. Intellectual historians track how concepts travel, mutate and acquire authority in different institutional contexts.",
+        "introduction": "The investigative premise of intellectual history is that ideas do not develop in isolation from the thinkers who conceptualize and apply those ideas; thus the intellectual historian studies ideas in two contexts: (i) as abstract propositions for critical application; and (ii) in concrete terms of culture, life, and history. As a field of intellectual enquiry, the history of ideas emerged from the European disciplines of Kulturgeschichte (Cultural History) and Geistesgeschichte (Intellectual History) from which historians might develop a global intellectual history that shows the parallels and the interrelations in the history of critical thinking in every society.",
         "corePrinciples": [
-          "Concepts change meaning across contexts",
-          "Ideas circulate through institutions and media",
-          "Texts are read alongside their controversies"
+          "The Lovejoy approach: The historian Arthur O. Lovejoy (1873–1962) coined the phrase history of ideas, and initiated its systematic study, in the early decades of the 20th century.",
+          "Unit-idea: In the History of Ideas, Lovejoy used the unit-idea (concept) as the basic unit of historical analysis.",
+          "Foucault's approach: Michel Foucault rejected narrative, the historian's traditional mode of communication, because of what he believed to be the shallow treatment of facts, figures, and people in a long period."
         ],
         "keyTerms": [
           {
-            "term": "Conceptual history",
-            "definition": "Study of how concepts change"
+            "term": "Intellectual",
+            "definition": "An intellectual is a person who engages in critical thinking, research, and reflection about the nature of reality, especially the nature of society and proposed solutions for its normative problems."
           },
           {
-            "term": "Canon",
-            "definition": "An accepted body of influential texts"
+            "term": "Idea",
+            "definition": "An idea (from the Greek word: ἰδέα (idea), meaning 'a form, or a pattern') is the result of thought."
+          },
+          {
+            "term": "Thought",
+            "definition": "Thought, or thinking, is a cognitive process in which the mind considers, creates, or manipulates ideas, representations, or information."
+          },
+          {
+            "term": "Concept",
+            "definition": "A concept is a fundamental unit of cognition that classifies entities and encodes shared features."
           }
         ],
-        "realWorldExample": "The meaning of liberty shifted as it was claimed by different political movements."
+        "realWorldExample": "The philosopher Andreas Dorschel said that Skinner's restrictive approach to ideas, through verbal language, and notes that ideas can materialize in non-linguistic media and genres, such as music and architecture."
       },
       "links": {
         "wikipediaUrl": "https://en.wikipedia.org/wiki/Intellectual_history",
@@ -1358,26 +1662,34 @@
       "pillar": "Thematic History",
       "difficulty": 4,
       "sequenceOrder": 40,
-      "summary": "Societies remember the past through monuments, rituals, education and public narrative.",
-      "whyItConnects": "It links historiography to identity and politics in the present.",
+      "summary": "Collective memory is the shared pool of memories, knowledge and information of a social group that is significantly associated with the group's identity.",
+      "whyItConnects": "Builds on Intellectual History to complete the Thematic History path.",
       "deepDive": {
-        "introduction": "Collective memory is selective and contested. Public commemorations express present-day commitments as much as they recover the past.",
+        "introduction": "The English phrase \"collective memory\" and the equivalent French phrase mémoire collective appeared in the second half of the nineteenth century. The philosopher and sociologist Maurice Halbwachs analyzed and advanced the concept of the collective memory in the book Les cadres sociaux de la mémoire (\"The Social Frameworks of Memory\")(1925). Collective memory can be constructed, shared, and passed on by large and small social groups. Examples of these groups can include nations, generations, communities, among others. Collective memory has been a topic of interest and research across a number of disciplines, including psychology, sociology, history, philosophy, and anthropology.",
         "corePrinciples": [
-          "Memory is selective and contested",
-          "Monuments encode political values",
-          "Archives shape what can be remembered"
+          "Attributes of collective memory: Collective memory has been conceptualized in several ways and proposed to have certain attributes.",
+          "Perspectives on collective memory: The concept of collective memory, initially developed by Halbwachs, has been explored and expanded from various angles – a few of these are introduced below.",
+          "Though traditionally a topic studied in the humanities, collective memory has become an area of interest in psychology."
         ],
         "keyTerms": [
           {
-            "term": "Collective memory",
-            "definition": "Shared representations of the past"
+            "term": "Memory",
+            "definition": "Memory is the faculty of the mind by which data or information is encoded, stored, and retrieved when needed."
           },
           {
-            "term": "Commemoration",
-            "definition": "Public acts of remembrance"
+            "term": "Social group",
+            "definition": "In the social sciences, a social group is defined as two or more people who interact with one another, share similar characteristics, and collectively have a sense of unity."
+          },
+          {
+            "term": "Maurice Halbwachs",
+            "definition": "Maurice Halbwachs was a French philosopher and sociologist known for developing the concept of collective memory."
+          },
+          {
+            "term": "Sociology",
+            "definition": "Sociology is the scientific study of human society that focuses on human social behaviour, patterns of social relationships, social interaction, and aspects of culture associated with everyday life."
           }
         ],
-        "realWorldExample": "Debates over statues reveal competing interpretations of the same historical figure."
+        "realWorldExample": "For instance, collective memory can refer to a shared body of knowledge (e.g., memory of a nation's past leaders or presidents); the image, narrative, values and ideas of a social group; or the continuous process by which collective memories of events change."
       },
       "links": {
         "wikipediaUrl": "https://en.wikipedia.org/wiki/Collective_memory",
@@ -1622,80 +1934,98 @@
     },
     {
       "id": "history-dd-extra-1",
-      "source": "history:source-criticism",
-      "target": "history:archaeology",
-      "kind": "application_of"
+      "source": "history:early-metalworking",
+      "target": "history:indus-valley",
+      "kind": "prerequisite_of"
     },
     {
       "id": "history-dd-extra-2",
-      "source": "history:neolithic-revolution",
-      "target": "history:agriculture-and-settlement",
-      "kind": "derived_from"
+      "source": "history:roman-empire",
+      "target": "history:byzantine-empire",
+      "kind": "prerequisite_of"
     },
     {
       "id": "history-dd-extra-3",
-      "source": "history:early-metalworking",
-      "target": "history:mesopotamia",
-      "kind": "application_of"
+      "source": "history:ancient-trade-routes",
+      "target": "history:silk-road",
+      "kind": "prerequisite_of"
     },
     {
       "id": "history-dd-extra-4",
-      "source": "history:written-record-origins",
-      "target": "history:mesopotamia",
+      "source": "history:mesopotamia",
+      "target": "history:indus-valley",
       "kind": "prerequisite_of"
     },
     {
       "id": "history-dd-extra-5",
-      "source": "history:classical-greece",
-      "target": "history:hellenistic-world",
-      "kind": "prerequisite_of"
-    },
-    {
-      "id": "history-dd-extra-6",
-      "source": "history:roman-empire",
-      "target": "history:byzantine-empire",
-      "kind": "derived_from"
-    },
-    {
-      "id": "history-dd-extra-7",
-      "source": "history:silk-road",
-      "target": "history:islamic-golden-age",
-      "kind": "application_of"
-    },
-    {
-      "id": "history-dd-extra-8",
-      "source": "history:islamic-golden-age",
-      "target": "history:scientific-revolution",
-      "kind": "derived_from"
-    },
-    {
-      "id": "history-dd-extra-9",
-      "source": "history:medieval-universities",
-      "target": "history:renaissance",
-      "kind": "prerequisite_of"
-    },
-    {
-      "id": "history-dd-extra-10",
-      "source": "history:industrial-revolution",
-      "target": "history:economic-history",
-      "kind": "application_of"
-    },
-    {
-      "id": "history-dd-extra-11",
-      "source": "history:world-war-ii",
-      "target": "history:historical-memory",
-      "kind": "derived_from"
-    },
-    {
-      "id": "history-dd-extra-12",
-      "source": "history:decolonization",
+      "source": "history:age-of-discovery",
       "target": "history:globalization",
       "kind": "related_to"
     },
     {
+      "id": "history-dd-extra-6",
+      "source": "history:renaissance",
+      "target": "history:reformation",
+      "kind": "prerequisite_of"
+    },
+    {
+      "id": "history-dd-extra-7",
+      "source": "history:feudal-europe",
+      "target": "history:french-revolution",
+      "kind": "prerequisite_of"
+    },
+    {
+      "id": "history-dd-extra-8",
+      "source": "history:neolithic-revolution",
+      "target": "history:mesopotamia",
+      "kind": "prerequisite_of"
+    },
+    {
+      "id": "history-dd-extra-9",
+      "source": "history:cold-war",
+      "target": "history:globalization",
+      "kind": "prerequisite_of"
+    },
+    {
+      "id": "history-dd-extra-10",
+      "source": "history:ancient-egypt",
+      "target": "history:feudal-europe",
+      "kind": "prerequisite_of"
+    },
+    {
+      "id": "history-dd-extra-11",
+      "source": "history:roman-empire",
+      "target": "history:silk-road",
+      "kind": "prerequisite_of"
+    },
+    {
+      "id": "history-dd-extra-12",
+      "source": "history:classical-greece",
+      "target": "history:hellenistic-world",
+      "kind": "related_to"
+    },
+    {
       "id": "history-dd-extra-13",
-      "source": "history:intellectual-history",
-      "target": "history:historical-memory",
+      "source": "history:byzantine-empire",
+      "target": "history:renaissance",
+      "kind": "related_to"
+    },
+    {
+      "id": "history-dd-extra-14",
+      "source": "history:archaeology",
+      "target": "history:paleolithic-foragers",
+      "kind": "related_to"
+    },
+    {
+      "id": "history-dd-extra-15",
+      "source": "history:tang-song-china",
+      "target": "history:mongol-empire",
+      "kind": "related_to"
+    },
+    {
+      "id": "history-dd-extra-16",
+      "source": "history:neolithic-revolution",
+      "target": "history:early-metalworking",
       "kind": "related_to"
     }
   ]

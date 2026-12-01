@@ -1,0 +1,297 @@
+{
+  "stream": "psychology",
+  "mode": "explore",
+  "title": "Psychology · Explore",
+  "description": "A curiosity-driven web linking psychology to economics, design, medicine, culture and technology.",
+  "entry": "psychology:behavioral-economics",
+  "pillars": [
+    "Cross-Disciplinary Bridges",
+    "Applied & Everyday Mind",
+    "Frontiers & Culture"
+  ],
+  "topics": [
+    {
+      "id": "psychology:behavioral-economics",
+      "title": "Behavioral Economics",
+      "wiki": "Behavioral_economics",
+      "pillar": "Cross-Disciplinary Bridges",
+      "difficulty": 3,
+      "media": {
+        "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Behavioral_economics.jpg?width=960",
+        "caption": "Choices under uncertainty",
+        "alt": "Illustration of decision making"
+      }
+    },
+    {
+      "id": "psychology:nudge-theory",
+      "title": "Nudge Theory",
+      "wiki": "Nudge_(psychology)",
+      "pillar": "Cross-Disciplinary Bridges",
+      "difficulty": 2,
+      "media": {
+        "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Nudge.jpg?width=960",
+        "caption": "Choice architecture in action",
+        "alt": "Illustration of default choices"
+      }
+    },
+    {
+      "id": "psychology:decision-fatigue",
+      "title": "Decision Fatigue",
+      "wiki": "Decision_fatigue",
+      "pillar": "Cross-Disciplinary Bridges",
+      "difficulty": 3
+    },
+    {
+      "id": "psychology:emotion-and-memory",
+      "title": "Emotion & Memory",
+      "wiki": "Memory_and_emotion",
+      "pillar": "Applied & Everyday Mind",
+      "difficulty": 3
+    },
+    {
+      "id": "psychology:stress-and-health",
+      "title": "Stress & Health",
+      "wiki": "Stress_(psychology)",
+      "pillar": "Applied & Everyday Mind",
+      "difficulty": 3
+    },
+    {
+      "id": "psychology:cultural-psychology",
+      "title": "Cultural Psychology",
+      "wiki": "Cultural_psychology",
+      "pillar": "Frontiers & Culture",
+      "difficulty": 4
+    },
+    {
+      "id": "psychology:language-and-thought",
+      "title": "Language & Thought",
+      "wiki": "Linguistic_relativity",
+      "pillar": "Frontiers & Culture",
+      "difficulty": 4,
+      "media": {
+        "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Language_family_tree.svg?width=960",
+        "caption": "Branches of human language",
+        "alt": "Diagram of language relationships"
+      }
+    },
+    {
+      "id": "psychology:moral-psychology",
+      "title": "Moral Psychology",
+      "wiki": "Moral_psychology",
+      "pillar": "Frontiers & Culture",
+      "difficulty": 4
+    },
+    {
+      "id": "psychology:psychology-of-belief",
+      "title": "Psychology of Belief",
+      "wiki": "Belief",
+      "pillar": "Frontiers & Culture",
+      "difficulty": 4
+    },
+    {
+      "id": "psychology:crowd-behavior",
+      "title": "Crowd Behavior",
+      "wiki": "Crowd_psychology",
+      "pillar": "Applied & Everyday Mind",
+      "difficulty": 3,
+      "media": {
+        "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Crowd.jpg?width=960",
+        "caption": "A crowd as a social system",
+        "alt": "Photograph of a crowd"
+      }
+    },
+    {
+      "id": "psychology:leadership",
+      "title": "Leadership",
+      "wiki": "Leadership",
+      "pillar": "Applied & Everyday Mind",
+      "difficulty": 3
+    },
+    {
+      "id": "psychology:negotiation",
+      "title": "Negotiation",
+      "wiki": "Negotiation",
+      "pillar": "Applied & Everyday Mind",
+      "difficulty": 3
+    },
+    {
+      "id": "psychology:creativity",
+      "title": "Creativity",
+      "wiki": "Creativity",
+      "pillar": "Applied & Everyday Mind",
+      "difficulty": 3,
+      "media": {
+        "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Creative_process.svg?width=960",
+        "caption": "Stages of creative work",
+        "alt": "Diagram of the creative process"
+      }
+    },
+    {
+      "id": "psychology:motivation",
+      "title": "Motivation",
+      "wiki": "Motivation",
+      "pillar": "Applied & Everyday Mind",
+      "difficulty": 2
+    },
+    {
+      "id": "psychology:self-concept",
+      "title": "Self-Concept",
+      "wiki": "Self-concept",
+      "pillar": "Frontiers & Culture",
+      "difficulty": 3
+    },
+    {
+      "id": "psychology:empathy",
+      "title": "Empathy",
+      "wiki": "Empathy",
+      "pillar": "Applied & Everyday Mind",
+      "difficulty": 3
+    },
+    {
+      "id": "psychology:trust",
+      "title": "Trust",
+      "wiki": "Trust_(social_sciences)",
+      "pillar": "Applied & Everyday Mind",
+      "difficulty": 3
+    },
+    {
+      "id": "psychology:addiction",
+      "title": "Addiction",
+      "wiki": "Addiction",
+      "pillar": "Applied & Everyday Mind",
+      "difficulty": 4,
+      "media": {
+        "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Reward_pathway.jpg?width=960",
+        "caption": "Reward pathways in the brain",
+        "alt": "Illustration of neural reward pathways"
+      }
+    },
+    {
+      "id": "psychology:sleep-and-learning",
+      "title": "Sleep & Learning",
+      "wiki": "Sleep",
+      "pillar": "Applied & Everyday Mind",
+      "difficulty": 3,
+      "media": {
+        "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Sleeping_person.jpg?width=960",
+        "caption": "Sleep as a restorative state",
+        "alt": "Person sleeping"
+      }
+    },
+    {
+      "id": "psychology:placebo-effect",
+      "title": "Placebo Effect",
+      "wiki": "Placebo",
+      "pillar": "Applied & Everyday Mind",
+      "difficulty": 3
+    },
+    {
+      "id": "psychology:psychometrics",
+      "title": "Psychometrics",
+      "wiki": "Psychometrics",
+      "pillar": "Frontiers & Culture",
+      "difficulty": 4
+    },
+    {
+      "id": "psychology:ai-and-human-judgment",
+      "title": "AI & Human Judgment",
+      "wiki": "Human–computer_interaction",
+      "pillar": "Frontiers & Culture",
+      "difficulty": 4
+    },
+    {
+      "id": "psychology:design-psychology",
+      "title": "Design Psychology",
+      "wiki": "Design_psychology",
+      "pillar": "Applied & Everyday Mind",
+      "difficulty": 3
+    },
+    {
+      "id": "psychology:clinical-neuroscience",
+      "title": "Clinical Neuroscience",
+      "wiki": "Clinical_neuroscience",
+      "pillar": "Frontiers & Culture",
+      "difficulty": 4
+    },
+    {
+      "id": "psychology:trauma-and-resilience",
+      "title": "Trauma & Resilience",
+      "wiki": "Post-traumatic_stress_disorder",
+      "pillar": "Applied & Everyday Mind",
+      "difficulty": 4
+    },
+    {
+      "id": "psychology:developmental-psychopathology",
+      "title": "Developmental Psychopathology",
+      "wiki": "Developmental_psychopathology",
+      "pillar": "Frontiers & Culture",
+      "difficulty": 4
+    },
+    {
+      "id": "psychology:evolutionary-psychology",
+      "title": "Evolutionary Psychology",
+      "wiki": "Evolutionary_psychology",
+      "pillar": "Frontiers & Culture",
+      "difficulty": 4
+    },
+    {
+      "id": "psychology:consciousness-studies",
+      "title": "Consciousness Studies",
+      "wiki": "Consciousness",
+      "pillar": "Frontiers & Culture",
+      "difficulty": 5,
+      "media": {
+        "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Consciousness.jpg?width=960",
+        "caption": "Exploring subjective experience",
+        "alt": "Abstract illustration of awareness"
+      }
+    },
+    {
+      "id": "psychology:research-replication",
+      "title": "Research Replication",
+      "wiki": "Replication_(statistics)",
+      "pillar": "Frontiers & Culture",
+      "difficulty": 4
+    },
+    {
+      "id": "psychology:perception-in-design",
+      "title": "Perception in Design",
+      "wiki": "Visual_perception",
+      "pillar": "Applied & Everyday Mind",
+      "difficulty": 2
+    },
+    {
+      "id": "psychology:memory-and-education",
+      "title": "Memory & Education",
+      "wiki": "Spaced_repetition",
+      "pillar": "Applied & Everyday Mind",
+      "difficulty": 3
+    },
+    {
+      "id": "psychology:social-networks",
+      "title": "Social Networks",
+      "wiki": "Social_network",
+      "pillar": "Frontiers & Culture",
+      "difficulty": 4,
+      "media": {
+        "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Social_network.svg?width=960",
+        "caption": "A network of connected people",
+        "alt": "Diagram of a social network"
+      }
+    },
+    {
+      "id": "psychology:negotiation-of-identity",
+      "title": "Identity Negotiation",
+      "wiki": "Identity_(social_sciences)",
+      "pillar": "Frontiers & Culture",
+      "difficulty": 3
+    },
+    {
+      "id": "psychology:behavioral-finance",
+      "title": "Behavioral Finance",
+      "wiki": "Behavioral_finance",
+      "pillar": "Cross-Disciplinary Bridges",
+      "difficulty": 4
+    }
+  ]
+}

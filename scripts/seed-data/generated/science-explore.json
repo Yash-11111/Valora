@@ -1,0 +1,1176 @@
+{
+  "stream": "science",
+  "mode": "explore",
+  "title": "Science · Explore",
+  "description": "A web linking physics, biology and Earth systems to medicine, technology, policy and culture.",
+  "entryNodeId": "science:complex-systems",
+  "pillars": [
+    "Cross-Disciplinary Bridges",
+    "Applied Science & Society",
+    "Frontiers of Inquiry"
+  ],
+  "nodes": [
+    {
+      "id": "science:complex-systems",
+      "title": "Complex Systems",
+      "pillar": "Cross-Disciplinary Bridges",
+      "difficulty": 4,
+      "summary": "A complex system is a system composed of many components that interact with one another. This definition, though, would describe any system.",
+      "intro": "For a system to be complex, most definitions require that the result of interactions are likely to be non-linear or asymmetrical—where small changes can lead to very large system change or large changes lead to little or no change in the system. Examples of complex systems are Earth's global climate, organisms, the human brain, infrastructure such as a power grid, transportation or communication systems, complex software and electronic systems, social and economic organizations (like cities), an ecosystem, a living cell, and, ultimately, for some authors, the entire universe.",
+      "principles": [
+        "Types of systems: Complex systems can be: Complex adaptive systems which have the capacity to change.",
+        "Adaptation: Complex adaptive systems are special cases of complex systems that are adaptive in that they have the capacity to change and learn from experience.",
+        "Decomposability: A system is decomposable if the parts of the system are independent from each other, for example the model of a perfect gas considers the relations among molecules negligible."
+      ],
+      "terms": [
+        [
+          "Complex",
+          "Complex commonly refers to: Complexity, the behaviour of a system whose components interact in multiple ways so possible interactions are difficult to describe Complex system."
+        ],
+        [
+          "Complex Systems",
+          "Complex Systems is a quarterly peer-reviewed open access scientific journal covering subjects ranging across a number of scientific and engineering fields, including computational biology, computer science, mathematics, and physics."
+        ],
+        [
+          "Climate",
+          "Climate is the long-term weather pattern in a region, typically averaged over 30 years."
+        ],
+        [
+          "Organism",
+          "An organism is any living thing that functions as an individual."
+        ]
+      ],
+      "example": "The traditional approach to dealing with complexity is to reduce or constrain it. Typically, this involves compartmentalization: dividing a large system into separate parts. Organizations, for instance, divide their work into departments that each deal with separate issues.",
+      "wiki": "Complex_system",
+      "media": {
+        "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Complex_network.png?width=960",
+        "caption": "A complex network of interactions",
+        "alt": "Diagram of a complex network"
+      },
+      "why": "Sits beside Information Theory and Chaos Theory in the Cross-Disciplinary Bridges web of ideas."
+    },
+    {
+      "id": "science:chaos-theory",
+      "title": "Chaos Theory",
+      "pillar": "Cross-Disciplinary Bridges",
+      "difficulty": 4,
+      "summary": "Chaos theory is a branch of mathematics and an interdisciplinary area of scientific study. It focuses on underlying patterns and deterministic laws of dynamical systems that are highly sensitive to initial conditions.",
+      "intro": "These were once thought to have completely random states of disorder and irregularities. The theory states that within the apparent randomness of chaotic complex systems, there are underlying patterns, interconnection, constant feedback loops, repetition, self-similarity, fractals and self-organization. The butterfly effect, an underlying principle of chaos, describes how a small change in one state of a deterministic nonlinear system can result in large differences in a later state (meaning there is sensitive dependence on initial conditions). A metaphor for this behavior is that a butterfly flapping its wings in Brazil can cause or prevent a tornado in Texas.",
+      "principles": [
+        "Chaos theory concerns deterministic systems which are predictable for some amount of time and then appear to become random.",
+        "Chaotic dynamics: In common usage, \"chaos\" means \"a state of disorder\".",
+        "Sensitivity to initial conditions: Sensitivity to initial conditions means that each point in a chaotic system is arbitrarily closely approximated by other points that have significantly different future paths or trajectories."
+      ],
+      "terms": [
+        [
+          "Interdisciplinarity",
+          "Interdisciplinarity, also known as interdisciplinary studies, is the combination of multiple academic disciplines into one activity (e.g., a research project)."
+        ],
+        [
+          "Dynamical system",
+          "In mathematics, a dynamical system is a system in which a function describes the time dependence of a point in an ambient space, such as in a parametric curve."
+        ],
+        [
+          "Initial condition",
+          "In mathematics and particularly in dynamical systems, an initial condition is the initial value of a differential equation, difference equation, or other \"time\"-dependent equation which evolves in time."
+        ],
+        [
+          "Randomness",
+          "Randomness is the apparent or actual lack of definite patterns or predictability in information."
+        ]
+      ],
+      "example": "Although chaos theory was born from observing weather patterns, it has become applicable to a variety of other situations.",
+      "wiki": "Chaos_theory",
+      "why": "Sits beside Mathematical Modeling and Network Science in the Cross-Disciplinary Bridges web of ideas."
+    },
+    {
+      "id": "science:network-science",
+      "title": "Network Science",
+      "pillar": "Cross-Disciplinary Bridges",
+      "difficulty": 4,
+      "summary": "Network science is an academic field which studies complex networks such as telecommunication networks, computer networks, biological networks, cognitive and semantic networks, and social networks, considering distinct elements or actors represented by nodes (or vertices) and the connections…",
+      "intro": "The field draws on theories and methods including graph theory from mathematics, statistical mechanics from physics, data mining and information visualization from computer science, inferential modeling from statistics, and social structure from sociology. The United States National Research Council defines network science as \"the study of network representations of physical, biological, and social phenomena leading to predictive models of these phenomena.\"",
+      "principles": [
+        "Deterministic network: The definition of deterministic network is defined compared with the definition of probabilistic network.",
+        "Probabilistic network: In probabilistic networks, values behind each edge represent the likelihood of the existence of each edge.",
+        "Network properties: Often, networks have certain attributes that can be calculated to analyze the properties & characteristics of the network."
+      ],
+      "terms": [
+        [
+          "Network",
+          "Network, networking and networked may refer to:"
+        ],
+        [
+          "Science",
+          "Science is the peer-reviewed academic journal of the American Association for the Advancement of Science (AAAS) and one of the world's top academic journals."
+        ],
+        [
+          "Complex network",
+          "In the context of network theory, a complex network is a graph with non-trivial topological features—features that do not occur in simple networks such as lattices or random graphs but often occur in networks representing real systems."
+        ],
+        [
+          "Telecommunications network",
+          "A telecommunications network is a group of nodes interconnected by telecommunications links that are used to exchange messages between the nodes."
+        ]
+      ],
+      "example": "In weighted deterministic networks, the edge value represents the weight of each edge, for example, the strength level.",
+      "wiki": "Network_science",
+      "why": "Sits beside Information Theory and Chaos Theory in the Cross-Disciplinary Bridges web of ideas."
+    },
+    {
+      "id": "science:information-theory",
+      "title": "Information Theory",
+      "pillar": "Cross-Disciplinary Bridges",
+      "difficulty": 4,
+      "summary": "Information theory is the mathematical study of the quantification, storage, and communication of a particular type of mathematically defined information.",
+      "intro": "The field was established and formalized by Claude Shannon in the 1940s, though early contributions were made in the 1920s through the works of Harry Nyquist and Ralph Hartley. Information theory was initially formed in the context of telecommunication but soon found a wide range of other applications. It is now at the intersection of mathematics, statistics and computer science, and has applications in diverse fields ranging from electrical engineering and physics to neurobiology. As a simple example of the concept, if one flips a fair coin and does not yet know the outcome (heads or tails), then one lacks a certain amount of information.",
+      "principles": [
+        "Information theory, as conceived by Claude Shannon, studies the processing and utilization of information within a probabilistic context.",
+        "Historical background: The landmark event establishing the discipline of information theory and bringing it to immediate worldwide attention was the publication of Claude Shannon's classic paper \"A Mathematical Theory of Communication\" in…",
+        "Quantities of information: Information theory is based on probability theory and statistics, where quantified information is usually described in terms of bits."
+      ],
+      "terms": [
+        [
+          "E",
+          "The number e is a mathematical constant that is the base of the natural logarithm and exponential function."
+        ],
+        [
+          "Quantification",
+          "In mathematics and empirical science, quantification (or quantitation) is the act of counting and measuring that maps human sense observations and experiences into quantities."
+        ],
+        [
+          "Communication",
+          "Communication is commonly defined as the transmission of information."
+        ],
+        [
+          "Art",
+          "Art is a diverse range of human activity centered around works, crafted as an expression of creativity or imagination, which are expected to provide an audience with a worthwhile experience—generally, an experience of emotion, thinking."
+        ]
+      ],
+      "example": "Information theoretic concepts apply to cryptography and cryptanalysis. Turing's information unit, the ban, was used in the Ultra project, breaking the German Enigma machine code and hastening the end of World War II in Europe.",
+      "wiki": "Information_theory",
+      "media": {
+        "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Binary_tree.svg?width=960",
+        "caption": "A branching information structure",
+        "alt": "Diagram of binary choices"
+      },
+      "why": "Sits beside Complex Systems and Quantum Computing in the Cross-Disciplinary Bridges web of ideas."
+    },
+    {
+      "id": "science:science-and-technology-studies",
+      "title": "Science & Technology Studies",
+      "pillar": "Applied Science & Society",
+      "difficulty": 4,
+      "summary": "Science and technology studies (STS) or science, technology, and society is an interdisciplinary field by sociologists, historians, philosophers, anthropologists, and others that examines the creation, development, consequences, and outcomes of science, including medical science, and technology in…",
+      "intro": "Science and technology studies (STS) or science, technology, and society is an interdisciplinary field by sociologists, historians, philosophers, anthropologists, and others that examines the creation, development, consequences, and outcomes of science, including medical science, and technology in their historical, cultural, and social contexts.",
+      "principles": [
+        "Important key points: History of technology, that examines technology in its social and historical context.",
+        "The \"turn to technology\" (and beyond): A decisive moment in the development of STS was the mid-1980s addition of technology studies to the range of interests reflected in science.",
+        "Social construction(s): Social constructions are human-created ideas, objects, or events created by a series of choices and interactions."
+      ],
+      "terms": [
+        [
+          "Interdisciplinarity",
+          "Interdisciplinarity, also known as interdisciplinary studies, is the combination of multiple academic disciplines into one activity (e.g., a research project)."
+        ],
+        [
+          "Medicine",
+          "Medicine is the science and practice of caring for patients, managing the diagnosis, prognosis, prevention, treatment and palliation of their injury or disease, while promoting their health."
+        ]
+      ],
+      "example": "Ford Pinto – Ford Motor Company sold and produced the Pinto during the 1970s. A flaw in the automobile design of the rear gas tank caused a fiery explosion upon impact. The exploding fuel tank killed and injured hundreds of people.",
+      "wiki": "Science_and_technology_studies",
+      "why": "Sits beside Science Policy and Information Theory in the Applied Science & Society web of ideas."
+    },
+    {
+      "id": "science:science-policy",
+      "title": "Science Policy",
+      "pillar": "Applied Science & Society",
+      "difficulty": 3,
+      "summary": "Science policy refers to the use of scientific evidence, expertise, and knowledge to improve policymaking.",
+      "intro": "Facilitating dialogue between researchers and decision-makers ensure the effective utilisation of research in policymaking. According to the European Commission, \"By integrating science into policymaking, governments can create policies that are more effective, evidence-based, and aligned with the needs of society.\" Other aspects of science policy can include the allocation of resources for the conduct of science towards the goal of best serving the public interest.",
+      "principles": [
+        "Utilitarian versus monumental policy: Utilitarian policies prioritize scientific projects that significantly reduce suffering for larger numbers of people.",
+        "Scholastic conservation: This policy approach prioritizes efficiently teaching all available science to those who can use it, rather than investing in new science.",
+        "By country: Most developed countries usually have a specific national body overseeing national science (including technology and innovation) policy."
+      ],
+      "terms": [
+        [
+          "Policy",
+          "Policy is a deliberate system of guidelines to guide decisions and achieve rational outcomes."
+        ],
+        [
+          "Environmental policy",
+          "Environmental policy is the pledge by governments or organizations to adopt laws, regulations, and other mechanisms concerning environmental issues."
+        ],
+        [
+          "European Commission",
+          "The European Commission (EC) is the executive cabinet of the European Union."
+        ],
+        [
+          "Funding of science",
+          "Research funding is a term that generally encompasses any funding for scientific research in the areas of natural science, technology, and social science."
+        ]
+      ],
+      "example": "The programs that are funded are often divided into four basic categories: basic research, applied research, development, and facilities and equipment. Translational research is a newer concept that seeks to bridge the gap between basic science and practical applications.",
+      "wiki": "Science_policy",
+      "why": "Sits beside Citizen Science and Science & Technology Studies in the Applied Science & Society web of ideas."
+    },
+    {
+      "id": "science:citizen-science",
+      "title": "Citizen Science",
+      "pillar": "Applied Science & Society",
+      "difficulty": 2,
+      "summary": "Citizen science is research conducted with the participation of the general public, amateur or nonprofessional researchers, or participants from the fields of science, social science, and many other disciplines.",
+      "intro": "The exact definition of \"citizen science\" varies, with different individuals and organizations having their own specific interpretations of its scope. Citizen science is employed in a wide range of areas of study, including ecology, biology, conservation, health and medical research, astronomy, media and communications, and information science. The applications and functions of citizen science in research projects are multifaceted. Citizen science can be used as a methodology in which public volunteers help in data collection and classification, thereby improving the scientific community's capacity.",
+      "principles": [
+        "The term \"citizen science\" has multiple origins, as well as differing concepts.",
+        "Alternative definitions: Other definitions for citizen science have also been proposed.",
+        "Typologies of citizen science: Citizen science initiatives are commonly categorized according to the level of involvement of the citizen scientists."
+      ],
+      "terms": [
+        [
+          "R",
+          "R is a programming language for statistical computing and data visualization."
+        ],
+        [
+          "Amateur",
+          "An amateur (from French 'one who loves') is generally considered a person who pursues an avocation independent from their source of income."
+        ],
+        [
+          "Social science",
+          "Social science (or the social sciences) is one of the branches of science, devoted to the study of societies and the relationships among members within those societies."
+        ],
+        [
+          "Ecology",
+          "Ecology (from Ancient Greek οἶκος (oîkos) 'house' and -λογία (-logía) 'study of') is the natural science which studies the interactions between organisms and their environments."
+        ]
+      ],
+      "example": "Garden birdwatches such as the Irish Garden Bird Survey by BirdWatch Ireland and the Big Garden Birdwatch by the Royal Society for the Protection of Birds invite members of the public to record the wild birds that they see in their garden. The species are then tracked over time.",
+      "wiki": "Citizen_science",
+      "why": "Sits beside Science Communication and History of Scientific Instruments in the Applied Science & Society web of ideas."
+    },
+    {
+      "id": "science:history-of-scientific-instruments",
+      "title": "History of Scientific Instruments",
+      "pillar": "Cross-Disciplinary Bridges",
+      "difficulty": 3,
+      "summary": "A scientific instrument is a device or tool used for scientific purposes, including the study of both natural phenomena and theoretical research.",
+      "intro": "A scientific instrument is a device or tool used for scientific purposes, including the study of both natural phenomena and theoretical research.",
+      "principles": [
+        "Scope: Scientific instruments vary greatly in size, shape, purpose, complication and complexity.",
+        "The digital era: Instruments are increasingly based upon integration with computers to improve and simplify control; enhance and extend instrumental functions, conditions, and parameter adjustments; and streamline data sampling.",
+        "List of scientific instruments designers: Jones, William Kipp, Petrus Jacobus Le Bon, Gustave Roelofs, Arjen Schöner, Johannes Von Reichenbach, Georg Friedrich"
+      ],
+      "terms": [
+        [
+          "Science",
+          "Science is the systematic discipline that builds and organises knowledge in the form of testable explanations about nature and society."
+        ],
+        [
+          "A. Reyrolle & Company",
+          "A. Reyrolle & Company was a British engineering firm based in Hebburn, Tyne and Wear in the North East of England."
+        ],
+        [
+          "ADInstruments",
+          "ADInstruments is an international company that produces data acquisition and analysis systems for the life sciences industry."
+        ],
+        [
+          "Acceleration",
+          "In physics, acceleration is a measure of how fast and in what direction an object's speed and direction of motion are changing."
+        ]
+      ],
+      "example": "Advanced instruments can be connected as a local area network (LAN) directly or via middleware and can be further integrated as part of an information management application such as a laboratory information management system (LIMS).",
+      "wiki": "Scientific_instrument",
+      "why": "Sits beside Mathematical Modeling and Citizen Science in the Cross-Disciplinary Bridges web of ideas."
+    },
+    {
+      "id": "science:mathematical-modeling",
+      "title": "Mathematical Modeling",
+      "pillar": "Cross-Disciplinary Bridges",
+      "difficulty": 4,
+      "summary": "A mathematical model is an abstract description of a concrete system using mathematical concepts and language. The process of developing a mathematical model is termed mathematical modeling.",
+      "intro": "Mathematical models are used in many fields, including applied mathematics, natural sciences, social sciences and engineering. In particular, the field of operations research studies the use of mathematical modelling and related tools to solve problems in business or military operations. A model may help to characterize a system by studying the effects of different components, which may be used to make predictions about behavior or solve specific problems.",
+      "principles": [
+        "Principles: Mathematical models can take many forms, including dynamical systems, statistical models, differential equations, or game theoretic models.",
+        "Linear vs. nonlinear: If all the operators in a mathematical model exhibit linearity, the resulting mathematical model is defined as linear.",
+        "Static vs. dynamic: A dynamic model accounts for time-dependent changes in the state of the system, while a static model calculates the system in equilibrium, and thus is time-invariant."
+      ],
+      "terms": [
+        [
+          "Mathematics",
+          "Mathematics is a field of knowledge concerned with abstract concepts such as numbers, geometric shapes, sets, functions, and probabilities."
+        ],
+        [
+          "Model",
+          "A model is an informative representation of an object, person, or system."
+        ],
+        [
+          "Applied mathematics",
+          "Applied mathematics is the application of mathematical methods by different fields such as physics, engineering, medicine, biology, finance, business, computer science, social science, and industry."
+        ],
+        [
+          "Natural science",
+          "Natural science or empirical science is a branch of science concerned with the description, understanding, and prediction of natural phenomena, based on empirical evidence from observation and experimentation."
+        ]
+      ],
+      "example": "Often when engineers analyze a system to be controlled or optimized, they use a mathematical model.",
+      "wiki": "Mathematical_model",
+      "why": "Sits beside Chaos Theory and Measurement in Medicine in the Cross-Disciplinary Bridges web of ideas."
+    },
+    {
+      "id": "science:measurement-in-medicine",
+      "title": "Measurement in Medicine",
+      "pillar": "Applied Science & Society",
+      "difficulty": 3,
+      "summary": "A medical test is a medical procedure performed to detect, diagnose, or monitor diseases, disease processes, susceptibility, or to determine a course of treatment.",
+      "intro": "Medical tests such as, physical and visual exams, diagnostic imaging, genetic testing, chemical and cellular analysis, relating to clinical chemistry and molecular diagnostics, are typically performed in a medical setting.",
+      "principles": [
+        "By purpose: Medical tests can be classified by their purposes, including diagnosis, screening or monitoring.",
+        "Diagnostic: A diagnostic test is a procedure performed to confirm or determine the presence of disease in an individual suspected of having a disease, usually following the report of symptoms, or based on other medical test results.",
+        "Screening: Screening refers to a medical test or series of tests used to detect or predict the presence of disease in at-risk individuals within a defined group such as a population, family, or workforce."
+      ],
+      "terms": [
+        [
+          "Medical procedure",
+          "A medical procedure is a course of action intended to achieve a result in the delivery of healthcare."
+        ],
+        [
+          "Disease",
+          "A disease is a particular abnormal condition that adversely affects the structure or function of all or part of an organism and is not immediately due to any external injury."
+        ],
+        [
+          "Medical imaging",
+          "Medical imaging is the technique and process of imaging the interior of a body for clinical analysis and medical intervention, as well as visual representation of the function of some organs or tissues."
+        ],
+        [
+          "Genetic testing",
+          "Genetic testing, also known as DNA testing, is used to identify changes in DNA sequence or chromosome structure."
+        ]
+      ],
+      "example": "Screening refers to a medical test or series of tests used to detect or predict the presence of disease in at-risk individuals within a defined group such as a population, family, or workforce.",
+      "wiki": "Medical_test",
+      "why": "Sits beside Epidemiology and Mathematical Modeling in the Applied Science & Society web of ideas."
+    },
+    {
+      "id": "science:epidemiology",
+      "title": "Epidemiology",
+      "pillar": "Applied Science & Society",
+      "difficulty": 3,
+      "summary": "Epidemiology is the study of diseases and disorders in a human population. It is a cornerstone of public health, and shapes policy decisions and evidence-based practice by identifying risk factors for disease and targets for preventive healthcare.",
+      "intro": "Epidemiologists help with study design, collection, and statistical analysis of data, amend interpretation and dissemination of results (including peer review and occasional systematic review). Epidemiology has helped develop methodology used in clinical research, public health studies, and, to a lesser extent, basic research in the biological sciences. Major areas of epidemiological study include disease causation, transmission, outbreak investigation, disease surveillance, environmental epidemiology, forensic epidemiology, occupational epidemiology, screening, biomonitoring, and comparisons of treatment effects such as in clinical trials.",
+      "principles": [
+        "Colonialism: The British Empire developed Epidemiological tracking strategies through colonialism.",
+        "Slavery: Western physicians knew of air's central role to human life before the eighteenth century, but they failed to understand how it could become jeopardized in crowded spaces.",
+        "Modern era: In the middle of the 16th century, a doctor from Verona named Girolamo Fracastoro was the first to propose a theory that the very small, unseeable, particles that cause disease were alive."
+      ],
+      "terms": [
+        [
+          "Population",
+          "A human population is the set of people living in a particular geographic area, increasing or decreasing in size over time, but in human biology."
+        ],
+        [
+          "Statistical population",
+          "In statistics, a population is a set of similar items which is of interest for some question or experiment."
+        ],
+        [
+          "Public health",
+          "Public health is \"the science of preventing disease, prolonging life and promoting health through the organized efforts and informed choices of society, organizations, public and private, communities and individuals\"."
+        ],
+        [
+          "Evidence-based practice",
+          "Evidence-based practice (EBP) is the idea that occupational practices ought to be based on scientific evidence."
+        ]
+      ],
+      "example": "Applied epidemiology is the practice of using epidemiological methods to protect or improve the health of a population.",
+      "wiki": "Epidemiology",
+      "media": {
+        "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Epidemiology.jpg?width=960",
+        "caption": "Tracking disease in a population",
+        "alt": "Illustration of disease tracking"
+      },
+      "why": "Sits beside Public Health and Measurement in Medicine in the Applied Science & Society web of ideas."
+    },
+    {
+      "id": "science:public-health",
+      "title": "Public Health",
+      "pillar": "Applied Science & Society",
+      "difficulty": 3,
+      "summary": "Public health is \"the science of preventing disease, prolonging life and promoting health through the organized efforts and informed choices of society, organizations, public and private, communities and individuals\".",
+      "intro": "Analyzing the determinants of health of a population and the threats it faces is the basis for public health. The public can be as small as a handful of people or as large as a village or an entire city; in the case of a pandemic it may encompass several continents. The concept of health takes into account physical, psychological, and social well-being, among other factors. Public health is an interdisciplinary field. For example, epidemiology, biostatistics, social sciences and management of health services are all relevant.",
+      "principles": [
+        "Public health has been defined as \"the science and art of preventing disease\", prolonging life, and improving quality of life through organized efforts and informed choices of society, organizations, communities and individuals.",
+        "Related terms: Public health is related to global health which is the health of populations in the worldwide context.",
+        "Purpose: The purpose of a public health intervention is to prevent and mitigate diseases, injuries, and other health conditions."
+      ],
+      "terms": [
+        [
+          "Health",
+          "Health has a variety of definitions which have been used for different purposes over time and is a multidimensional concept."
+        ],
+        [
+          "Disease",
+          "A disease is a particular abnormal condition that adversely affects the structure or function of all or part of an organism and is not immediately due to any external injury."
+        ],
+        [
+          "Society",
+          "A society is a large social group sharing the same spatial or social territory, typically subject to the same political authority and dominant cultural expectations."
+        ],
+        [
+          "Organization",
+          "An organization or organisation is an entity—such as a company, or corporation or an institution, or an association—comprising one or more people and having a particular purpose."
+        ]
+      ],
+      "example": "As well as seeking to improve population health through the implementation of specific population-level interventions, public health contributes to medical care by identifying and assessing population needs for health care services, including: Assessing current services and…",
+      "wiki": "Public_health",
+      "why": "Sits beside Neuroscience of Decision Making and Epidemiology in the Applied Science & Society web of ideas."
+    },
+    {
+      "id": "science:neuroscience-of-decision",
+      "title": "Neuroscience of Decision Making",
+      "pillar": "Applied Science & Society",
+      "difficulty": 4,
+      "summary": "Neuroeconomics is an interdisciplinary field that seeks to explain human decision-making, the ability to process multiple alternatives and to follow through on a plan of action.",
+      "intro": "It studies how economic behavior can shape our understanding of the brain, and how neuroscientific discoveries can guide models of economics. It combines research from neuroscience, experimental and behavioral economics, with cognitive and social psychology. As research into decision-making behavior becomes increasingly computational, it has also incorporated new approaches from theoretical biology, computer science, and mathematics. Neuroeconomics studies decision-making by using a combination of tools from these fields so as to avoid the shortcomings that arise from a single-perspective approach.",
+      "principles": [
+        "Major research areas: The field of decision-making is largely concerned with the processes by which individuals make a single choice from among many options.",
+        "Decision-making under risk and ambiguity: Most of our decisions are made under some form of uncertainty.",
+        "In 2017 March, Laurence T. Hunt and Benjamin Y. Hayden argued an alternative viewpoint of the mechanistic model to explain how we evaluate options and choose the best course of action."
+      ],
+      "terms": [
+        [
+          "Economics",
+          "Economics is a social science that studies the production, distribution, and consumption of goods and services."
+        ],
+        [
+          "Decision-making",
+          "In psychology, decision-making is regarded as the cognitive process resulting in the selection of a belief or a course of action among several possible alternative options."
+        ],
+        [
+          "Brain",
+          "The brain is an organ that serves as the center of the nervous system in all vertebrate and most invertebrate animals."
+        ],
+        [
+          "Neuroscience",
+          "Neuroscience is the scientific study of the nervous system (the brain, spinal cord, and peripheral nervous system), its functions, and its disorders."
+        ]
+      ],
+      "example": "Currently, the real-world applications and predictions of neuroeconomics are still unknown or under-developed as the burgeoning field continues to grow.",
+      "wiki": "Neuroeconomics",
+      "why": "Sits beside Behavioral Ecology and Public Health in the Applied Science & Society web of ideas."
+    },
+    {
+      "id": "science:behavioral-ecology",
+      "title": "Behavioral Ecology",
+      "pillar": "Cross-Disciplinary Bridges",
+      "difficulty": 3,
+      "summary": "Behavioral ecology, also spelled behavioural ecology, is the study of the evolutionary basis for animal behavior due to ecological pressures.",
+      "intro": "Behavioral ecology emerged from ethology after Niko Tinbergen outlined four questions to address when studying animal behaviors: what are the proximate causes, ontogeny, survival value, and phylogeny of a behavior? If an organism has a trait that provides a selective advantage (i.e., has adaptive significance) in its environment, then natural selection favors it. Adaptive significance refers to the expression of a trait that affects fitness, measured by an individual's reproductive success. Adaptive traits are those that produce more copies of the individual's genes in future generations. Maladaptive traits are those that leave fewer.",
+      "principles": [
+        "Competing for resources: The value of a social behavior depends in part on the social behavior of an animal's neighbors.",
+        "Evolutionarily stable strategy: In short, evolutionary game theory asserts that only strategies that, when common in the population, cannot be \"invaded\" by any alternative strategy are evolutionarily stable strategies.",
+        "Resource defense: The term economic defendability was first introduced by Jerram Brown in 1964."
+      ],
+      "terms": [
+        [
+          "Ecology",
+          "Ecology (from Ancient Greek οἶκος (oîkos) 'house' and -λογία (-logía) 'study of') is the natural science which studies the interactions between organisms and their environments."
+        ],
+        [
+          "Behaviour",
+          "Behaviour is a double-blind peer-reviewed scientific journal covering all aspects of ethology."
+        ],
+        [
+          "Evolution",
+          "Evolution is the change in the heritable characteristics of biological populations over successive generations."
+        ],
+        [
+          "Ethology",
+          "Ethology is a branch of zoology that studies the behaviour of non-human animals."
+        ]
+      ],
+      "example": "This term, derived from economic game theory, became prominent after John Maynard Smith (1982) recognized the possible application of the concept of a Nash equilibrium to model the evolution of behavioral strategies.",
+      "wiki": "Behavioral_ecology",
+      "why": "Sits beside Biotechnology and Neuroscience of Decision Making in the Cross-Disciplinary Bridges web of ideas."
+    },
+    {
+      "id": "science:biotechnology",
+      "title": "Biotechnology",
+      "pillar": "Applied Science & Society",
+      "difficulty": 3,
+      "summary": "Biotechnology is a multidisciplinary field that involves the integration of natural sciences and engineering sciences to achieve the application of organisms and parts thereof for products and services.",
+      "intro": "The term biotechnology was first used by Károly Ereky in 1919 to refer to the production of products from raw materials with the aid of living organisms. The core principle of biotechnology involves harnessing biological systems and organisms, such as bacteria, yeast, and plants, to perform specific tasks or produce valuable substances. Biotechnology has a significant impact on many areas of society, from medicine to agriculture to environmental science. One of the key techniques used in biotechnology is genetic engineering, which allows scientists to modify the genetic makeup of organisms to achieve desired outcomes.",
+      "principles": [
+        "Medicine: In medicine, modern biotechnology has many applications in areas such as pharmaceutical drug discoveries and production, pharmacogenomics, and genetic testing.",
+        "Agriculture: Genetically modified crops (\"GM crops\", or \"biotech crops\") are plants used in agriculture, the DNA of which has been modified with genetic engineering techniques.",
+        "Industrial: Industrial biotechnology (known mainly in Europe as white biotechnology) is the application of biotechnology for industrial purposes, including industrial fermentation."
+      ],
+      "terms": [
+        [
+          "Ion",
+          "An ion is an atom or molecule with a net electrical charge."
+        ],
+        [
+          "Natural science",
+          "Natural science or empirical science is a branch of science concerned with the description, understanding, and prediction of natural phenomena, based on empirical evidence from observation and experimentation."
+        ],
+        [
+          "Engineering",
+          "Engineering is the practice of systematically applying natural science and mathematics to design and improve systems, devices, or processes that solve problems under constraints."
+        ],
+        [
+          "Organism",
+          "An organism is any living thing that functions as an individual."
+        ]
+      ],
+      "example": "Biotechnology has applications in four major industrial areas, including health care (medical), crop production and agriculture, non-food (industrial) uses of crops and other products (e.g., biodegradable plastics, vegetable oil, biofuels), and environmental uses.",
+      "wiki": "Biotechnology",
+      "why": "Sits beside Synthetic Biology and Genomics in the Applied Science & Society web of ideas."
+    },
+    {
+      "id": "science:genomics",
+      "title": "Genomics",
+      "pillar": "Frontiers of Inquiry",
+      "difficulty": 4,
+      "summary": "Genomics is an interdisciplinary field of molecular biology focusing on the structure, function, evolution, mapping, and editing of genomes.",
+      "intro": "A genome is an organism's complete set of DNA, including all of its genes as well as its hierarchical, three-dimensional structural configuration. In contrast to genetics, which refers to the study of individual genes and their roles in inheritance, genomics aims at the collective characterization and quantification of all of an organism's genes, their interrelations and influence on the organism. Genes may direct the production of proteins with the assistance of enzymes and messenger molecules. In turn, proteins make up body structures such as organs and tissues as well as control chemical reactions and carry signals between cells.",
+      "principles": [
+        "Early sequencing efforts: Following Rosalind Franklin's confirmation of the helical structure of DNA.",
+        "DNA-sequencing technology developed: In addition to his seminal work on the amino acid sequence of insulin.",
+        "Complete genomes: The advent of these technologies resulted in a rapid intensification in the scope and speed of completion of genome sequencing projects."
+      ],
+      "terms": [
+        [
+          "Omics",
+          "Omics is the collective characterization and quantification of entire sets of biological molecules and the investigation of how they translate into the structure, function, and dynamics of an organism or group of organisms."
+        ],
+        [
+          "Molecular biology",
+          "Molecular biology is a branch of biology that seeks to understand the molecular structures and molecular mechanisms that are the basis of biological activity within and between cells."
+        ],
+        [
+          "Evolution",
+          "Evolution is the change in the heritable characteristics of biological populations over successive generations."
+        ],
+        [
+          "Genome",
+          "In the fields of molecular biology and genetics, a genome is all the genetic information of an organism."
+        ]
+      ],
+      "example": "Genomics has provided applications in many fields, including medicine, biotechnology, anthropology and other social sciences.",
+      "wiki": "Genomics",
+      "media": {
+        "url": "https://commons.wikimedia.org/wiki/Special:FilePath/DNA_sequencing.jpg?width=960",
+        "caption": "DNA sequencing technology",
+        "alt": "Laboratory sequencing equipment"
+      },
+      "why": "Sits beside Synthetic Biology and Biotechnology in the Frontiers of Inquiry web of ideas."
+    },
+    {
+      "id": "science:synthetic-biology",
+      "title": "Synthetic Biology",
+      "pillar": "Frontiers of Inquiry",
+      "difficulty": 5,
+      "summary": "Synthetic biology (SynBio) is a multidisciplinary scientific field that applies the principles of engineering to develop new biological parts, devices, and systems or to redesign existing systems found in nature.",
+      "intro": "The field encompasses a broad range of methodologies from various disciplines, such as biochemistry, biotechnology, biomaterials, material science/engineering, genetic engineering, molecular biology, molecular engineering, systems biology, membrane science, biophysics, chemical and biological engineering, electrical and computer engineering, control engineering and evolutionary biology. It includes designing and constructing biological modules, biological systems, and biological machines, or re-designing existing biological systems for useful purposes.",
+      "principles": [
+        "Perspectives: Synthetic biology is a field whose scope is expanding in terms of systems integration, engineered organisms, and practical findings.",
+        "Categories: Bioengineering, synthetic genomics, protocell synthetic biology, unconventional molecular biology, and in silico techniques are the five categories of synthetic biology.",
+        "Bioengineering: The subfield of bioengineering concentrates on creating novel metabolic and regulatory pathways, and is currently the one that likely draws the attention of most researchers and funding."
+      ],
+      "terms": [
+        [
+          "Open Library",
+          "Open Library is an online project intended to create \"one web page for every book ever published\"."
+        ],
+        [
+          "Branches of science",
+          "The branches of science, also referred to as sciences, scientific fields or scientific disciplines, are commonly divided into three major groups that also make up the basic sciences: Formal sciences: the study of formal systems."
+        ],
+        [
+          "Nature",
+          "Nature is a British weekly international scientific journal publishing peer-reviewed research across the natural sciences, including biology, physics, chemistry, the earth sciences, and related interdisciplinary fields."
+        ],
+        [
+          "Biochemistry",
+          "Biochemistry, or biological chemistry (distinct from chemical biology), is the study of chemical processes within and relating to living organisms."
+        ]
+      ],
+      "example": "Synthetic biology initiatives frequently aim to redesign organisms so that they can create a material, such as a drug or fuel, or acquire a new function, such as the ability to sense something in the environment.",
+      "wiki": "Synthetic_biology",
+      "why": "Sits beside Biotechnology and Planetary Science in the Frontiers of Inquiry web of ideas."
+    },
+    {
+      "id": "science:planetary-science",
+      "title": "Planetary Science",
+      "pillar": "Frontiers of Inquiry",
+      "difficulty": 4,
+      "summary": "Planetary science (or more rarely, planetology) is the scientific study of celestial bodies (such as planets (including Earth), moons, asteroids, comets) and planetary systems (in particular those of the Solar System) and the processes of their formation.",
+      "intro": "It studies objects ranging in sizes from micrometeoroids to huge gas giants, with the aim of determining their composition, dynamics, formation, interrelations and history. It is a strongly interdisciplinary field, which originally grew from astronomy and Earth science, and now incorporates many disciplines, including planetary geology, cosmochemistry, atmospheric science, physics, oceanography, hydrology, theoretical planetary science, glaciology, and exoplanetology. Allied disciplines include space physics, when concerned with the effects of the Sun on the bodies of the Solar System, and astrobiology. There are interrelated observational and theoretical branches of planetary science.",
+      "principles": [
+        "Disciplines: Planetary science studies observational and theoretical astronomy, geology, atmospheric science, and an emerging subspecialty in planetary oceans, called planetary oceanography.",
+        "Planetary astronomy: This is both an observational and a theoretical science.",
+        "Planetary geology: In planetary science, the term geology is used in its broadest sense, to mean the study of the surface and interior parts of planets and moons, from their core to their magnetosphere."
+      ],
+      "terms": [
+        [
+          "Planet",
+          "A planet is a large, rounded astronomical body that is generally required to be in orbit around a star, stellar remnant, or brown dwarf, and is not one itself."
+        ],
+        [
+          "Earth",
+          "Earth is the third planet from the Sun and the only astronomical object known to harbor life."
+        ],
+        [
+          "Moon",
+          "The Moon is the only natural satellite of Earth."
+        ],
+        [
+          "Asteroid",
+          "An asteroid is a minor planet that orbits within the inner Solar System or is co-orbital with a planet (Trojan asteroids)."
+        ]
+      ],
+      "example": "Theoretical planetary astronomy is concerned with dynamics: the application of the principles of celestial mechanics to the Solar System and extrasolar planetary systems.",
+      "wiki": "Planetary_science",
+      "why": "Sits beside Ocean Science and Exoplanets in the Frontiers of Inquiry web of ideas."
+    },
+    {
+      "id": "science:astrobiology",
+      "title": "Astrobiology",
+      "pillar": "Frontiers of Inquiry",
+      "difficulty": 4,
+      "summary": "Astrobiology is an interdisciplinary field of scientific study that aims to answer fundamental questions about the origin, distribution and evolution of life in the universe.",
+      "intro": "Its scope includes the origin and evolution of life on Earth, the search for extraterrestrial life, and the future prospects for life in the universe. Astrobiology is founded on the premise that life may exist beyond Earth, and posits that studying how life arose and developed on Earth may inform our search for life elsewhere. Astrobiology is closely related to (but distinct from) exobiology: by definition, exobiology is focused on the study of life beyond Earth, including human spaceflight and the prospects for human exploration of other planets.",
+      "principles": [
+        "Planetary habitability: Astrobiological research makes a number of simplifying assumptions when studying the necessary components for planetary habitability.",
+        "Studying terrestrial extremophiles: Astrobiological research concerning the study of habitable environments in the Solar System and beyond utilises methods within the geosciences.",
+        "Researching Earth's present environments: Research also regards the evolution of life on Earth and the continued long-term survival of that life."
+      ],
+      "terms": [
+        [
+          "Interdisciplinarity",
+          "Interdisciplinarity, also known as interdisciplinary studies, is the combination of multiple academic disciplines into one activity (e.g., a research project)."
+        ],
+        [
+          "Evolution",
+          "Evolution is the change in the heritable characteristics of biological populations over successive generations."
+        ],
+        [
+          "Life",
+          "Life is the capacity in matter, formed of one or more units called cells, for processes such as cell signalling, homeostasis, metabolism, cell growth, adaptation, response to stimuli, and reproduction."
+        ],
+        [
+          "Earth",
+          "Earth is the third planet from the Sun and the only astronomical object known to harbor life."
+        ]
+      ],
+      "example": "Dunér has emphasized philosophy of astrobiology as an ongoing existential exercise in individual and collective self-understanding, whose major task is constructing and debating concepts such as the concept of life.",
+      "wiki": "Astrobiology",
+      "why": "Sits beside Exoplanets and Planetary Science in the Frontiers of Inquiry web of ideas."
+    },
+    {
+      "id": "science:exoplanets",
+      "title": "Exoplanets",
+      "pillar": "Frontiers of Inquiry",
+      "difficulty": 4,
+      "summary": "An exoplanet or extrasolar planet is a planet outside the Solar System. The first confirmed detection of an exoplanet was in 1992 around a pulsar, and the first detection around a main-sequence star was in 1995.",
+      "intro": "A different planet, first detected in 1988, was confirmed in 2003. In 2016, it was recognized that the first possible evidence of an exoplanet had been noted in 1917, a precovery. As of 5 November 2026, there are 6,464 confirmed exoplanets in 4,849 planetary systems, with 1,074 systems having more than one planet. There are many methods of detecting exoplanets. Transit photometry and Doppler spectroscopy have found the most, but these methods suffer from a clear observational bias favoring the detection of large planets close to the star. About 1 in 5 Sun-like stars are estimated to have an \"Earth-sized\" planet in the habitable zone.",
+      "principles": [
+        "IAU: The official definition of the term planet used by the International Astronomical Union (IAU) only covers the Solar System and thus does not apply to exoplanets.",
+        "Alternatives: The IAU's working definition is not always used.",
+        "Confirmation: An exoplanet is confirmed for NASA's Exoplanet Archive either when \"different observation techniques reveal features that can only be explained by a planet\" or by analytical techniques."
+      ],
+      "terms": [
+        [
+          "Planet",
+          "A planet is a large, rounded astronomical body that is generally required to be in orbit around a star, stellar remnant, or brown dwarf, and is not one itself."
+        ],
+        [
+          "Solar System",
+          "The Solar System is the gravitationally bound system of the Sun and the masses that orbit it, most prominently its eight planets, of which Earth is one."
+        ],
+        [
+          "Io",
+          "Io is the innermost and second smallest of the four Galilean moons of Jupiter."
+        ],
+        [
+          "Pulsar",
+          "A pulsar (pulsating star, on the model of quasar) is a highly magnetized rotating neutron star that emits beams of electromagnetic radiation out of its magnetic poles."
+        ]
+      ],
+      "example": "For example, a Sun-like star is about a billion times brighter than the reflected light from any exoplanet orbiting it.",
+      "wiki": "Exoplanet",
+      "media": {
+        "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Exoplanet.jpg?width=960",
+        "caption": "An artists view of an exoplanet",
+        "alt": "Illustration of an exoplanet"
+      },
+      "why": "Sits beside Planetary Science and Dark Matter in the Frontiers of Inquiry web of ideas."
+    },
+    {
+      "id": "science:dark-matter",
+      "title": "Dark Matter",
+      "pillar": "Frontiers of Inquiry",
+      "difficulty": 5,
+      "summary": "In astronomy and cosmology, dark matter is an invisible and hypothetical form of matter that does not interact with electromagnetic radiation, including light.",
+      "intro": "Dark matter is implied by gravitational effects that cannot be explained by general relativity unless more matter is present than can be observed. Such effects occur in the context of formation and evolution of galaxies, gravitational lensing, the observable universe's current structure, mass position in galactic collisions, the motion of galaxies within galaxy clusters, and cosmic microwave background anisotropies. Dark matter is thought to serve as gravitational scaffolding for cosmic structures. After the Big Bang, dark matter clumped into blobs along narrow filaments with superclusters of galaxies forming a cosmic web at scales on which entire galaxies appear like tiny particles.",
+      "principles": [
+        "1884 to 1940: The hypothesis of dark matter has an elaborate history.",
+        "1970s: The hypothesis of dark matter largely took root in the 1970s.",
+        "1980s and 90s: A stream of observations in the 1980–1990s supported the presence of dark matter."
+      ],
+      "terms": [
+        [
+          "Astronomy",
+          "Astronomy is a natural science that studies celestial objects and the phenomena that occur in the cosmos."
+        ],
+        [
+          "Cosmology",
+          "Cosmology (from Ancient Greek κόσμος (cosmos) 'the universe, the world' and -λογία (logia) 'study of') is the study of the nature of the universe, the cosmos."
+        ],
+        [
+          "Matter",
+          "In physical science, matter is anything that has mass and occupies space by having volume."
+        ],
+        [
+          "Electromagnetic radiation",
+          "In physics, electromagnetic radiation or an electromagnetic wave is a self-propagating wave of the electromagnetic field that carries momentum and radiant energy through space."
+        ]
+      ],
+      "example": "In practice, the term \"dark matter\" is often used to mean only the non-baryonic component of dark matter, i.e., excluding \"missing baryons\".",
+      "wiki": "Dark_matter",
+      "media": {
+        "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Dark_matter.jpg?width=960",
+        "caption": "Simulation of dark matter structure",
+        "alt": "Visualization of dark matter distribution"
+      },
+      "why": "Sits beside Quantum Computing and Exoplanets in the Frontiers of Inquiry web of ideas."
+    },
+    {
+      "id": "science:quantum-computing",
+      "title": "Quantum Computing",
+      "pillar": "Frontiers of Inquiry",
+      "difficulty": 5,
+      "summary": "A quantum computer is a computer that represents and processes information using quantum states. Quantum computations exploit phenomena such as superposition, interference, and entanglement.",
+      "intro": "Quantum computers have the potential to complete some calculations exponentially faster than classical computers. For example, a large-scale quantum computer could break widely used encryption schemes and aid physicists in performing physical simulations. However, current hardware implementations of quantum computation are largely experimental and suitable for only certain specialized tasks. The basic unit of information in quantum computing, the qubit (quantum bit), serves a similar function as the bit in ordinary or \"classical\" computing.",
+      "principles": [
+        "Quantum information processing: Computer engineers typically describe a modern computer's operation in terms of classical electrodynamics.",
+        "Unitary operators: The state of this one-qubit quantum memory can be manipulated by applying quantum logic gates, analogous to how classical memory can be manipulated with classical logic gates.",
+        "Quantum parallelism: Quantum parallelism is a heuristic that quantum computers can be thought of as evaluating a function for multiple input values simultaneously."
+      ],
+      "terms": [
+        [
+          "P",
+          "In computational complexity theory, P, also known as PTIME or DTIME(nO(1)), is a fundamental complexity class."
+        ],
+        [
+          "Process",
+          "In computing, a process is the instance of a computer program that is being executed by one or many threads."
+        ],
+        [
+          "Quantum state",
+          "In quantum physics, a quantum state is a mathematical entity that represents a physical system."
+        ],
+        [
+          "Physicist",
+          "A physicist is a scientist who specializes in the field of physics, which encompasses the interactions of matter and energy at all length and time scales in the physical universe."
+        ]
+      ],
+      "example": "In these computers, components, such as semiconductors and random number generators, may rely on quantum behavior; however, because they are not isolated from their environment, any quantum information eventually quickly decoheres.",
+      "wiki": "Quantum_computing",
+      "media": {
+        "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Quantum_computer.jpg?width=960",
+        "caption": "A quantum computing device",
+        "alt": "Quantum computer hardware"
+      },
+      "why": "Sits beside Information Theory and Nanotechnology in the Frontiers of Inquiry web of ideas."
+    },
+    {
+      "id": "science:nanotechnology",
+      "title": "Nanotechnology",
+      "pillar": "Applied Science & Society",
+      "difficulty": 4,
+      "summary": "Nanotechnology is the manipulation of matter with at least one dimension size measuring between 1 to 100 nanometers (nm). At this scale, commonly known as the nanoscale, surface area and quantum mechanical effects become important in describing the properties of matter.",
+      "intro": "This definition of nanotechnology includes all types of research and technologies that deal with these distinctive properties. The plural form “nanotechnologies” is also commonly used, as is the term “nanoscale technologies,” to refer to research and applications whose defining characteristic is their scale. An earlier understanding of nanotechnology referred to the particular technological goal of precisely manipulating atoms and molecules for the fabrication of macroscale products, now referred to as molecular nanotechnology.",
+      "principles": [
+        "Fundamental concepts: Nanotechnology is the science and engineering of functional systems at the molecular scale.",
+        "Several phenomena become more pronounced as system size decreases.",
+        "Modern synthetic chemistry can prepare small molecules of almost any structure."
+      ],
+      "terms": [
+        [
+          "Nanotech",
+          "Nanotechnology is the manipulation of matter on an atomic, molecular, and supramolecular scale."
+        ],
+        [
+          "Nanometre",
+          "The nanometre, or nanometer, is a unit of length in the International System of Units, equal to one billionth or one thousand millionth of a metre and to 1000 picometres."
+        ],
+        [
+          "Surface area",
+          "The surface area (symbol A) of a solid object is a measure of the total area that the surface of the object occupies."
+        ],
+        [
+          "Quantum mechanics",
+          "Quantum mechanics, also known as quantum physics, is the fundamental physical theory that describes the behavior of matter and of light; the behaviors it models typically occur at and below the scale of atoms."
+        ]
+      ],
+      "example": "As of August 21, 2008, the Project on Emerging Nanotechnologies estimated that over 800 manufacturer-identified nanotech products were publicly available, with new ones hitting the market at a pace of 3–4 per week.",
+      "wiki": "Nanotechnology",
+      "why": "Sits beside Materials Science and Quantum Computing in the Applied Science & Society web of ideas."
+    },
+    {
+      "id": "science:materials-science",
+      "title": "Materials Science",
+      "pillar": "Applied Science & Society",
+      "difficulty": 3,
+      "summary": "Materials science is an interdisciplinary field concerned with understanding the relationships between the structure of materials and their properties and using this knowledge to design materials for specific applications.",
+      "intro": "The internal structure of a material—from atomic arrangements to microscopic features—strongly influences its mechanical, electrical, thermal, and optical behavior. In engineering practice, materials science and engineering are often described through the processing–structure–properties–performance paradigm, in which processing determines structure, structure determines properties, and properties ultimately control the performance of a material in service.",
+      "principles": [
+        "A material is defined as a substance (most often a solid, but other condensed phases can be included) that is intended to be used for certain applications.",
+        "Structure: Structure is one of the most important components of the field of materials science.",
+        "Atomic structure: Atomic structure deals with the atoms of the materials, and how they are arranged to give rise to molecules, crystals, etc. Much of the electrical."
+      ],
+      "terms": [
+        [
+          "Material",
+          "A material is a substance or mixture of substances that constitutes an object."
+        ],
+        [
+          "Interdisciplinarity",
+          "Interdisciplinarity, also known as interdisciplinary studies, is the combination of multiple academic disciplines into one activity (e.g., a research project)."
+        ],
+        [
+          "Ion",
+          "An ion is an atom or molecule with a net electrical charge."
+        ],
+        [
+          "Atom",
+          "Atoms are the basic particles of the chemical elements and the fundamental building blocks of matter."
+        ]
+      ],
+      "example": "The microstructure of a material (which can be broadly classified into metallic, polymeric, ceramic and composite) can strongly influence physical properties such as strength, toughness, ductility, hardness, corrosion resistance, high/low temperature behavior, wear resistance, and so on.",
+      "wiki": "Materials_science",
+      "why": "Sits beside Renewable Energy and Nanotechnology in the Applied Science & Society web of ideas."
+    },
+    {
+      "id": "science:renewable-energy",
+      "title": "Renewable Energy",
+      "pillar": "Applied Science & Society",
+      "difficulty": 3,
+      "summary": "Renewable energy (also called green energy) is energy made from renewable natural resources that are replenished on a human timescale. The most widely used renewable energy types are solar energy, wind power, bioenergy/biomass, and hydropower.",
+      "intro": "Bioenergy and geothermal power are also significant in some countries. Renewable energy installations can be large or small and are suited for both urban and rural areas. Renewable energy is often deployed together with further electrification. This has several benefits: electricity can move heat and vehicles efficiently and is clean at the point of consumption. Variable renewable energy sources are those that have a fluctuating nature, such as wind power and solar power. In contrast, controllable renewable energy sources include dammed hydroelectricity, bioenergy, or geothermal power. For an energy to be renewable, it must be an endless source.",
+      "principles": [
+        "Renewable energy is usually understood as energy harnessed from continuously occurring natural phenomena.",
+        "Role in addressing climate change: As part of the global effort to limit climate change, most countries have committed to net zero greenhouse gas emissions.",
+        "Other benefits: Renewable energy is more evenly distributed around the world than fossil fuels, which are concentrated in a limited number of countries."
+      ],
+      "terms": [
+        [
+          "Energy",
+          "Energy (from Ancient Greek ἐνέργεια 'activity') is the quantitative property that is transferred to a body or to a physical system, recognizable in the capacity to do work and in the form of heat and light."
+        ],
+        [
+          "Solar energy",
+          "Solar energy is the radiant energy from the Sun's light and heat, which can be harnessed using a range of technologies such as solar electricity, solar thermal energy and solar architecture."
+        ],
+        [
+          "Wind power",
+          "Wind power is the use of wind energy to generate useful work."
+        ],
+        [
+          "Power",
+          "Power is the amount of energy transferred or converted per unit time."
+        ]
+      ],
+      "example": "Some studies say that a global transition to 100% renewable energy across all sectors – power, heat, transport and industry – is feasible and economically viable. One of the efforts to decarbonize transportation is the increased use of electric vehicles (EVs).",
+      "wiki": "Renewable_energy",
+      "media": {
+        "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Solar_panels.jpg?width=960",
+        "caption": "Solar panels in a field",
+        "alt": "Photograph of a solar farm"
+      },
+      "why": "Sits beside Carbon Cycle and Materials Science in the Applied Science & Society web of ideas."
+    },
+    {
+      "id": "science:carbon-cycle",
+      "title": "Carbon Cycle",
+      "pillar": "Cross-Disciplinary Bridges",
+      "difficulty": 4,
+      "summary": "The carbon cycle is a part of the biogeochemical cycle where carbon is exchanged among the biosphere, pedosphere, geosphere, hydrosphere, and atmosphere of Earth.",
+      "intro": "Other major biogeochemical cycles include the nitrogen cycle and the water cycle. Carbon is the main component of biological compounds as well as a major component of many rocks such as limestone. The carbon cycle comprises a sequence of events that are key to making Earth capable of sustaining life. It describes the movement of carbon as it is recycled and reused throughout the biosphere, as well as long-term processes of carbon sequestration (storage) to and release from carbon sinks. At 422.7 parts per million (ppm), the global average atmospheric carbon dioxide has set a new record high in 2024.",
+      "principles": [
+        "Main compartments: The carbon cycle was first described by Antoine Lavoisier and Joseph Priestley, and popularised by Humphry Davy.",
+        "Atmosphere: Carbon in the Earth's atmosphere exists in two main forms: carbon dioxide and methane.",
+        "Terrestrial biosphere: The terrestrial biosphere includes the organic carbon in all land-living organisms, both alive and dead, as well as carbon stored in soils."
+      ],
+      "terms": [
+        [
+          "Carbon",
+          "Carbon (from Latin carbo 'coal') is a chemical element; it has symbol C and atomic number 6."
+        ],
+        [
+          "Biogeochemistry",
+          "Biogeochemistry is the scientific discipline that involves the study of the chemical, physical, geological, and biological processes and reactions that govern the composition of the natural environment."
+        ],
+        [
+          "Biogeochemical cycle",
+          "A biogeochemical cycle, or more generally a cycle of matter, is the movement and transformation of chemical elements and compounds between living organisms, the atmosphere, and the Earth's crust."
+        ],
+        [
+          "Geochemistry",
+          "Geochemistry is the science that uses the tools and principles of chemistry to explain the mechanisms behind major geological systems such as the Earth's crust and its oceans."
+        ]
+      ],
+      "example": "Since the invention of agriculture, humans have directly and gradually influenced the carbon cycle over century-long timescales by modifying the mixture of vegetation in the terrestrial biosphere.",
+      "wiki": "Carbon_cycle",
+      "why": "Sits beside Ocean Science and Renewable Energy in the Cross-Disciplinary Bridges web of ideas."
+    },
+    {
+      "id": "science:ocean-science",
+      "title": "Ocean Science",
+      "pillar": "Frontiers of Inquiry",
+      "difficulty": 3,
+      "summary": "Oceanography (from Ancient Greek ὠκεανός (ōkeanós) 'ocean' and γραφή (graphḗ) 'writing'), also known as oceanology, sea science, ocean science, and marine science, is the scientific study of the ocean, including its physics, chemistry, biology, and geology.",
+      "intro": "It is an Earth science, which covers a wide range of topics, including ocean currents, waves, and geophysical fluid dynamics; fluxes of various chemical substances and physical properties within the ocean and across its boundaries; ecosystem dynamics; and plate tectonics and seabed geology. Oceanographers draw upon a wide range of disciplines to deepen their understanding of the world's oceans, incorporating insights from astronomy, biology, chemistry, geography, geology, hydrology, meteorology and physics.",
+      "principles": [
+        "Early history: Humans first acquired knowledge of the waves and currents of the seas and oceans in pre-historic times.",
+        "Modern oceanography: Knowledge of the oceans remained confined to the topmost few fathoms of the water and a small amount of the bottom, mainly in shallow areas.",
+        "Branches: The study of oceanography is divided into these five branches:"
+      ],
+      "terms": [
+        [
+          "Ocean",
+          "The ocean is the body of salt water that covers approximately 70.8% of Earth."
+        ],
+        [
+          "PH",
+          "In chemistry, pH is a logarithmic scale used to specify the acidity or basicity of aqueous solutions."
+        ],
+        [
+          "Sea",
+          "A sea is a very large body of salty water."
+        ],
+        [
+          "Science",
+          "Science is the peer-reviewed academic journal of the American Association for the Advancement of Science (AAAS) and one of the world's top academic journals."
+        ]
+      ],
+      "example": "From the 1970s, there has been much emphasis on the application of large scale computers to oceanography to allow numerical predictions of ocean conditions and as a part of overall environmental change prediction.",
+      "wiki": "Oceanography",
+      "why": "Sits beside Planetary Science and Mass Extinctions in the Frontiers of Inquiry web of ideas."
+    },
+    {
+      "id": "science:extinction-events",
+      "title": "Mass Extinctions",
+      "pillar": "Frontiers of Inquiry",
+      "difficulty": 4,
+      "summary": "An extinction event (also known as a mass extinction or biotic crisis) is a widespread and rapid decrease in the biodiversity on Earth. Such an event is identified by a sharp fall in the diversity and abundance of multicellular organisms.",
+      "intro": "It occurs when the rate of extinction increases with respect to the background extinction rate and the rate of speciation. Estimates of the number of major mass extinctions in the last 540 million years range from as few as five to more than twenty. These differences stem from disagreement as to what constitutes a \"major\" extinction event, and the data chosen to measure past diversity.",
+      "principles": [
+        "The \"Big Five\" mass extinction events: In a landmark paper published in 1982, Jack Sepkoski and David M. Raup identified five particular geological intervals with excessive diversity loss.",
+        "The Late Ordovician mass extinction (LOME) was probably a two-pulse event just prior to and at the Ordovician–Silurian transition.",
+        "Late Devonian mass extinction, 372 Ma: The Late Devonian was an epoch with high diversity loss, concentrated into two major extinction events."
+      ],
+      "terms": [
+        [
+          "Extinction",
+          "Extinction is the termination of a species via the death of its last member."
+        ],
+        [
+          "P",
+          "In the AI safety field, P(doom) is the probability of existentially catastrophic outcomes (so-called \"doomsday scenarios\") as a result of artificial intelligence."
+        ],
+        [
+          "Biodiversity",
+          "Biodiversity is the variability of life on Earth."
+        ],
+        [
+          "Earth",
+          "Earth is the third planet from the Sun and the only astronomical object known to harbor life."
+        ]
+      ],
+      "example": "This extinction annihilated coral reefs and numerous tropical benthic (seabed-living) animals such as jawless fish, brachiopods, and trilobites.",
+      "wiki": "Extinction_event",
+      "why": "Sits beside Science Communication and Ocean Science in the Frontiers of Inquiry web of ideas."
+    },
+    {
+      "id": "science:science-communication",
+      "title": "Science Communication",
+      "pillar": "Applied Science & Society",
+      "difficulty": 3,
+      "summary": "Science communication encompasses a wide range of activities that connect science and society.",
+      "intro": "The term \"science communication\" generally refers to settings in which audiences are not experts on the scientific topic being discussed (outreach), though some authors categorize expert-to-expert communication (\"inreach\" such as publication in scientific journals) as a type of science communication. Examples of outreach include science journalism and health communication. Since science has political, moral, and legal implications, science communication can help bridge gaps between different stakeholders in public policy, industry, and civil society with trust-building playing a central role in this process.",
+      "principles": [
+        "Motivations: Writing in 1987, Geoffery Thomas and John Durant advocated various reasons to increase public understanding of science, or scientific literacy.",
+        "Methods: Science popularization figures such as Carl Sagan and Neil deGrasse Tyson are partly responsible for the view of science or a specific science discipline within the general public.",
+        "Evidence based practices: Similar to how evidence-based medicine gained a foothold in medical communication decades ago."
+      ],
+      "terms": [
+        [
+          "Communication",
+          "Communication is commonly defined as the transmission of information."
+        ],
+        [
+          "Society",
+          "A society is a large social group sharing the same spatial or social territory, typically subject to the same political authority and dominant cultural expectations."
+        ],
+        [
+          "Public",
+          "In public relations and communication science, publics are groups of individual people, and the public (a.k.a. the general public) is the totality of such groupings."
+        ],
+        [
+          "Public policy",
+          "Public policy is the set of laws, regulations, guidelines, and other actions that a government implements or proposes to address social issues."
+        ]
+      ],
+      "example": "Science popularization figures such as Carl Sagan and Neil deGrasse Tyson are partly responsible for the view of science or a specific science discipline within the general public.",
+      "wiki": "Science_communication",
+      "why": "Sits beside Citizen Science and Reproducibility Crisis in the Applied Science & Society web of ideas."
+    },
+    {
+      "id": "science:reproducibility-crisis",
+      "title": "Reproducibility Crisis",
+      "pillar": "Applied Science & Society",
+      "difficulty": 4,
+      "summary": "The replication crisis, also known as the reproducibility crisis or replicability crisis, is a widespread phenomenon in which published scientific results cannot be reproduced.",
+      "intro": "Because the reproducibility of empirical results is the cornerstone of the scientific method, such failures undermine the credibility of theories and challenge substantial parts of scientific knowledge. Psychology and medicine have been focal points for replication efforts, with researchers systematically reexamining classic studies to verify their reliability and, when failures emerge, to identify the underlying causes. Data strongly indicates that other natural and social sciences are also affected. The phrase \"replication crisis\" was coined in the early 2010s as part of a growing awareness of the problem.",
+      "principles": [
+        "Replication: Replication has been called \"the cornerstone of science\".",
+        "Statistics: Certain terms commonly used in discussions of the replication crisis have technically precise meanings, which are presented here.",
+        "In psychology: Several factors have combined to put psychology at the center of the conversation."
+      ],
+      "terms": [
+        [
+          "Replication",
+          "In engineering, science, and statistics, replication is the process of repeating a study or experiment under the same or similar conditions."
+        ],
+        [
+          "Reproducibility",
+          "Reproducibility, closely related to replicability and repeatability, is a major principle underpinning the scientific method."
+        ],
+        [
+          "Scientific method",
+          "The scientific method is an empirical method for acquiring knowledge through careful observation, rigorous skepticism, hypothesis testing, and experimental validation."
+        ],
+        [
+          "Medicine",
+          "Medicine is the science and practice of caring for patients, managing the diagnosis, prognosis, prevention, treatment and palliation of their injury or disease, while promoting their health."
+        ]
+      ],
+      "example": "Some areas of psychology once considered solid, such as social priming and ego depletion, have come under increased scrutiny due to failed replications.",
+      "wiki": "Replication_crisis",
+      "why": "Sits beside Science of Science and Quantum Biology in the Applied Science & Society web of ideas."
+    },
+    {
+      "id": "science:quantum-biology",
+      "title": "Quantum Biology",
+      "pillar": "Frontiers of Inquiry",
+      "difficulty": 5,
+      "summary": "Quantum biology is the study of applications of quantum mechanics and theoretical chemistry to aspects of biology that cannot be accurately described by the classical laws of physics.",
+      "intro": "An understanding of fundamental quantum interactions is important because they determine the properties of the next level of organization in biological systems. Many biological processes involve the conversion of energy into forms that are usable for chemical transformations, and are quantum mechanical in nature. Such processes involve chemical reactions, light absorption, formation of excited electronic states, transfer of excitation energy, and the transfer of electrons and protons (hydrogen ions) in chemical processes, such as photosynthesis, visual perception, olfaction, and cellular respiration.",
+      "principles": [
+        "Enzyme catalysis: Enzymes have been postulated to use quantum tunneling to transfer electrons in electron transport chains.",
+        "Ferritin: Ferritin is an iron storage protein that is found in plants and animals.",
+        "Olfaction: Olfaction, the sense of smell, can be broken down into two parts; the reception and detection of a chemical, and how that detection is sent to and processed by the brain."
+      ],
+      "terms": [
+        [
+          "Quantum mechanics",
+          "Quantum mechanics, also known as quantum physics, is the fundamental physical theory that describes the behavior of matter and of light; the behaviors it models typically occur at and below the scale of atoms."
+        ],
+        [
+          "Theoretical chemistry",
+          "Theoretical chemistry is the branch of chemistry which develops theoretical generalizations that are part of the theoretical arsenal of modern chemistry: for example, the concepts of chemical bonding, chemical reaction, valence."
+        ],
+        [
+          "PH",
+          "In chemistry, pH is a logarithmic scale used to specify the acidity or basicity of aqueous solutions."
+        ],
+        [
+          "Organ",
+          "In a multicellular organism, an organ is a collection of tissues joined in a structural unit to serve a common function."
+        ]
+      ],
+      "example": "In order to quantify how quantum tunneling is used in many enzymatic activities, many biophysicists utilize the observation of hydrogen ions.",
+      "wiki": "Quantum_biology",
+      "why": "Sits beside Science of Science and Reproducibility Crisis in the Frontiers of Inquiry web of ideas."
+    },
+    {
+      "id": "science:science-of-science",
+      "title": "Science of Science",
+      "pillar": "Cross-Disciplinary Bridges",
+      "difficulty": 4,
+      "summary": "Metascience, also known as science of science, is the systematic study of science itself.",
+      "intro": "Emerging at the intersection of the philosophy of science, the sociology of science, scientometrics, and research methodology, it draws on empirical and quantitative approaches to evaluate how science is conducted, communicated, and assessed. The field has gained prominence in the context of the replication crisis and broader debates around open science, research integrity, and evidence-based policy. Its scope encompasses all fields of research and has been described as offering \"a bird's eye view of science\".",
+      "principles": [
+        "Fields and topics of meta-research: Metascience can be categorized into five major areas of interest: Methods, Reporting, Reproducibility, Evaluation, and Incentives.",
+        "Methods: Metascience seeks to identify poor research practices, including biases in research, poor study design, abuse of statistics, and to find methods to reduce these practices.",
+        "Scientific data science: Scientific data science is the use of data science to analyse research papers."
+      ],
+      "terms": [
+        [
+          "Meta",
+          "Meta (from Ancient Greek μετά (metá) 'after, beyond') is an adjective meaning 'more comprehensive' or 'transcending'."
+        ],
+        [
+          "Science",
+          "Science is the peer-reviewed academic journal of the American Association for the Advancement of Science (AAAS) and one of the world's top academic journals."
+        ],
+        [
+          "Research design",
+          "Research design refers to the overall strategy utilized to answer research questions."
+        ],
+        [
+          "Peer review",
+          "Peer review is the evaluation of work by one or more people with similar competencies as the producers of the work (peers)."
+        ]
+      ],
+      "example": "Science derives its value as a global public good from two attributes: researchers must make knowledge claims and supporting evidence openly available for scrutiny, and they must communicate results promptly and effectively.",
+      "wiki": "Metascience",
+      "why": "Sits beside Reproducibility Crisis and Complex Systems in the Cross-Disciplinary Bridges web of ideas."
+    }
+  ],
+  "extraEdges": [
+    [
+      "science:synthetic-biology",
+      "science:biotechnology",
+      "related_to"
+    ],
+    [
+      "science:reproducibility-crisis",
+      "science:science-of-science",
+      "related_to"
+    ],
+    [
+      "science:planetary-science",
+      "science:ocean-science",
+      "related_to"
+    ],
+    [
+      "science:planetary-science",
+      "science:exoplanets",
+      "related_to"
+    ],
+    [
+      "science:chaos-theory",
+      "science:mathematical-modeling",
+      "related_to"
+    ],
+    [
+      "science:complex-systems",
+      "science:information-theory",
+      "related_to"
+    ],
+    [
+      "science:science-communication",
+      "science:citizen-science",
+      "related_to"
+    ],
+    [
+      "science:information-theory",
+      "science:quantum-computing",
+      "related_to"
+    ]
+  ]
+}

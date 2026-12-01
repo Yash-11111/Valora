@@ -1,0 +1,343 @@
+{
+  "stream": "technology",
+  "mode": "deep-dive",
+  "title": "Technology · Deep Dive",
+  "description": "A path from binary logic and architecture through software systems to machine learning foundations.",
+  "entry": "technology:boolean-algebra",
+  "pillars": [
+    "Digital Logic & Computer Architecture",
+    "Programming Paradigms & Data Structures",
+    "Algorithms & Computational Complexity",
+    "Operating Systems, Databases & Distributed Systems",
+    "Computer Networks & Cryptography",
+    "Human-Computer Interaction & Software Engineering",
+    "Artificial Intelligence & Machine Learning Foundations"
+  ],
+  "topics": [
+    {
+      "id": "technology:boolean-algebra",
+      "title": "Boolean Algebra",
+      "wiki": "Boolean_algebra",
+      "pillar": "Digital Logic & Computer Architecture",
+      "difficulty": 1
+    },
+    {
+      "id": "technology:logic-gates",
+      "title": "Logic Gates",
+      "wiki": "Logic_gate",
+      "pillar": "Digital Logic & Computer Architecture",
+      "difficulty": 1,
+      "media": {
+        "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Logic_gate.svg?width=960",
+        "caption": "Common logic gate symbols",
+        "alt": "Diagram of logic gate symbols"
+      }
+    },
+    {
+      "id": "technology:combinational-sequential-circuits",
+      "title": "Combinational & Sequential Circuits",
+      "wiki": "Digital_circuit",
+      "pillar": "Digital Logic & Computer Architecture",
+      "difficulty": 2
+    },
+    {
+      "id": "technology:computer-architecture",
+      "title": "Computer Architecture",
+      "wiki": "Computer_architecture",
+      "pillar": "Digital Logic & Computer Architecture",
+      "difficulty": 3,
+      "media": {
+        "url": "https://commons.wikimedia.org/wiki/Special:FilePath/CPU.jpg?width=960",
+        "caption": "A central processing unit",
+        "alt": "Photograph of a CPU"
+      }
+    },
+    {
+      "id": "technology:memory-hierarchy",
+      "title": "Memory Hierarchy",
+      "wiki": "Memory_hierarchy",
+      "pillar": "Digital Logic & Computer Architecture",
+      "difficulty": 3
+    },
+    {
+      "id": "technology:instruction-set-architecture",
+      "title": "Instruction Set Architecture",
+      "wiki": "Instruction_set",
+      "pillar": "Digital Logic & Computer Architecture",
+      "difficulty": 4
+    },
+    {
+      "id": "technology:programming-paradigms",
+      "title": "Programming Paradigms",
+      "wiki": "Programming_paradigm",
+      "pillar": "Programming Paradigms & Data Structures",
+      "difficulty": 2
+    },
+    {
+      "id": "technology:variables-and-types",
+      "title": "Variables & Types",
+      "wiki": "Data_type",
+      "pillar": "Programming Paradigms & Data Structures",
+      "difficulty": 1
+    },
+    {
+      "id": "technology:control-flow-and-functions",
+      "title": "Control Flow & Functions",
+      "wiki": "Control_flow",
+      "pillar": "Programming Paradigms & Data Structures",
+      "difficulty": 2
+    },
+    {
+      "id": "technology:arrays-and-lists",
+      "title": "Arrays & Lists",
+      "wiki": "Array_data_structure",
+      "pillar": "Programming Paradigms & Data Structures",
+      "difficulty": 2
+    },
+    {
+      "id": "technology:trees-and-graphs",
+      "title": "Trees & Graphs",
+      "wiki": "Tree_(data_structure)",
+      "pillar": "Programming Paradigms & Data Structures",
+      "difficulty": 3,
+      "media": {
+        "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Binary_tree.svg?width=960",
+        "caption": "A binary tree structure",
+        "alt": "Diagram of a binary tree"
+      }
+    },
+    {
+      "id": "technology:hash-tables",
+      "title": "Hash Tables",
+      "wiki": "Hash_table",
+      "pillar": "Programming Paradigms & Data Structures",
+      "difficulty": 3
+    },
+    {
+      "id": "technology:algorithm-analysis",
+      "title": "Algorithm Analysis",
+      "wiki": "Analysis_of_algorithms",
+      "pillar": "Algorithms & Computational Complexity",
+      "difficulty": 3
+    },
+    {
+      "id": "technology:sorting-and-searching",
+      "title": "Sorting & Searching",
+      "wiki": "Sorting_algorithm",
+      "pillar": "Algorithms & Computational Complexity",
+      "difficulty": 2
+    },
+    {
+      "id": "technology:graph-algorithms",
+      "title": "Graph Algorithms",
+      "wiki": "Graph_algorithm",
+      "pillar": "Algorithms & Computational Complexity",
+      "difficulty": 4
+    },
+    {
+      "id": "technology:dynamic-programming",
+      "title": "Dynamic Programming",
+      "wiki": "Dynamic_programming",
+      "pillar": "Algorithms & Computational Complexity",
+      "difficulty": 4
+    },
+    {
+      "id": "technology:greedy-algorithms",
+      "title": "Greedy Algorithms",
+      "wiki": "Greedy_algorithm",
+      "pillar": "Algorithms & Computational Complexity",
+      "difficulty": 3
+    },
+    {
+      "id": "technology:complexity-classes",
+      "title": "Complexity Classes",
+      "wiki": "Computational_complexity",
+      "pillar": "Algorithms & Computational Complexity",
+      "difficulty": 5
+    },
+    {
+      "id": "technology:operating-systems",
+      "title": "Operating Systems",
+      "wiki": "Operating_system",
+      "pillar": "Operating Systems, Databases & Distributed Systems",
+      "difficulty": 3,
+      "media": {
+        "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Operating_system.jpg?width=960",
+        "caption": "An operating system desktop",
+        "alt": "Screenshot of an operating system"
+      }
+    },
+    {
+      "id": "technology:processes-and-threads",
+      "title": "Processes & Threads",
+      "wiki": "Process_(computing)",
+      "pillar": "Operating Systems, Databases & Distributed Systems",
+      "difficulty": 3
+    },
+    {
+      "id": "technology:scheduling-and-concurrency",
+      "title": "Scheduling & Concurrency",
+      "wiki": "Scheduling_(computing)",
+      "pillar": "Operating Systems, Databases & Distributed Systems",
+      "difficulty": 4
+    },
+    {
+      "id": "technology:file-systems",
+      "title": "File Systems",
+      "wiki": "File_system",
+      "pillar": "Operating Systems, Databases & Distributed Systems",
+      "difficulty": 3
+    },
+    {
+      "id": "technology:relational-databases",
+      "title": "Relational Databases",
+      "wiki": "Relational_database",
+      "pillar": "Operating Systems, Databases & Distributed Systems",
+      "difficulty": 3,
+      "media": {
+        "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Database_schema.png?width=960",
+        "caption": "Tables in a relational schema",
+        "alt": "Diagram of database tables"
+      }
+    },
+    {
+      "id": "technology:database-indexes",
+      "title": "Database Indexes",
+      "wiki": "Database_index",
+      "pillar": "Operating Systems, Databases & Distributed Systems",
+      "difficulty": 4
+    },
+    {
+      "id": "technology:distributed-systems",
+      "title": "Distributed Systems",
+      "wiki": "Distributed_computing",
+      "pillar": "Operating Systems, Databases & Distributed Systems",
+      "difficulty": 5
+    },
+    {
+      "id": "technology:network-fundamentals",
+      "title": "Network Fundamentals",
+      "wiki": "Computer_network",
+      "pillar": "Computer Networks & Cryptography",
+      "difficulty": 2
+    },
+    {
+      "id": "technology:tcp-ip-model",
+      "title": "TCP/IP Model",
+      "wiki": "Internet_protocol_suite",
+      "pillar": "Computer Networks & Cryptography",
+      "difficulty": 3,
+      "media": {
+        "url": "https://commons.wikimedia.org/wiki/Special:FilePath/TCP_IP_model.png?width=960",
+        "caption": "Layers of the TCP/IP model",
+        "alt": "Diagram of TCP/IP layers"
+      }
+    },
+    {
+      "id": "technology:routing-and-switching",
+      "title": "Routing & Switching",
+      "wiki": "Routing",
+      "pillar": "Computer Networks & Cryptography",
+      "difficulty": 4
+    },
+    {
+      "id": "technology:cryptography-basics",
+      "title": "Cryptography Basics",
+      "wiki": "Cryptography",
+      "pillar": "Computer Networks & Cryptography",
+      "difficulty": 3
+    },
+    {
+      "id": "technology:symmetric-and-asymmetric-encryption",
+      "title": "Symmetric & Asymmetric Encryption",
+      "wiki": "Public-key_cryptography",
+      "pillar": "Computer Networks & Cryptography",
+      "difficulty": 4,
+      "media": {
+        "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Encryption.jpg?width=960",
+        "caption": "Encrypted data representation",
+        "alt": "Illustration of encryption"
+      }
+    },
+    {
+      "id": "technology:security-protocols",
+      "title": "Security Protocols",
+      "wiki": "Transport_Layer_Security",
+      "pillar": "Computer Networks & Cryptography",
+      "difficulty": 4
+    },
+    {
+      "id": "technology:human-computer-interaction",
+      "title": "Human-Computer Interaction",
+      "wiki": "User_experience",
+      "pillar": "Human-Computer Interaction & Software Engineering",
+      "difficulty": 3
+    },
+    {
+      "id": "technology:usability-and-accessibility",
+      "title": "Usability & Accessibility",
+      "wiki": "Accessibility",
+      "pillar": "Human-Computer Interaction & Software Engineering",
+      "difficulty": 3
+    },
+    {
+      "id": "technology:software-development-lifecycle",
+      "title": "Software Development Lifecycle",
+      "wiki": "Software_development_process",
+      "pillar": "Human-Computer Interaction & Software Engineering",
+      "difficulty": 2
+    },
+    {
+      "id": "technology:testing-and-quality",
+      "title": "Testing & Quality",
+      "wiki": "Software_testing",
+      "pillar": "Human-Computer Interaction & Software Engineering",
+      "difficulty": 3
+    },
+    {
+      "id": "technology:version-control-and-collaboration",
+      "title": "Version Control & Collaboration",
+      "wiki": "Version_control",
+      "pillar": "Human-Computer Interaction & Software Engineering",
+      "difficulty": 2,
+      "media": {
+        "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Git_branching.svg?width=960",
+        "caption": "Branches in a version history",
+        "alt": "Diagram of branching workflow"
+      }
+    },
+    {
+      "id": "technology:machine-learning-basics",
+      "title": "Machine Learning Basics",
+      "wiki": "Machine_learning",
+      "pillar": "Artificial Intelligence & Machine Learning Foundations",
+      "difficulty": 3
+    },
+    {
+      "id": "technology:supervised-learning",
+      "title": "Supervised Learning",
+      "wiki": "Supervised_learning",
+      "pillar": "Artificial Intelligence & Machine Learning Foundations",
+      "difficulty": 4
+    },
+    {
+      "id": "technology:neural-networks",
+      "title": "Neural Networks",
+      "wiki": "Artificial_neural_network",
+      "pillar": "Artificial Intelligence & Machine Learning Foundations",
+      "difficulty": 5,
+      "media": {
+        "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Neural_network.svg?width=960",
+        "caption": "A layered neural network",
+        "alt": "Diagram of a neural network"
+      }
+    },
+    {
+      "id": "technology:model-evaluation",
+      "title": "Model Evaluation",
+      "wiki": "Model_selection",
+      "pillar": "Artificial Intelligence & Machine Learning Foundations",
+      "difficulty": 4
+    }
+  ]
+}

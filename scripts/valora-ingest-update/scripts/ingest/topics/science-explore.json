@@ -1,0 +1,278 @@
+{
+  "stream": "science",
+  "mode": "explore",
+  "title": "Science · Explore",
+  "description": "A web linking physics, biology and Earth systems to medicine, technology, policy and culture.",
+  "entry": "science:complex-systems",
+  "pillars": [
+    "Cross-Disciplinary Bridges",
+    "Applied Science & Society",
+    "Frontiers of Inquiry"
+  ],
+  "topics": [
+    {
+      "id": "science:complex-systems",
+      "title": "Complex Systems",
+      "wiki": "Complex_system",
+      "pillar": "Cross-Disciplinary Bridges",
+      "difficulty": 4,
+      "media": {
+        "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Complex_network.png?width=960",
+        "caption": "A complex network of interactions",
+        "alt": "Diagram of a complex network"
+      }
+    },
+    {
+      "id": "science:chaos-theory",
+      "title": "Chaos Theory",
+      "wiki": "Chaos_theory",
+      "pillar": "Cross-Disciplinary Bridges",
+      "difficulty": 4
+    },
+    {
+      "id": "science:network-science",
+      "title": "Network Science",
+      "wiki": "Network_science",
+      "pillar": "Cross-Disciplinary Bridges",
+      "difficulty": 4
+    },
+    {
+      "id": "science:information-theory",
+      "title": "Information Theory",
+      "wiki": "Information_theory",
+      "pillar": "Cross-Disciplinary Bridges",
+      "difficulty": 4,
+      "media": {
+        "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Binary_tree.svg?width=960",
+        "caption": "A branching information structure",
+        "alt": "Diagram of binary choices"
+      }
+    },
+    {
+      "id": "science:science-and-technology-studies",
+      "title": "Science & Technology Studies",
+      "wiki": "Science_and_technology_studies",
+      "pillar": "Applied Science & Society",
+      "difficulty": 4
+    },
+    {
+      "id": "science:science-policy",
+      "title": "Science Policy",
+      "wiki": "Science_policy",
+      "pillar": "Applied Science & Society",
+      "difficulty": 3
+    },
+    {
+      "id": "science:citizen-science",
+      "title": "Citizen Science",
+      "wiki": "Citizen_science",
+      "pillar": "Applied Science & Society",
+      "difficulty": 2
+    },
+    {
+      "id": "science:history-of-scientific-instruments",
+      "title": "History of Scientific Instruments",
+      "wiki": "Scientific_instrument",
+      "pillar": "Cross-Disciplinary Bridges",
+      "difficulty": 3
+    },
+    {
+      "id": "science:mathematical-modeling",
+      "title": "Mathematical Modeling",
+      "wiki": "Mathematical_model",
+      "pillar": "Cross-Disciplinary Bridges",
+      "difficulty": 4
+    },
+    {
+      "id": "science:measurement-in-medicine",
+      "title": "Measurement in Medicine",
+      "wiki": "Medical_test",
+      "pillar": "Applied Science & Society",
+      "difficulty": 3
+    },
+    {
+      "id": "science:epidemiology",
+      "title": "Epidemiology",
+      "wiki": "Epidemiology",
+      "pillar": "Applied Science & Society",
+      "difficulty": 3,
+      "media": {
+        "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Epidemiology.jpg?width=960",
+        "caption": "Tracking disease in a population",
+        "alt": "Illustration of disease tracking"
+      }
+    },
+    {
+      "id": "science:public-health",
+      "title": "Public Health",
+      "wiki": "Public_health",
+      "pillar": "Applied Science & Society",
+      "difficulty": 3
+    },
+    {
+      "id": "science:neuroscience-of-decision",
+      "title": "Neuroscience of Decision Making",
+      "wiki": "Decision_neuroscience",
+      "pillar": "Applied Science & Society",
+      "difficulty": 4
+    },
+    {
+      "id": "science:behavioral-ecology",
+      "title": "Behavioral Ecology",
+      "wiki": "Behavioral_ecology",
+      "pillar": "Cross-Disciplinary Bridges",
+      "difficulty": 3
+    },
+    {
+      "id": "science:biotechnology",
+      "title": "Biotechnology",
+      "wiki": "Biotechnology",
+      "pillar": "Applied Science & Society",
+      "difficulty": 3
+    },
+    {
+      "id": "science:genomics",
+      "title": "Genomics",
+      "wiki": "Genomics",
+      "pillar": "Frontiers of Inquiry",
+      "difficulty": 4,
+      "media": {
+        "url": "https://commons.wikimedia.org/wiki/Special:FilePath/DNA_sequencing.jpg?width=960",
+        "caption": "DNA sequencing technology",
+        "alt": "Laboratory sequencing equipment"
+      }
+    },
+    {
+      "id": "science:synthetic-biology",
+      "title": "Synthetic Biology",
+      "wiki": "Synthetic_biology",
+      "pillar": "Frontiers of Inquiry",
+      "difficulty": 5
+    },
+    {
+      "id": "science:planetary-science",
+      "title": "Planetary Science",
+      "wiki": "Planetary_science",
+      "pillar": "Frontiers of Inquiry",
+      "difficulty": 4
+    },
+    {
+      "id": "science:astrobiology",
+      "title": "Astrobiology",
+      "wiki": "Astrobiology",
+      "pillar": "Frontiers of Inquiry",
+      "difficulty": 4
+    },
+    {
+      "id": "science:exoplanets",
+      "title": "Exoplanets",
+      "wiki": "Exoplanet",
+      "pillar": "Frontiers of Inquiry",
+      "difficulty": 4,
+      "media": {
+        "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Exoplanet.jpg?width=960",
+        "caption": "An artists view of an exoplanet",
+        "alt": "Illustration of an exoplanet"
+      }
+    },
+    {
+      "id": "science:dark-matter",
+      "title": "Dark Matter",
+      "wiki": "Dark_matter",
+      "pillar": "Frontiers of Inquiry",
+      "difficulty": 5,
+      "media": {
+        "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Dark_matter.jpg?width=960",
+        "caption": "Simulation of dark matter structure",
+        "alt": "Visualization of dark matter distribution"
+      }
+    },
+    {
+      "id": "science:quantum-computing",
+      "title": "Quantum Computing",
+      "wiki": "Quantum_computing",
+      "pillar": "Frontiers of Inquiry",
+      "difficulty": 5,
+      "media": {
+        "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Quantum_computer.jpg?width=960",
+        "caption": "A quantum computing device",
+        "alt": "Quantum computer hardware"
+      }
+    },
+    {
+      "id": "science:nanotechnology",
+      "title": "Nanotechnology",
+      "wiki": "Nanotechnology",
+      "pillar": "Applied Science & Society",
+      "difficulty": 4
+    },
+    {
+      "id": "science:materials-science",
+      "title": "Materials Science",
+      "wiki": "Materials_science",
+      "pillar": "Applied Science & Society",
+      "difficulty": 3
+    },
+    {
+      "id": "science:renewable-energy",
+      "title": "Renewable Energy",
+      "wiki": "Renewable_energy",
+      "pillar": "Applied Science & Society",
+      "difficulty": 3,
+      "media": {
+        "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Solar_panels.jpg?width=960",
+        "caption": "Solar panels in a field",
+        "alt": "Photograph of a solar farm"
+      }
+    },
+    {
+      "id": "science:carbon-cycle",
+      "title": "Carbon Cycle",
+      "wiki": "Carbon_cycle",
+      "pillar": "Cross-Disciplinary Bridges",
+      "difficulty": 4
+    },
+    {
+      "id": "science:ocean-science",
+      "title": "Ocean Science",
+      "wiki": "Oceanography",
+      "pillar": "Frontiers of Inquiry",
+      "difficulty": 3
+    },
+    {
+      "id": "science:extinction-events",
+      "title": "Mass Extinctions",
+      "wiki": "Mass_extinction",
+      "pillar": "Frontiers of Inquiry",
+      "difficulty": 4
+    },
+    {
+      "id": "science:science-communication",
+      "title": "Science Communication",
+      "wiki": "Science_communication",
+      "pillar": "Applied Science & Society",
+      "difficulty": 3
+    },
+    {
+      "id": "science:reproducibility-crisis",
+      "title": "Reproducibility Crisis",
+      "wiki": "Reproducibility_crisis",
+      "pillar": "Applied Science & Society",
+      "difficulty": 4
+    },
+    {
+      "id": "science:quantum-biology",
+      "title": "Quantum Biology",
+      "wiki": "Quantum_biology",
+      "pillar": "Frontiers of Inquiry",
+      "difficulty": 5
+    },
+    {
+      "id": "science:science-of-science",
+      "title": "Science of Science",
+      "wiki": "Science_of_science",
+      "pillar": "Cross-Disciplinary Bridges",
+      "difficulty": 4
+    }
+  ]
+}

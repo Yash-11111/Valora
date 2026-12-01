@@ -1,0 +1,1542 @@
+{
+  "stream": "science",
+  "mode": "deep-dive",
+  "title": "Science · Deep Dive",
+  "description": "From measurement and motion through molecules, cells and planets to the origin of the universe.",
+  "entryNodeId": "science:scientific-method",
+  "pillars": [
+    "Scientific Method & Measurement",
+    "Classical Mechanics & Thermodynamics",
+    "Electromagnetism, Relativity & Quantum Foundations",
+    "Atomic Structure, Bonding & Chemical Reactions",
+    "Cellular Biology, Genetics & Evolution",
+    "Earth Systems, Ecology & Climate",
+    "Astrophysics & Cosmology"
+  ],
+  "nodes": [
+    {
+      "id": "science:scientific-method",
+      "title": "Scientific Method",
+      "pillar": "Scientific Method & Measurement",
+      "difficulty": 1,
+      "sequenceOrder": 1,
+      "summary": "The scientific method is an empirical method for acquiring knowledge through careful observation, rigorous skepticism, hypothesis testing, and experimental validation.",
+      "intro": "Developed from ancient and medieval practices, it acknowledges that cognitive assumptions can distort the interpretation of the observation. The scientific method has characterized science since at least the 17th century. Scientific inquiry includes creating a testable hypothesis through inductive reasoning, testing it through experiments and statistical analysis, and adjusting or discarding the hypothesis based on the results. Although procedures vary across fields, the underlying process is often similar.",
+      "principles": [
+        "The scientific method is the process by which science is carried out.",
+        "Factors of scientific inquiry: There are different ways of outlining the basic method used for scientific inquiry.",
+        "Characterizations: The basic elements of the scientific method are illustrated by the following example from the discovery of the structure of DNA."
+      ],
+      "terms": [
+        [
+          "Knowledge",
+          "Knowledge is an awareness of facts (descriptive knowledge), a familiarity with individuals and situations (knowledge by acquaintance), or a practical skill (procedural knowledge)."
+        ],
+        [
+          "Observation",
+          "Observation in the natural sciences refers to the active acquisition of information from a primary source."
+        ],
+        [
+          "Skepticism",
+          "Skepticism (US) or scepticism (UK) is a questioning attitude or doubt toward knowledge claims that are seen as mere belief or dogma."
+        ],
+        [
+          "Hypothesis",
+          "A hypothesis (pl.: hypotheses) is a proposed explanation for a phenomenon."
+        ]
+      ],
+      "example": "The term scientific method came into popular use in the twentieth century; Dewey's 1910 book, How We Think, inspired popular guidelines. It appeared in dictionaries and science textbooks, although there was little consensus on its meaning.",
+      "wiki": "Scientific_method",
+      "media": {
+        "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Scientific_method.svg?width=960",
+        "caption": "The iterative scientific method",
+        "alt": "Diagram of the scientific method"
+      },
+      "why": "The starting point of the Scientific Method & Measurement path; leads into Measurement & Units."
+    },
+    {
+      "id": "science:measurement-and-units",
+      "title": "Measurement & Units",
+      "pillar": "Scientific Method & Measurement",
+      "difficulty": 1,
+      "sequenceOrder": 2,
+      "summary": "Measurement is the quantification of attributes of an object or event, which can be used to compare with other objects or events. In other words, measurement is a process of determining how large or small a physical quantity is as compared to a basic reference quantity of the same kind.",
+      "intro": "The scope and application of measurement are dependent on the context and discipline. In natural sciences and engineering, measurements do not apply to nominal properties of objects or events, which is consistent with the guidelines of the International Vocabulary of Metrology (VIM) published by the International Bureau of Weights and Measures (BIPM). However, in other fields such as statistics as well as the social and behavioural sciences, measurements can have multiple levels, which would include nominal, ordinal, interval and ratio scales. Measurement is a cornerstone of trade, science, technology and quantitative research in many disciplines.",
+      "principles": [
+        "Methodology: The measurement of a property may be categorised by the following criteria: type, magnitude, unit, and uncertainty.",
+        "Standardisation of measurement units: Measurements most commonly use the International System of Units (SI) as a comparison framework.",
+        "Standards: With the exception of a few fundamental quantum constants, units of measurement are derived from historical agreements."
+      ],
+      "terms": [
+        [
+          "Quantification",
+          "In mathematics and empirical science, quantification (or quantitation) is the act of counting and measuring that maps human sense observations and experiences into quantities."
+        ],
+        [
+          "Physical quantity",
+          "A physical quantity (or simply quantity) is a property of a material or system that can be quantified by measurement."
+        ],
+        [
+          "Natural science",
+          "Natural science or empirical science is a branch of science concerned with the description, understanding, and prediction of natural phenomena, based on empirical evidence from observation and experimentation."
+        ],
+        [
+          "Joint Committee for Guides in Metrology",
+          "The Joint Committee for Guides in Metrology is an organization in Sèvres that prepared the Guide to the Expression of Uncertainty in Measurement and the International Vocabulary of Metrology."
+        ]
+      ],
+      "example": "These various systems of measurement have at times been called foot-pound-second systems after the Imperial units for length, weight and time even though the tons, hundredweights, gallons, and nautical miles, for example, have different values in the U.S. and imperial systems.",
+      "wiki": "Measurement",
+      "why": "Builds on Scientific Method and leads into Observation & Experimentation."
+    },
+    {
+      "id": "science:observation-and-experimentation",
+      "title": "Observation & Experimentation",
+      "pillar": "Scientific Method & Measurement",
+      "difficulty": 2,
+      "sequenceOrder": 3,
+      "summary": "An experiment is a procedure carried out to support or refute a hypothesis, or determine the efficacy or likelihood of something previously untried.",
+      "intro": "Experiments provide insight into cause-and-effect by demonstrating what outcome occurs when a particular factor is manipulated. Experiments vary greatly in goal and scale but always rely on repeatable procedure and logical analysis of the results. There also exist natural experimental studies. A child may carry out basic experiments to understand how things fall to the ground, while teams of scientists may take years of systematic investigation to advance their understanding of a phenomenon. Experiments and other types of hands-on activities are very important to student learning in the science classroom.",
+      "principles": [
+        "In the scientific method, an experiment is an empirical procedure that arbitrates competing models or hypotheses.",
+        "Types: Experiments might be categorized according to a number of dimensions, depending upon professional norms and standards in different fields of study.",
+        "Controlled experiments: A controlled experiment often compares the results obtained from experimental samples against control samples."
+      ],
+      "terms": [
+        [
+          "Hypothesis",
+          "A hypothesis (pl.: hypotheses) is a proposed explanation for a phenomenon."
+        ],
+        [
+          "Efficacy",
+          "Efficacy is the ability to perform a task to a satisfactory or expected degree."
+        ],
+        [
+          "Analysis",
+          "Analysis (pl.: analyses) is the process of breaking a complex topic or substance into smaller parts in order to gain a better understanding of it."
+        ],
+        [
+          "Natural experiment",
+          "A natural experiment is a study in which individuals are exposed to experimental and control conditions that are determined by nature or by other factors outside the control of the investigators."
+        ]
+      ],
+      "example": "Human experimentation requires special safeguards against outside variables such as the placebo effect.",
+      "wiki": "Experiment",
+      "why": "Builds on Measurement & Units and leads into Error & Uncertainty."
+    },
+    {
+      "id": "science:error-and-uncertainty",
+      "title": "Error & Uncertainty",
+      "pillar": "Scientific Method & Measurement",
+      "difficulty": 3,
+      "sequenceOrder": 4,
+      "summary": "Uncertainty or incertitude refers to situations involving imperfect or unknown information. It applies to predictions of future events, to physical measurements that are already made, or to the unknown, and is particularly relevant for decision-making.",
+      "intro": "Uncertainty arises in partially observable or stochastic or complex or dynamic environments, as well as due to ignorance, indolence, or both. It arises in any number of fields, including insurance, philosophy, physics, statistics, economics, entrepreneurship, finance, medicine, psychology, sociology, engineering, metrology, meteorology, ecology and information science.",
+      "principles": [
+        "Concepts: Although the terms are used in various ways among the general public, many specialists in decision theory, statistics and other quantitative fields have defined uncertainty, risk, and their measurement as:",
+        "Uncertainty: The lack of certainty, a state of limited knowledge where it is impossible to exactly describe one or more of the following: the existing state or goal or set of options.",
+        "Measurement: Uncertainty, only when considered as objective or subjective risk, can be measured through a set of possible states or outcomes where probabilities are assigned to each possible state or outcome – this also includes the…"
+      ],
+      "terms": [
+        [
+          "Certainty",
+          "Certainty (also known as epistemic certainty or objective certainty) is the epistemic property of beliefs which a person has no rational grounds for doubting."
+        ],
+        [
+          "Decision-making",
+          "In psychology, decision-making is regarded as the cognitive process resulting in the selection of a belief or a course of action among several possible alternative options."
+        ],
+        [
+          "Partially observable system",
+          "A partially observable system is one in which the entire state of the system is not fully visible to an external sensor."
+        ],
+        [
+          "Stochastic",
+          "Stochasticity is the property of being well-described by a random probability distribution."
+        ]
+      ],
+      "example": "Uncertainty-as-risk is designed into games, most notably in gambling, where chance is central to play. In scientific modelling, in which the prediction of future events should be understood to have a range of expected values.",
+      "wiki": "Uncertainty",
+      "why": "Builds on Observation & Experimentation and leads into Modeling & Simulation."
+    },
+    {
+      "id": "science:modeling-and-simulation",
+      "title": "Modeling & Simulation",
+      "pillar": "Scientific Method & Measurement",
+      "difficulty": 4,
+      "sequenceOrder": 5,
+      "summary": "Computer simulation is the running of a mathematical model on a computer, the model being designed to represent the behaviour of, or the outcome of, a real-world or physical system.",
+      "intro": "The reliability of some mathematical models can be determined by comparing their results to the real-world outcomes they aim to predict. Computer simulations have become a useful tool for the mathematical modeling of many natural systems in physics (computational physics), astrophysics, climatology, chemistry, biology and manufacturing, as well as human systems in economics, psychology, social science, health care and engineering. Simulation of a system is represented as the running of the system's model. It can be used to explore and gain new insights into new technology and to estimate the performance of systems too complex for analytical solutions.",
+      "principles": [
+        "Simulation versus model: A model consists of the equations used to capture the behavior of a system.",
+        "Data preparation: The external data requirements of simulations and models vary widely.",
+        "Types: Models used for computer simulations can be classified according to several independent pairs of attributes."
+      ],
+      "terms": [
+        [
+          "Simula",
+          "Simula is the name of two simulation programming languages, Simula I and Simula 67, developed in the 1960s at the Norwegian Computing Center in Oslo, by Ole-Johan Dahl and Kristen Nygaard."
+        ],
+        [
+          "Simulation",
+          "A simulation is an imitative representation of a process or system that could exist in the real world."
+        ],
+        [
+          "Mathematical model",
+          "A mathematical model is an abstract description of a concrete system using mathematical concepts and language."
+        ],
+        [
+          "Model",
+          "A model is an informative representation of an object, person, or system."
+        ]
+      ],
+      "example": "For some, the input might be just a few numbers (for example, simulation of a waveform of AC electricity on a wire), while others might require terabytes of information (such as weather and climate models).",
+      "wiki": "Computer_simulation",
+      "why": "Builds on Error & Uncertainty and leads into Motion & Forces."
+    },
+    {
+      "id": "science:motion-and-forces",
+      "title": "Motion & Forces",
+      "pillar": "Classical Mechanics & Thermodynamics",
+      "difficulty": 1,
+      "sequenceOrder": 6,
+      "summary": "In physics, classical mechanics is a theory that describes the effect of forces on the motion of macroscopic objects and bulk matter, without considering quantum effects, and often without incorporating relativistic effects either.",
+      "intro": "It is used in describing the motion of objects such as projectiles and particles, parts of machinery, spacecraft, planets, stars, galaxies, deformable solids, fluids, macromolecules and other objects. The development of classical mechanics involved substantial change in the methods and philosophy of physics. The qualifier classical distinguishes this type of mechanics from new methods developed after the revolutions in physics of the early 20th century which revealed limitations in classical mechanics. Some modern sources include relativistic mechanics in classical mechanics, as representing the subject matter in its most developed and accurate form.",
+      "principles": [
+        "Traditional division: Classical mechanics was traditionally divided into three main branches.",
+        "Forces vs. energy: Another division is based on the choice of mathematical formalism.",
+        "Description of objects and their motion: Classical mechanics models real-world objects as point particles, that is, objects with negligible size."
+      ],
+      "terms": [
+        [
+          "International System of Units",
+          "The International System of Units, internationally known by the abbreviation SI, is the modern form of the metric system and the world's most widely used system of measurement."
+        ],
+        [
+          "Mechanics",
+          "Mechanics (from Ancient Greek μηχανική (mēkhanikḗ) 'of machines') is the area of physics concerned with the relationships between force, matter, and motion among physical objects."
+        ],
+        [
+          "Force",
+          "In physics, a force is an action that can cause an object to change its velocity or its shape, or to resist other forces, or to cause changes of pressure in a fluid."
+        ],
+        [
+          "Motion",
+          "In physics, motion is the change in position of an object or fluid with respect to a reference frame over a given time."
+        ]
+      ],
+      "example": "Alternatively, a division can be made by region of application: Celestial mechanics, relating to stars, planets and other celestial bodies Continuum mechanics, for materials modelled as a continuum, e.g., solids and fluids (i.e., liquids and gases).",
+      "wiki": "Classical_mechanics",
+      "why": "Builds on Modeling & Simulation and leads into Newton’s Laws of Motion."
+    },
+    {
+      "id": "science:newtons-laws",
+      "title": "Newton’s Laws of Motion",
+      "pillar": "Classical Mechanics & Thermodynamics",
+      "difficulty": 2,
+      "sequenceOrder": 7,
+      "summary": "Newton's laws of motion are three physical laws that describe the relationship between the motion of an object and the forces acting on it.",
+      "intro": "At any instant of time, the net force on a body is equal to the body's acceleration multiplied by its mass or, equivalently, the rate at which the body's momentum is changing with time. If two bodies exert forces on each other, these forces have the same magnitude but opposite directions. The three laws of motion were first stated by Isaac Newton in his Philosophiæ Naturalis Principia Mathematica (Mathematical Principles of Natural Philosophy), originally published in 1687. Newton used them to investigate and explain the motion of many physical objects and systems.",
+      "principles": [
+        "Prerequisites: Newton's laws are often stated in terms of point or particle masses, that is, bodies whose volume is negligible.",
+        "First law: Every body continues in its state of rest, or of uniform motion in a straight line, unless it is compelled to change that state by forces impressed upon it.",
+        "Second law: The change of motion of an object is proportional to the force impressed; and is made in the direction of the straight line in which the force is impressed."
+      ],
+      "terms": [
+        [
+          "Newton's law",
+          "Newton's law may refer to: Newton's laws of motion Newton's law of universal gravitation Newton's law of cooling Newton's constitutive law for a Newtonian fluid Newton's Law"
+        ],
+        [
+          "Newton",
+          "Newton is a monotype by the English poet, painter and printmaker William Blake first completed in 1795, but reworked and reprinted in 1805."
+        ],
+        [
+          "Motion",
+          "In physics, motion is the change in position of an object or fluid with respect to a reference frame over a given time."
+        ],
+        [
+          "Scientific law",
+          "Scientific laws or laws of science are statements, based on repeated experiments or observations, that describe or predict a range of natural phenomena."
+        ]
+      ],
+      "example": "The study of the behavior of massive bodies using Newton's laws is known as Newtonian mechanics. Some example problems in Newtonian mechanics are particularly noteworthy for conceptual or historical reasons.",
+      "wiki": "Newton's_laws_of_motion",
+      "media": {
+        "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Newtons_laws.jpg?width=960",
+        "caption": "Newton’s laws illustrated",
+        "alt": "Diagram of Newtons laws"
+      },
+      "why": "Builds on Motion & Forces and leads into Energy & Work."
+    },
+    {
+      "id": "science:energy-and-work",
+      "title": "Energy & Work",
+      "pillar": "Classical Mechanics & Thermodynamics",
+      "difficulty": 2,
+      "sequenceOrder": 8,
+      "summary": "Energy (from Ancient Greek ἐνέργεια (enérgeia) 'activity') is the quantitative property that is transferred to a body or to a physical system, recognizable in the capacity to do work and in the form of heat and light.",
+      "intro": "Energy is a conserved quantity – the law of conservation of energy states that the total energy of an isolated system remains constant, although it can be converted in form. The unit of measurement for energy in the International System of Units (SI) is the joule (J). Forms of energy include the kinetic energy of a moving object, the potential energy stored by an object (for instance due to its position in a field), the elastic energy stored in a solid object, chemical energy associated with chemical reactions, the radiant energy carried by electromagnetic radiation, the internal energy contained within a thermodynamic system, and rest energy associated with an object's rest mass.",
+      "principles": [
+        "Forms: The total energy of a system can be subdivided and classified into potential energy, kinetic energy, or combinations of the two in various ways.",
+        "Units of measure: In dimensional analysis, the base units of energy are given by: Work = Force × Distance = M L2 T−2, with the fundamental dimensions of Mass M, Length L, and time T. In the International System of Units.",
+        "Classical mechanics: In classical mechanics, energy is a conceptually and mathematically useful property, as it is a conserved quantity."
+      ],
+      "terms": [
+        [
+          "Erg",
+          "The erg is a unit of energy equal to 10−7 joules (100 nJ)."
+        ],
+        [
+          "Physical system",
+          "A physical system is a collection of physical objects under study."
+        ],
+        [
+          "Work",
+          "In science, work is the energy transferred to or from an object via the application of force along a displacement."
+        ],
+        [
+          "Heat",
+          "In thermodynamics, heat is defined as energy in transfer between a body and its surroundings, other than through thermodynamic work or through transfer of matter."
+        ]
+      ],
+      "example": "For example, the sum of translational and rotational kinetic and potential energy within a system is referred to as mechanical energy, whereas nuclear energy refers to the combined potentials within an atomic nucleus from either the nuclear force or the weak force, among other examples.",
+      "wiki": "Energy",
+      "why": "Builds on Newton’s Laws of Motion and leads into Momentum & Conservation."
+    },
+    {
+      "id": "science:momentum-and-conservation",
+      "title": "Momentum & Conservation",
+      "pillar": "Classical Mechanics & Thermodynamics",
+      "difficulty": 3,
+      "sequenceOrder": 9,
+      "summary": "In Newtonian mechanics, momentum (pl.: momenta or momentums; more specifically linear momentum or translational momentum) is the product of the mass and velocity of an object.",
+      "intro": "It is a vector quantity, possessing a magnitude and a direction. If m is an object's mass and v is its velocity (also a vector quantity), then the object's momentum p (from Latin pellere \"push, drive\") is: 𝐩=m𝐯. In the International System of Units (SI), the unit of measurement of momentum is the kilogram metre per second (kg⋅m/s), which is dimensionally equivalent to the newton-second. Newton's second law of motion states that the rate of change of a body's momentum is equal to the net force acting on it.",
+      "principles": [
+        "Classical: Momentum is a vector quantity: it has both magnitude and direction.",
+        "Single particle: The momentum of a particle is conventionally represented by the letter p.",
+        "Many particles: The momentum of a system of particles is the vector sum of their momenta."
+      ],
+      "terms": [
+        [
+          "Newton",
+          "The newton (symbol: N) is the unit of force in the International System of Units (SI)."
+        ],
+        [
+          "Newton's laws of motion",
+          "Newton's laws of motion are three physical laws that describe the relationship between the motion of an object and the forces acting on it."
+        ],
+        [
+          "Moment",
+          "A moment is a mathematical expression involving the product of a distance and a physical quantity such as a force or electric charge."
+        ],
+        [
+          "Mass",
+          "Mass is an intrinsic physical quantity of a body which in modern physics is generally defined as the strength of an object's gravitational attraction to other bodies."
+        ]
+      ],
+      "example": "If two particles, each of known momentum, collide and coalesce, the law of conservation of momentum can be used to determine the momentum of the coalesced body.",
+      "wiki": "Momentum",
+      "why": "Builds on Energy & Work and leads into Thermodynamics."
+    },
+    {
+      "id": "science:thermodynamics",
+      "title": "Thermodynamics",
+      "pillar": "Classical Mechanics & Thermodynamics",
+      "difficulty": 3,
+      "sequenceOrder": 10,
+      "summary": "Thermodynamics is a branch of physics that deals with heat, work, and temperature, and their relation to energy, entropy, and the physical properties of matter and radiation.",
+      "intro": "The behavior of these quantities is governed by the four laws of thermodynamics, which convey a quantitative description using measurable macroscopic physical quantities but may be explained in terms of microscopic constituents by statistical mechanics. Thermodynamics applies to various topics in science and engineering, especially physical chemistry, biochemistry, chemical engineering, and mechanical engineering, as well as other complex fields such as meteorology. Historically, thermodynamics developed out of a desire to increase the efficiency of early steam engines, particularly through the work of French physicist Sadi Carnot (1824).",
+      "principles": [
+        "A description of any thermodynamic system employs the four laws of thermodynamics that form an axiomatic basis.",
+        "Branches of thermodynamics: The study of thermodynamic systems has developed into several related branches, each using a different fundamental model as a theoretical or experimental basis.",
+        "Classical thermodynamics: Classical thermodynamics is the description of the states of thermodynamic systems at near-equilibrium, that uses macroscopic, measurable properties."
+      ],
+      "terms": [
+        [
+          "Heat",
+          "In thermodynamics, heat is defined as energy in transfer between a body and its surroundings, other than through thermodynamic work or through transfer of matter."
+        ],
+        [
+          "Work",
+          "Thermodynamic work is one of the principal kinds of process by which a thermodynamic system can interact with and transfer energy to its surroundings."
+        ],
+        [
+          "Temperature",
+          "In classical thermodynamics and kinetic theory, temperature is a macroscopic state variable which reflects the average kinetic energy of the particles in a system."
+        ],
+        [
+          "Energy",
+          "Energy (from Ancient Greek ἐνέργεια 'activity') is the quantitative property that is transferred to a body or to a physical system, recognizable in the capacity to do work and in the form of heat and light."
+        ]
+      ],
+      "example": "It is used to model exchanges of energy, work and heat based on the laws of thermodynamics.",
+      "wiki": "Thermodynamics",
+      "why": "Builds on Momentum & Conservation and leads into Entropy & the Second Law."
+    },
+    {
+      "id": "science:entropy-and-the-second-law",
+      "title": "Entropy & the Second Law",
+      "pillar": "Classical Mechanics & Thermodynamics",
+      "difficulty": 4,
+      "sequenceOrder": 11,
+      "summary": "Entropy is a thermodynamic state variable that quantifies the probabilistic distribution of accessible microstates in a system.",
+      "intro": "It has far-ranging applications in chemistry and physics, in biological systems and their relation to life, in cosmology, economics, and information systems including the transmission of information in telecommunication. Entropy is central to the second law of thermodynamics, which states that the entropy of an isolated system left to spontaneous evolution cannot decrease with time. As a result, isolated systems evolve toward thermodynamic equilibrium, where the entropy is highest.",
+      "principles": [
+        "Definitions and descriptions: The concept of entropy is described by two principal approaches, the macroscopic perspective of classical thermodynamics, and the microscopic description central to statistical mechanics.",
+        "State variables and functions of state: Many thermodynamic properties are defined by physical variables that define a state of thermodynamic equilibrium, which essentially are state variables.",
+        "Reversible process: The entropy change dS of a system can be well-defined as a small portion of heat δQ𝗋𝖾𝗏 transferred from the surroundings to the system during a reversible process divided by the temperature T of the system during…"
+      ],
+      "terms": [
+        [
+          "Entropy as an arrow of time",
+          "Entropy is one of the few quantities in the physical sciences that requires a particular direction for time, sometimes called an arrow of time."
+        ],
+        [
+          "Thermodynamic state",
+          "In thermodynamics, a thermodynamic state of a system is its condition at a specific time; that is, fully identified by values of a suitable set of parameters known as state variables, state parameters or thermodynamic variables."
+        ]
+      ],
+      "example": "Although the concept of entropy was originally a thermodynamic concept, it has been adapted in other fields of study, including information theory, psychodynamics, thermoeconomics/ecological economics, and evolution.",
+      "wiki": "Entropy",
+      "why": "Builds on Thermodynamics and leads into Electric Charge & Fields."
+    },
+    {
+      "id": "science:electric-charge-and-fields",
+      "title": "Electric Charge & Fields",
+      "pillar": "Electromagnetism, Relativity & Quantum Foundations",
+      "difficulty": 2,
+      "sequenceOrder": 12,
+      "summary": "Electrostatics is a branch of physics that studies slow-moving or stationary electric charges on macroscopic objects where quantum effects can be neglected.",
+      "intro": "Under these circumstances, the electric field, electric potential, and the charge density are related without complications from magnetic effects. Since classical antiquity, it has been known that some materials, such as amber, attract lightweight particles after rubbing. The Greek word ḗlektron (ἤλεκτρον), meaning 'amber', was thus the root of the word electricity. Electrostatic phenomena arise from the forces that electric charges exert on each other. Such forces are described by Coulomb's law.",
+      "principles": [
+        "Coulomb's law: Coulomb's law states that: The magnitude of the electrostatic force of attraction or repulsion between two point charges is directly proportional to the product of the magnitudes of charges and inversely proportional to the…",
+        "Electric field: The electric field, 𝐄, in units of newtons per coulomb or volts per meter, is a vector field that can be defined everywhere, except at the location of point charges.",
+        "Gauss's law: Gauss's law states that \"the total electric flux through any closed surface in free space of any shape drawn in an electric field is proportional to the total electric charge enclosed by the surface.\" Many numerical problems…"
+      ],
+      "terms": [
+        [
+          "Electric charge",
+          "Electric charge (symbols: q, Q) is a physical property of matter that causes it to experience a force when placed in an electromagnetic field."
+        ],
+        [
+          "Electric field",
+          "An electric field (sometimes called E-field) is a physical field that surrounds electrically charged particles such as electrons."
+        ],
+        [
+          "Electric potential",
+          "Electric potential, also known as the electrostatic potential or electric field potential, is a field of scalar quantities through space, often denoted with the letter φ or V, that gives, for each point in space."
+        ],
+        [
+          "Charge density",
+          "In electromagnetism, charge density is the amount of electric charge per unit length, surface area, or volume."
+        ]
+      ],
+      "example": "From these equations, we see that the electric potential is constant in any region for which the electric field vanishes (such as occurs inside a conducting object).",
+      "wiki": "Electrostatics",
+      "why": "Builds on Entropy & the Second Law and leads into Magnetism & Electromagnetism."
+    },
+    {
+      "id": "science:magnetism-and-electromagnetism",
+      "title": "Magnetism & Electromagnetism",
+      "pillar": "Electromagnetism, Relativity & Quantum Foundations",
+      "difficulty": 3,
+      "sequenceOrder": 13,
+      "summary": "In physics, electromagnetism is an interaction that occurs between particles with electric charge via electromagnetic fields. The electromagnetic force is one of the four fundamental forces of nature.",
+      "intro": "It is the dominant force in the interactions of atoms and molecules. Electromagnetism describes and relates the three distinct but closely intertwined phenomena of electricity, magnetism, and optics. In the study of electromagnetism these phenomena are described by the 3 sub-disciplines: electrostatics, magnetostatics, and electrodynamics. The electromagnetic force is responsible for many chemical and physical phenomena observed in daily life. The electrostatic attraction between atomic nuclei and their electrons holds atoms together. Electric forces also allow different atoms to combine into molecules.",
+      "principles": [
+        "A fundamental force: The electromagnetic force is the second strongest of the four known fundamental forces and has unlimited range.",
+        "Electromagnetic fields: The phenomena of electromagnetism is described mathematically using electromagnetic fields.",
+        "The force, F. on a charge particle of charge q moving at speed v in an electromagnetic field is given by the Lorentz force: 𝐅=q Here, × is the vector cross product, and all quantities in bold are vectors."
+      ],
+      "terms": [
+        [
+          "International System of Units",
+          "The International System of Units, internationally known by the abbreviation SI, is the modern form of the metric system and the world's most widely used system of measurement."
+        ],
+        [
+          "Electromagnet",
+          "An electromagnet is a type of magnet in which the magnetic field is produced by an electric current."
+        ],
+        [
+          "Magnetism",
+          "Magnetism is the class of physical attributes that occur through a magnetic field, which allows objects to attract or repel each other."
+        ],
+        [
+          "Particle",
+          "In the physical sciences, a particle (or corpuscle in older texts) is a separate part of a larger system."
+        ]
+      ],
+      "example": "The theory of electromagnetism is used to understand and design electric circuits, magnetic circuits, and semiconductor devices.",
+      "wiki": "Electromagnetism",
+      "media": {
+        "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Electromagnetic_waves.png?width=960",
+        "caption": "The electromagnetic spectrum",
+        "alt": "Diagram of electromagnetic waves"
+      },
+      "why": "Builds on Electric Charge & Fields and leads into Electromagnetic Waves."
+    },
+    {
+      "id": "science:electromagnetic-waves",
+      "title": "Electromagnetic Waves",
+      "pillar": "Electromagnetism, Relativity & Quantum Foundations",
+      "difficulty": 3,
+      "sequenceOrder": 14,
+      "summary": "In physics, electromagnetic radiation (EMR) or an electromagnetic wave (EMW) is a self-propagating wave of the electromagnetic field that carries momentum and radiant energy through space.",
+      "intro": "It encompasses a broad spectrum, classified by frequency (inversely proportional to wavelength), ranging from radio waves, microwaves, infrared, visible light, ultraviolet, X-rays, to gamma rays. All forms of EMR travel at the speed of light in a vacuum and exhibit wave–particle duality, behaving both as waves and as discrete particles called photons. Electromagnetic radiation is produced by accelerating charged particles such as from the Sun and other celestial bodies or artificially generated for various applications. Its interaction with matter depends on wavelength, influencing its uses in communication, medicine, industry, and scientific research.",
+      "principles": [
+        "Properties: Electromagnetic radiation is produced by accelerating charged particles and can be naturally emitted, as from the Sun and other celestial bodies, or artificially generated for various applications.",
+        "Wave model: In homogeneous, isotropic media, electromagnetic radiation is a transverse wave, meaning that its oscillations are perpendicular to the direction of energy transfer and travel.",
+        "Maxwell's equations: James Clerk Maxwell derived a wave form of the electric and magnetic equations, thus uncovering the wave-like nature of electric and magnetic fields and their symmetry."
+      ],
+      "terms": [
+        [
+          "International System of Units",
+          "The International System of Units, internationally known by the abbreviation SI, is the modern form of the metric system and the world's most widely used system of measurement."
+        ],
+        [
+          "Radiation",
+          "In physics, radiation is the emission or transmission of energy in the form of waves or particles through space or a material medium."
+        ],
+        [
+          "Wave",
+          "In mathematics and physical science, a wave is a propagating dynamic disturbance (change from equilibrium) of one or more quantities."
+        ],
+        [
+          "Electromagnetic field",
+          "An electromagnetic field is a physical field, varying in space and time, that represents the electric and magnetic influences generated by and acting upon electric charges."
+        ]
+      ],
+      "example": "The heat ray is an application of EMR that makes use of microwave frequencies to create an unpleasant heating effect in the upper layer of the skin.",
+      "wiki": "Electromagnetic_radiation",
+      "why": "Builds on Magnetism & Electromagnetism and leads into Special Relativity."
+    },
+    {
+      "id": "science:special-relativity",
+      "title": "Special Relativity",
+      "pillar": "Electromagnetism, Relativity & Quantum Foundations",
+      "difficulty": 4,
+      "sequenceOrder": 15,
+      "summary": "In physics, the special theory of relativity, or simply special relativity, is a scientific theory of the relationship between space and time.",
+      "intro": "In Albert Einstein's 1905 paper, \"On the Electrodynamics of Moving Bodies\", the theory is presented as being based on just two postulates: The laws of physics are invariant (identical) in all inertial frames of reference (that is, frames of reference with no acceleration). This is known as the principle of relativity. The speed of light in vacuum is the same for all observers, regardless of the motion of light source or observer. This is known as the principle of light constancy, or the principle of light speed invariance. The first postulate was first formulated by Galileo Galilei. In 1916, relativity would be extended to include the effects of gravity in the theory of general relativity.",
+      "principles": [
+        "Relativity is a theory that accurately describes objects moving at speeds far beyond normal experience.",
+        "Basis: The theory of special relativity needs only mathematics at high school level, which is unusual among topics in modern physics.",
+        "Consequences: Special relativity has a wide range of consequences that have been experimentally verified."
+      ],
+      "terms": [
+        [
+          "Formulations of special relativity",
+          "The theory of special relativity was initially developed in 1905 by Albert Einstein."
+        ],
+        [
+          "Time",
+          "Time is the continuous progression of existence that occurs in an apparently irreversible succession from the past, through the present, and into the future."
+        ],
+        [
+          "Albert Einstein",
+          "Albert Einstein (14 March 1879 – 18 April 1955) was a German-born theoretical physicist best known for developing the theory of relativity."
+        ],
+        [
+          "Electromagnetism",
+          "In physics, electromagnetism is an interaction that occurs between particles with electric charge via electromagnetic fields."
+        ]
+      ],
+      "example": "Displacement 4-vector: Otherwise known as the spacetime separation, this is (Δt, Δx, Δy, Δz), or for infinitesimal separations, (dt, dx, dy, dz). dS≡(dt,dx,dy,dz) Velocity 4-vector: This results when the displacement 4-vector is divided by dτ, where dτ is the proper time…",
+      "wiki": "Special_relativity",
+      "why": "Builds on Electromagnetic Waves and leads into General Relativity."
+    },
+    {
+      "id": "science:general-relativity",
+      "title": "General Relativity",
+      "pillar": "Electromagnetism, Relativity & Quantum Foundations",
+      "difficulty": 5,
+      "sequenceOrder": 16,
+      "summary": "General relativity, also known as the general theory of relativity, and as Einstein's theory of gravity, is the geometric theory of gravitation published by Albert Einstein in May 1916 and is the accepted description of the gravitation of macroscopic objects in modern physics.",
+      "intro": "General relativity generalizes special relativity and refines Isaac Newton's law of universal gravitation, providing a unified description of gravity as a geometric property of space and time, or four-dimensional spacetime. In particular, the curvature of spacetime is directly related to the energy, momentum, and stress of whatever is present, including matter and radiation. The relation is specified by the Einstein field equations, a system of second-order partial differential equations.",
+      "principles": [
+        "General relativity can be understood by examining its similarities with and departures from classical physics.",
+        "Geometry of Newtonian gravity: At the base of classical mechanics is the notion that a body's motion can be described as a combination of free motion, and deviations from this free motion.",
+        "Relativistic generalization: As intriguing as geometric Newtonian gravity may be, its basis, classical mechanics, is merely a limiting case of (special) relativistic mechanics."
+      ],
+      "terms": [
+        [
+          "Gravity",
+          "In physics, gravity, also known as gravitation or a gravitational interaction, is a fundamental interaction, which may be described as the force that draws material objects towards each other."
+        ],
+        [
+          "Metric tensor",
+          "In general relativity, the metric tensor (in this context often abbreviated to simply the metric) is the fundamental object of study."
+        ],
+        [
+          "Gravitation",
+          "Gravitation is a textbook on Albert Einstein's general theory of relativity, written by Charles W. Misner, Kip S. Thorne, and John Archibald Wheeler."
+        ],
+        [
+          "Albert Einstein",
+          "Albert Einstein (14 March 1879 – 18 April 1955) was a German-born theoretical physicist best known for developing the theory of relativity."
+        ]
+      ],
+      "example": "The derivation outlined in the previous section contains all the information needed to define general relativity, describe its key properties, and address a question of crucial importance in physics, namely how the theory can be used for model-building.",
+      "wiki": "General_relativity",
+      "why": "Builds on Special Relativity and leads into Quantum Foundations."
+    },
+    {
+      "id": "science:quantum-foundations",
+      "title": "Quantum Foundations",
+      "pillar": "Electromagnetism, Relativity & Quantum Foundations",
+      "difficulty": 5,
+      "sequenceOrder": 17,
+      "summary": "Quantum mechanics, also known as quantum physics, is the fundamental physical theory that describes the behavior of matter and of light; the behaviors it models typically occur at and below the scale of atoms, and have often been described as counterintuitive.",
+      "intro": "Its concepts and methods have been applied across many disciplines, including quantum chemistry, quantum biology, quantum field theory, quantum technology, and quantum information science. Quantum mechanics can describe many systems that classical physics cannot. Classical physics can describe many aspects of nature at an ordinary (macroscopic and (optical) microscopic) scale; however, it is insufficient for describing them at very small submicroscopic (atomic and subatomic) scales. Classical mechanics can be derived from quantum mechanics as an approximation that is valid at ordinary scales.",
+      "principles": [
+        "Overview and fundamental concepts: Quantum mechanics allows the calculation of properties and behaviour of physical systems.",
+        "Mathematical formulation: In the mathematically rigorous formulation of quantum mechanics, the state of a quantum mechanical system is a vector ψ belonging to a complex Hilbert space ℋ.",
+        "Time evolution of a quantum state: The time evolution of a quantum state is described by the Schrödinger equation: iℏ∂∂tψ(t)=Hψ(t)."
+      ],
+      "terms": [
+        [
+          "Matter",
+          "In physical science, matter is anything that has mass and occupies space by having volume."
+        ],
+        [
+          "Light",
+          "Light, visible light, or visible radiation is electromagnetic radiation that can be perceived by the human eye."
+        ],
+        [
+          "Atom",
+          "Atoms are the basic particles of the chemical elements and the fundamental building blocks of matter."
+        ],
+        [
+          "Quantum chemistry",
+          "Quantum chemistry, or molecular quantum mechanics, is a branch of physical chemistry which applies quantum mechanics to chemical systems to predict physical and chemical properties of molecules and materials."
+        ]
+      ],
+      "example": "Quantum mechanics has had enormous success in explaining many of the features of our universe, with regard to small-scale and discrete quantities and interactions which cannot be explained by classical methods.",
+      "wiki": "Quantum_mechanics",
+      "why": "Builds on General Relativity and leads into Atomic Structure."
+    },
+    {
+      "id": "science:atomic-structure",
+      "title": "Atomic Structure",
+      "pillar": "Atomic Structure, Bonding & Chemical Reactions",
+      "difficulty": 2,
+      "sequenceOrder": 18,
+      "summary": "Atoms are the basic particles of the chemical elements and the fundamental building blocks of matter. An atom consists of a nucleus of protons and generally neutrons, surrounded by an electromagnetically bound swarm of electrons.",
+      "intro": "The chemical elements are distinguished from each other by the number of protons that are in their atoms. For example, any atom that contains 11 protons is sodium, and any atom that contains 29 protons is copper. Atoms with the same number of protons but a different number of neutrons are called isotopes of the same element. Atoms are extremely small, typically around 100 picometers across. A human hair is about a million carbon atoms wide. Atoms are smaller than the shortest wavelength of visible light, which means humans cannot see atoms with conventional microscopes. They are so small that accurately predicting their behavior using classical physics is not possible due to quantum effects.",
+      "principles": [
+        "Philosophy: The basic idea that matter is made up of tiny indivisible particles is an idea that appeared in many ancient cultures.",
+        "Dalton's law of multiple proportions: In the early 1800s, John Dalton compiled experimental data gathered by him and other scientists and discovered a pattern now known as the \"law of multiple proportions\".",
+        "Discovery of the electron: In 1897, J. J. Thomson discovered that cathode rays can be deflected by electric and magnetic fields, which meant that cathode rays are not a form of light but made of electrically charged particles."
+      ],
+      "terms": [
+        [
+          "Particle",
+          "In the physical sciences, a particle (or corpuscle in older texts) is a separate part of a larger system."
+        ],
+        [
+          "Chemical element",
+          "A chemical element is a species of atom defined by its number of protons."
+        ],
+        [
+          "Matter",
+          "In physical science, matter is anything that has mass and occupies space by having volume."
+        ],
+        [
+          "Proton",
+          "A proton is a stable subatomic particle, symbol p, H+, or 1H+ with a positive electric charge of +1 e (elementary charge)."
+        ]
+      ],
+      "example": "This model was able to explain observations of atomic behavior that previous models could not, such as certain structural and spectral patterns of atoms larger than hydrogen.",
+      "wiki": "Atom",
+      "media": {
+        "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Atom_diagram.png?width=960",
+        "caption": "A simplified atomic model",
+        "alt": "Diagram of atomic structure"
+      },
+      "why": "Builds on Quantum Foundations and leads into Periodic Table."
+    },
+    {
+      "id": "science:periodic-table",
+      "title": "Periodic Table",
+      "pillar": "Atomic Structure, Bonding & Chemical Reactions",
+      "difficulty": 2,
+      "sequenceOrder": 19,
+      "summary": "The periodic table, also known as the periodic table of the elements, is an ordered arrangement of the chemical elements into rows (\"periods\") and columns (\"groups\").",
+      "intro": "Elements in the same group tend to show similar chemical characteristics. The table is also divided into four roughly rectangular areas called blocks. The periodic table is an icon of chemistry, although it is also widely used in physics and other sciences. It is a depiction of the periodic law, which states that when the elements are arranged in order of their atomic numbers an approximate recurrence of their properties is evident. Vertical, horizontal and diagonal trends characterize the periodic table. Metallic character increases going down a group and from right to left across a period. Nonmetallic character increases going from the bottom left of the periodic table to the top right.",
+      "principles": [
+        "Structure: Each chemical element has a unique atomic number (Z— for \"Zahl\", German for \"number\") representing the number of protons in its nucleus.",
+        "Group names and numbers: Under an international naming convention, the groups are numbered numerically from 1 to 18 from the leftmost column to the rightmost column.",
+        "Presentation forms: For reasons of space, the periodic table is commonly presented with the f-block elements cut out and positioned as a distinct part below the main body."
+      ],
+      "terms": [
+        [
+          "Period",
+          "A period on the periodic table is a row of chemical elements."
+        ],
+        [
+          "Chemical element",
+          "A chemical element is a species of atom defined by its number of protons."
+        ],
+        [
+          "Group",
+          "In chemistry, a group (also known as a family) is a column of elements in the periodic table of the chemical elements."
+        ],
+        [
+          "Block",
+          "A block of the periodic table is a set of elements unified by the atomic orbitals their valence electrons or vacancies lie in."
+        ]
+      ],
+      "example": "Tables may include extra information such as the names and atomic numbers of the elements, their blocks, natural occurrences, standard atomic weight, states of matter, melting and boiling points, densities, as well as provide different classifications of the elements.",
+      "wiki": "Periodic_table",
+      "why": "Builds on Atomic Structure and leads into Chemical Bonding."
+    },
+    {
+      "id": "science:chemical-bonding",
+      "title": "Chemical Bonding",
+      "pillar": "Atomic Structure, Bonding & Chemical Reactions",
+      "difficulty": 3,
+      "sequenceOrder": 20,
+      "summary": "A chemical bond is the association of atoms or ions to form molecules, crystals, and other structures. The bond may result from the electrostatic force between oppositely charged ions, as in ionic bonds; the sharing of electrons, as in covalent bonds; or some combination of these effects.",
+      "intro": "Chemical bonds are described as having different strengths: there are \"strong bonds\" or \"primary bonds\" such as covalent, ionic, and metallic bonds, and \"weak bonds\" or \"secondary bonds\" such as dipole–dipole interactions, the London dispersion force, and hydrogen bonds. Since opposite electric charges attract, the negatively charged electrons surrounding the nucleus and the positively charged protons within a nucleus attract each other. Electrons shared between two nuclei will be attracted to both of them. \"Constructive quantum mechanical wavefunction interference\" stabilizes the paired nuclei.",
+      "principles": [
+        "Overview of main types of chemical bonds: A chemical bond is an attraction between atoms.",
+        "Pre-atomic chemical theory: Working in the late 17th century, Robert Boyle developed the concept of a chemical element as substance different from a compound.",
+        "Atomic theory: The nature of the atom became clearer with Ernest Rutherford's 1911 discovery of an atomic nucleus surrounded by electrons."
+      ],
+      "terms": [
+        [
+          "Ion",
+          "An ion is an atom or molecule with a net electrical charge."
+        ],
+        [
+          "Atom",
+          "Atoms are the basic particles of the chemical elements and the fundamental building blocks of matter."
+        ],
+        [
+          "Molecule",
+          "A molecule is a group of two or more atoms that are held together by attractive forces known as chemical bonds; depending on context, the term may or may not include ions that satisfy this criterion."
+        ],
+        [
+          "Crystal",
+          "A crystal or crystalline solid is a solid material whose constituents are arranged in a highly ordered microscopic structure, forming a crystal lattice that extends in all directions."
+        ]
+      ],
+      "example": "Such weak intermolecular bonds give organic molecular substances, such as waxes and oils, their soft bulk character, and their low melting points (in liquids, molecules must cease most structured or oriented contact with each other).",
+      "wiki": "Chemical_bond",
+      "why": "Builds on Periodic Table and leads into Molecular Geometry."
+    },
+    {
+      "id": "science:molecular-geometry",
+      "title": "Molecular Geometry",
+      "pillar": "Atomic Structure, Bonding & Chemical Reactions",
+      "difficulty": 3,
+      "sequenceOrder": 21,
+      "summary": "Molecular geometry is the three-dimensional arrangement of the atoms that constitute a molecule. It includes the general shape of the molecule as well as bond lengths, bond angles, torsional angles and any other geometrical parameters that determine the position of each atom.",
+      "intro": "Molecular geometry influences several properties of a substance including its reactivity, polarity, phase of matter, color, magnetism and biological activity. The angles between bonds that an atom forms depend only weakly on the rest of a molecule, i.e. they can be understood as approximately local and hence transferable properties.",
+      "principles": [
+        "Determination: The molecular geometry can be determined by various spectroscopic methods and diffraction methods.",
+        "Influence of thermal excitation: Since the motions of the atoms in a molecule are determined by quantum mechanics, \"motion\" must be defined in a quantum mechanical way.",
+        "Bonding: Molecules, by definition, are most often held together with covalent bonds involving single, double, and/or triple bonds, where a \"bond\" is a shared pair of electrons."
+      ],
+      "terms": [
+        [
+          "Ion",
+          "An ion is an atom or molecule with a net electrical charge."
+        ],
+        [
+          "Atom",
+          "Atoms are the basic particles of the chemical elements and the fundamental building blocks of matter."
+        ],
+        [
+          "Molecule",
+          "A molecule is a group of two or more atoms that are held together by attractive forces known as chemical bonds; depending on context, the term may or may not include ions that satisfy this criterion."
+        ],
+        [
+          "Bond length",
+          "In molecular geometry, bond length or bond distance is defined as the average distance between nuclei of two bonded atoms in a molecule."
+        ]
+      ],
+      "example": "For example, carbon dioxide and nitric oxide have a linear molecular shape.",
+      "wiki": "Molecular_geometry",
+      "why": "Builds on Chemical Bonding and leads into Chemical Reactions."
+    },
+    {
+      "id": "science:chemical-reactions",
+      "title": "Chemical Reactions",
+      "pillar": "Atomic Structure, Bonding & Chemical Reactions",
+      "difficulty": 3,
+      "sequenceOrder": 22,
+      "summary": "A chemical reaction is a process that leads to the chemical transformation of one set of chemical substances to another. When chemical reactions occur, the atoms are rearranged and the reaction is accompanied by an energy change as new products are generated.",
+      "intro": "Classically, chemical reactions encompass changes that only involve the positions of electrons in the forming and breaking of chemical bonds between atoms, with no change to the nuclei (no change to the elements present), and can often be described by a chemical equation. Nuclear chemistry is a sub-discipline of chemistry that involves the chemical reactions of unstable and radioactive elements where both electronic and nuclear changes can occur. The substance (or substances) initially involved in a chemical reaction are called reactants or reagents.",
+      "principles": [
+        "Characteristics: Some chemical reactions have characteristics such as: Evolution of a gas Formation of a precipitate Change in temperature Change in state Change in colour Change in mass",
+        "Equations: Chemical equations are used to graphically illustrate chemical reactions.",
+        "Elementary reactions: The elementary reaction is the smallest division into which a chemical reaction can be decomposed, it has no intermediate products."
+      ],
+      "terms": [
+        [
+          "Ion",
+          "An ion is an atom or molecule with a net electrical charge."
+        ],
+        [
+          "Lead",
+          "Lead is a chemical element with the symbol Pb (from Latin plumbum) and has the atomic number 82."
+        ],
+        [
+          "Substance",
+          "In chemistry, a substance is a unique form of matter with constant chemical composition and characteristic properties."
+        ],
+        [
+          "Atom",
+          "Atoms are the basic particles of the chemical elements and the fundamental building blocks of matter."
+        ]
+      ],
+      "example": "Chemical reactions are central to chemical engineering, where they are used for the synthesis of new compounds from natural raw materials such as petroleum, mineral ores, and oxygen in air.",
+      "wiki": "Chemical_reaction",
+      "why": "Builds on Molecular Geometry and leads into Stoichiometry."
+    },
+    {
+      "id": "science:stoichiometry",
+      "title": "Stoichiometry",
+      "pillar": "Atomic Structure, Bonding & Chemical Reactions",
+      "difficulty": 3,
+      "sequenceOrder": 23,
+      "summary": "Stoichiometry is the relationships between the quantities of reactants and products before, during and after chemical reactions.",
+      "intro": "This means that if the amounts of the separate reactants are known, then the amount of the product can be calculated. Conversely, if one reactant has a known quantity and the quantity of the products can be empirically determined, then the amount of the other reactants can also be calculated. This is illustrated in the image here, where the unbalanced equation is: CH4 (g) + O2 (g) → CO2 (g) + H2O (l) However, the current equation is imbalanced. The reactants have 4 hydrogen and 2 oxygen atoms, while the product has 2 hydrogen and 3 oxygen. To balance the hydrogen, a coefficient of 2 is added to the product H2O, and to fix the imbalance of oxygen, it is also added to O2.",
+      "principles": [
+        "A stoichiometric amount or stoichiometric ratio of a reagent is the optimum amount or ratio where, assuming that the reaction proceeds to completion: All of the reagent is consumed There is no deficiency of the reagent There is no excess…",
+        "Converting grams to moles: Stoichiometry is not only used to balance chemical equations but also used in \"conversions\" between quantities of a substance by dimensional analysis, e.g..",
+        "Molar proportion: Stoichiometry is often used to balance chemical equations (reaction stoichiometry)."
+      ],
+      "terms": [
+        [
+          "Ion",
+          "An ion is an atom or molecule with a net electrical charge."
+        ],
+        [
+          "Reagent",
+          "In chemistry, a reagent or analytical reagent is a substance or compound added to a system to cause a chemical reaction, or test if one occurs."
+        ],
+        [
+          "Product",
+          "Products are the chemical species formed from chemical reactions."
+        ],
+        [
+          "Chemical reaction",
+          "A chemical reaction is a process that leads to the chemical transformation of one set of chemical substances to another."
+        ]
+      ],
+      "example": "For propane (C3H8) reacting with oxygen gas (O2), the balanced chemical equation is: C3H8 + 5 O2 → 3 CO2 + 4 H2O The mass of water formed if 120 g of propane (C3H8) is burned in excess oxygen is then mH2O=(120. g C3H81)(1 mol C3H844.09 g C3H8)(4 mol H2O1 mol C3H8)(18.02 g H2O1…",
+      "wiki": "Stoichiometry",
+      "why": "Builds on Chemical Reactions and leads into Cell Structure."
+    },
+    {
+      "id": "science:cell-structure",
+      "title": "Cell Structure",
+      "pillar": "Cellular Biology, Genetics & Evolution",
+      "difficulty": 2,
+      "sequenceOrder": 24,
+      "summary": "The cell is the basic structural and functional unit of all forms of life or organisms. The term comes from the Latin word cellula meaning 'small room'.",
+      "intro": "A biological cell basically consists of a semipermeable cell membrane enclosing cytoplasm that contains genetic material. Most cells are only visible under a microscope. Except for highly-differentiated cell types (examples include red blood cells and gametes) most cells are capable of replication, and protein synthesis. Some types of cell are motile. Cells emerged on Earth about four billion years ago. All organisms are grouped into prokaryotes and eukaryotes. Prokaryotes are single-celled and include archaea and bacteria. Eukaryotes can be single-celled or multicellular. Single-celled eukaryotes include most protists, some species of fungi (yeasts), and some species of algae.",
+      "principles": [
+        "Types: Organisms are broadly grouped into eukaryotes and prokaryotes.",
+        "Prokaryotes: All prokaryotes are single-celled and include bacteria and archaea, two of the three domains of life.",
+        "Bacteria: Bacteria are enclosed in a cell envelope, that protects the interior from the exterior."
+      ],
+      "terms": [
+        [
+          "Ion",
+          "An ion is an atom or molecule with a net electrical charge."
+        ],
+        [
+          "Life",
+          "Life is the capacity in matter, formed of one or more units called cells, for processes such as cell signalling, homeostasis, metabolism, cell growth, adaptation, response to stimuli, and reproduction."
+        ],
+        [
+          "Organ",
+          "In a multicellular organism, an organ is a collection of tissues joined in a structural unit to serve a common function."
+        ],
+        [
+          "Organism",
+          "An organism is any living thing that functions as an individual."
+        ]
+      ],
+      "example": "Single-celled eukaryotes include microalgae such as diatoms, and some yeasts, species of fungi.",
+      "wiki": "Cell_(biology)",
+      "media": {
+        "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Animal_cell.svg?width=960",
+        "caption": "Organelles in an animal cell",
+        "alt": "Diagram of an animal cell"
+      },
+      "why": "Builds on Stoichiometry and leads into Membranes & Transport."
+    },
+    {
+      "id": "science:membranes-and-transport",
+      "title": "Membranes & Transport",
+      "pillar": "Cellular Biology, Genetics & Evolution",
+      "difficulty": 3,
+      "sequenceOrder": 25,
+      "summary": "The cell membrane (also known as the plasma membrane or cytoplasmic membrane, and historically referred to as the plasmalemma) is a semipermeable biological membrane that separates and protects the interior of a cell from the outside environment (the extracellular space).",
+      "intro": "The cell membrane is a lipid bilayer, usually consisting of phospholipids and glycolipids; eukaryotes and some archaea typically have sterols (such as cholesterol in animals) interspersed between them as well, maintaining appropriate membrane fluidity at various temperatures. The membrane also contains membrane proteins, including integral proteins that span the membrane and serve as transporters, and peripheral proteins that attach to the surface of the cell membrane, acting as enzymes to facilitate interaction with the cell's environment. Glycolipids embedded in the outer lipid layer serve a similar purpose.",
+      "principles": [
+        "Composition: Cell membranes contain a variety of biological molecules, notably lipids and proteins.",
+        "Lipids: The cell membrane consists of three classes of amphipathic lipids: phospholipids, glycolipids, and sterols.",
+        "Phospholipids forming lipid vesicles: Lipid vesicles or liposomes are approximately spherical pockets that are enclosed by a lipid bilayer."
+      ],
+      "terms": [
+        [
+          "Cell",
+          "The cell is the basic structural and functional unit of all forms of life or organisms."
+        ],
+        [
+          "Cytoplasm",
+          "The cytoplasm is all the material within a eukaryotic or prokaryotic cell, enclosed by the cell membrane, including the organelles and excluding the nucleus in eukaryotic cells."
+        ],
+        [
+          "Biological membrane",
+          "A biological membrane or biomembrane is a selectively permeable membrane that separates the interior of a cell from the external environment or creates intracellular compartments by serving as a boundary between one part of the cell and…"
+        ],
+        [
+          "Glossary of biology",
+          "This glossary of biology terms is a list of definitions of fundamental terms and concepts used in biology, the study of life and of living organisms."
+        ]
+      ],
+      "example": "These structures are used in laboratories to study the effects of chemicals in cells by delivering these chemicals directly to the cell, as well as getting more insight into cell membrane permeability.",
+      "wiki": "Cell_membrane",
+      "why": "Builds on Cell Structure and leads into Cellular Metabolism."
+    },
+    {
+      "id": "science:cellular-metabolism",
+      "title": "Cellular Metabolism",
+      "pillar": "Cellular Biology, Genetics & Evolution",
+      "difficulty": 4,
+      "sequenceOrder": 26,
+      "summary": "Metabolism (, from Greek μεταβολή (metabolē) 'change') refers to the set of life-sustaining chemical reactions that occur within living organisms.",
+      "intro": "The three main functions of metabolism are the conversion of energy in food into a usable form for cellular processes; the conversion of food to building blocks of macromolecules (biopolymers) such as proteins, lipids, nucleic acids, and some carbohydrates; and the excretion of metabolic wastes. These enzyme-catalyzed reactions allow organisms to grow, reproduce, maintain their structures, and respond to their environments. The word metabolism can also refer to all chemical reactions that occur in living organisms, including digestion and the transportation of substances into and between different cells.",
+      "principles": [
+        "Key biochemicals: Most of the structures that make up animals, plants and microbes are made from four basic classes of molecules: amino acids, carbohydrates, nucleic acid and lipids.",
+        "Amino acids and proteins: Proteins are made of amino acids arranged in a linear chain joined by peptide bonds.",
+        "Lipids: Lipids are the most diverse group of biochemicals."
+      ],
+      "terms": [
+        [
+          "Life",
+          "Life is the capacity in matter, formed of one or more units called cells, for processes such as cell signalling, homeostasis, metabolism, cell growth, adaptation, response to stimuli, and reproduction."
+        ],
+        [
+          "Chemical reaction",
+          "A chemical reaction is a process that leads to the chemical transformation of one set of chemical substances to another."
+        ],
+        [
+          "Organism",
+          "An organism is any living thing that functions as an individual."
+        ],
+        [
+          "Energy",
+          "Energy (from Ancient Greek ἐνέργεια 'activity') is the quantitative property that is transferred to a body or to a physical system, recognizable in the capacity to do work and in the form of heat and light."
+        ]
+      ],
+      "example": "The history of the scientific study of metabolism spans several centuries and has moved from examining whole animals in early studies, to examining individual metabolic reactions in modern biochemistry.",
+      "wiki": "Metabolism",
+      "why": "Builds on Membranes & Transport and leads into DNA & the Double Helix."
+    },
+    {
+      "id": "science:dna-double-helix",
+      "title": "DNA & the Double Helix",
+      "pillar": "Cellular Biology, Genetics & Evolution",
+      "difficulty": 3,
+      "sequenceOrder": 27,
+      "summary": "Deoxyribonucleic acid (; DNA) is a polymer composed of two polynucleotide chains that coil around each other in a double helical structure. DNA carries genetic instructions for the development, functioning, growth and reproduction of all known organisms and many viruses.",
+      "intro": "DNA and ribonucleic acid (RNA) are the two nucleic acids found in all life. The two DNA strands are series of monomeric units called nucleotides. Each nucleotide is composed of one of four nitrogen-containing nucleobases (cytosine [C], guanine [G], adenine [A] or thymine [T]), a deoxyribose sugar, and a phosphate group. The nucleotides are joined to one another in a chain by covalent bonds (known as the phosphodiester bonds) between the sugar of one nucleotide and the phosphate of the next, resulting in an alternating sugar-phosphate backbone.",
+      "principles": [
+        "Properties: DNA is a long polymer made from repeating units called nucleotides.",
+        "Nucleobase classification: The nucleobases are classified into two types: the purines, A and G, which are fused five- and six-membered heterocyclic compounds, and the pyrimidines.",
+        "Non-canonical bases: The first of these to be recognized was 5-methylcytosine, which was found in the genome of Mycobacterium tuberculosis in 1925."
+      ],
+      "terms": [
+        [
+          "RNA",
+          "Ribonucleic acid is a polymeric molecule that is essential for most biological functions, either by performing the function itself or by forming a template for the production of proteins."
+        ],
+        [
+          "Nucleic acid",
+          "Nucleic acids are large biomolecules that are crucial in all cells and viruses."
+        ],
+        [
+          "Acid",
+          "An acid is a molecule or ion capable of either donating a proton, known as a Brønsted–Lowry acid, or forming a covalent bond with an electron pair, known as a Lewis acid."
+        ],
+        [
+          "Polymer",
+          "A polymer is a substance or material that consists of very large molecules, or macromolecules, that are constituted by many repeating subunits derived from one or more species of monomers."
+        ]
+      ],
+      "example": "As a result, proteins such as transcription factors that can bind to specific sequences in double-stranded DNA usually make contact with the sides of the bases exposed in the major groove.",
+      "wiki": "DNA",
+      "media": {
+        "url": "https://commons.wikimedia.org/wiki/Special:FilePath/DNA_double_helix.png?width=960",
+        "caption": "The DNA double helix",
+        "alt": "Illustration of DNA double helix"
+      },
+      "why": "Builds on Cellular Metabolism and leads into Genes & Protein Synthesis."
+    },
+    {
+      "id": "science:genes-and-protein-synthesis",
+      "title": "Genes & Protein Synthesis",
+      "pillar": "Cellular Biology, Genetics & Evolution",
+      "difficulty": 4,
+      "sequenceOrder": 28,
+      "summary": "Gene expression is the process by which the information contained within a gene is used to produce a functional gene product, such as a protein or a functional RNA molecule.",
+      "intro": "This process involves multiple steps, including the transcription of the gene's sequence into RNA. For protein-coding genes, this RNA is further translated into a chain of amino acids that folds into a protein, while for non-coding genes, the resulting RNA itself serves a functional role in the cell. Gene expression enables cells to utilize the genetic information in genes to carry out a wide range of biological functions. While expression levels can be regulated in response to cellular needs and environmental changes, some genes are expressed continuously with little variation.",
+      "principles": [
+        "Transcription: The production of a RNA copy from a DNA strand is called transcription, and is performed by RNA polymerases.",
+        "mRNA processing: While transcription of prokaryotic protein-coding genes creates messenger RNA that is ready for translation into protein, transcription of eukaryotic genes leaves a primary transcript of RNA.",
+        "Non-coding RNA maturation: In most organisms non-coding genes (ncRNA) are transcribed as precursors that undergo further processing."
+      ],
+      "terms": [
+        [
+          "Protein",
+          "Proteins are large biomolecules and macromolecules that comprise one or more long chains of amino acid residues."
+        ],
+        [
+          "RNA",
+          "Ribonucleic acid is a polymeric molecule that is essential for most biological functions, either by performing the function itself or by forming a template for the production of proteins."
+        ],
+        [
+          "Transcription",
+          "Transcription is the process of duplicating a segment of DNA into RNA for the purpose of gene expression."
+        ],
+        [
+          "Sequence",
+          "A sequence in biology is the one-dimensional ordering of monomers, covalently linked within a biopolymer; it is also referred to as the primary structure of a biological macromolecule."
+        ]
+      ],
+      "example": "Numerous terms are used to describe types of genes depending on how they are regulated; these include: A constitutive gene is a gene that is transcribed continually as opposed to a facultative gene, which is only transcribed when needed.",
+      "wiki": "Gene_expression",
+      "why": "Builds on DNA & the Double Helix and leads into Mendelian Genetics."
+    },
+    {
+      "id": "science:mendelian-genetics",
+      "title": "Mendelian Genetics",
+      "pillar": "Cellular Biology, Genetics & Evolution",
+      "difficulty": 2,
+      "sequenceOrder": 29,
+      "summary": "Heredity, also called inheritance or biological inheritance, is the passing on of genetic information from parents to their offspring.",
+      "intro": "Through heredity, genetic variations in populations can accumulate and cause species to evolve by natural selection. The study of heredity in biology is genetics.",
+      "principles": [
+        "In humans, eye color is an example of an inherited characteristic: an individual might inherit the \"brown-eye trait\" from one of the parents.",
+        "Relation to theory of evolution: When Charles Darwin proposed his theory of evolution in 1859, one of its major problems was the lack of an underlying mechanism for heredity.",
+        "Gregor Mendel: father of genetics: The idea of particulate inheritance of genes can be attributed to the Moravian monk Gregor Mendel who published his work on pea plants in 1865."
+      ],
+      "terms": [
+        [
+          "Inheritance",
+          "Inheritance is the practice of receiving private property, titles, debts, entitlements, privileges, rights, and obligations upon the death of an individual."
+        ],
+        [
+          "Parent",
+          "A parent is either the progenitor of an offspring, or in humans, it can refer to a caregiver or legal guardian, generally called an adoptive parent or step-parent."
+        ],
+        [
+          "Asexual reproduction",
+          "Asexual reproduction is a type of reproduction that does not involve the fusion of gametes or change in the number of chromosomes."
+        ],
+        [
+          "Cell",
+          "The cell is the basic structural and functional unit of all forms of life or organisms."
+        ]
+      ],
+      "example": "For example, suntanned skin derives from the interaction between a person's genotype and sunlight; thus, suntans are not passed on to people's children.",
+      "wiki": "Heredity",
+      "why": "Builds on Genes & Protein Synthesis and leads into Natural Selection."
+    },
+    {
+      "id": "science:natural-selection",
+      "title": "Natural Selection",
+      "pillar": "Cellular Biology, Genetics & Evolution",
+      "difficulty": 3,
+      "sequenceOrder": 30,
+      "summary": "Natural selection is the differential survival and reproduction of individuals due to differences in the relative fitness endowed on them by their own particular complement of observable characteristics.",
+      "intro": "It is a key law or mechanism of evolution which changes the heritable traits characteristic of a population or species over generations. Charles Darwin popularised the term \"natural selection\", contrasting it with artificial selection, which is intentional, whereas natural selection is not.",
+      "principles": [
+        "Pre-Darwinian theories: Several philosophers of the classical era, including Empedocles and his intellectual successor, the Roman poet Lucretius, expressed the idea that nature produces a huge variety of creatures, randomly.",
+        "Darwin's theory: In 1859, Charles Darwin set out his theory of evolution by natural selection as an explanation for adaptation and speciation.",
+        "The modern synthesis: Natural selection relies crucially on the idea of heredity, but developed before the basic concepts of genetics were invented."
+      ],
+      "terms": [
+        [
+          "Survival",
+          "Survival or survivorship, the act of surviving, is the propensity of something to continue existing despite conditions that might kill or destroy it."
+        ],
+        [
+          "Fitness",
+          "Fitness (often denoted w or ω in population genetics models) is a quantitative representation of what tends to be favored by natural selection."
+        ],
+        [
+          "Evolution",
+          "Evolution is the change in the heritable characteristics of biological populations over successive generations."
+        ],
+        [
+          "Heredity",
+          "Heredity, also called inheritance or biological inheritance, is the passing on of genetic information from parents to their offspring."
+        ]
+      ],
+      "example": "At the time, mechanisms of evolution such as evolution by genetic drift were not yet explicitly formulated, but, even in 1859, Darwin clearly stated that selection was only part of the story: \"I am convinced that Natural Selection has been the main but not exclusive means of modification\".",
+      "wiki": "Natural_selection",
+      "why": "Builds on Mendelian Genetics and leads into Earth Structure."
+    },
+    {
+      "id": "science:earth-structure",
+      "title": "Earth Structure",
+      "pillar": "Earth Systems, Ecology & Climate",
+      "difficulty": 2,
+      "sequenceOrder": 31,
+      "summary": "The internal structure of Earth is the spatial variation of chemical and physical properties in the solid Earth.",
+      "intro": "Its chemical structure is of a silicate crust, a ferromagnesian mantle, and an iron-nickel core whose flowing upper portion generates the Earth's magnetic field. Scientific understanding of the internal structure of Earth is based on observations of topography and bathymetry, observations of rock in outcrop, samples brought to the surface from greater depths by volcanoes or volcanic activity, analysis of the seismic waves that pass through Earth, measurements of the gravitational and magnetic fields of Earth, and experiments with crystalline solids at pressures and temperatures characteristic of Earth's deep interior.",
+      "principles": [
+        "Global properties: Note: In chondrite model (1), the light element in the core is assumed to be Si.",
+        "Layers: The geologic layers of Earth are at increasing depths below the surface of the earth.",
+        "Crust and lithosphere: Earth's crust ranges from 5 to 70 kilometres (3.1–43.5 mi) in depth and is the outermost layer."
+      ],
+      "terms": [
+        [
+          "Structure",
+          "A structure is an arrangement and organization of interrelated elements in a material object or system, or the object or system so organized."
+        ],
+        [
+          "Earth",
+          "Earth is the third planet from the Sun and the only astronomical object known to harbor life."
+        ],
+        [
+          "Solid earth",
+          "Solid earth refers to \"the earth beneath our feet\" or terra firma, the planet's solid surface and its interior."
+        ],
+        [
+          "Lithosphere",
+          "A lithosphere is the rigid outermost rocky shell of a terrestrial planet or natural satellite."
+        ]
+      ],
+      "example": "The core is thus believed to largely be composed of iron (80%), along with nickel and one or more light elements, whereas other dense elements, such as lead and uranium, either are too rare to be significant or tend to bind to lighter elements and thus remain in the crust.",
+      "wiki": "Internal_structure_of_Earth",
+      "why": "Builds on Natural Selection and leads into Plate Tectonics."
+    },
+    {
+      "id": "science:plate-tectonics",
+      "title": "Plate Tectonics",
+      "pillar": "Earth Systems, Ecology & Climate",
+      "difficulty": 3,
+      "sequenceOrder": 32,
+      "summary": "Plate tectonics (from Latin tectonicus, from Ancient Greek τεκτονικός (tektonikós) 'pertaining to building') is the scientific theory that Earth's lithosphere comprises a number of large tectonic plates, which have been slowly moving since 3–4 billion years ago.",
+      "intro": "The model builds on the concept of continental drift, an idea developed during the first decades of the 20th century. Plate tectonics came to be accepted by geoscientists after seafloor spreading was validated in the mid- to late 1960s. The processes that result in plates and shape Earth's crust are called tectonics. Earth's lithosphere, the rigid outer shell of the planet including the crust and upper mantle, is fractured into seven or eight major plates (depending on how they are defined) and many minor plates or \"platelets\". Where the plates meet, their relative motion determines the type of plate boundary (or fault): convergent, divergent, or transform.",
+      "principles": [
+        "Key principles: The outer layers of Earth are divided into the lithosphere and asthenosphere.",
+        "Types of plate boundaries: Three types of plate boundaries exist, characterized by the way the plates move relative to each other.",
+        "Driving forces of plate motion: Tectonic plates are able to move because of the relative density of oceanic lithosphere and the relative weakness of the asthenosphere."
+      ],
+      "terms": [
+        [
+          "Tectonics",
+          "Tectonics are the processes that result in the structure and properties of Earth's crust and its evolution through time."
+        ],
+        [
+          "Scientific theory",
+          "A scientific theory is an explanation of an aspect of the natural world that can be or that has been repeatedly tested and has corroborating evidence in accordance with the scientific method, using accepted protocols of observation."
+        ],
+        [
+          "Earth",
+          "Earth is the third planet from the Sun and the only astronomical object known to harbor life."
+        ],
+        [
+          "Lithosphere",
+          "A lithosphere is the rigid outermost rocky shell of a terrestrial planet or natural satellite."
+        ]
+      ],
+      "example": "Plate boundaries are where geological events occur, such as earthquakes and the creation of topographic features such as mountains, volcanoes, mid-ocean ridges, and oceanic trenches.",
+      "wiki": "Plate_tectonics",
+      "media": {
+        "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Plate_tectonics_map.jpg?width=960",
+        "caption": "Map of tectonic plates",
+        "alt": "Map showing tectonic plate boundaries"
+      },
+      "why": "Builds on Earth Structure and leads into Water Cycle."
+    },
+    {
+      "id": "science:water-cycle",
+      "title": "Water Cycle",
+      "pillar": "Earth Systems, Ecology & Climate",
+      "difficulty": 2,
+      "sequenceOrder": 33,
+      "summary": "The water cycle (or hydrologic cycle or hydrological cycle) is a biogeochemical cycle that involves the continuous change in form of water on, above and below the surface of the Earth across different reservoirs.",
+      "intro": "The mass of water on Earth remains fairly constant over time. However, the partitioning of the water into the major reservoirs of ice, fresh water, salt water and atmospheric water is variable and depends on climatic variables. The water moves from one reservoir to another, such as from river to ocean, or from the ocean to the atmosphere due to a variety of physical and chemical processes. The processes that drive these movements, or fluxes, are evaporation, transpiration, condensation, precipitation, sublimation, infiltration, surface runoff, and subsurface flow. In doing so, the water goes through different phases: liquid, solid (ice) and vapor.",
+      "principles": [
+        "Overall process: The water cycle is powered by the energy emitted from the sun.",
+        "Residence times: The residence time of a reservoir within the hydrologic cycle is the average time a water molecule will spend in that reservoir.",
+        "Water in storage: The water cycle describes the processes that drive the movement of water throughout the hydrosphere."
+      ],
+      "terms": [
+        [
+          "Water",
+          "Water is an inorganic compound with the chemical formula H2O."
+        ],
+        [
+          "Biogeochemical cycle",
+          "A biogeochemical cycle, or more generally a cycle of matter, is the movement and transformation of chemical elements and compounds between living organisms, the atmosphere, and the Earth's crust."
+        ],
+        [
+          "Geochemical cycle",
+          "In Earth science, a geochemical cycle is the pathway that chemical elements undergo to be able to interact with the reservoirs of chemicals in the surface and crust of the Earth."
+        ],
+        [
+          "Earth",
+          "Earth is the third planet from the Sun and the only astronomical object known to harbor life."
+        ]
+      ],
+      "example": "Human activities can alter the water cycle at the local or regional level. This happens due to changes in land use and land cover. Such changes affect \"precipitation, evaporation, flooding, groundwater, and the availability of freshwater for a variety of uses\".",
+      "wiki": "Water_cycle",
+      "why": "Builds on Plate Tectonics and leads into Ecosystems."
+    },
+    {
+      "id": "science:ecosystems",
+      "title": "Ecosystems",
+      "pillar": "Earth Systems, Ecology & Climate",
+      "difficulty": 3,
+      "sequenceOrder": 34,
+      "summary": "An ecosystem (or ecological system) is a system formed by organisms in interaction with their environment, where the biotic and abiotic components are linked together through nutrient cycles and energy flows.",
+      "intro": "Ecosystems are controlled by external and internal factors. External factors—including climate—control the ecosystem's structure, but are not influenced by it. By contrast, internal factors control and are controlled by ecosystem processes; these include decomposition, the types of species present, root competition, shading, disturbance, and succession. While external factors generally determine which resource inputs an ecosystem has, their availability within the ecosystem is controlled by internal factors. Ecosystems are dynamic, subject to periodic disturbances and always in the process of recovering from past disturbances.",
+      "principles": [
+        "An ecosystem (or ecological system) consists of all the organisms and the abiotic pools (or physical environment) with which they interact.",
+        "External and internal factors: Ecosystems are controlled by both external and internal factors.",
+        "Primary production: Primary production is the production of organic matter from inorganic carbon sources."
+      ],
+      "terms": [
+        [
+          "Organ",
+          "In a multicellular organism, an organ is a collection of tissues joined in a structural unit to serve a common function."
+        ],
+        [
+          "Organism",
+          "An organism is any living thing that functions as an individual."
+        ],
+        [
+          "Open system",
+          "An open system (also known as a flow system) is a system that has external interactions."
+        ],
+        [
+          "Abiotic component",
+          "In ecology, abiotic components or abiotic factors are non-living chemical and physical parts of the environment that affect living organisms and the functioning of ecosystems."
+        ]
+      ],
+      "example": "For example, ecosystems can be quite different if situated in a small depression on the landscape, versus one present on an adjacent steep hillside.",
+      "wiki": "Ecosystem",
+      "why": "Builds on Water Cycle and leads into Biodiversity."
+    },
+    {
+      "id": "science:biodiversity",
+      "title": "Biodiversity",
+      "pillar": "Earth Systems, Ecology & Climate",
+      "difficulty": 3,
+      "sequenceOrder": 35,
+      "summary": "Biodiversity is the variability of life on Earth. It can be measured on various levels, for example, genetic variability, species diversity, ecosystem diversity, and phylogenetic diversity.",
+      "intro": "Diversity is not distributed evenly on Earth — it is greater in the tropics as a result of the warm climate and high primary productivity in the region near the equator. Tropical forest ecosystems cover less than one-fifth of Earth's terrestrial area and contain about 50% of the world's species. There are latitudinal gradients in species diversity for both marine and terrestrial taxa. Since life began on Earth, five major mass extinctions and several minor events have led to large and sudden drops in biodiversity. The Phanerozoic aeon (the last 540 million years) marked a rapid growth in biodiversity via the Cambrian explosion.",
+      "principles": [
+        "Biologists most often define biodiversity as the \"totality of genes, species and ecosystems of a region\".",
+        "Number of species: According to estimates by Mora et al.",
+        "Current biodiversity loss: During the last century, decreases in biodiversity have been increasingly observed."
+      ],
+      "terms": [
+        [
+          "Life",
+          "Life is the capacity in matter, formed of one or more units called cells, for processes such as cell signalling, homeostasis, metabolism, cell growth, adaptation, response to stimuli, and reproduction."
+        ],
+        [
+          "Earth",
+          "Earth is the third planet from the Sun and the only astronomical object known to harbor life."
+        ],
+        [
+          "Genetic variation",
+          "Genetic variation is the difference in DNA among individuals or the differences between populations among the same species."
+        ],
+        [
+          "Species",
+          "A species (pl. species) is the basic unit of classification and a taxonomic rank of an organism, as well as a unit of biodiversity."
+        ]
+      ],
+      "example": "Rain forests that have had wet climates for a long time, such as Yasuní National Park in Ecuador, have particularly high biodiversity.",
+      "wiki": "Biodiversity",
+      "why": "Builds on Ecosystems and leads into Climate System."
+    },
+    {
+      "id": "science:climate-system",
+      "title": "Climate System",
+      "pillar": "Earth Systems, Ecology & Climate",
+      "difficulty": 4,
+      "sequenceOrder": 36,
+      "summary": "Present-day climate change includes both global warming—the ongoing increase in global average temperature—and its wider effects on Earth's climate system.",
+      "intro": "In a broader sense, climate change also includes previous long-term changes to Earth's climate. The modern-day rise in global temperatures is driven by human activities, especially fossil fuel (coal, oil and natural gas) burning since the Industrial Revolution. Fossil fuel use, deforestation, and some agricultural and industrial practices release greenhouse gases. These gases absorb some of the heat that the Earth radiates after it warms from sunlight, warming the lower atmosphere. Earth's atmosphere now has roughly 50% more carbon dioxide, the main gas driving global warming, than it did at the end of the pre-industrial era, reaching levels not seen for millions of years.",
+      "principles": [
+        "Over the last few million years the climate cycled through ice ages.",
+        "Warming since the Industrial Revolution: Around 1850 thermometer records began to provide global coverage.",
+        "Differences by region: Different regions of the world warm at different rates."
+      ],
+      "terms": [
+        [
+          "Climate",
+          "Climate is the long-term weather pattern in a region, typically averaged over 30 years."
+        ],
+        [
+          "Global warming",
+          "Global warming is the ongoing increase in global average temperature that is causing climate change."
+        ],
+        [
+          "Earth",
+          "Earth is the third planet from the Sun and the only astronomical object known to harbor life."
+        ],
+        [
+          "Climate system",
+          "Earth's climate system is a complex system with five interacting components: the atmosphere, the hydrosphere, the cryosphere, the lithosphere and the biosphere."
+        ]
+      ],
+      "example": "Climate information for that period comes from climate proxies, such as trees and ice cores.",
+      "wiki": "Climate_change",
+      "media": {
+        "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Climate_graph.png?width=960",
+        "caption": "A graph of global temperature change",
+        "alt": "Chart of climate data"
+      },
+      "why": "Builds on Biodiversity and leads into Solar System."
+    },
+    {
+      "id": "science:solar-system",
+      "title": "Solar System",
+      "pillar": "Astrophysics & Cosmology",
+      "difficulty": 2,
+      "sequenceOrder": 37,
+      "summary": "The Solar System is the gravitationally bound system of the Sun and the masses that orbit it, most prominently its eight planets, of which Earth is one.",
+      "intro": "The Solar System is an isolated single-star planetary system (not part of a larger star system) within the Milky Way Galaxy. The system formed about 4.6 billion years ago when a dense region of a molecular cloud collapsed, creating the Sun and a protoplanetary disc from which the orbiting bodies assembled. The Sun accounts for 99.86% of the Solar System's total mass. Inside the Sun's core, hydrogen is fused into helium, releasing energy that is emitted through the Sun's photosphere. This creates the heliosphere and a decreasing temperature gradient across the Solar System. The next most massive objects of the system are the eight planets, which by definition dominate the orbits they occupy.",
+      "principles": [
+        "The Solar System includes the Sun and all objects that are bound to it by gravity and orbit it.",
+        "Past: The Solar System formed at least 4.568 billion years ago from the gravitational collapse of a region within a large molecular cloud.",
+        "Present and future: The Solar System remains in a relatively stable, slowly evolving state by following isolated, gravitationally bound orbits around the Sun."
+      ],
+      "terms": [
+        [
+          "Gravity",
+          "In physics, gravity, also known as gravitation or a gravitational interaction, is a fundamental interaction, which may be described as the force that draws material objects towards each other."
+        ],
+        [
+          "Gravitational binding energy",
+          "The gravitational binding energy of a system is the minimum energy which must be added to it in order for the system to cease being in a gravitationally bound state."
+        ],
+        [
+          "Io",
+          "Io is the innermost and second smallest of the four Galilean moons of Jupiter."
+        ],
+        [
+          "Ion",
+          "An ion is an atom or molecule with a net electrical charge."
+        ]
+      ],
+      "example": "Activity on the Sun's surface, such as solar flares and coronal mass ejections, disturbs the heliosphere, creating space weather and causing geomagnetic storms.",
+      "wiki": "Solar_System",
+      "media": {
+        "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Solar_system.jpg?width=960",
+        "caption": "The planets of the solar system",
+        "alt": "Illustration of the solar system"
+      },
+      "why": "Builds on Climate System and leads into Stellar Evolution."
+    },
+    {
+      "id": "science:stellar-evolution",
+      "title": "Stellar Evolution",
+      "pillar": "Astrophysics & Cosmology",
+      "difficulty": 4,
+      "sequenceOrder": 38,
+      "summary": "Stellar evolution is the process by which a star changes over the course of time. Depending on the mass of the star, its lifetime can range from a few million years for the most massive to trillions of years for the least massive, which is considerably longer than the current age of the universe.",
+      "intro": "The table shows the lifetimes of stars as a function of their masses. All stars are formed from collapsing clouds of gas and dust, often called nebulae or molecular clouds. Over the course of millions of years, these protostars settle down into a state of equilibrium, becoming what is known as a main-sequence star. Nuclear fusion powers a star for most of its existence. Initially the energy is generated by the fusion of hydrogen atoms at the core of the main-sequence star. Later, as the preponderance of atoms at the core becomes helium, stars like the Sun begin to fuse hydrogen along a spherical shell surrounding the core.",
+      "principles": [
+        "Protostar: Stellar evolution starts with the gravitational collapse of a giant molecular cloud.",
+        "Brown dwarfs and sub-stellar objects: Protostars with masses less than roughly 0.08 M☉ (1.6×1029 kg) never reach temperatures high enough for nuclear fusion of hydrogen to begin.",
+        "Main sequence stellar mass objects: For a more-massive protostar, the core temperature will eventually reach 10 million kelvin, initiating the proton–proton chain reaction and allowing hydrogen to fuse."
+      ],
+      "terms": [
+        [
+          "Evolution",
+          "Evolution is the change in the heritable characteristics of biological populations over successive generations."
+        ],
+        [
+          "Star",
+          "A star is a luminous spheroid of plasma held together by self-gravity."
+        ],
+        [
+          "Age of the universe",
+          "In Big Bang models of physical cosmology, the age of the universe is the cosmological time back to the point when the scale factor of the universe extrapolates to zero."
+        ],
+        [
+          "Nebula",
+          "Nebula is a distinct luminescent part of interstellar medium, which can consist of ionized, neutral, or molecular hydrogen and also cosmic dust."
+        ]
+      ],
+      "example": "The morphology of the horizontal branch depends on parameters such as metallicity, age, and helium content, but the exact details are still being modelled.",
+      "wiki": "Stellar_evolution",
+      "why": "Builds on Solar System and leads into Galaxies."
+    },
+    {
+      "id": "science:galaxies",
+      "title": "Galaxies",
+      "pillar": "Astrophysics & Cosmology",
+      "difficulty": 4,
+      "sequenceOrder": 39,
+      "summary": "A galaxy is a physical system of stars, planetary systems, stellar remnants, substellar objects, interstellar gas, dust, and dark matter bound together by gravity.",
+      "intro": "The word is derived from the Greek galaxias (γαλαξίας), meaning 'milky', a reference to the Milky Way galaxy that contains the Solar System. Galaxies, averaging an estimated 100 million stars, range in size from dwarfs with less than a thousand stars to the largest galaxies known—supergiants with one hundred trillion stars, each orbiting its galaxy's center of mass. Most of the mass in a typical galaxy is in the form of dark matter, with only a few percent of that mass visible in the form of stars and nebulae. Supermassive black holes are a common feature at the centers of galaxies. Galaxies are categorised according to their visual characteristics such as elliptical, spiral, or irregular.",
+      "principles": [
+        "Nomenclature: Millions of galaxies have been catalogued, but only a few have well-established names, such as the Andromeda Galaxy, the Magellanic Clouds, the Whirlpool Galaxy, and the Sombrero Galaxy.",
+        "Milky Way: Greek philosopher Democritus (450–370 BCE) proposed that the bright band on the night sky known as the Milky Way might consist of distant stars.",
+        "Distinction from other nebulae: A few galaxies outside the Milky Way are visible on a dark night to the unaided eye, including the Andromeda Galaxy, Large Magellanic Cloud, Small Magellanic Cloud, and the Triangulum Galaxy."
+      ],
+      "terms": [
+        [
+          "Physical system",
+          "A physical system is a collection of physical objects under study."
+        ],
+        [
+          "Star",
+          "A star is a luminous spheroid of plasma held together by self-gravity."
+        ],
+        [
+          "Planet",
+          "A planet is a large, rounded astronomical body that is generally required to be in orbit around a star, stellar remnant, or brown dwarf, and is not one itself."
+        ],
+        [
+          "Planetary system",
+          "A planetary system consists of a set of non-stellar bodies which are gravitationally bound to and in orbit of a star or star system."
+        ]
+      ],
+      "example": "Millions of galaxies have been catalogued, but only a few have well-established names, such as the Andromeda Galaxy, the Magellanic Clouds, the Whirlpool Galaxy, and the Sombrero Galaxy.",
+      "wiki": "Galaxy",
+      "media": {
+        "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Milky_Way.jpg?width=960",
+        "caption": "The band of the Milky Way",
+        "alt": "Photograph of the Milky Way"
+      },
+      "why": "Builds on Stellar Evolution and leads into Big Bang Cosmology."
+    },
+    {
+      "id": "science:big-bang-cosmology",
+      "title": "Big Bang Cosmology",
+      "pillar": "Astrophysics & Cosmology",
+      "difficulty": 5,
+      "sequenceOrder": 40,
+      "summary": "The Big Bang is a physical theory that describes how the universe expanded from an early state of high density and temperature.",
+      "intro": "The observed uniformity of the universe, which leads to the horizon and flatness problems, is explained through cosmic inflation: a phase of accelerated expansion during the earliest stages. Detailed measurements of the expansion rate of the universe place the cosmic inflation at an estimated 13.787±0.02 billion years ago, which is considered the age of the universe. A wide range of empirical evidence strongly favors the Big Bang model, which is now widely accepted. Extrapolating this cosmic expansion backward in time using the known laws of physics, the models describe an extraordinarily hot and dense primordial universe.",
+      "principles": [
+        "Assumptions: Big Bang cosmology models depend on three major assumptions: the universality of physical laws, the cosmological principle, and that the matter content can be modeled as a perfect fluid.",
+        "Expansion prediction: The cosmological principle dramatically simplifies the equations of general relativity, giving the Friedmann–Lemaître–Robertson–Walker metric to describe the geometry of the universe and.",
+        "Mass-energy density: In Big Bang cosmology, the mass–energy density controls the shape and evolution of the universe."
+      ],
+      "terms": [
+        [
+          "Theoretical physics",
+          "Theoretical physics is a branch of physics that uses mathematical models and abstractions of physical objects and systems to explain and predict natural phenomena."
+        ],
+        [
+          "Density",
+          "Density (volumetric mass density or specific mass) is the ratio of a substance's mass to its volume."
+        ],
+        [
+          "Temperature",
+          "In classical thermodynamics and kinetic theory, temperature is a macroscopic state variable which reflects the average kinetic energy of the particles in a system."
+        ],
+        [
+          "Light",
+          "Light, visible light, or visible radiation is electromagnetic radiation that can be perceived by the human eye."
+        ]
+      ],
+      "example": "Significant progress in Big Bang cosmology has been made since the late 1990s as a result of advances in telescope technology as well as the analysis of data from satellites such as the Cosmic Background Explorer (COBE), the Hubble Space Telescope and WMAP.",
+      "wiki": "Big_Bang",
+      "why": "Builds on Galaxies to complete the Astrophysics & Cosmology path."
+    }
+  ],
+  "extraEdges": [
+    [
+      "science:atomic-structure",
+      "science:chemical-bonding",
+      "prerequisite_of"
+    ],
+    [
+      "science:atomic-structure",
+      "science:molecular-geometry",
+      "prerequisite_of"
+    ],
+    [
+      "science:chemical-reactions",
+      "science:cellular-metabolism",
+      "prerequisite_of"
+    ],
+    [
+      "science:energy-and-work",
+      "science:thermodynamics",
+      "prerequisite_of"
+    ],
+    [
+      "science:energy-and-work",
+      "science:chemical-reactions",
+      "prerequisite_of"
+    ],
+    [
+      "science:momentum-and-conservation",
+      "science:electromagnetic-waves",
+      "prerequisite_of"
+    ],
+    [
+      "science:scientific-method",
+      "science:observation-and-experimentation",
+      "related_to"
+    ],
+    [
+      "science:cell-structure",
+      "science:cellular-metabolism",
+      "prerequisite_of"
+    ],
+    [
+      "science:cell-structure",
+      "science:mendelian-genetics",
+      "prerequisite_of"
+    ],
+    [
+      "science:solar-system",
+      "science:galaxies",
+      "prerequisite_of"
+    ],
+    [
+      "science:newtons-laws",
+      "science:momentum-and-conservation",
+      "related_to"
+    ],
+    [
+      "science:quantum-foundations",
+      "science:periodic-table",
+      "prerequisite_of"
+    ],
+    [
+      "science:motion-and-forces",
+      "science:quantum-foundations",
+      "prerequisite_of"
+    ],
+    [
+      "science:motion-and-forces",
+      "science:general-relativity",
+      "prerequisite_of"
+    ],
+    [
+      "science:electric-charge-and-fields",
+      "science:chemical-bonding",
+      "prerequisite_of"
+    ],
+    [
+      "science:water-cycle",
+      "science:climate-system",
+      "related_to"
+    ]
+  ]
+}

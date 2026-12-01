@@ -1,0 +1,1141 @@
+{
+  "stream": "history",
+  "mode": "explore",
+  "title": "History · Explore",
+  "description": "A web of history connected to economics, geopolitics, science, medicine, memory and culture.",
+  "entryNodeId": "history:geopolitics",
+  "pillars": [
+    "Cross-Disciplinary Bridges",
+    "Thematic Lenses",
+    "Global Encounters"
+  ],
+  "nodes": [
+    {
+      "id": "history:geopolitics",
+      "title": "Geopolitics",
+      "pillar": "Cross-Disciplinary Bridges",
+      "difficulty": 4,
+      "summary": "Geopolitics (from Ancient Greek γῆ gê 'earth, land' and πολιτική politikḗ 'politics') is the study of the effects of Earth's geography on politics and international relations.",
+      "intro": "Geopolitics usually refers to countries and relations between them; it may also focus on two other kinds of states: de facto independent states with limited international recognition and relations between sub-national geopolitical entities, such as the federated states that make up a federation, confederation, or a quasi-federal system. At the level of international relations, geopolitics is a method of studying foreign policy to understand, explain, and predict international political behavior through geographical variables. These include area studies, climate, topography, demography, natural resources, and applied science of the region being evaluated.",
+      "principles": [
+        "Alfred Thayer Mahan and sea power: Alfred Thayer Mahan (1840–1914) was a frequent commentator on world naval strategic and diplomatic affairs.",
+        "Nicholas J. Spykman: Nicholas J. Spykman was both a follower and critic of geostrategists Alfred Mahan, and Halford Mackinder.",
+        "Homer Lea: Homer Lea, in The Day of the Saxon, asserted that the British overseas possessions faced a threat from German, Russian, and Japanese expansionism: The \"fatal\" relationship of Russia, Japan."
+      ],
+      "terms": [
+        [
+          "Politics",
+          "Politics is the activity of settling affairs in an organized society."
+        ],
+        [
+          "Geography",
+          "Geography is the study of the lands, features, inhabitants, and phenomena of planet Earth."
+        ],
+        [
+          "International relations",
+          "International relations (IR, and also referred to as international studies, international politics, or international affairs) is an academic discipline."
+        ],
+        [
+          "State",
+          "A state is a political entity that rules and governs society and the population within a definite territory, or in other words, it is referred to as the country itself with various administrative divisions."
+        ]
+      ],
+      "example": "In 1923, Karl Haushofer founded the Zeitschrift für Geopolitik (Journal for Geopolitics), which was later used in the propaganda of Nazi Germany.",
+      "wiki": "Geopolitics",
+      "media": {
+        "url": "https://commons.wikimedia.org/wiki/Special:FilePath/World_map.jpg?width=960",
+        "caption": "A map of global regions",
+        "alt": "World map used in geopolitical analysis"
+      },
+      "why": "Sits beside Behavioral Economics in History and Law & Society in the Cross-Disciplinary Bridges web of ideas."
+    },
+    {
+      "id": "history:behavioral-economics",
+      "title": "Behavioral Economics in History",
+      "pillar": "Cross-Disciplinary Bridges",
+      "difficulty": 3,
+      "summary": "Behavioral economics is the study of the psychological (e.g. cognitive, behavioral, affective, social) factors involved in the decisions of individuals or institutions, and how these decisions deviate from those implied by traditional economic theory.",
+      "intro": "Behavioral economics is primarily concerned with the bounds of rationality of economic agents. Behavioral models typically integrate insights from psychology, neuroscience and microeconomic theory. Behavioral economics began as a distinct field of study in the 1970s and 1980s, but can be traced back to 18th-century economists, such as Adam Smith, who deliberated how the economic behavior of individuals could be influenced by their desires. The status of behavioral economics as a subfield of economics is a fairly recent development; the breakthroughs that laid the foundation for it were published through the last three decades of the 20th century.",
+      "principles": [
+        "Development of behavioral economics: In 2017, Niels Geiger, a lecturer in economics at the University of Hohenheim conducted an investigation into the proliferation of behavioral economics.",
+        "Bounded rationality: Bounded rationality is the idea that when individuals make decisions, their rationality is limited by the tractability of the decision problem, their cognitive limitations and the time available.",
+        "Prospect theory: In 1979, Kahneman and Tversky published Prospect Theory: An Analysis of Decision Under Risk, that used cognitive psychology to explain various divergences of economic decision making from neo-classical theory."
+      ],
+      "terms": [
+        [
+          "Economics",
+          "Economics is a social science that studies the production, distribution, and consumption of goods and services."
+        ],
+        [
+          "Affect",
+          "Affect, in psychology, is the underlying experience of feeling, emotion, attachment, or mood."
+        ],
+        [
+          "Rationality",
+          "Rationality is the quality of being guided by or based on reason."
+        ],
+        [
+          "Agent",
+          "In economics, an agent is an actor (more specifically, a decision maker) in a model of some aspect of the economy."
+        ]
+      ],
+      "example": "Behavioral economists such as Bob Sugden have pointed out that the underlying normative benchmark of nudging is still homo economicus, despite the proponents' claim to the contrary.",
+      "wiki": "Behavioral_economics",
+      "why": "Sits beside History of Science and Geopolitics in the Cross-Disciplinary Bridges web of ideas."
+    },
+    {
+      "id": "history:history-of-science",
+      "title": "History of Science",
+      "pillar": "Cross-Disciplinary Bridges",
+      "difficulty": 4,
+      "summary": "The history of science covers the development of science from ancient times to the present. It encompasses all three major branches of science: natural, social, and formal.",
+      "intro": "Protoscience, early sciences, and natural philosophies such as alchemy and astrology that existed during the Bronze Age, Iron Age, classical antiquity and the Middle Ages, declined after the emergence of modern sciences during the Scientific Revolution. The earliest roots of scientific thinking and practice can be traced to Ancient Egypt and Mesopotamia during the 3rd and 2nd millennia BCE. These civilizations' contributions to mathematics and astronomy and medicine and metallurgy influenced later Greek natural philosophy of classical antiquity, wherein formal attempts were made to provide explanations of events in the physical world based on natural causes.",
+      "principles": [
+        "Approaches to history of science: The nature of the history of science - including both the definition of science and whether the English word \"science\" is a misleading term for pre-modern scholarship as well as non-scholarly knowledge of…",
+        "Prehistory: In prehistoric times, knowledge and technique were passed from generation to generation in an oral tradition.",
+        "Ancient Near East and North East Africa: The earliest roots of science can be traced to the Ancient Near East and North East Africa c. 3000–1200 BCE – in particular to Ancient Egypt and Mesopotamia."
+      ],
+      "terms": [
+        [
+          "Present",
+          "The present also called the present moment, is the period of time that is occurring right now."
+        ],
+        [
+          "Compass",
+          "A compass is a device that shows the cardinal directions used for navigation and geographic orientation."
+        ],
+        [
+          "Branches of science",
+          "The branches of science, also referred to as sciences, scientific fields or scientific disciplines, are commonly divided into three major groups that also make up the basic sciences: Formal sciences: the study of formal systems."
+        ],
+        [
+          "Protoscience",
+          "In the philosophy of science, protoscience is a research field that has the characteristics of an undeveloped science that may ultimately develop into an established science."
+        ]
+      ],
+      "example": "In terms of applications, a massive number of new technologies were developed in the 20th century.",
+      "wiki": "History_of_science",
+      "why": "Sits beside Environmental History and Behavioral Economics in History in the Cross-Disciplinary Bridges web of ideas."
+    },
+    {
+      "id": "history:environmental-history",
+      "title": "Environmental History",
+      "pillar": "Thematic Lenses",
+      "difficulty": 4,
+      "summary": "Environmental history is the study of human interaction with the natural world over time, emphasising the active role nature plays in influencing human affairs and vice versa.",
+      "intro": "Environmental history first emerged in the United States out of the environmental movement of the 1960s and 1970s, and much of its impetus still stems from present-day global environmental concerns. The field was founded on conservation issues but has broadened in scope to include more general social and scientific history and may deal with cities, population or sustainable development. As all history occurs in the natural world, environmental history tends to focus on particular time-scales, geographic regions, or key themes. It is also a strongly multidisciplinary subject that draws widely on both the humanities and natural science.",
+      "principles": [
+        "Historiography: Brief overviews of the historiography of environmental history have been published by J. R. McNeill, Richard White, and J. Donald Hughes.",
+        "There is no universally accepted definition of environmental history.",
+        "Subject matter: Traditional historical analysis has over time extended its range of study from the activities and influence of a few significant people to a much broader social, political, economic, and cultural analysis."
+      ],
+      "terms": [
+        [
+          "American Society for Environmental History",
+          "The American Society for Environmental History (ASEH) is a professional society for the field of environmental history."
+        ],
+        [
+          "Nature",
+          "Nature, in the broadest sense, is the physical world or universe."
+        ],
+        [
+          "Environmental movement",
+          "The environmental movement, sometimes referred to as the ecology movement, is a social movement that aims to protect the natural world from harmful environmental practices in order to create sustainable living."
+        ],
+        [
+          "Sustainable development",
+          "Sustainable development is an approach to growth and human development that aims to meet the needs of the present without compromising the ability of future generations to meet their own needs."
+        ]
+      ],
+      "example": "Moral and political inspiration to environmental historians has come from American writers and activists such as Henry Thoreau, John Muir, Aldo Leopold, and Rachel Carson.",
+      "wiki": "Environmental_history",
+      "media": {
+        "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Deforestation.jpg?width=960",
+        "caption": "A cleared forest landscape",
+        "alt": "Photograph of deforestation"
+      },
+      "why": "Sits beside Urbanization and History of Science in the Thematic Lenses web of ideas."
+    },
+    {
+      "id": "history:urbanization",
+      "title": "Urbanization",
+      "pillar": "Thematic Lenses",
+      "difficulty": 3,
+      "summary": "Urbanization (or urbanisation in British English) is the process by which human settlements are formed and become larger as more people live, recreate and work in cities and towns.",
+      "intro": "It describes the population shift from rural to urban areas, the corresponding decrease in the proportion of people living in rural areas, and the ways in which societies and culture adapt to this change. Rather than strictly referring to the absolute number of people living in urban environments, Urbanization refers to the proportion of the total national population living in areas classified as urban.“It is predicted that by 2050, about 77% of the developing world and 96% of the developed world will be urbanized.”. This is predicted to generate artificial scarcities of land, lack of drinking water, playgrounds and other essential resources for most urban dwellers.",
+      "principles": [
+        "Causes: Urbanization occurs either organically or planned as a result of individual, collective and state action.",
+        "Dominant conurbation: The dominant conurbation of a country can get more benefits from the same things cities offer, attracting the rural population and urban and suburban populations from other cities.",
+        "Economic effects: As cities develop, costs will skyrocket."
+      ],
+      "terms": [
+        [
+          "British English",
+          "British English is the set of varieties of the English language native to the United Kingdom, especially Great Britain."
+        ],
+        [
+          "Human settlement",
+          "A human settlement, locality, or populated place is a place where people live and carry out social, economic, political, and cultural activities."
+        ],
+        [
+          "Town",
+          "A town is a type of a human settlement, generally larger than a village but smaller than a city."
+        ],
+        [
+          "Urban area",
+          "An urban area, also known as a built-up area or urban agglomeration, is a human settlement with a high population density and an infrastructure of built environment."
+        ]
+      ],
+      "example": "However, in Thailand, urbanization has also resulted in massive increases in problems such as obesity.",
+      "wiki": "Urbanization",
+      "media": {
+        "url": "https://commons.wikimedia.org/wiki/Special:FilePath/City_skyline.jpg?width=960",
+        "caption": "A dense urban skyline",
+        "alt": "Photograph of a modern city"
+      },
+      "why": "Sits beside Migration and Environmental History in the Thematic Lenses web of ideas."
+    },
+    {
+      "id": "history:migration",
+      "title": "Migration",
+      "pillar": "Global Encounters",
+      "difficulty": 3,
+      "summary": "Human migration is the movement of people from one place to another, with intentions of settling, permanently or temporarily, at a new location (geographic region).",
+      "intro": "The movement often occurs over long distances and from one country to another (external migration), but internal migration (within a single country) is the dominant form of human migration globally. Migration is often associated with better human capital at both individual and household level, and with better access to migration networks, facilitating a possible second move. It has a high potential to improve human development, and some studies confirm that migration is the most direct route out of poverty. Age is also important for both work and non-work migration. People may migrate as individuals, in family units or in large groups.",
+      "principles": [
+        "One can subdivide migrants can be divided into three categories depending on the goals and reasons for relocation: migrants, refugees, and asylum seekers.",
+        "Migration patterns and related numbers: There exist many statistical estimates of worldwide migration patterns.",
+        "Economic impacts: Joseph Henrich theorises that immigration can boost the relative growth of economically successful human groups."
+      ],
+      "terms": [
+        [
+          "Ion",
+          "An ion is an atom or molecule with a net electrical charge."
+        ],
+        [
+          "Country",
+          "A country is a political entity or its territory in the world."
+        ],
+        [
+          "Internal migration",
+          "Internal migration or domestic migration is human migration within a country."
+        ],
+        [
+          "Human capital",
+          "Human capital or human assets is a concept used by economists to designate personal attributes considered useful in the production process in business or trade."
+        ]
+      ],
+      "example": "This contrasts with the large-scale migration exemplified by various peoples in (for example) the Migration Period (German: Völkerwanderung) of late antiquity, when some entire ethnic groups shifted their residence.",
+      "wiki": "Human_migration",
+      "why": "Sits beside Epidemics & Society and Urbanization in the Global Encounters web of ideas."
+    },
+    {
+      "id": "history:epidemics",
+      "title": "Epidemics & Society",
+      "pillar": "Thematic Lenses",
+      "difficulty": 4,
+      "summary": "An epidemic (from Greek ἐπί epi \"upon or above\" and δῆμος demos \"people\") is the rapid spread of disease to a large number of hosts in a given population within a short period of time.",
+      "intro": "For example, in meningococcal infections, an attack rate in excess of 15 cases per 100,000 people for two consecutive weeks is considered an epidemic. Epidemics of infectious disease are generally caused by several factors including a change in the ecology of the host population (e.g., increased stress or increase in the density of a vector species), a genetic change in the pathogen reservoir or the introduction of an emerging pathogen to a host population (by movement of pathogen or host).",
+      "principles": [
+        "The United States Centers for Disease Control and Prevention defines epidemic broadly: \"Epidemic refers to an increase, often sudden.",
+        "Causes: There are several factors that may contribute (individually or in combination) to causing an epidemic.",
+        "Antigenic change: An antigen is a protein on the virus' surface that host antibodies can recognize and attack."
+      ],
+      "terms": [
+        [
+          "Disease",
+          "A disease is a particular abnormal condition that adversely affects the structure or function of all or part of an organism and is not immediately due to any external injury."
+        ],
+        [
+          "Host",
+          "In biology and medicine, a host is a larger organism that harbours a smaller organism; whether a parasitic, a mutualistic, or a commensalist guest (symbiont)."
+        ],
+        [
+          "Neisseria meningitidis",
+          "Neisseria meningitidis, often referred to as the meningococcus, is a Gram-negative bacterium that can cause meningitis and other forms of meningococcal disease such as meningococcemia, a life-threatening sepsis."
+        ],
+        [
+          "Infection",
+          "An infection is the invasion of tissues by pathogens, their multiplication, and the reaction of host tissues to the infectious agent and the toxins they produce."
+        ]
+      ],
+      "example": "The term \"epidemic\" is often applied to diseases in non-human animals, although \"epizootic\" is technically preferable.",
+      "wiki": "Epidemic",
+      "media": {
+        "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Plague_doctor.jpg?width=960",
+        "caption": "A historical plague doctor costume",
+        "alt": "Illustration of a plague doctor"
+      },
+      "why": "Sits beside Religion & Power and Migration in the Thematic Lenses web of ideas."
+    },
+    {
+      "id": "history:religion-and-power",
+      "title": "Religion & Power",
+      "pillar": "Thematic Lenses",
+      "difficulty": 4,
+      "summary": "Religion in politics covers various topics related to the effects of religion on politics. Religion has been claimed to be \"the source of some of the most remarkable political mobilizations of our times\".",
+      "intro": "Beyond universalist ideologies, religions have also been involved in nationalist politics. Various political doctrines have been directly influenced or inspired by religions. Some religious strands support religious supremacism.",
+      "principles": [
+        "Islam: Various strands of political Islam exist, with most of them falling under the umbrella term of Islamism.",
+        "Christianity: Christian political movements range from Christian socialism, Christian communism, and Christian anarchism on the left, to Christian democracy on the centre.",
+        "Judaism: Religious Zionism seeks to create a religious Jewish state."
+      ],
+      "terms": [
+        [
+          "Religion",
+          "Religion is a range of social-cultural systems, including designated behaviors and practices, ethics, morals, beliefs, worldviews, texts, sanctified places, prophecies, or organizations, that generally relate humanity to supernatural."
+        ],
+        [
+          "Politics",
+          "Politics is the activity of settling affairs in an organized society."
+        ],
+        [
+          "Mass mobilization",
+          "Mass mobilization (also known as social mobilization or popular mobilization) refers to mobilization of civilian population as part of contentious politics."
+        ],
+        [
+          "Supremacism",
+          "Supremacism is the belief that a certain group of people is superior to, and should have authority over, all others."
+        ]
+      ],
+      "example": "Religious political issues may involve, but are not limited to, those concerning freedom of religion, applications of religious law, and the right to religious education.",
+      "wiki": "Religion_in_politics",
+      "why": "Sits beside Art & Patronage and Epidemics & Society in the Thematic Lenses web of ideas."
+    },
+    {
+      "id": "history:art-and-patronage",
+      "title": "Art & Patronage",
+      "pillar": "Thematic Lenses",
+      "difficulty": 3,
+      "summary": "Patronage refers to the act of supporting—and sometimes promoting—the arts and literature through commissions or private financial assistance, whether the patronage is a natural person or a legal entity such as a company.",
+      "intro": "In a broader sense, it can also apply to any area of public interest: research, education, the environment, sport, solidarity, innovation, and related fields.. At the heart of philanthropy, corporate patronage has become increasingly prevalent. It is defined as financial, human, or material support provided by a company without direct consideration in return, as well as through the generosity of certain billionaires. In taxation and accounting terms, it is considered a donation. Patronage benefits from advantageous tax treatment when there is a marked disproportion between the amount given and the benefits received.",
+      "principles": [
+        "From Antiquity to the Middle Ages: In French, the term used for art patronage is mécénat, and several other European languages have a similar one word expression.",
+        "Renaissance (14th–16th centuries): The golden age of patronage corresponds to the Italian Renaissance.",
+        "17th to 19th centuries: In Italy during the 18th century was home to several important patrons of the art, such as Ferdinando de' Medici, Grand Prince of Tuscany, Cardinals Pietro Ottoboni and Benedetto Pamphilj, and Aurora Sanseverino."
+      ],
+      "terms": [
+        [
+          "Patronage",
+          "Patronage is the support, encouragement, privilege, or financial aid that an organization or individual bestows on another."
+        ],
+        [
+          "Public interest",
+          "In social science and economics, public interest is \"the welfare or well-being of the general public\" and society."
+        ],
+        [
+          "Sponsor",
+          "Sponsoring something (or someone) is the act of supporting an event, activity, person, or organization financially or through the provision of products or services."
+        ]
+      ],
+      "example": "From 2001 to 2004, Total financed the restoration of the Apollo Gallery at the Louvre, contributing €4.5 million to a total budget of €5.2 million.",
+      "wiki": "Art_patronage",
+      "why": "Sits beside Technology & War and Religion & Power in the Thematic Lenses web of ideas."
+    },
+    {
+      "id": "history:technology-and-war",
+      "title": "Technology & War",
+      "pillar": "Cross-Disciplinary Bridges",
+      "difficulty": 4,
+      "summary": "Military technology is the application of technology for use in warfare.",
+      "intro": "The line is porous; military inventions have been brought into civilian use throughout history, with sometimes minor modification if any, and civilian innovations have similarly been put to military use. Recent large-scale quantitative analyses have examined long-term patterns in the evolution of military technologies across pre-industrial societies, identifying population growth, interregional connectivity, and enabling technologies such as iron and cavalry as major drivers of innovation. Military technology is usually researched and developed by scientists and engineers specifically for use in battle by the armed forces.",
+      "principles": [
+        "Ancient technology: The first use of grass tools may have begun during the Paleolithic Period.",
+        "Post-classical technology: The Wujing Zongyao, written by Zeng Gongliang, Ding Du, and others at the order of Emperor Renzong around 1043 during the Song dynasty illustrate the eras focus on advancing intellectual issues and military…",
+        "Armies: The Islamic gunpowder empires introduced numerous developed firearms, cannon and small arms."
+      ],
+      "terms": [
+        [
+          "War",
+          "War is an armed conflict between the armed forces of states, or between governmental forces and armed groups that are organized under a certain command structure and have the capacity to sustain military operations."
+        ],
+        [
+          "Military education and training",
+          "Military education and training is a process which intends to establish and improve the capabilities of military personnel in their respective roles."
+        ],
+        [
+          "Train",
+          "In military contexts, a train is the logistical transport elements accompanying a military force."
+        ],
+        [
+          "List of military inventions",
+          "A military invention is an invention that was first created by a military."
+        ]
+      ],
+      "example": "It involves the military application of advanced scientific research regarding nuclear weapons, jet engines, ballistic and guided missiles, radar, biological warfare, and the use of electronics, computers and software.",
+      "wiki": "Military_technology",
+      "why": "Sits beside Printing Revolution and Art & Patronage in the Cross-Disciplinary Bridges web of ideas."
+    },
+    {
+      "id": "history:printing-revolution",
+      "title": "Printing Revolution",
+      "pillar": "Cross-Disciplinary Bridges",
+      "difficulty": 3,
+      "summary": "A printing press is a machine that applies pressure to transfer ink onto a surface made of paper, cloth, or a similar material. Its workers are known as printing press operators.",
+      "intro": "It marked a significant improvement on earlier methods, in which the paper was rubbed by hand to transfer applied ink to the printing surface. The printing press was invented by the German goldsmith Johannes Gutenberg around 1440, and its subsequent global spread revolutionized literary production and communication during the early modern period. The spread of printing brought about an era of mass communication in European society, allowing information to quickly spread across Europe and contributing to the Reformation and the Scientific Revolution. The cost of printed texts declined and their availability increased, facilitating higher adult literacy rates across Europe.",
+      "principles": [
+        "Technological factors: The first factor, the screw press, permitted direct pressure to be applied on a flat plane.",
+        "Gutenberg's press: Gutenberg began working on the printing press around 1436, when he partnered with the gemcutter Andreas Dritzehn and the paper miller Andreas Heilmann.",
+        "Operation: A classical printing press is a stationary machine about 5 to 7 feet (1.5 to 2.1 m) long, 3 feet (0.91 m) wide, and 7 feet (2.1 m) tall."
+      ],
+      "terms": [
+        [
+          "Printing",
+          "Printing is a process for mass reproducing text and images using a master form or template."
+        ],
+        [
+          "Tin",
+          "Tin is a chemical element; it has the symbol Sn (from Latin stannum) and atomic number 50."
+        ],
+        [
+          "Machine",
+          "A machine is a thermodynamic system that uses power to apply forces and control movement to perform an action."
+        ],
+        [
+          "Johannes Gutenberg",
+          "Johannes Gensfleisch zur Laden zum Gutenberg (c. 1393–1406 – 1468) was a German inventor and craftsman who invented the movable-type printing press."
+        ]
+      ],
+      "example": "Used for a variety of tasks and introduced by the Romans in the 1st century AD, it was often used by farmers for pressing grapes to make wine and olives to make oil.",
+      "wiki": "Printing_press",
+      "media": {
+        "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Gutenberg_Bible.jpg?width=960",
+        "caption": "A page from the Gutenberg Bible",
+        "alt": "Page of an early printed book"
+      },
+      "why": "Sits beside Colonialism and Technology & War in the Cross-Disciplinary Bridges web of ideas."
+    },
+    {
+      "id": "history:colonialism",
+      "title": "Colonialism",
+      "pillar": "Global Encounters",
+      "difficulty": 4,
+      "summary": "Colonialism is the practice of extending and maintaining political, social, economic, and cultural domination over a territory and its people by another people in pursuit of interests defined in an often distant metropole, who also claim superiority.",
+      "intro": "While frequently an imperialist project, colonialism functions through differentiating between the targeted land and people, and that of the colonizers (a critical component of colonization). Rather than annexation, this typically culminates in organizing the colonized into colonies separate to the colonizers' metropole. Colonialism sometimes deepens by developing settler colonialism, whereby settlers from one or multiple colonizing metropoles occupy a territory with the intention of partially or completely supplanting the existing Indigenous peoples, possibly amounting to genocide.",
+      "principles": [
+        "The earliest uses of colonialism referred to plantations that men emigrated to and settled.",
+        "Types of colonialism: Modern studies of colonialism distinguish between various overlapping categories of colonialism, broadly classified into four types: settler colonialism, exploitation colonialism, surrogate colonialism.",
+        "Antiquity: Activity that could be called colonialism has a long history, starting at least as early as the ancient Egyptians."
+      ],
+      "terms": [
+        [
+          "Colonia",
+          "A Roman colonia (pl.: coloniae) was originally a settlement of Roman citizens, establishing a Roman outpost in federated or conquered territory, for the purpose of securing it."
+        ],
+        [
+          "Nation",
+          "A nation is a type of social organization where a collective identity—a national identity—has emerged from a combination of shared features across a given population, such as language, history, ethnicity, culture, territory, and society."
+        ],
+        [
+          "People",
+          "The term \"the people\" refers to the public or common mass of people of a polity."
+        ],
+        [
+          "Metropole",
+          "A metropole (from Ancient Greek μητρόπολις (mētrópolis) 'mother city') is the homeland, central territory or the state exercising power over a colonial empire."
+        ]
+      ],
+      "example": "Settler colonialism and its accompanying logic of elimination vastly expanded in colonies such as Manchuria, Kenya, Mozambique, Palestine, Algeria, Libya, Angola and several others.",
+      "wiki": "Colonialism",
+      "why": "Sits beside Slavery in History and Printing Revolution in the Global Encounters web of ideas."
+    },
+    {
+      "id": "history:slavery",
+      "title": "Slavery in History",
+      "pillar": "Thematic Lenses",
+      "difficulty": 4,
+      "summary": "Slavery is the ownership of a person as property, especially in regard to their labour. It is an economic phenomenon and its history resides in economic history.",
+      "intro": "Slavery typically involves compulsory work, with the slave's location of work and residence dictated by the party that holds them in bondage. Enslavement is the placement of a person into slavery, and the person is called a slave or an enslaved person. Many historical cases of enslavement occurred as a result of breaking the law, becoming indebted, suffering a military defeat, or exploitation for cheaper labor; other forms of slavery were instituted along demographic lines such as race or sex. Slaves would be kept in bondage for life, or for a fixed period of time after which they would be granted freedom.",
+      "principles": [
+        "Chattel slavery: As a social institution, chattel slavery classes slaves as chattels (personal property) owned by the enslaver; like livestock, they can be bought and sold at will.",
+        "Bonded labour: Indenture, also known as bonded labour or debt bondage, is a form of unfree labour in which a person works to pay off a debt by pledging themself as collateral.",
+        "Dependents: The word slavery has also been used to refer to a legal state of dependency to somebody else."
+      ],
+      "terms": [
+        [
+          "Central Intelligence Agency",
+          "The Central Intelligence Agency is a civilian foreign intelligence service of the federal government of the United States tasked with advancing national security through collecting and analyzing intelligence from around the world and…"
+        ],
+        [
+          "Break",
+          "A break at work (or work-break) is a period of time during a shift in which an employee is allowed to take time off from their job."
+        ],
+        [
+          "Law",
+          "Law is a set of rules that are created and enforced by governmental or societal institutions to regulate behavior, with its precise definition a matter of longstanding debate."
+        ],
+        [
+          "Human history",
+          "Human history, or world history, is the record of humankind from prehistory to the present."
+        ]
+      ],
+      "example": "The word slavery is often used to describe any activity in which one is coerced into performing.",
+      "wiki": "Slavery",
+      "why": "Sits beside Capitalism and Colonialism in the Thematic Lenses web of ideas."
+    },
+    {
+      "id": "history:capitalism",
+      "title": "Capitalism",
+      "pillar": "Thematic Lenses",
+      "difficulty": 4,
+      "summary": "Capitalism is an economic system based on the private ownership of the means of production and its use for the purpose of obtaining profit.",
+      "intro": "Capitalist economies tend to experience business cycles of economic expansion followed by recessions. Economists, historians, political economists, and sociologists have adopted different perspectives in their analyses of capitalism and have recognized various forms of it in practice. These include laissez-faire capitalism, free-market capitalism, state capitalism, and welfare capitalism. Different forms of capitalism feature varying degrees of free markets, public ownership, barriers to free competition, and state-sanctioned social policies.",
+      "principles": [
+        "There is no universally agreed upon definition of capitalism; it is unclear whether or not capitalism characterizes an entire society, a specific type of social order, or crucial components or elements of a society.",
+        "Agrarianism: The economic foundations of the feudal agricultural system began to shift substantially in 16th-century England as the manorial system had broken down and land began to become concentrated in the hands of fewer landlords with…",
+        "Mercantilism: The economic doctrine prevailing from the 16th to the 18th centuries is commonly called mercantilism."
+      ],
+      "terms": [
+        [
+          "Capital",
+          "Capital is a central concept in Marxian critique of political economy, and in Marxian thought more generally."
+        ],
+        [
+          "Economic system",
+          "An economic system, or economic order, is a system of production, resource allocation and distribution of goods and services within an economy."
+        ],
+        [
+          "Means of production",
+          "In political philosophy, the means of production are the generally necessary assets and resources that enable a society to engage in production."
+        ],
+        [
+          "Production",
+          "Production is the process of combining various inputs, both material and immaterial in order to create output."
+        ]
+      ],
+      "example": "Societies officially founded in opposition to capitalism, such as the Union of Soviet Socialist Republics (U.S.S.R), and the People's Republic of China, have sometimes been argued to actually exhibit characteristics of capitalism, despite the denouncement from their claimed communist ideology.",
+      "wiki": "Capitalism",
+      "why": "Sits beside Labor Movements and Slavery in History in the Thematic Lenses web of ideas."
+    },
+    {
+      "id": "history:labor-movements",
+      "title": "Labor Movements",
+      "pillar": "Thematic Lenses",
+      "difficulty": 3,
+      "summary": "The labour movement is the collective organisation of working people to further their shared political and economic interests. It consists of the trade union or labour union movement, as well as political parties of labour.",
+      "intro": "It can be considered an instance of class conflict. In trade unions, workers campaign for higher wages, better working conditions and fair treatment from their employers, and through the implementation of labour laws, from their governments. They do this through collective bargaining, sectoral bargaining, and when needed, strike action. In some countries, co-determination gives representatives of workers seats on the board of directors of their employers. Political parties formed to represent the interests of organised labour campaign for labour rights, social security and the welfare state. They are often called a labour party or a workers' party.",
+      "principles": [
+        "16th and 17th centuries: In England the guild system was usurped in its regulation of wages by parliament in the 16th century with the passage of the Elizabethan Era apprentice laws such as the Statute of Artificers 1562 which placed the…",
+        "18th century: There is no record of enduring trade unions existing prior to the 18th century.",
+        "19th century: The Scottish weavers of Glasgow went on strike around 1805, demanding enforcement of the old Elizabethan laws empowering magistrates to fix wages to meet the costs of living; however."
+      ],
+      "terms": [
+        [
+          "Trade union",
+          "A trade union or labor/labour union, often simply referred to as a union, is an organization of workers whose purpose is to maintain or improve the conditions of their employment, such as attaining better wages and benefits."
+        ],
+        [
+          "Union Movement",
+          "The Union Movement (UM), also known as the Action Party, was a far-right political party founded in the United Kingdom founded by Sir Oswald Mosley."
+        ],
+        [
+          "Class struggle",
+          "In political science, the terms class struggle, class conflict, and class war refer to the economic antagonism and political tension that can arise between social classes due to clashing interests, competition for limited resources."
+        ],
+        [
+          "Labour law",
+          "Labour laws, labour code or employment laws are laws that mediate the relationship between workers, employing entities, trade unions, and the government."
+        ]
+      ],
+      "example": "The new unions were generally less exclusive than craft unions and attempted to recruit a wide range of unskilled and semi-skilled workers, such as dockers, seamen, gasworkers and general labourers.",
+      "wiki": "Labour_movement",
+      "why": "Sits beside Feminist History and Capitalism in the Thematic Lenses web of ideas."
+    },
+    {
+      "id": "history:feminist-history",
+      "title": "Feminist History",
+      "pillar": "Thematic Lenses",
+      "difficulty": 4,
+      "summary": "Feminist history refers to the re-reading of history from a woman's perspective. It is not the same as the history of feminism, which outlines the origins and evolution of the feminist movement.",
+      "intro": "It also differs from women's history, which focuses on the role of women in historical events. The goal of feminist history is to explore and illuminate the female viewpoint of history through rediscovery of female writers, artists, philosophers, etc., in order to recover and demonstrate the significance of women's voices and choices in the past. Feminist history seeks to change the nature of history to include gender into all aspects of historical analysis, while also looking through a critical feminist lens.",
+      "principles": [
+        "Understanding feminist history: Feminist history combines the search for past female scholars with a modern feminist perspective on how history is affected by them.",
+        "Relations to women's history: Feminist historians use women's history to explore the different voices of past women.",
+        "Integrating histories: Feminist historians see mainly two specific histories."
+      ],
+      "terms": [
+        [
+          "Point of view",
+          "In philosophy, a point of view is a specific attitude or manner through which a person thinks about something."
+        ],
+        [
+          "Feminism",
+          "Feminism is a range of socio-political movements and ideologies that aim to define and establish the political, economic, personal, and social equality of the sexes."
+        ],
+        [
+          "Feminist movement",
+          "The feminist movement, also known as the women's movement, refers to a series of social movements and political campaigns for radical and liberal reforms on women's issues created by inequality between men and women."
+        ],
+        [
+          "Women's history",
+          "Women's history is the study of the role that women have played in history and the methods required to do so."
+        ]
+      ],
+      "example": "A few of these, such as Susan B. Anthony and Audre Lorde, documented histories of their feminist movements.",
+      "wiki": "Feminist_history",
+      "why": "Sits beside Oral History and Labor Movements in the Thematic Lenses web of ideas."
+    },
+    {
+      "id": "history:oral-history",
+      "title": "Oral History",
+      "pillar": "Thematic Lenses",
+      "difficulty": 3,
+      "summary": "Oral history is the collection and study of historical information from people, families, important events, or everyday life by using audiotapes, videotapes, or transcriptions of planned interviews.",
+      "intro": "The interviews are conducted with people who participated in or observed past events and whose memories and perceptions of these are to be preserved as an aural record for future generations. Oral history strives to obtain information from different perspectives and most of these cannot be found in written sources. Oral history also refers to information gathered in that manner and to a written work (published or unpublished) based on such data, which is often preserved in archives and large libraries. Knowledge presented by oral history is unique in that it shares the tacit perspective, thoughts, opinions, and understanding of the interviewee in its primary form.",
+      "principles": [
+        "It is believed that the term oral history originates with Joe Gould, a homeless man living in New York City who solicited donations by claiming that he was working on a massive manuscript called \"An Oral History of Our Time\".",
+        "Great Britain and Ireland: Since the early 1970s, oral history in Britain has grown from being a method in folklore studies to becoming a key component in community histories.",
+        "In Italy: Alessandro Portelli is an Italian oral historian."
+      ],
+      "terms": [
+        [
+          "Audiotape",
+          "Audiotape is magnetic tape used for storing audio."
+        ],
+        [
+          "Videotape",
+          "Videotape is magnetic tape used for storing video and usually sound in addition."
+        ],
+        [
+          "Interview",
+          "An interview is a form of journalism that is a structured conversation where one participant asks questions, and the other provides answers."
+        ],
+        [
+          "Archive",
+          "An archive is an accumulation of historical records or materials, in any medium, or the physical facility in which they are located."
+        ]
+      ],
+      "example": "For instance, oral historians have discovered the endless possibilities of posting data and information on the Internet by making them readily available to scholars, teachers, and ordinary people.",
+      "wiki": "Oral_history",
+      "why": "Sits beside Archives & Power and Public History in the Thematic Lenses web of ideas."
+    },
+    {
+      "id": "history:public-history",
+      "title": "Public History",
+      "pillar": "Thematic Lenses",
+      "difficulty": 3,
+      "summary": "Public history is a broad range of activities undertaken by people with some training in the discipline of history who are generally working outside of specialized academic settings.",
+      "intro": "Public history practice is deeply rooted in the areas of historic preservation, archival science, oral history, museum curatorship, and other related fields. The field has become increasingly professionalized in the United States and Canada since the late 1970s. Some of the most common settings for the practice of public history are museums, historic homes and historic sites, parks, battlefields, archives, film and television companies, new media, and all levels of government.",
+      "principles": [
+        "Because it incorporates a wide range of practices and takes place in many different settings, public history proves resistant to being precisely defined.",
+        "Related fields: Public history refers to a wide variety of professional and academic fields.",
+        "Internet: People with some training in the discipline of history have increasingly engaged on public history matters in recent years on the Internet away from specialized academic settings."
+      ],
+      "terms": [
+        [
+          "Historic preservation",
+          "Historic preservation, built heritage preservation or built heritage conservation is an endeavor that seeks to preserve, conserve and protect buildings, objects, landscapes or other artifacts of historical significance."
+        ],
+        [
+          "Archival science",
+          "Archival science, or archival studies, is the study and theory of building and curating archives, which are collections of documents, recordings, photographs and various other materials in physical or digital formats."
+        ],
+        [
+          "Oral history",
+          "Oral history is the collection and study of historical information from people, families, important events, or everyday life by using audiotapes, videotapes, or transcriptions of planned interviews."
+        ],
+        [
+          "Museum",
+          "A museum is an institution dedicated to displaying and preserving culturally or scientifically significant objects."
+        ]
+      ],
+      "example": "The National Council on Public History's Robert Kelley Memorial Award, “honors distinguished and outstanding achievements by individuals, institutions, non-profit or corporate entities for having made significant inroads in making history relevant to individual lives of…",
+      "wiki": "Public_history",
+      "why": "Sits beside Archives & Power and Digital Humanities in the Thematic Lenses web of ideas."
+    },
+    {
+      "id": "history:digital-humanities",
+      "title": "Digital Humanities",
+      "pillar": "Cross-Disciplinary Bridges",
+      "difficulty": 4,
+      "summary": "Digital humanities (DH) is an area of scholarly activity at the intersection of computing or digital technologies and the disciplines of the humanities.",
+      "intro": "It includes the systematic use of digital resources in the humanities, as well as the analysis of their application. DH can be defined as new ways of doing scholarship that involve collaborative, transdisciplinary, and computationally engaged research, teaching, and publishing. It brings digital tools and methods to the study of the humanities with the recognition that the printed word is no longer the main medium for knowledge production and distribution. By producing and using new applications and techniques, DH makes new kinds of teaching possible while also studying and critiquing their impact on cultural heritage and digital culture.",
+      "principles": [
+        "Scholars and practitioners are continually reformulating the definition of the digital humanities, so specific definitions can unnecessarily limit future potential.",
+        "Values and methods: Although digital humanities projects and initiatives are diverse, they often reflect common values and methods.",
+        "Tools: Digital humanities scholars use a variety of digital tools for their research, which may take place in an environment as small as a mobile device or as large as a virtual reality lab."
+      ],
+      "terms": [
+        [
+          "Humanities",
+          "Humanities are academic disciplines that study aspects of human society and culture, including certain fundamental questions asked by humans."
+        ],
+        [
+          "Digital object identifier",
+          "A digital object identifier is a persistent identifier, or persistent handle, used to uniquely identify various objects, standardized by the International Organization for Standardization."
+        ],
+        [
+          "Culture",
+          "Culture is a concept that encompasses the social behavior, institutions, and norms found in human societies, as well as the knowledge, beliefs, arts, laws, customs, capabilities, attitudes, and habits of the individuals in these groups."
+        ]
+      ],
+      "example": "For the creation and analysis of digital editions of objects or artifacts, digital philologists have access to digital practices, methods, and technologies, such as optical character recognition, that provide opportunities to adapt the field to the digital age.",
+      "wiki": "Digital_humanities",
+      "media": {
+        "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Digital_humanities.jpg?width=960",
+        "caption": "Digital analysis of historical texts",
+        "alt": "Visualization of text data"
+      },
+      "why": "Sits beside Archives & Power and Public History in the Cross-Disciplinary Bridges web of ideas."
+    },
+    {
+      "id": "history:archives-and-power",
+      "title": "Archives & Power",
+      "pillar": "Thematic Lenses",
+      "difficulty": 4,
+      "summary": "An archive is an accumulation of historical records or materials, in any medium, or the physical facility in which they are located.",
+      "intro": "Professional archivists and historians generally understand archives to be records that have been naturally and necessarily generated as a product of regular legal, commercial, administrative, or social activities. They have been metaphorically defined as \"the secretions of an organism\", and are distinguished from documents that have been consciously written or created to communicate a particular message to posterity. Generally, archives consist of records that have been selected for permanent or long-term preservation on the grounds of their enduring cultural, historical, or evidentiary value.",
+      "principles": [
+        "Users and institutions: Historians, genealogists, lawyers, demographers, filmmakers, and others conduct research at archives.",
+        "Academic: Archives in colleges, universities, and other educational facilities are typically housed within a library, and duties may be carried out by an archivist.",
+        "Business: Archives located in for-profit institutions are usually those owned by a private business."
+      ],
+      "terms": [
+        [
+          "Primary source",
+          "In the study of history as an academic discipline, a primary source is an artifact, document, diary, manuscript, autobiography, recording, or any other source of information that was created at the time under study."
+        ],
+        [
+          "Document",
+          "A document is a written, drawn, presented, or memorialized representation of thought, often the manifestation of non-fictional, as well as fictional, content."
+        ],
+        [
+          "Archivist",
+          "An archivist is an information professional who assesses, collects, organizes, preserves, maintains control over, and provides access to records and archives determined to have long-term value."
+        ],
+        [
+          "Historian",
+          "A historian is a scholar who studies and writes about the past and is regarded as an authority on it."
+        ]
+      ],
+      "example": "These archives are typically not open to the public and are only used by workers of the owner company, though some allow approved visitors by appointment.",
+      "wiki": "Archive",
+      "why": "Sits beside Oral History and Public History in the Thematic Lenses web of ideas."
+    },
+    {
+      "id": "history:memory-politics",
+      "title": "Memory Politics",
+      "pillar": "Global Encounters",
+      "difficulty": 4,
+      "summary": "The politics of memory refers to how societies construct, contest, and institutionalize collective memories of historical events. Often this practice should serve a political, social, or ideological purpose.",
+      "intro": "As a field of study, memory politics seeks to examine how memory is shaped by power dynamics, national identity, trauma, and commemoration, and how it influences current politics and social relations. Since the politics of memory may determine the way history is written, framed and passed on, the terms history politics or politics of history are also commonly used. This field intersects with history, sociology, political science, and cultural studies.",
+      "principles": [
+        "The individual or communicative memory is short-term and personal.",
+        "Memory as a political tool: Power relations are inherent within these constructions of the past.",
+        "Nationalism: Nations are not just political entities, but narrative constructs, supported by a carefully cultivated historical consciousness."
+      ],
+      "terms": [
+        [
+          "Memory",
+          "Memory is the faculty of the mind by which data or information is encoded, stored, and retrieved when needed."
+        ],
+        [
+          "Sociology",
+          "Sociology is the scientific study of human society that focuses on human social behaviour, patterns of social relationships, social interaction, and aspects of culture associated with everyday life."
+        ],
+        [
+          "Political science",
+          "Political science (sometimes abbreviated as poli sci) is a field which aims to study the scientific aspect of politics."
+        ],
+        [
+          "Cultural studies",
+          "Cultural studies or cultural theory is an academic field that explores the dynamics of contemporary culture and its social and historical foundations."
+        ]
+      ],
+      "example": "Similarly, the term cultural memory coined by Aleida Assmann is applied to show how states and societies selectively transmit memory across generations through education, memorials, and archives.",
+      "wiki": "Politics_of_memory",
+      "why": "Sits beside Nationalism and Archives & Power in the Global Encounters web of ideas."
+    },
+    {
+      "id": "history:nationalism",
+      "title": "Nationalism",
+      "pillar": "Global Encounters",
+      "difficulty": 4,
+      "summary": "Nationalism is an ideology or movement that holds that the nation should be congruent with the state.",
+      "intro": "It holds that the nation should govern itself, free from outside interference (self-governance), that a nation is a natural and ideal basis for a polity, and that the nation is the only rightful source of political power. It further aims to build, and maintain, a single national identity, based on a combination of shared social characteristics such as culture, ethnicity, homeland, language, politics (or government), religion, traditions, or belief in a shared singular history, and to promote national unity or solidarity. There are various definitions of a \"nation\", which leads to different types of nationalism.",
+      "principles": [
+        "Intellectual origins: Anthony D. Smith describes how intellectuals played a primary role in generating cultural perceptions of nationalism and providing the ideology of political nationalism: Wherever one turns in Europe.",
+        "Dating the emergence of nationalism: Scholars frequently place the beginning of nationalism in the late 18th century or early 19th century with the American Declaration of Independence or with the French Revolution.",
+        "19th century: The political development of nationalism and the push for popular sovereignty culminated with the ethnic/national revolutions of Europe and in the Ottoman Empire."
+      ],
+      "terms": [
+        [
+          "Nation",
+          "A nation is a type of social organization where a collective identity—a national identity—has emerged from a combination of shared features across a given population, such as language, history, ethnicity, culture, territory, and society."
+        ],
+        [
+          "Ideology",
+          "An ideology is a set of ideals, values, or beliefs that is attributed to a person or group of people, especially those held for reasons that are not purely about belief in certain knowledge."
+        ],
+        [
+          "State",
+          "A state is a political entity that rules and governs society and the population within a definite territory, or in other words, it is referred to as the country itself with various administrative divisions."
+        ],
+        [
+          "Sovereignty",
+          "Sovereignty is generally defined as supreme, independent control and lawmaking authority over a territory."
+        ]
+      ],
+      "example": "The evolutionary theory of nationalism perceives nationalism to be the result of the evolution of human beings into identifying with groups, such as ethnic groups, or other groups that form the foundation of a nation.",
+      "wiki": "Nationalism",
+      "why": "Sits beside Diplomacy and Memory Politics in the Global Encounters web of ideas."
+    },
+    {
+      "id": "history:diplomacy",
+      "title": "Diplomacy",
+      "pillar": "Global Encounters",
+      "difficulty": 3,
+      "summary": "Diplomacy is the communication by representatives of state, intergovernmental, or non-governmental institutions intended to influence events in the international system.",
+      "intro": "Diplomacy is the main instrument of foreign policy which represents the broader goals and strategies that guide a state's interactions with the rest of the world. International treaties, agreements, alliances, and other manifestations of international relations are usually the result of diplomatic negotiations and processes. Diplomats may also help shape a state by advising government officials. Modern diplomatic methods, practices, and principles originated largely from 17th-century European customs.",
+      "principles": [
+        "West Asia: Some of the earliest known diplomatic records are the Amarna letters written between the pharaohs of the eighteenth dynasty of Egypt and the Amurru rulers of Canaan during the 14th century BC.",
+        "Ottoman Empire: Relations with the Ottoman Empire were particularly important to Italian states, to which the Ottoman government was known as the Sublime Porte.",
+        "East Asia: One of the earliest realists in international relations theory was the 6th-century BC military strategist Sun Tzu (d."
+      ],
+      "terms": [
+        [
+          "State",
+          "A state is a political entity that rules and governs society and the population within a definite territory, or in other words, it is referred to as the country itself with various administrative divisions."
+        ],
+        [
+          "Government",
+          "A government is the system or group of people which lead a state."
+        ],
+        [
+          "Nation",
+          "A nation is a type of social organization where a collective identity—a national identity—has emerged from a combination of shared features across a given population, such as language, history, ethnicity, culture, territory, and society."
+        ],
+        [
+          "Foreign policy",
+          "Foreign policy, also known as external policy, is the set of strategies and actions a state employs in its interactions with other states, unions, and international entities."
+        ]
+      ],
+      "example": "In times of peace, diplomacy was even conducted with non-Hellenistic rivals such as the Achaemenid Empire of Persia, though it was ultimately conquered by Alexander the Great of Macedon.",
+      "wiki": "Diplomacy",
+      "why": "Sits beside Intelligence History and Nationalism in the Global Encounters web of ideas."
+    },
+    {
+      "id": "history:intelligence-history",
+      "title": "Intelligence History",
+      "pillar": "Cross-Disciplinary Bridges",
+      "difficulty": 4,
+      "summary": "Intelligence has been defined in many ways: the capacity for abstraction, logic, understanding, self-awareness, learning, emotional knowledge, reasoning, planning, creativity, critical thinking, and problem-solving.",
+      "intro": "It can be described as the ability to perceive or infer information and to retain it as knowledge to be applied to adaptive behaviors within an environment or context. The term rose to prominence during the early 1900s. Most psychologists believe that intelligence can be divided into various domains or competencies. Intelligence has been long-studied in humans, and across numerous disciplines. It has also been observed in the cognition of non-human animals. Some researchers have suggested that plants exhibit forms of intelligence, though this remains controversial.",
+      "principles": [
+        "There is controversy over how to define intelligence.",
+        "Human: Human intelligence is the intellectual power of humans, which is marked by complex cognitive feats and high levels of motivation and self-awareness.",
+        "Intelligence quotient (IQ): There have been various attempts to quantify intelligence via psychometric testing."
+      ],
+      "terms": [
+        [
+          "Abstraction",
+          "Abstraction is the process of generalizing rules and concepts from specific examples, literal (real or concrete) signifiers, first principles, or other methods."
+        ],
+        [
+          "Logic",
+          "Logic is the study of correct reasoning."
+        ],
+        [
+          "Understanding",
+          "Understanding is a cognitive process related to an abstract or physical object, such as a person, situation, or message whereby one is able to use concepts to model that object."
+        ],
+        [
+          "Self-awareness",
+          "In the philosophy of self, self-awareness is the awareness and reflection of one's own personality or individuality, including traits, feelings, and behaviors."
+        ]
+      ],
+      "example": "Psychologists and learning researchers have suggested definitions of intelligence such as the following:",
+      "wiki": "Intelligence",
+      "why": "Sits beside Energy History and Diplomacy in the Cross-Disciplinary Bridges web of ideas."
+    },
+    {
+      "id": "history:energy-history",
+      "title": "Energy History",
+      "pillar": "Thematic Lenses",
+      "difficulty": 4,
+      "summary": "Energy policies are the government's strategies and decisions regarding the production, distribution, and consumption of energy within a specific jurisdiction.",
+      "intro": "Energy is essential for the functioning of modern economies because they require energy for many sectors, such as industry, transport, agriculture, housing. The main components of energy policy include legislation, international treaties, energy subsidies and other public policy techniques. The energy sector emits more greenhouse gas worldwide than any other sector. Therefore, energy policies are closely related to climate policies. These decisions affect how high the greenhouse gas emissions by that country are.",
+      "principles": [
+        "Purposes: Access to energy is critical for basic social needs, such as lighting, heating, cooking, and healthcare.",
+        "Approaches: The attributes of energy policy may include legislation, international treaties, incentives to investment, guidelines for energy conservation, taxation and other public policy techniques.",
+        "National energy policy: Some governments state an explicit energy policy."
+      ],
+      "terms": [
+        [
+          "Energy",
+          "Energy (from Ancient Greek ἐνέργεια 'activity') is the quantitative property that is transferred to a body or to a physical system, recognizable in the capacity to do work and in the form of heat and light."
+        ],
+        [
+          "Jurisdiction",
+          "Jurisdiction (from Latin juris 'law' and dictio 'speech' or 'declaration') is the legal term for the legal authority held by a legal entity to enact justice."
+        ],
+        [
+          "Policy",
+          "Policy is a deliberate system of guidelines to guide decisions and achieve rational outcomes."
+        ],
+        [
+          "Legislation",
+          "Legislation is the process or result of enrolling, enacting, or promulgating laws by a legislature, parliament, or analogous governing body."
+        ]
+      ],
+      "example": "Access to energy is critical for basic social needs, such as lighting, heating, cooking, and healthcare.",
+      "wiki": "Energy_policy",
+      "why": "Sits beside Food History and Intelligence History in the Thematic Lenses web of ideas."
+    },
+    {
+      "id": "history:food-history",
+      "title": "Food History",
+      "pillar": "Thematic Lenses",
+      "difficulty": 3,
+      "summary": "Food history is an interdisciplinary field that examines the history and the cultural, economic, environmental, and sociological impacts of food and human nutrition.",
+      "intro": "It includes famines and malnutrition. It is distinct from the more traditional field of culinary history, which focuses on the origin and recreation of specific recipes.",
+      "principles": [
+        "Anthropologists and historians: Since the 19th century, anthropologists have pioneered the study of the role of food in traditional societies through direct observation and by reconstructing behavior from artifacts recovered from…",
+        "Politics of food: Historians and political scientists have explored many national and international political aspects of food history.",
+        "Historiography: Asfora, Wanessa, and Gregorio Saldarriaga."
+      ],
+      "terms": [
+        [
+          "Food",
+          "Food is any substance that is consumed by an organism for nutritional support."
+        ],
+        [
+          "Human nutrition",
+          "Human nutrition deals with the provision of essential nutrients in food that are necessary to support human life and good health."
+        ],
+        [
+          "Famine",
+          "A famine is a widespread scarcity of food caused by several possible factors, including, but not limited to: war, natural disasters, crop failure, widespread poverty, an economic catastrophe or government policies."
+        ],
+        [
+          "Culinary arts",
+          "Culinary arts are the cuisine arts of the preparation, cooking, and presentation of food, usually in the form of meals."
+        ]
+      ],
+      "example": "Petits Propos Culinaires, first journal in the field Food and Foodways: Explorations in the History and Culture of Human Nourishment Food, Culture and Society: An International Journal of Multidisciplinary Research Food & History: multilingual scientific journal about the…",
+      "wiki": "Food_history",
+      "media": {
+        "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Spice_trade.jpg?width=960",
+        "caption": "Spices as trade goods",
+        "alt": "Photograph of spices"
+      },
+      "why": "Sits beside History of Medicine and Energy History in the Thematic Lenses web of ideas."
+    },
+    {
+      "id": "history:medicine-history",
+      "title": "History of Medicine",
+      "pillar": "Cross-Disciplinary Bridges",
+      "difficulty": 4,
+      "summary": "The history of medicine is both a study of medicine throughout history as well as a multidisciplinary field of study that seeks to explore and understand medical practices, both past and present, throughout human societies.",
+      "intro": "The history of medicine is the study and documentation of the evolution of medical treatments, practices, and knowledge over time. Medical historians often draw from other humanities fields of study including economics, health sciences, sociology, and politics to better understand the institutions, practices, people, professions, and social systems that have shaped medicine. When a period which predates or lacks written sources regarding medicine, information is instead drawn from archaeological sources.",
+      "principles": [
+        "Prehistoric medicine: Prehistoric medicine is a field of study focused on understanding the use of medicinal plants, healing practices, illnesses, and wellness of humans before written records existed.",
+        "Ancient medicine: Ancient history covers time between c. 3000 BCE to c. 500 CE, starting from evidenced development of writing systems to the end of the classical era and beginning of the post-classical period.",
+        "Ancient Mesopotamian medicine: The Mesopotamian region, covering much of present-day Iraq, Kuwait, Syria, Iran, and Turkey, was dominated by a series of civilisations including Sumer."
+      ],
+      "terms": [
+        [
+          "Medic",
+          "A medic is a person trained to provide medical care, encompassing a wide range of individuals involved in the diagnosis, treatment, and management of health conditions."
+        ],
+        [
+          "Medicine",
+          "Medicine is the science and practice of caring for patients, managing the diagnosis, prognosis, prevention, treatment and palliation of their injury or disease, while promoting their health."
+        ],
+        [
+          "Open Library",
+          "Open Library is an online project intended to create \"one web page for every book ever published\"."
+        ],
+        [
+          "Therapy",
+          "A therapy or medical treatment is the attempted remediation of a health problem, usually following a medical diagnosis."
+        ]
+      ],
+      "example": "Prehistoric evidence of human engagement with medicine include the discovery of psychoactive plant sources such as psilocybin mushrooms in c. 6000 BCE Sahara to primitive dental care in c. 11,900 BCE (13,000 BP) Riparo Fredian (present-day Italy) and c. 7000 BCE Mehrgarh (present-day Pakistan).",
+      "wiki": "History_of_medicine",
+      "why": "Sits beside History of Education and Food History in the Cross-Disciplinary Bridges web of ideas."
+    },
+    {
+      "id": "history:education-history",
+      "title": "History of Education",
+      "pillar": "Thematic Lenses",
+      "difficulty": 3,
+      "summary": "The history of education extends at least as far back as the first written records recovered from ancient civilizations. Historical studies have included virtually every nation.",
+      "intro": "The earliest known formal school was developed in Egypt's Middle Kingdom under the direction of Kheti, treasurer to Mentuhotep II (2061–2010 BC). In ancient India, education was mainly imparted through the Vedic and Buddhist learning system, while the first education system in ancient China was created in the Xia dynasty (2076–1600 BC). In the city-states of ancient Greece, most education was private, except in Sparta. For example, in Athens, during the 5th and 4th centuries BC, aside from two years military training, the state played little part in schooling. The first schools in Ancient Rome arose by the middle of the 4th century BC.",
+      "principles": [
+        "Middle East: The earliest known formal school was developed in Egypt's Middle Kingdom under the direction of Kheti, treasurer to Mentuhotep II (2061–2010 BC).",
+        "India: In ancient India, religious learning was mainly imparted through the Vedic and Buddhist religious learning systems.",
+        "Sanskrit and Vedic learning: In ancient India, religious traditions were imparted and passed on orally rather than in written form."
+      ],
+      "terms": [
+        [
+          "Education",
+          "Education is the transmission of knowledge and skills and the development of character traits."
+        ],
+        [
+          "Egypt",
+          "Egypt, officially the Arab Republic of Egypt, is a country spanning the northeast corner of Africa and southwest corner of Asia via the Sinai Peninsula."
+        ],
+        [
+          "Mentuhotep II",
+          "Mentuhotep II, also known under his prenomen Nebhepetre, was an ancient Egyptian King, the sixth ruler of the 11th Dynasty."
+        ],
+        [
+          "Buddhists",
+          "Buddhists, also known as Bauddha, are people who adhere to Buddhism, an Indian religious and philosophical tradition founded by the Buddha in the 6th or 5th century BCE in the Indian subcontinent."
+        ]
+      ],
+      "example": "Pali was the language used in the Buddhist education system.",
+      "wiki": "History_of_education",
+      "why": "Sits beside Globalization & Culture and History of Medicine in the Thematic Lenses web of ideas."
+    },
+    {
+      "id": "history:globalization-and-culture",
+      "title": "Globalization & Culture",
+      "pillar": "Global Encounters",
+      "difficulty": 4,
+      "summary": "Cultural globalization is the accelerating transnational circulation of ideas, meanings, values, and cultural practices that reshape collective identities and social relations across geographic, linguistic, and political boundaries.",
+      "intro": "This process is characterized by the common consumption of cultures that have been disseminated by the Internet, popular culture media, and international travel. This has contributed to the processes of commodity exchange and colonization, both of which have a longer history of carrying cultural meaning around the globe. The creation and expansion of such social relations is not merely observed on a material level. Cultural globalization involves the formation of shared norms and knowledge with which people associate their individual and collective cultural identities. It brings increasing interconnectedness among different populations and cultures.",
+      "principles": [
+        "Contributing factors: Macroregions, such as the European Union and North American Free Trade Agreement, are a substantial influence on the growth of cultural globalization.",
+        "Early human migration (facilitation of trade and creation of social networks amongst other nations).",
+        "Modern phase: European imperialism (rise of the West."
+      ],
+      "terms": [
+        [
+          "Globalization",
+          "Globalization is the process of increasing interdependence and integration among the economies, markets, societies, and cultures of different countries worldwide."
+        ],
+        [
+          "Value",
+          "In ethics and social sciences, value denotes the degree of importance of something or an action, with the aim of determining which actions are best to do or what way is best to live, or to describe the significance of different actions."
+        ],
+        [
+          "Cultural practice",
+          "Cultural practice is the manifestation of a culture or sub-culture, especially in regard to the traditional and customary practices of a particular ethnic or other cultural group."
+        ],
+        [
+          "Collective identity",
+          "Collective identity or group identity is a shared sense of belonging to a group."
+        ]
+      ],
+      "example": "Cultural globalization integrates scholars from several disciplines, such as anthropology, sociology, communication, cultural studies, geography, political science and international relations.",
+      "wiki": "Cultural_globalization",
+      "media": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/e/ee/Toussaint_Hessisches_Volksfest.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+        "caption": "Transmission of ideas, meanings and values around the world",
+        "alt": "Illustration for Globalization & Culture"
+      },
+      "why": "Sits beside Ancient Economies and History of Education in the Global Encounters web of ideas."
+    },
+    {
+      "id": "history:ancient-economy",
+      "title": "Ancient Economies",
+      "pillar": "Cross-Disciplinary Bridges",
+      "difficulty": 4,
+      "summary": "The study of the economies of the ancient city-state of Rome and its empire during the Republican and Imperial periods remains highly speculative.",
+      "intro": "There are no surviving records of business and government accounts, such as detailed reports of tax revenues, and few literary sources regarding economic activity. Instead, the study of this ancient economy is today mainly based on the surviving archeological and literary evidence that allow researchers to form conjectures based on comparisons with other more recent pre-industrial economies. During the early centuries of the Roman Republic, it is conjectured that the economy was largely agrarian and centered on the trading of commodities such as grain and wine.",
+      "principles": [
+        "Banking system: The setup of the banking system in Rome allowed the exchange of extremely large sums without the physical transfer of coins, which led to fiat money.",
+        "Mining and metallurgy: The main mining regions of the Empire were Spain; Gaul; Britain, the Danubian provinces; Macedonia and Thrace; and Asia Minor.",
+        "Transportation and communication: The Roman Empire completely encircled the Mediterranean, which they called \"our sea\" (mare nostrum)."
+      ],
+      "terms": [
+        [
+          "Rome",
+          "Rome is the capital and largest city of Italy."
+        ],
+        [
+          "Business",
+          "Business is the practice of making one's living or making money by producing or buying and selling products (such as goods and services)."
+        ],
+        [
+          "Roman Republic",
+          "The Roman Republic was the era of classical Roman civilisation beginning with the overthrow of the Roman Kingdom and ending in 27 BC with the establishment of the Roman Empire following the War of Actium."
+        ],
+        [
+          "Credit",
+          "Credit is the trust which allows one party to provide money or resources to another party wherein the second party does not reimburse the first party immediately, but promises either to repay or return those resources at a later date."
+        ]
+      ],
+      "example": "The gold mines of Dacia, for instance, were no longer available for Roman exploitation after the province was surrendered in 271.",
+      "wiki": "Roman_economy",
+      "why": "Sits beside Historical Demography and Globalization & Culture in the Cross-Disciplinary Bridges web of ideas."
+    },
+    {
+      "id": "history:historical-demography",
+      "title": "Historical Demography",
+      "pillar": "Thematic Lenses",
+      "difficulty": 4,
+      "summary": "Historical demography is the quantitative study of human population in the past.",
+      "intro": "Historical demography is the quantitative study of human population in the past. It is concerned with population size, with the three basic components of population change (fertility, mortality, and migration), and with population characteristics related to those components, such as marriage, socioeconomic status, and the configuration of families.",
+      "principles": [
+        "Development of techniques: Historical analysis has played a central role in the study of population, from Thomas Malthus in the eighteenth century to major twentieth-century demographers such as Ansley Coale and Samuel H. Preston.",
+        "The French historian Louis Henry (1911-1991) was chiefly responsible for the development of historical demography as a distinct subfield of demography."
+      ],
+      "terms": [
+        [
+          "Quantitative research",
+          "Quantitative research is a research strategy that focuses on quantifying the collection and analysis of data."
+        ],
+        [
+          "Population",
+          "A human population is the set of people living in a particular geographic area, increasing or decreasing in size over time, but in human biology."
+        ],
+        [
+          "Socioeconomic status",
+          "Socioeconomic status (SES) is a measurement used by economists and sociologists."
+        ]
+      ],
+      "example": "Historical analysis has played a central role in the study of population, from Thomas Malthus in the eighteenth century to major twentieth-century demographers such as Ansley Coale and Samuel H. Preston.",
+      "wiki": "Historical_demography",
+      "why": "Sits beside Law & Society and Ancient Economies in the Thematic Lenses web of ideas."
+    },
+    {
+      "id": "history:law-and-society",
+      "title": "Law & Society",
+      "pillar": "Thematic Lenses",
+      "difficulty": 4,
+      "summary": "The sociology of law, legal sociology, or law and society, is often described as a sub-discipline of sociology or an interdisciplinary approach within legal studies.",
+      "intro": "Some see sociology of law as belonging \"necessarily\" to the field of sociology, but others tend to consider it a field of research caught up between the disciplines of law and sociology. Still others regard it as neither a subdiscipline of sociology nor a branch of legal studies but as a field of research on its own right within the broader social science tradition. Accordingly, it may be described without reference to mainstream sociology as \"the systematic, theoretically grounded, empirical study of law as a set of social practices or as an aspect or field of social experience\".",
+      "principles": [
+        "Intellectual origins: The roots of the sociology of law can be traced back to the works of sociologists and jurists of the turn of the previous century.",
+        "Modern sociology of law: The sociology of law became clearly established as an academic field of learning and empirical research after the Second World War.",
+        "Law and Society: Law and Society is an American movement, which was established after the Second World War through the initiative mainly of sociologists who had a vested interest in the study of law."
+      ],
+      "terms": [
+        [
+          "Sociology",
+          "Sociology is the scientific study of human society that focuses on human social behaviour, patterns of social relationships, social interaction, and aspects of culture associated with everyday life."
+        ],
+        [
+          "Law",
+          "Law is a set of rules that are created and enforced by governmental or societal institutions to regulate behavior, with its precise definition a matter of longstanding debate."
+        ],
+        [
+          "Society",
+          "A society is a large social group sharing the same spatial or social territory, typically subject to the same political authority and dominant cultural expectations."
+        ],
+        [
+          "Justice",
+          "In its broadest sense, justice is the treatment of individuals fairly."
+        ]
+      ],
+      "example": "However, other theorists in the sociology of law, such as Philip Selznick, argued that modern law became increasingly responsive to a society's needs and had to be approached morally as well.",
+      "wiki": "Sociology_of_law",
+      "why": "Sits beside Geopolitics and Historical Demography in the Thematic Lenses web of ideas."
+    }
+  ],
+  "extraEdges": [
+    [
+      "history:oral-history",
+      "history:archives-and-power",
+      "related_to"
+    ],
+    [
+      "history:public-history",
+      "history:archives-and-power",
+      "related_to"
+    ]
+  ]
+}

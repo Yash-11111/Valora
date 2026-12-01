@@ -1,0 +1,1520 @@
+{
+  "stream": "psychology",
+  "mode": "deep-dive",
+  "title": "Psychology · Deep Dive",
+  "description": "A structured path from research rigor and neural mechanisms to social behavior and clinical application.",
+  "entryNodeId": "psychology:scientific-method",
+  "pillars": [
+    "Research Methods & Experimental Design",
+    "Biological Bases & Neuroscience",
+    "Sensation, Perception & Consciousness",
+    "Learning, Memory & Cognition",
+    "Developmental & Personality Psychology",
+    "Social Psychology & Cognitive Biases",
+    "Clinical & Applied Psychology"
+  ],
+  "nodes": [
+    {
+      "id": "psychology:scientific-method",
+      "title": "The Scientific Method",
+      "pillar": "Research Methods & Experimental Design",
+      "difficulty": 1,
+      "sequenceOrder": 1,
+      "summary": "The scientific method is an empirical method for acquiring knowledge through careful observation, rigorous skepticism, hypothesis testing, and experimental validation.",
+      "intro": "Developed from ancient and medieval practices, it acknowledges that cognitive assumptions can distort the interpretation of the observation. The scientific method has characterized science since at least the 17th century. Scientific inquiry includes creating a testable hypothesis through inductive reasoning, testing it through experiments and statistical analysis, and adjusting or discarding the hypothesis based on the results. Although procedures vary across fields, the underlying process is often similar.",
+      "principles": [
+        "The scientific method is the process by which science is carried out.",
+        "Factors of scientific inquiry: There are different ways of outlining the basic method used for scientific inquiry.",
+        "Characterizations: The basic elements of the scientific method are illustrated by the following example from the discovery of the structure of DNA."
+      ],
+      "terms": [
+        [
+          "Knowledge",
+          "Knowledge is an awareness of facts (descriptive knowledge), a familiarity with individuals and situations (knowledge by acquaintance), or a practical skill (procedural knowledge)."
+        ],
+        [
+          "Observation",
+          "Observation in the natural sciences refers to the active acquisition of information from a primary source."
+        ],
+        [
+          "Skepticism",
+          "Skepticism (US) or scepticism (UK) is a questioning attitude or doubt toward knowledge claims that are seen as mere belief or dogma."
+        ],
+        [
+          "Hypothesis",
+          "A hypothesis (pl.: hypotheses) is a proposed explanation for a phenomenon."
+        ]
+      ],
+      "example": "The term scientific method came into popular use in the twentieth century; Dewey's 1910 book, How We Think, inspired popular guidelines. It appeared in dictionaries and science textbooks, although there was little consensus on its meaning.",
+      "wiki": "Scientific_method",
+      "media": {
+        "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Science_method.svg?width=960",
+        "caption": "The iterative cycle of scientific inquiry",
+        "alt": "Diagram of the scientific method cycle"
+      },
+      "why": "The starting point of the Research Methods & Experimental Design path; leads into Variables & Measurement."
+    },
+    {
+      "id": "psychology:variables-and-measurement",
+      "title": "Variables & Measurement",
+      "pillar": "Research Methods & Experimental Design",
+      "difficulty": 1,
+      "sequenceOrder": 2,
+      "summary": "In science and research, an attribute is a quality of an object (person, thing, etc.). Attributes are closely related to variables. A variable is a logical set of attributes.",
+      "intro": "Variables can \"vary\" – for example, be high or low. How high, or how low, is determined by the value of the attribute (and in fact, an attribute could be just the word \"low\" or \"high\"). (For example see: Binary option) While an attribute is often intuitive, the variable is the operationalized way in which the attribute is represented for further data processing. In data processing data are often represented by a combination of items (objects organized in rows), and multiple variables (organized in columns). Values of each variable statistically \"vary\" (or are distributed) across the variable's domain. A domain is a set of all possible values that a variable is allowed to have.",
+      "principles": [
+        "It can be dichotomized so that only two values – \"old\" and \"young\" – are allowed for further data processing.",
+        "In this case the attribute \"age\" is operationalized as a binary variable."
+      ],
+      "terms": [
+        [
+          "Logic",
+          "Logic is the study of correct reasoning."
+        ],
+        [
+          "Binary option",
+          "A binary option is a financial exotic option in which the payoff is either some fixed monetary amount or nothing at all."
+        ],
+        [
+          "Data processing",
+          "Data processing is the collection and manipulation of digital data to produce meaningful information."
+        ],
+        [
+          "Level of measurement",
+          "Level of measurement or scale of measure is a classification that describes the nature of information within the values assigned to variables."
+        ]
+      ],
+      "example": "Age is an attribute that can be operationalized in many ways. It can be dichotomized so that only two values – \"old\" and \"young\" – are allowed for further data processing. In this case the attribute \"age\" is operationalized as a binary variable.",
+      "wiki": "Variable_and_attribute_(research)",
+      "why": "Builds on The Scientific Method and leads into Experimental Design."
+    },
+    {
+      "id": "psychology:experimental-design",
+      "title": "Experimental Design",
+      "pillar": "Research Methods & Experimental Design",
+      "difficulty": 2,
+      "sequenceOrder": 3,
+      "summary": "A scientific control is an element of an experiment or observation designed to minimize the influence of variables other than the independent variable under investigation, thereby reducing the risk of confounding.",
+      "intro": "The use of controls increases the reliability and validity of results by providing a baseline for comparison between experimental measurements and control measurements. In many designs, the control group does not receive the experimental treatment, allowing researchers to isolate the effect of the independent variable. Scientific controls are a fundamental part of the scientific method, particularly in fields such as biology, chemistry, medicine, and psychology, where complex systems are subject to multiple interacting variables.",
+      "principles": [
+        "Controlled experiments: Controls eliminate alternate explanations of experimental results, especially experimental errors and experimenter bias.",
+        "Confounding: Confounding is a critical issue in observational studies because it can lead to biased or misleading conclusions about relationships between variables.",
+        "Negative control: Negative controls are variables that meant to help when the study design is suspected to be invalid because of unmeasured confounders that are correlated with both the treatment and the outcome."
+      ],
+      "terms": [
+        [
+          "Experiment",
+          "An experiment is a procedure carried out to support or refute a hypothesis, or determine the efficacy or likelihood of something previously untried."
+        ],
+        [
+          "Observation",
+          "Observation in the natural sciences refers to the active acquisition of information from a primary source."
+        ],
+        [
+          "Dependent and independent variables",
+          "A variable is considered dependent if it depends on (or is hypothesized to depend on) an independent variable."
+        ],
+        [
+          "Confounding",
+          "Generally speaking, a confounder is any third factor that is \"mixed-with\" an association:, that can influence the association and that is not caused by anything in the association."
+        ]
+      ],
+      "example": "The selection and use of proper controls to ensure that experimental results are valid (for example, absence of confounding variables) can be very difficult.",
+      "wiki": "Scientific_control",
+      "why": "Builds on Variables & Measurement and leads into Correlational Studies."
+    },
+    {
+      "id": "psychology:correlational-studies",
+      "title": "Correlational Studies",
+      "pillar": "Research Methods & Experimental Design",
+      "difficulty": 2,
+      "sequenceOrder": 4,
+      "summary": "In statistics, correlation is a type of statistical relationship between two random variables or bivariate data. It usually refers to the extent to which a pair of quantities are linearly related.",
+      "intro": "More generally, an arbitrary relationship between variables is called an association, meaning the degree to which the variability in one can be accounted for by the other. The presence of a correlation is not sufficient to infer the presence of a causal relationship, and this is often stated as \"correlation does not imply causation\". Furthermore, the concept of correlation is not the same as dependence: if two variables are independent, then they are uncorrelated, but the opposite is not necessarily true – even if two variables are uncorrelated, they might be dependent on each other.",
+      "principles": [
+        "Pearson's product-moment coefficient: The most familiar measure of dependence between two quantities is the Pearson product-moment correlation coefficient.",
+        "Correlation and independence: It is a corollary of the Cauchy–Schwarz inequality that the absolute value of the Pearson correlation coefficient is not bigger than 1.",
+        "Sample correlation coefficient: For the case of a linear model with a single independent variable, the coefficient of determination is the square of rxy, Pearson's product-moment coefficient."
+      ],
+      "terms": [
+        [
+          "Statistic",
+          "A statistic is any quantity computed from values in a sample which is considered for a statistical purpose."
+        ],
+        [
+          "Random variable",
+          "A random variable (also called random quantity, aleatory variable, or stochastic variable) is a mathematical formalization of a quantity or object which depends on random events."
+        ],
+        [
+          "Bivariate data",
+          "In statistics, bivariate data is data on each of two variables, where each value of one of the variables is paired with a value of the other variable."
+        ],
+        [
+          "Average",
+          "In mathematics, an average of a collection or group is a value that is most central, common, or typical in some sense, and represents its overall position."
+        ]
+      ],
+      "example": "Consider the joint probability distribution of X and Y given in the table below.",
+      "wiki": "Correlation",
+      "why": "Builds on Experimental Design and leads into Statistics & Inference."
+    },
+    {
+      "id": "psychology:statistics-and-inference",
+      "title": "Statistics & Inference",
+      "pillar": "Research Methods & Experimental Design",
+      "difficulty": 3,
+      "sequenceOrder": 5,
+      "summary": "Statistical inference is the process of using data analysis to infer properties of an underlying probability distribution. Inferential statistical analysis infers properties of a population, for example by testing hypotheses and deriving estimates.",
+      "intro": "It is assumed that the observed data set is sampled from a larger population. Inferential statistics can be contrasted with descriptive statistics. Descriptive statistics is solely concerned with properties of the observed data, and it does not rest on the assumption that the data come from a larger population. In machine learning, the term inference is sometimes used instead to mean \"make a prediction, by evaluating an already trained model\"; in this context inferring properties of the model is referred to as training or learning (rather than inference), and using a model for prediction is referred to as inference (instead of prediction); see also predictive inference.",
+      "principles": [
+        "Statistical inference makes propositions about a population, using data drawn from the population with some form of sampling.",
+        "Models and assumptions: Any statistical inference requires some assumptions.",
+        "Degree of models/assumptions: Statisticians distinguish between three levels of modeling assumptions: Fully parametric: The probability distributions describing the data-generation process are assumed to be fully described by a family of…"
+      ],
+      "terms": [
+        [
+          "Statistic",
+          "A statistic is any quantity computed from values in a sample which is considered for a statistical purpose."
+        ],
+        [
+          "Data analysis",
+          "Data analysis is the process of inspecting, cleansing, transforming, and modeling data with the goal of discovering useful information, informing conclusions, and supporting decision-making."
+        ],
+        [
+          "Analysis",
+          "Analysis (pl.: analyses) is the process of breaking a complex topic or substance into smaller parts in order to gain a better understanding of it."
+        ],
+        [
+          "Probability",
+          "Probability concerns events and numerical descriptions of how likely they are to occur."
+        ]
+      ],
+      "example": "p-value Confidence interval Null hypothesis significance testing",
+      "wiki": "Statistical_inference",
+      "why": "Builds on Correlational Studies and leads into Ethics in Research."
+    },
+    {
+      "id": "psychology:ethics-in-research",
+      "title": "Ethics in Research",
+      "pillar": "Research Methods & Experimental Design",
+      "difficulty": 2,
+      "sequenceOrder": 6,
+      "summary": "Research ethics is a discipline within the study of applied ethics. Its scope ranges from general scientific integrity and misconduct to the treatment of human and animal subjects.",
+      "intro": "The social responsibilities of scientists and researchers are not traditionally included and are less well defined. The discipline is most developed in medical research. Beyond the issues of falsification, fabrication, and plagiarism that arise in every scientific field, research design, human subject research, and animal testing are the areas that most often raise ethical questions. The list of historic cases includes many large-scale violations and crimes against humanity such as Nazi human experimentation and the Tuskegee syphilis experiment which led to international codes of research ethics.",
+      "principles": [
+        "Discipline specific ethics: Research ethics for Human subject research and Animal testing derives, historically, from Medical ethics and, in modern times, from the much more broad field of Bioethics.",
+        "Study participant rights: Participants in a clinical trial in clinical research have rights which they expect to be honored, including: informed consent shared decision-making privacy for research participants return of results to withdraw",
+        "Vulnerable populations: Study participants are entitled to some degree of autonomy in deciding their participation."
+      ],
+      "terms": [
+        [
+          "Ethics",
+          "Ethics is the philosophical study of moral phenomena."
+        ],
+        [
+          "Scientific integrity",
+          "Research integrity or scientific integrity is an aspect of research ethics that deals with best practice or rules of professional practice of scientists."
+        ],
+        [
+          "Social responsibility",
+          "Social responsibility is an ethical concept in which a person works and cooperates with other people and organizations for the benefit of the community."
+        ],
+        [
+          "Scientist",
+          "A scientist is an expert in one or more specific fields of science and who habitually uses scientific methods in carrying out scientific research to advance knowledge in science."
+        ]
+      ],
+      "example": "For example, researchers don't always have to follow the guidelines created by communities.",
+      "wiki": "Research_ethics",
+      "why": "Builds on Statistics & Inference and leads into Neurons & Neurotransmission."
+    },
+    {
+      "id": "psychology:neurons-and-neurotransmission",
+      "title": "Neurons & Neurotransmission",
+      "pillar": "Biological Bases & Neuroscience",
+      "difficulty": 2,
+      "sequenceOrder": 7,
+      "summary": "A neuron (American English), neurone (British English), or nerve cell, is an electrically excitable cell that communicates with other cells by firing electric signals called action potentials.",
+      "intro": "Neurons form neural networks in the nervous system, predominantly within the brain and spinal cord of the central nervous system. Neurons receive and conduct impulses, communicating with other cells via synapses. These are specialized connections that commonly use minute amounts of chemical neurotransmitters to pass the electric signal from the presynaptic neuron to the target cell through the synaptic gap. Neurons are the main components of nervous tissue in all animals except sponges and placozoans. Plants and fungi do not have nerve cells.",
+      "principles": [
+        "Nervous system: Neurons are the primary components of the nervous system, along with the glial cells that give them structural and metabolic support.",
+        "Anatomy and histology: Neurons are highly specialized for the processing and transmission of cellular signals.",
+        "Membrane: Like all animal cells, the cell body of every neuron is enclosed by a plasma membrane, a bilayer of lipid molecules with many types of embedded protein structures."
+      ],
+      "terms": [
+        [
+          "American English",
+          "American English, sometimes called United States English or U.S. English, is the set of varieties of the English language native to the United States."
+        ],
+        [
+          "British English",
+          "British English is the set of varieties of the English language native to the United Kingdom, especially Great Britain."
+        ],
+        [
+          "Nerve",
+          "A nerve is an enclosed, cable-like bundle of nerve fibers (called axons)."
+        ],
+        [
+          "Cell",
+          "The cell is the basic structural and functional unit of all forms of life or organisms."
+        ]
+      ],
+      "example": "In vertebrates, the majority of neurons belong to the central nervous system, but some reside in peripheral ganglia, and many sensory neurons are situated in sensory organs such as the retina and cochlea.",
+      "wiki": "Neuron",
+      "media": {
+        "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Neuron.jpg?width=960",
+        "caption": "A neuron with dendrites and axon",
+        "alt": "Illustration of a neuron"
+      },
+      "why": "Builds on Ethics in Research and leads into Brain Structures."
+    },
+    {
+      "id": "psychology:brain-structures",
+      "title": "Brain Structures",
+      "pillar": "Biological Bases & Neuroscience",
+      "difficulty": 3,
+      "sequenceOrder": 8,
+      "summary": "The brain is an organ that serves as the center of the nervous system in all vertebrate and most invertebrate animals. It consists of nervous tissue and is typically located in the head (cephalization), usually near organs for special senses such as vision, hearing, and olfaction.",
+      "intro": "Being the most specialized organ, it is responsible for receiving information from the sensory nervous system, processing that information (thought, cognition, and intelligence) and the coordination of motor control (muscle activity) and the endocrine system. While invertebrate brains arise from paired segmental ganglia (each of which is only responsible for the respective body segment) of the ventral nerve cord, vertebrate brains develop axially from the midline dorsal nerve cord as a vesicular enlargement at the rostral end of the neural tube, with centralized control over all body segments.",
+      "principles": [
+        "Structure: The shape and size of the brain varies greatly between species, and identifying common features is often difficult.",
+        "Cellular structure: The brains of all species are composed primarily of two broad classes of brain cells: neurons and glial cells.",
+        "Generic bilaterian nervous system: Except for a few primitive organisms such as sponges and cnidarians, all living multicellular animals are bilaterians, meaning animals with a bilaterally symmetric body plan."
+      ],
+      "terms": [
+        [
+          "Organ",
+          "In a multicellular organism, an organ is a collection of tissues joined in a structural unit to serve a common function."
+        ],
+        [
+          "Nervous system",
+          "In biology, the nervous system is the highly complex part of an animal that coordinates its actions and sensory information by transmitting signals to and from different parts of its body."
+        ],
+        [
+          "Vertebrate",
+          "Vertebrates, also called craniates, are animals with a vertebral column and a cranium."
+        ],
+        [
+          "Rat",
+          "Rats are various medium-sized, long-tailed rodents."
+        ]
+      ],
+      "example": "The brain is small and simple in some species, such as nematode worms; in other species, such as vertebrates, it is a large and very complex organ.",
+      "wiki": "Brain",
+      "media": {
+        "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Brain_(PSF).png?width=960",
+        "caption": "Lateral view of the human brain",
+        "alt": "Diagram of human brain regions"
+      },
+      "why": "Builds on Neurons & Neurotransmission and leads into Nervous System Organization."
+    },
+    {
+      "id": "psychology:nervous-system",
+      "title": "Nervous System Organization",
+      "pillar": "Biological Bases & Neuroscience",
+      "difficulty": 2,
+      "sequenceOrder": 9,
+      "summary": "In biology, the nervous system is the highly complex part of an animal that coordinates its actions and sensory information by transmitting signals to and from different parts of its body.",
+      "intro": "The nervous system detects environmental changes that impact the body, then works in tandem with the endocrine system to respond to such events. Nervous tissue first arose in wormlike organisms about 550 to 600 million years ago. In vertebrates, it consists of two main parts, the central nervous system (CNS) and the peripheral nervous system (PNS). The CNS consists of the brain and spinal cord. The PNS consists mainly of nerves, which are enclosed bundles of long fibers, or axons, that connect the CNS to every other part of the body.",
+      "principles": [
+        "Structure: The nervous system derives its name from nerves, which are cylindrical bundles of fibers, that emanate from the brain and spinal cord, and branch repeatedly to innervate every part of the body.",
+        "Cells: The nervous system contains two main categories or types of cells: neurons and glial cells.",
+        "Neurons: The nervous system is defined by the presence of a special type of cell—the neuron (sometimes called \"neurone\" or \"nerve cell\")."
+      ],
+      "terms": [
+        [
+          "Animal",
+          "Animals are multicellular, eukaryotic organisms belonging to the biological kingdom Animalia."
+        ],
+        [
+          "Endocrine system",
+          "The endocrine system is a messenger system in an organism comprising feedback loops of hormones that are released by internal glands directly into the circulatory system and that target and regulate distant organs."
+        ],
+        [
+          "Nervous tissue",
+          "Nervous tissue, also called neural tissue, is the main tissue component of the nervous system."
+        ],
+        [
+          "Worm",
+          "Worms are many different distantly related bilateral animals that typically have a long cylindrical tube-like body, no limbs, and usually no eyes."
+        ]
+      ],
+      "example": "In radially symmetric animals such as the jellyfish and hydra, the nervous system consists of a nerve net, a diffuse network of isolated cells.",
+      "wiki": "Nervous_system",
+      "why": "Builds on Brain Structures and leads into Endocrine System."
+    },
+    {
+      "id": "psychology:endocrine-system",
+      "title": "Endocrine System",
+      "pillar": "Biological Bases & Neuroscience",
+      "difficulty": 3,
+      "sequenceOrder": 10,
+      "summary": "The endocrine system is a messenger system in an organism comprising feedback loops of hormones that are released by internal glands directly into the circulatory system and that target and regulate distant organs.",
+      "intro": "In vertebrates, the hypothalamus is the neural control center for all endocrine systems. In humans, the major endocrine glands are the thyroid, parathyroid, pituitary, pineal, and adrenal glands, and the (male) testis and (female) ovaries. The hypothalamus, pancreas, and thymus also function as endocrine glands, among other functions. (The hypothalamus and pituitary glands are organs of the neuroendocrine system.",
+      "principles": [
+        "Major endocrine systems: The human endocrine system consists of several systems that operate via feedback loops.",
+        "Glands: Endocrine glands are glands of the endocrine system that secrete their products, hormones, directly into interstitial spaces where they are absorbed into blood rather than through a duct.",
+        "Endocrine cells: There are many types of specialized endocrine cells that make up the larger tissues and glands of the endocrine system."
+      ],
+      "terms": [
+        [
+          "Organ",
+          "In a multicellular organism, an organ is a collection of tissues joined in a structural unit to serve a common function."
+        ],
+        [
+          "Organism",
+          "An organism is any living thing that functions as an individual."
+        ],
+        [
+          "Feedback",
+          "Feedback occurs when outputs of a system are routed back as inputs as part of a chain of cause and effect that forms a circuit or loop."
+        ],
+        [
+          "Hormone",
+          "A hormone (from Ancient Greek ὁρμῶν 'setting in motion') is a class of signaling molecules in multicellular organisms that are sent to distant organs or tissues by complex biological processes to regulate physiology and behavior."
+        ]
+      ],
+      "example": "Diseases of the endocrine system are common, including conditions such as diabetes mellitus, thyroid disease, and obesity.",
+      "wiki": "Endocrine_system",
+      "why": "Builds on Nervous System Organization and leads into Genetics & Behavior."
+    },
+    {
+      "id": "psychology:genetics-and-behavior",
+      "title": "Genetics & Behavior",
+      "pillar": "Biological Bases & Neuroscience",
+      "difficulty": 3,
+      "sequenceOrder": 11,
+      "summary": "Behavioural genetics, also referred to as behaviour genetics, is a field of scientific research that uses genetic methods to investigate the nature and origins of individual differences in behaviour.",
+      "intro": "While the name \"behavioural genetics\" connotes a focus on genetic influences, the field broadly investigates the extent to which genetic and environmental factors influence individual differences, and the development of research designs that can remove the confounding of genes and environment. Behavioural genetics was founded as a scientific discipline by Francis Galton in the late 19th century, only to be discredited through association with eugenics movements before and during World War II.",
+      "principles": [
+        "Methods: The primary goal of behavioural genetics is to investigate the nature and origins of individual differences in behaviour.",
+        "Animal studies: Investigators in animal behaviour genetics can carefully control for environmental factors and can experimentally manipulate genetic variants.",
+        "Human studies: Some research designs used in behavioural genetic research are variations on family designs, including twin studies and adoption studies."
+      ],
+      "terms": [
+        [
+          "Behavior",
+          "Behavior refers to the range of actions of organisms, individuals, systems or artificial entities in some environment."
+        ],
+        [
+          "Behaviour",
+          "Behaviour is a double-blind peer-reviewed scientific journal covering all aspects of ethology."
+        ],
+        [
+          "Genetics",
+          "Genetics is the study of genes, genetic variation, and heredity in organisms."
+        ],
+        [
+          "Research design",
+          "Research design refers to the overall strategy utilized to answer research questions."
+        ]
+      ],
+      "example": "A wide variety of different methodological approaches are used in behavioural genetic research, only a few of which are outlined below.",
+      "wiki": "Behavioural_genetics",
+      "why": "Builds on Endocrine System and leads into Neuroplasticity."
+    },
+    {
+      "id": "psychology:neuroplasticity",
+      "title": "Neuroplasticity",
+      "pillar": "Biological Bases & Neuroscience",
+      "difficulty": 4,
+      "sequenceOrder": 12,
+      "summary": "Neuroplasticity, also known as neural plasticity or simply plasticity, is the tendency of neural networks in the brain to change through growth and reorganization.",
+      "intro": "Neuroplasticity refers to the brain's ability to reorganize and rewire its neural connections, enabling it to adapt and function in ways that differ from its prior state. This process can occur in response to learning new skills, experiencing environmental changes, recovering from injuries, or adapting to sensory or cognitive deficits. Such adaptability highlights the dynamic and ever-evolving nature of the brain, even into adulthood. These changes range from individual neuron pathways making new connections, to systematic adjustments like cortical remapping or neural oscillation.",
+      "principles": [
+        "Research and discovery: In 1923, Karl Lashley conducted experiments on rhesus monkeys that demonstrated changes in neuronal pathways, which he concluded were evidence of plasticity.",
+        "Neurobiology: There are different ideas and theories on what biological processes allow for neuroplasticity to occur.",
+        "Types: Christopher Shaw and Jill McEachern in \"Toward a theory of Neuroplasticity\", state that there is no all-inclusive theory that overarches different frameworks and systems in the study of neuroplasticity."
+      ],
+      "terms": [
+        [
+          "Neural Plasticity",
+          "Neural Plasticity is a peer-reviewed scientific journal covering all aspects of neuroplasticity, especially when concerning its functional involvement in the regulation of behavior and in psychopathology."
+        ],
+        [
+          "Neural network",
+          "A neural network, also called a neuronal network, is an interconnected population of neurons typically containing multiple neural circuits."
+        ],
+        [
+          "Brain",
+          "The brain is an organ that serves as the center of the nervous system in all vertebrate and most invertebrate animals."
+        ],
+        [
+          "Learning",
+          "Learning is the process of acquiring new understanding, knowledge, behavior, skills, values, attitudes, and preferences."
+        ]
+      ],
+      "example": "The adult brain is not entirely \"hard-wired\" with fixed neuronal circuits. There are many instances of cortical and subcortical rewiring of neuronal circuits in response to training as well as in response to injury.",
+      "wiki": "Neuroplasticity",
+      "why": "Builds on Genetics & Behavior and leads into Sensation & Perception."
+    },
+    {
+      "id": "psychology:sensation-vs-perception",
+      "title": "Sensation & Perception",
+      "pillar": "Sensation, Perception & Consciousness",
+      "difficulty": 1,
+      "sequenceOrder": 13,
+      "summary": "Perception (from Latin perceptio 'gathering, receiving') is the identification, interpretation and organization of sensory information, in order to represent and understand the presented information or environment.",
+      "intro": "All perception involves signals that go through the nervous system, which in turn result from physical or chemical stimulation of the sensory system. Vision involves light striking the retina of the eye; smell is mediated by odor molecules; and hearing involves pressure waves. Perception is not only the passive receipt of these signals, but it is also shaped by the recipient's learning, memory, expectation, and attention. Sensory input is a process that transforms this low-level information to higher-level information (e.g., extracts shapes for object recognition).",
+      "principles": [
+        "Process and terminology: The process of perception begins with an object in the real world, known as the distal stimulus or distal object.",
+        "Bruner's model of the perceptual process: Psychologist Jerome Bruner developed a model of perception.",
+        "According to Alan Saks and Gary Johns, there are three components to perception: The Perceiver: a person whose awareness is focused on the stimulus, and thus begins to perceive it."
+      ],
+      "terms": [
+        [
+          "Percept",
+          "Perception is the process of attaining awareness or understanding of sensory information."
+        ],
+        [
+          "Interpretation",
+          "Philosophical interpretation is the process of assigning meaning to concepts, texts, experiences, or symbols to uncover deeper, often hidden, understanding."
+        ],
+        [
+          "Nervous system",
+          "In biology, the nervous system is the highly complex part of an animal that coordinates its actions and sensory information by transmitting signals to and from different parts of its body."
+        ],
+        [
+          "Stimulation",
+          "Stimulation is the encouragement of development or the cause of activity in general."
+        ]
+      ],
+      "example": "The concept of haptic perception is related to the concept of extended physiological proprioception according to which, when using a tool such as a stick, perceptual experience is transparently transferred to the end of the tool.",
+      "wiki": "Perception",
+      "why": "Builds on Neuroplasticity and leads into Visual Perception."
+    },
+    {
+      "id": "psychology:visual-perception",
+      "title": "Visual Perception",
+      "pillar": "Sensation, Perception & Consciousness",
+      "difficulty": 2,
+      "sequenceOrder": 14,
+      "summary": "Visual perception is the ability to detect light and use it to form an image of the surrounding environment. Photodetection without image formation is classified as light sensing.",
+      "intro": "In most vertebrates, visual perception can be enabled by photopic vision (daytime vision) or scotopic vision (night vision), with most vertebrates having both. Visual perception detects light (photons) in the visible spectrum reflected by objects in the environment or emitted by light sources. The visible range of light is defined by what is readily perceptible to humans, though the visual perception of non-humans often extends beyond the visual spectrum. The resulting perception is also known as vision, sight, or eyesight.",
+      "principles": [
+        "Visual system: Most vertebrates achieve vision through similar visual systems.",
+        "Study: The major problem in visual perception is that what people see is not simply a translation of retinal stimuli, with the brain altering the basic information taken in.",
+        "Early studies: There were two major ancient Greek schools, providing a primitive explanation of how vision works."
+      ],
+      "terms": [
+        [
+          "Perception",
+          "Perception is the identification, interpretation and organization of sensory information, in order to represent and understand the presented information or environment."
+        ],
+        [
+          "Light",
+          "Light, visible light, or visible radiation is electromagnetic radiation that can be perceived by the human eye."
+        ],
+        [
+          "Photopic vision",
+          "Photopic vision is the vision of the eye under well-lit conditions (luminance levels from 10 to 108 cd/m2)."
+        ],
+        [
+          "Scotopic vision",
+          "In vision science, scotopic vision or scotopia is the visual perception of the eyes under low-light conditions."
+        ]
+      ],
+      "example": "Models based on this idea have been used to describe various visual perceptual functions, such as the perception of motion, the perception of depth, and figure-ground perception.",
+      "wiki": "Visual_perception",
+      "media": {
+        "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Eye_anatomy.jpg?width=960",
+        "caption": "Cross section of the human eye",
+        "alt": "Anatomical diagram of the eye"
+      },
+      "why": "Builds on Sensation & Perception and leads into Auditory Perception."
+    },
+    {
+      "id": "psychology:auditory-perception",
+      "title": "Auditory Perception",
+      "pillar": "Sensation, Perception & Consciousness",
+      "difficulty": 2,
+      "sequenceOrder": 15,
+      "summary": "Hearing, or auditory perception, is the ability to perceive sounds through an organ, such as an ear, by detecting vibrations as periodic changes in the pressure of a surrounding medium.",
+      "intro": "The academic field concerned with hearing is auditory science. Sound may be heard through solid, liquid, or gaseous matter. It is one of the traditional five senses. Partial or total inability to hear is called hearing loss. In humans and other vertebrates, hearing is performed primarily by the auditory system: mechanical waves, known as vibrations, are detected by the ear and transduced into nerve impulses that are perceived by the brain (primarily in the temporal lobe). Like touch, audition requires sensitivity to the movement of molecules in the world outside the organism. Both hearing and touch are types of mechanosensation.",
+      "principles": [
+        "Hearing mechanism: There are three main components of the human auditory system: the outer ear, the middle ear, and the inner ear.",
+        "Outer ear: The outer ear includes the pinna, the visible part of the ear, as well as the ear canal, which terminates at the eardrum, also called the tympanic membrane.",
+        "Middle ear: The middle ear consists of a small air-filled chamber that is located medial to the eardrum."
+      ],
+      "terms": [
+        [
+          "Hear",
+          "To hear is to detect sound."
+        ],
+        [
+          "Ear",
+          "In vertebrates, an ear is the organ that enables hearing and (in mammals) body balance using the vestibular system."
+        ],
+        [
+          "Perception",
+          "Perception is the identification, interpretation and organization of sensory information, in order to represent and understand the presented information or environment."
+        ],
+        [
+          "Sound",
+          "Sound is a phenomenon in which pressure disturbances propagate through an elastic material medium."
+        ]
+      ],
+      "example": "Disturbances (such as stroke or trauma) at any of these levels can cause hearing problems, especially if the disturbance is bilateral.",
+      "wiki": "Hearing",
+      "why": "Builds on Visual Perception and leads into Attention."
+    },
+    {
+      "id": "psychology:attention",
+      "title": "Attention",
+      "pillar": "Sensation, Perception & Consciousness",
+      "difficulty": 3,
+      "sequenceOrder": 16,
+      "summary": "Attention is the concentration of awareness directed at some task or phenomenon while mostly excluding others. Across disciplines, the nature of this directedness is conceptualized in different ways.",
+      "intro": "In cognitive psychology, attention is often described as the allocation of limited cognitive processing resources to a subset of information, thoughts, or tasks. In neuropsychology, attention is understood as a set of mechanisms by which sensory cues and internal goals modulate neuronal tuning and orient behavioral and cognitive processes. Attention is not a unitary phenomenon but an umbrella term for multiple related processes, including selective attention (prioritizing some stimuli over others), sustained attention (maintaining focus), divided attention (sharing resources across tasks), and orienting (shifting focus in space or time).",
+      "principles": [
+        "16th century: John B. Watson called Juan Luis Vives the father of modern psychology.",
+        "17th century: Daniel E. Berlyne credited the first extended treatment of attention to Nicolas Malebranche, for whom attention is necessary \"to keep our perceptions from being confused and imperfect\".",
+        "19th century: In the early 19th century, some theorists argued that people could not attend to more than one stimulus at a time."
+      ],
+      "terms": [
+        [
+          "Awareness",
+          "Awareness is a state of knowing, understanding, or being conscious of something."
+        ],
+        [
+          "Concept",
+          "A concept is a fundamental unit of cognition that classifies entities and encodes shared features."
+        ],
+        [
+          "Cognitive psychology",
+          "Cognitive psychology is the scientific study of human mental processes such as attention, language use, memory, perception, problem solving, creativity, and reasoning."
+        ],
+        [
+          "Set",
+          "In psychology, a set is a group of expectations that shape experience by making people especially sensitive to specific kinds of information."
+        ]
+      ],
+      "example": "During the first half of the 20th century, explicit research on attention declined as behaviorism became dominant, leading some, such as Ulric Neisser, to claim that \"there was no research on attention\".",
+      "wiki": "Attention",
+      "why": "Builds on Auditory Perception and leads into Consciousness & Sleep."
+    },
+    {
+      "id": "psychology:consciousness-and-sleep",
+      "title": "Consciousness & Sleep",
+      "pillar": "Sensation, Perception & Consciousness",
+      "difficulty": 3,
+      "sequenceOrder": 17,
+      "summary": "Consciousness is being aware of something internal to one's self, or of states or objects in one's external environment. It has been the topic of extensive explanations, analyses, and debate among philosophers, scientists, and theologians for millennia.",
+      "intro": "There is no consensus on what exactly needs to be studied, or whether consciousness can be considered a scientific concept. In some explanations it is synonymous with mind, while in others it is considered an aspect of it. In the past, consciousness meant one's \"inner life\": the world of introspection, private thought, imagination, and volition. Today, it often includes various forms of cognition, experience, feeling, or perception. It may be awareness, awareness of awareness, metacognition, or self-awareness, either continuously changing or not. There is also a medical definition that helps, for example, to discern \"coma\" from other states.",
+      "principles": [
+        "Problem of definition: Scholars are divided as to whether Aristotle had a concept of consciousness.",
+        "Traditional metaphors for mind: During the early 19th century, the emerging field of geology inspired a popular metaphor that the mind likewise had hidden layers \"which recorded the past of the individual\".",
+        "Prior to the 20th century, philosophers treated the phenomenon of consciousness as the \"inner world [of] one's own mind\", and introspection was the mind \"attending to\" itself."
+      ],
+      "terms": [
+        [
+          "Conscious",
+          "Conscious is the state or quality of awareness."
+        ],
+        [
+          "Bat",
+          "Bats (order Chiroptera ) are winged mammals, the only mammals capable of true and sustained flight."
+        ],
+        [
+          "Science",
+          "Science is the systematic discipline that builds and organises knowledge in the form of testable explanations about nature and society."
+        ],
+        [
+          "Concept",
+          "A concept is a fundamental unit of cognition that classifies entities and encodes shared features."
+        ]
+      ],
+      "example": "The cognitive science point of view—with an inter-disciplinary perspective involving fields such as psychology, linguistics and anthropology—requires no agreed definition of \"consciousness\" but studies the interaction of many processes besides perception.",
+      "wiki": "Consciousness",
+      "media": {
+        "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Sleep_stages.jpg?width=960",
+        "caption": "Stages of the sleep cycle",
+        "alt": "Chart showing sleep stage progression"
+      },
+      "why": "Builds on Attention and leads into Classical Conditioning."
+    },
+    {
+      "id": "psychology:classical-conditioning",
+      "title": "Classical Conditioning",
+      "pillar": "Learning, Memory & Cognition",
+      "difficulty": 2,
+      "sequenceOrder": 18,
+      "summary": "Classical conditioning (also respondent conditioning and Pavlovian conditioning) is a behavioral procedure in which a biologically potent stimulus (e.g. food, a puff of air on the eye) is paired with a neutral stimulus (e.g. the sound of a musical triangle).",
+      "intro": "The term classical conditioning refers to the process of an automatic, conditioned response that is paired with a specific stimulus. It is essentially equivalent to a signal. Russian physiologist Ivan Pavlov studied classical conditioning with detailed experiments with dogs, and published the experimental results in 1897. In the study of digestion, Pavlov observed that the experimental dogs salivated when fed red meat. Pavlovian conditioning is distinct from operant conditioning (instrumental conditioning), through which the strength of a voluntary behavior is modified, either by reinforcement or by punishment.",
+      "principles": [
+        "Classical conditioning is a type of learning which occurs when a conditioned stimulus (CS) is paired with an unconditioned stimulus (US).",
+        "Evaluative conditioning: Evaluative conditioning is a form of classical conditioning, in that it involves a change in the responses to the conditioned stimulus that results from pairing the conditioned stimulus with an unconditioned…",
+        "Pavlov's research: The best-known and most thorough early work on classical conditioning was done by Ivan Pavlov, although Edwin Twitmyer published some related findings a year earlier."
+      ],
+      "terms": [
+        [
+          "Stimulus",
+          "In physiology, a stimulus is a change within an organism's internal or external environment."
+        ],
+        [
+          "Triangle",
+          "The triangle, or musical triangle, is a musical instrument in the percussion family, classified as an idiophone in the Hornbostel-Sachs classification system."
+        ],
+        [
+          "Ivan Pavlov",
+          "Ivan Petrovich Pavlov was a Russian and Soviet experimental neurologist and physiologist known for his discovery of classical conditioning through his experiments with dogs."
+        ],
+        [
+          "Experiment",
+          "An experiment is a procedure carried out to support or refute a hypothesis, or determine the efficacy or likelihood of something previously untried."
+        ]
+      ],
+      "example": "For example: If a person hears a bell and has air puffed into their eye at the same time, and repeated pairings like this led to the person blinking when they hear the bell despite the puff of air being absent, this demonstrates that simultaneous conditioning has occurred.",
+      "wiki": "Classical_conditioning",
+      "media": {
+        "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Ivan_Pavlov.jpg?width=960",
+        "caption": "Ivan Pavlov, pioneer of conditioned responses",
+        "alt": "Portrait of Ivan Pavlov"
+      },
+      "why": "Builds on Consciousness & Sleep and leads into Operant Conditioning."
+    },
+    {
+      "id": "psychology:operant-conditioning",
+      "title": "Operant Conditioning",
+      "pillar": "Learning, Memory & Cognition",
+      "difficulty": 2,
+      "sequenceOrder": 19,
+      "summary": "Operant conditioning, also called instrumental conditioning, is a learning process in which voluntary behaviors are modified by association with the addition (or removal) of reward or aversive stimuli.",
+      "intro": "The frequency or duration of the behavior may increase through reinforcement or decrease through punishment or extinction.",
+      "principles": [
+        "Thorndike's law of effect: Operant conditioning, sometimes called instrumental learning, was first extensively studied by Edward L. Thorndike, who observed the behavior of cats trying to escape from home-made puzzle boxes.",
+        "B. F. Skinner: Skinner (1904–1990) is referred to as the Father of operant conditioning, and his work is frequently cited in connection with this topic.",
+        "Reinforcement and punishment are the core tools through which operant behavior is modified."
+      ],
+      "terms": [
+        [
+          "Learning",
+          "Learning is the process of acquiring new understanding, knowledge, behavior, skills, values, attitudes, and preferences."
+        ],
+        [
+          "Aversives",
+          "In psychology, aversives are unpleasant stimuli that induce changes in behavior via negative reinforcement or positive punishment."
+        ],
+        [
+          "Reinforcement",
+          "Reinforcement may refer to: Reinforcement Reinforcement sensitivity theory Reinforcements in military and police operations Reinforcement Reinforcement bar or rebar."
+        ],
+        [
+          "Punishment",
+          "Punishment is the imposition of an undesirable or unpleasant outcome upon an individual or group, as a response for breaking some norm or rule."
+        ]
+      ],
+      "example": "Reinforcement and punishment are ubiquitous in human social interactions, and a great many applications of operant principles have been suggested and implemented.",
+      "wiki": "Operant_conditioning",
+      "why": "Builds on Classical Conditioning and leads into Memory Systems."
+    },
+    {
+      "id": "psychology:memory-systems",
+      "title": "Memory Systems",
+      "pillar": "Learning, Memory & Cognition",
+      "difficulty": 2,
+      "sequenceOrder": 20,
+      "summary": "Memory is the faculty of the mind by which data or information is encoded, stored, and retrieved when needed. It is the retention of information over time for the purpose of influencing future action.",
+      "intro": "If past events could not be remembered, it would be impossible for language, relationships, or personal identity to develop. Memory loss is usually described as forgetfulness or a disorder such as amnesia. Memory is often understood as an information processing system with explicit and implicit functioning that is made up of a sensory processor, short-term (or working) memory, and long-term memory. This can be related to the neuron. The sensory processor allows information from the outside world to be sensed in the form of chemical and physical stimuli, and is attended to by various levels of focus and intent. Working memory serves as an encoding and retrieval processor.",
+      "principles": [
+        "Sensory memory: Sensory memory holds information, derived from the senses, less than one second after an item is perceived.",
+        "Retrieval cues: How we encode information has a big impact on how well we remember it later.",
+        "Short-term memory: Short-term memory, not to be confused with working memory, allows recall for a period of several seconds to a minute without rehearsal."
+      ],
+      "terms": [
+        [
+          "Mind",
+          "The mind is that which thinks, feels, perceives, imagines, remembers, and wills."
+        ],
+        [
+          "Action",
+          "In philosophy, an action is something an agent does."
+        ],
+        [
+          "Personal identity",
+          "Personal identity is the unique identity of a person over time."
+        ],
+        [
+          "Amnesia",
+          "Amnesia is a deficit in memory caused by brain damage or brain diseases, but it can also be temporarily caused by the use of various sedative and hypnotic drugs."
+        ]
+      ],
+      "example": "Research on levels of processing shows that memory is better when encoding emphasizes \"deep\" aspects of a stimulus (such as meaning) vs. \"shallow\" aspects of a stimulus (such as a place).",
+      "wiki": "Memory",
+      "media": {
+        "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Hippocampus.png?width=960",
+        "caption": "The hippocampus, central to memory formation",
+        "alt": "Diagram of the hippocampus"
+      },
+      "why": "Builds on Operant Conditioning and leads into Working Memory."
+    },
+    {
+      "id": "psychology:working-memory",
+      "title": "Working Memory",
+      "pillar": "Learning, Memory & Cognition",
+      "difficulty": 3,
+      "sequenceOrder": 21,
+      "summary": "Working memory is a cognitive system with a limited capacity that can hold information temporarily. It is important for reasoning and the guidance of decision-making and behavior.",
+      "intro": "Working memory is often used synonymously with short-term memory, but some theorists consider the two forms of memory distinct, assuming that working memory allows for the manipulation of stored information, whereas short-term memory only refers to the short-term storage of information. Working memory is a theoretical concept central to cognitive psychology, neuropsychology, and neuroscience.",
+      "principles": [
+        "Theories: Numerous models have been proposed for how working memory functions, both anatomically and cognitively.",
+        "The multicomponent model: In 1974 Baddeley and Hitch introduced the multicomponent model of working memory.",
+        "Anders Ericsson and Walter Kintsch have introduced the notion of \"long-term working memory\", which they define as a set of \"retrieval structures\" in long-term memory that enable seamless access to the information relevant for everyday…"
+      ],
+      "terms": [
+        [
+          "Autism and memory",
+          "The relationship between autism and memory, specifically memory functions in relation to autism spectrum disorder (ASD), is an ongoing topic of research."
+        ],
+        [
+          "Memory",
+          "Memory is the faculty of the mind by which data or information is encoded, stored, and retrieved when needed."
+        ],
+        [
+          "Short-term memory",
+          "Short-term memory (or \"primary\" or \"active memory\") is the capacity for holding a small amount of information in an active, readily available state for a short interval."
+        ],
+        [
+          "Storage",
+          "In mental memory, storage is one of three fundamental stages along with encoding and retrieval."
+        ]
+      ],
+      "example": "Practicing memory skills such as these does not expand working memory capacity proper: it is the capacity to transfer (and retrieve) information from long-term memory that is improved, according to Ericsson and Kintsch (1995; see also Gobet & Simon, 2000).",
+      "wiki": "Working_memory",
+      "why": "Builds on Memory Systems and leads into Forgetting & Consolidation."
+    },
+    {
+      "id": "psychology:forgetting-and-consolidation",
+      "title": "Forgetting & Consolidation",
+      "pillar": "Learning, Memory & Cognition",
+      "difficulty": 3,
+      "sequenceOrder": 22,
+      "summary": "Forgetting or disremembering is the apparent loss or modification of information already encoded and stored in an individual's short or long-term memory.",
+      "intro": "It is a spontaneous or gradual process in which old memories are unable to be recalled from memory storage. Problems with remembering, learning and retaining new information are some of the most common complaints of older adults. Studies show that retention improves with increased rehearsal. This improvement occurs because rehearsal helps to transfer information into long-term memory. Forgetting curves (amount remembered as a function of time since an event was first experienced) have been extensively analyzed. The most recent evidence suggests that a power function provides the closest mathematical fit to the forgetting function.",
+      "principles": [
+        "Failing to retrieve an event does not mean that this specific event has been forever forgotten.",
+        "Measurements: Forgetting can be measured in different ways all of which are based on recall:",
+        "Recall: For this type of measurement, a participant has to identify material that was previously learned."
+      ],
+      "terms": [
+        [
+          "Long-term memory",
+          "Long-term memory (LTM) is the stage of the Atkinson–Shiffrin memory model in which informative knowledge is held indefinitely."
+        ],
+        [
+          "Memory",
+          "Memory is the faculty of the mind by which data or information is encoded, stored, and retrieved when needed."
+        ],
+        [
+          "Recall",
+          "Recall in human memory refers to the mental process of retrieving information from the past."
+        ],
+        [
+          "Storage",
+          "In mental memory, storage is one of three fundamental stages along with encoding and retrieval."
+        ]
+      ],
+      "example": "Forgetting can mean access problems, availability problems, or can have other reasons such as amnesia caused by an accident.",
+      "wiki": "Forgetting",
+      "why": "Builds on Working Memory and leads into Problem Solving & Decision Making."
+    },
+    {
+      "id": "psychology:problem-solving-and-decision-making",
+      "title": "Problem Solving & Decision Making",
+      "pillar": "Learning, Memory & Cognition",
+      "difficulty": 4,
+      "sequenceOrder": 23,
+      "summary": "In psychology, decision-making (also spelled decision making and decisionmaking) is regarded as the cognitive process resulting in the selection of a belief or a course of action among several possible alternative options.",
+      "intro": "It could be either rational or irrational. The decision-making process is a reasoning process based on assumptions of values, preferences and beliefs of the decision-maker. Every decision-making process produces a final choice, which may or may not prompt action. Research about decision-making is also published under the label problem solving, particularly in European psychological research.",
+      "principles": [
+        "Decision-making can be regarded as a problem-solving activity yielding a solution deemed to be optimal, or at least satisfactory.",
+        "Problem solving vs. decision making: It is important to differentiate between problem solving, or problem analysis, and decision-making.",
+        "Characteristics of problem-solving: Problems are merely deviations from performance standards."
+      ],
+      "terms": [
+        [
+          "Rationality",
+          "Rationality is the quality of being guided by or based on reason."
+        ],
+        [
+          "Value",
+          "In ethics and social sciences, value denotes the degree of importance of something or an action, with the aim of determining which actions are best to do or what way is best to live, or to describe the significance of different actions."
+        ],
+        [
+          "Preference",
+          "In psychology, economics and philosophy, preference is a technical term usually used in relation to choosing between alternatives."
+        ],
+        [
+          "Choice",
+          "A choice is the range of different things from which a being can choose."
+        ]
+      ],
+      "example": "Tacit knowledge is often used to fill the gaps in complex decision-making processes.",
+      "wiki": "Decision-making",
+      "why": "Builds on Forgetting & Consolidation and leads into Cognitive Development."
+    },
+    {
+      "id": "psychology:cognitive-development",
+      "title": "Cognitive Development",
+      "pillar": "Developmental & Personality Psychology",
+      "difficulty": 3,
+      "sequenceOrder": 24,
+      "summary": "Cognitive development is a field of study in neuroscience and psychology focusing on a child's development in terms of information processing, conceptual resources, perceptual skill, language learning, and other aspects of the developed adult brain and cognitive psychology.",
+      "intro": "Qualitative differences between how a child processes their waking experience and how an adult processes their waking experience are acknowledged (such as object permanence, the understanding of logical relations, and cause-effect reasoning in school-age children). Cognitive development is defined as the emergence of the ability to consciously cognize, understand, and articulate their understanding in adult terms. Cognitive development is how a person perceives, thinks, and gains understanding of their world through the relations of genetic and learning factors.",
+      "principles": [
+        "Beginning of cognition: In cognitive development, the essential issue in beginning cognition is how the nervous system grasps perception and shapes intentionality in the sensorimotor stage when organisms only demonstrate simple reflexes.",
+        "Criticism: Traditional Computational Models A primary limitation of traditional computationalism is its reliance on abstract, algorithmic code for symbol manipulation.",
+        "Jean Piaget: Jean Piaget was the first psychologist and philosopher to brand this type of study as \"cognitive development\"."
+      ],
+      "terms": [
+        [
+          "Neuroscience",
+          "Neuroscience is the scientific study of the nervous system (the brain, spinal cord, and peripheral nervous system), its functions, and its disorders."
+        ],
+        [
+          "Cognitive psychology",
+          "Cognitive psychology is the scientific study of human mental processes such as attention, language use, memory, perception, problem solving, creativity, and reasoning."
+        ],
+        [
+          "Object permanence",
+          "Object permanence is the understanding that whether an object can be sensed has no effect on whether it continues to exist."
+        ],
+        [
+          "Play",
+          "Play is a range of intrinsically motivated activities done for recreation."
+        ]
+      ],
+      "example": "It does not take into account later stages of adult cognitive development as described by, for example, Harvard University professor Robert Kegan.",
+      "wiki": "Cognitive_development",
+      "why": "Builds on Problem Solving & Decision Making and leads into Social Development."
+    },
+    {
+      "id": "psychology:social-development",
+      "title": "Social Development",
+      "pillar": "Developmental & Personality Psychology",
+      "difficulty": 3,
+      "sequenceOrder": 25,
+      "summary": "Developmental psychology is the scientific study of how and why the human mind grows, changes, and adapts over the course of a human lifetime.",
+      "intro": "Originally concerned with infants and children, the field has expanded to include adolescence, adult development, aging, and the entire lifespan. Developmental psychologists aim to explain how thinking, feeling, and behaviors change throughout life. This field examines change across three major dimensions, which are physical development, cognitive development, and social emotional development. Within these three dimensions are a broad range of topics including motor skills, executive functions, moral understanding, language acquisition, social change, personality, emotional development, self-concept, and identity formation.",
+      "principles": [
+        "Historical antecedents: Jean-Jacques Rousseau and John B. Watson are typically cited as providing the foundation for modern developmental psychology.",
+        "Psychosexual development: Sigmund Freud developed a theory that suggested that humans behave as they do because they are constantly seeking pleasure.",
+        "Theories of cognitive development: Jean Piaget, a Swiss theorist, posited that children learn by actively constructing knowledge through their interactions with their physical and social environments."
+      ],
+      "terms": [
+        [
+          "Scientific study",
+          "Scientific study is a creative action to increase knowledge and science by systematically collecting, interpreting, and evaluating data."
+        ],
+        [
+          "Mind",
+          "The mind is that which thinks, feels, perceives, imagines, remembers, and wills."
+        ],
+        [
+          "Infant",
+          "An infant (from Latin īnfāns 'baby, child', literally 'unspeaking') is a very young human being."
+        ],
+        [
+          "Adult development",
+          "Adult development refers to the changes that occur in biological and psychological domains of human life from the end of adolescence until the end of one's life."
+        ]
+      ],
+      "example": "Genetic factors can influence the timing and pattern of neural development, as well as the susceptibility to certain developmental disorders, such as autism spectrum disorder and attention-deficit/hyperactivity disorder.",
+      "wiki": "Developmental_psychology",
+      "why": "Builds on Cognitive Development and leads into Attachment Theory."
+    },
+    {
+      "id": "psychology:attachment-theory",
+      "title": "Attachment Theory",
+      "pillar": "Developmental & Personality Psychology",
+      "difficulty": 3,
+      "sequenceOrder": 26,
+      "summary": "Attachment theory is a psychological and evolutionary framework concerning the relationships between humans, particularly the importance of early bonds between infants and their primary caregivers.",
+      "intro": "Developed by psychiatrist and psychoanalyst John Bowlby (1907–90), the theory posits that infants need to form a close relationship with at least one primary caregiver to ensure their survival, and to develop healthy social and emotional functioning. Pivotal aspects of attachment theory include the observation that infants seek proximity to attachment figures, especially during stressful situations. Secure attachments are formed when caregivers are sensitive and responsive in social interactions, and consistently present, particularly between the ages of six months and two years.",
+      "principles": [
+        "Attachment patterns: The strength of a child's attachment behaviour in a given circumstance does not indicate the \"strength\" of the attachment bond.",
+        "Secure attachment: A child who is securely attached to their parent will explore and play freely while the caregiver is present, using them as a \"secure base\" from which to explore.",
+        "Anxious-ambivalent attachment: Children classified as having anxious-ambivalent attachment show a form of insecure attachment which is also sometimes called \"resistant attachment\"."
+      ],
+      "terms": [
+        [
+          "Psychology",
+          "Psychology is the scientific study of the mind and behavior."
+        ],
+        [
+          "Evolution",
+          "Evolution is the change in the heritable characteristics of biological populations over successive generations."
+        ],
+        [
+          "Infant",
+          "An infant (from Latin īnfāns 'baby, child', literally 'unspeaking') is a very young human being."
+        ],
+        [
+          "John Bowlby",
+          "Edward John Mostyn Bowlby was a British psychiatrist and psychoanalyst, notable for his interest in child development and for his pioneering work in attachment theory."
+        ]
+      ],
+      "example": "Attachment theory has been of special interest within probation settings.",
+      "wiki": "Attachment_theory",
+      "media": {
+        "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Attachment.jpg?width=960",
+        "caption": "Caregiver and child interaction",
+        "alt": "Caregiver comforting a child"
+      },
+      "why": "Builds on Social Development and leads into Personality Traits."
+    },
+    {
+      "id": "psychology:personality-traits",
+      "title": "Personality Traits",
+      "pillar": "Developmental & Personality Psychology",
+      "difficulty": 2,
+      "sequenceOrder": 27,
+      "summary": "In psychology and psychometrics, the Big Five personality trait model or five-factor model (FFM), sometimes called by the mnemonic acronym OCEAN or CANOE, is a scientific model for measuring and describing human personality traits.",
+      "intro": "The framework groups variation in personality into five separate factors, all measured on a continuous scale: openness (O) measures creativity, curiosity, and willingness to entertain new ideas. conscientiousness (C) measures self-control, diligence, and attention to detail. extraversion (E) measures boldness, energy, and social interactivity. agreeableness (A) measures kindness, helpfulness, and willingness to cooperate. neuroticism (N) measures depression, irritability, and proneness to anxiety.",
+      "principles": [
+        "When factor analysis is applied to personality survey data, semantic associations between aspects of personality and specific terms are often applied to the same person.",
+        "Openness to experience: Openness to experience is a general appreciation for art, emotion, adventure, unusual ideas, imagination, curiosity, and variety of experience.",
+        "Sample items: I am quick to understand things."
+      ],
+      "terms": [
+        [
+          "Psychometrics",
+          "Psychometrics is a field of study within psychology concerned with the theory and technique of measurement."
+        ],
+        [
+          "Personality",
+          "Personality describes the behavioral, cognitive, and emotional patterns that make up a person's unique time-dependent adjustment to life."
+        ],
+        [
+          "Mnemonic",
+          "A mnemonic device, memory trick or memory device is any learning technique that aids information retention or retrieval in the human memory, often by associating the information with something that is easier to remember."
+        ],
+        [
+          "Trait theory",
+          "In psychology, trait theory (also called dispositional theory) is an approach to the study of human personality."
+        ]
+      ],
+      "example": "The Big Five model has become a dominant framework in contemporary personality psychology. Its wide acceptance stems from strong empirical support and its practical utility in both research and applied settings.",
+      "wiki": "Big_Five_personality_traits",
+      "why": "Builds on Attachment Theory and leads into Theories of Personality."
+    },
+    {
+      "id": "psychology:theories-of-personality",
+      "title": "Theories of Personality",
+      "pillar": "Developmental & Personality Psychology",
+      "difficulty": 4,
+      "sequenceOrder": 28,
+      "summary": "Personality psychology is a branch of psychology that examines personality and its variation among individuals. It aims to show how people are individually different due to psychological forces.",
+      "intro": "Its areas of focus include: Describing what personality is. Documenting how personalities develop. Explaining the mental processes of personality and how they affect functioning. Providing a framework for understanding individuals. \"Personality\" is a dynamic and organized set of characteristics possessed by an individual that uniquely influences their environment, cognition, emotions, motivations, and behaviors in various situations. The word personality originates from the Latin persona, which means \"mask\".",
+      "principles": [
+        "Philosophical assumptions: Many of the ideas conceptualized by historical and modern personality theorists stem from their basic philosophical assumptions.",
+        "Type and trait theories: Personality type refers to the psychological classification of people into different classes.",
+        "Psychoanalytical theories: Psychoanalytic theories explain human behavior in terms of the interaction of various components of personality."
+      ],
+      "terms": [
+        [
+          "Personality",
+          "Personality describes the behavioral, cognitive, and emotional patterns that make up a person's unique time-dependent adjustment to life."
+        ],
+        [
+          "Individual",
+          "An individual is one that exists as a distinct entity."
+        ],
+        [
+          "Emotion",
+          "Emotions are physical and mental states brought on by neurophysiological and neuropsychological changes, variously associated with subjective experiences such as thoughts, feelings, behavioral responses."
+        ],
+        [
+          "Motivation",
+          "Motivation is an internal state that propels individuals to engage in goal-directed behavior."
+        ]
+      ],
+      "example": "Their study, published in the Journal of Occupational Health Psychology, demonstrated that individuals exhibiting Type A characteristics were more susceptible to adverse psychosocial effects, such as increased stress and lower job satisfaction, when exposed to workplace stressors.",
+      "wiki": "Personality_psychology",
+      "why": "Builds on Personality Traits and leads into Social Cognition."
+    },
+    {
+      "id": "psychology:social-cognition",
+      "title": "Social Cognition",
+      "pillar": "Social Psychology & Cognitive Biases",
+      "difficulty": 3,
+      "sequenceOrder": 29,
+      "summary": "Social cognition is a topic within psychology that focuses on how people process, store, and apply information about other people and social situations.",
+      "intro": "It focuses on the role that cognitive processes play in social interactions. More technically, social cognition refers to how people deal with information about conspecifics (members of the same species) or even across species (such as pets), and includes four stages: encoding, storage, retrieval, and processing. In the area of social psychology, social cognition refers to a specific approach in which these processes are studied according to the methods of cognitive psychology and information processing theory. According to this view, social cognition is a level of analysis that aims to understand social psychological phenomena by investigating the cognitive processes that underlie them.",
+      "principles": [
+        "Development: According to the received view in cognitive sciences, the development of the human ability to process, store, and apply information about others begins in social learning at the onset of life.",
+        "Social schemas: One theory of social cognition is social schema theory, although it is not the basis of all social cognition studies (for example, see attribution theory).",
+        "Centrality: Social cognition refers to the cognitive processes involved in perceiving, interpreting, and responding to social information."
+      ],
+      "terms": [
+        [
+          "Biological specificity",
+          "Biological specificity is the tendency of a characteristic such as a behavior or a biochemical variation to occur in a particular species."
+        ],
+        [
+          "Social psychology",
+          "Social psychology is the methodical study of how thoughts, feelings, and behaviors are influenced by the actual, imagined, or implied presence of others."
+        ],
+        [
+          "Cognitive psychology",
+          "Cognitive psychology is the scientific study of human mental processes such as attention, language use, memory, perception, problem solving, creativity, and reasoning."
+        ],
+        [
+          "Information processing theory",
+          "Information processing theory is the approach to the study of cognitive development evolved out of the American experimental tradition in psychology."
+        ]
+      ],
+      "example": "One theory of social cognition is social schema theory, although it is not the basis of all social cognition studies (for example, see attribution theory).",
+      "wiki": "Social_cognition",
+      "why": "Builds on Theories of Personality and leads into Attribution Theory."
+    },
+    {
+      "id": "psychology:attribution-theory",
+      "title": "Attribution Theory",
+      "pillar": "Social Psychology & Cognitive Biases",
+      "difficulty": 3,
+      "sequenceOrder": 30,
+      "summary": "Attribution is a term used in psychology which deals with how individuals perceive the causes of everyday experience, as being either external or internal.",
+      "intro": "Models to explain this process are called Attribution theory. Psychological research into attribution began with the work of Fritz Heider in the early 20th century, and the theory was further advanced by Harold Kelley and Bernard Weiner. Heider first introduced the concept of perceived 'locus of causality' to define the perception of one's environment. For instance, an experience may be perceived as being caused by factors outside the person's control (external) or it may be perceived as the person's own doing (internal). These initial perceptions are called attributions. Psychologists use these attributions to better understand an individual's motivation and competence.",
+      "principles": [
+        "Fritz Heider: Gestalt psychologist Fritz Heider is often described as the early-20th-century \"father of Attribution theory\".",
+        "Bernard Weiner: Bernard Weiner was not the theory's originator; however, he expanded on Attribution theory in several ways to help keep it relevant to today's society.",
+        "Harold Kelley: Harold Kelley, a social psychologist, expanded upon Heider's Attribution theory."
+      ],
+      "terms": [
+        [
+          "Fritz Heider",
+          "Fritz Heider (19 February 1896 – 2 January 1988) was an Austrian social psychologist whose work was related to the Gestalt school."
+        ],
+        [
+          "Harold Kelley",
+          "Harold Kelley (February 16, 1921 – January 29, 2003) was an American social psychologist and professor of psychology at the University of California, Los Angeles."
+        ],
+        [
+          "Bernard Weiner",
+          "Bernard Weiner is an American social psychologist known for developing a form of attribution theory which seeks to explain the emotional and motivational entailments of academic success and failure."
+        ],
+        [
+          "Digital object identifier",
+          "A digital object identifier is a persistent identifier, or persistent handle, used to uniquely identify various objects, standardized by the International Organization for Standardization."
+        ]
+      ],
+      "example": "Weiner built his contribution of Attribution theory off of other well-known theories such as Atkinsons' Theory of Motivation, Drive theory, and Thorndike's Law of Effect which describes how rewarded behaviors will more than likely be repeated.",
+      "wiki": "Attribution_(psychology)",
+      "why": "Builds on Social Cognition and leads into Cognitive Biases."
+    },
+    {
+      "id": "psychology:cognitive-biases",
+      "title": "Cognitive Biases",
+      "pillar": "Social Psychology & Cognitive Biases",
+      "difficulty": 3,
+      "sequenceOrder": 31,
+      "summary": "A cognitive bias is a systematic pattern of deviation from the norm or rationality in judgment. Individuals create their own \"subjective reality\" from their perception of the input.",
+      "intro": "An individual's construction of reality, not the objective input, may dictate their behavior in the world. Thus, cognitive biases may sometimes lead to perceptual distortion, inaccurate judgment, illogical interpretation, and irrationality. While cognitive biases may initially appear to be negative, some are adaptive. They may lead to more effective actions in a given context. Furthermore, allowing cognitive biases enables faster decisions which can be desirable when timeliness is more valuable than accuracy, as illustrated in heuristics.",
+      "principles": [
+        "When making judgments under uncertainty, people rely on mental shortcuts or heuristics, which provide swift estimates about the possibility of uncertain occurrences.",
+        "Types: Biases can be distinguished on a number of dimensions.",
+        "List of Biases: The following is a list of the more commonly studied cognitive biases:"
+      ],
+      "terms": [
+        [
+          "Bias",
+          "Bias is a disproportionate weight in favor of or against an idea or thing, usually in a way that is inaccurate, closed-minded, prejudicial, or unfair."
+        ],
+        [
+          "Norm",
+          "Norms, in philosophy, are concepts (sentences) of practical import, oriented to affecting an action, rather than conceptual abstractions that describe, explain, and express."
+        ],
+        [
+          "Rationality",
+          "Rationality is the quality of being guided by or based on reason."
+        ],
+        [
+          "Perception",
+          "Perception is the identification, interpretation and organization of sensory information, in order to represent and understand the presented information or environment."
+        ]
+      ],
+      "example": "Examples of cognitive biases include: Biases specific to groups (such as the risky shift) versus biases at the individual level.",
+      "wiki": "Cognitive_bias",
+      "media": {
+        "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Cognitive_bias.jpg?width=960",
+        "caption": "Visual metaphor for distorted judgment",
+        "alt": "Illustration of cognitive distortion"
+      },
+      "why": "Builds on Attribution Theory and leads into Conformity & Obedience."
+    },
+    {
+      "id": "psychology:conformity-and-obedience",
+      "title": "Conformity & Obedience",
+      "pillar": "Social Psychology & Cognitive Biases",
+      "difficulty": 3,
+      "sequenceOrder": 32,
+      "summary": "Social conformity or social conformism is the act of matching attitudes, beliefs, and behaviors to group norms, politics or being like-minded.",
+      "intro": "Norms are rules shared by a group of individuals that guide their interactions. People often choose to conform to such norms rather than pursue personal desires. Conformity is sometimes a product of group communication. This tendency to conform occurs in small groups and in society as a whole and may result from subtle unconscious influences (predisposed state of mind), or from direct and overt social pressure. Conformity can occur in the presence of others or when an individual is alone. For example, people tend to follow social norms when eating or when watching television, even if alone.",
+      "principles": [
+        "Conformity is the tendency to change our perceptions, opinions, or behaviors in ways that are consistent with group norms.",
+        "Peer: Some adolescents gain acceptance and recognition from their peers by conformity.",
+        "Social responses: According to Donelson Forsyth, after submitting to group pressures, individuals may find themselves facing one of several responses to conformity."
+      ],
+      "terms": [
+        [
+          "Politics",
+          "Politics is the activity of settling affairs in an organized society."
+        ],
+        [
+          "Peer pressure",
+          "Peer pressure is a direct or indirect influence on peers (i.e., members of social groups with similar interests, experiences or social statuses)."
+        ],
+        [
+          "Social norm",
+          "A social norm or norm is a shared standard of acceptable behavior by a group."
+        ],
+        [
+          "Solomon Asch",
+          "Solomon Eliot Asch (September 14, 1907 – February 20, 1996) was a Polish-born American psychologist and pioneer in social psychology."
+        ]
+      ],
+      "example": "For example, a popular experiment in conformity research, known as the Asch situation or Asch conformity experiments, primarily includes compliance and independence.",
+      "wiki": "Conformity",
+      "why": "Builds on Cognitive Biases and leads into Group Dynamics."
+    },
+    {
+      "id": "psychology:group-dynamics",
+      "title": "Group Dynamics",
+      "pillar": "Social Psychology & Cognitive Biases",
+      "difficulty": 4,
+      "sequenceOrder": 33,
+      "summary": "Group dynamics is a system of behaviors and psychological processes occurring within a social group (intragroup dynamics), or between social groups (intergroup dynamics).",
+      "intro": "The study of group dynamics can be useful in understanding decision-making behavior, tracking the spread of diseases in society, creating effective therapy techniques, and following the emergence and popularity of new ideas and technologies. These applications of the field are studied in psychology, sociology, anthropology, political science, epidemiology, education, social work, leadership studies, business and managerial studies, as well as communication studies.",
+      "principles": [
+        "Gustave Le Bon: Gustave Le Bon was a French social psychologist whose seminal study, The Crowd: A Study of the Popular Mind (1896) led to the development of group psychology.",
+        "William McDougall: The British psychologist William McDougall in his work The Group Mind (1920) researched the dynamics of groups of various sizes and degrees of organization.",
+        "Sigmund Freud: In Group Psychology and the Analysis of the Ego,, Sigmund Freud based his preliminary description of group psychology on Le Bon's work, but went on to develop his own, original theory."
+      ],
+      "terms": [
+        [
+          "Social group",
+          "In the social sciences, a social group is defined as two or more people who interact with one another, share similar characteristics, and collectively have a sense of unity."
+        ],
+        [
+          "Decision-making",
+          "In psychology, decision-making is regarded as the cognitive process resulting in the selection of a belief or a course of action among several possible alternative options."
+        ],
+        [
+          "Sociology",
+          "Sociology is the scientific study of human society that focuses on human social behaviour, patterns of social relationships, social interaction, and aspects of culture associated with everyday life."
+        ],
+        [
+          "Anthropology",
+          "Anthropology is the scientific study of humanity that crosses biology and sociology, concerned with human behavior, human biology, cultures, societies, and linguistics, in both the present and past, including archaic humans."
+        ]
+      ],
+      "example": "For example, one could define U.S. residents ('Americans') as a group, but could also define a more specific set of U.S. residents (for example, 'Americans in the South').",
+      "wiki": "Group_dynamics",
+      "why": "Builds on Conformity & Obedience and leads into Attitudes & Persuasion."
+    },
+    {
+      "id": "psychology:attitudes-and-persuasion",
+      "title": "Attitudes & Persuasion",
+      "pillar": "Social Psychology & Cognitive Biases",
+      "difficulty": 3,
+      "sequenceOrder": 34,
+      "summary": "Persuasion is the act of influencing a person's beliefs, attitudes, intentions, motivations, or behavior. Research on persuasion and its affects is of interest to many fields, and is a frequent topic in the specialty of social psychology.",
+      "intro": "Persuasion usually affects the decision making of an individual, and it is aimed at a variety of groups, including consumers, voters, and others.",
+      "principles": [
+        "Forms: Propaganda is a form of persuasion used to indoctrinate a population towards an individual or a particular agenda.",
+        "Research interests: Persuasion is studied in many disciplines.",
+        "Ethics of persuasion: Many philosophers have commented on the morality of persuasion."
+      ],
+      "terms": [
+        [
+          "Belief",
+          "A belief is a subjective attitude that something is true or a state of affairs is the case."
+        ],
+        [
+          "Lie",
+          "A lie is an assertion that is believed to be false, typically used with the intention of deceiving or misleading someone."
+        ],
+        [
+          "Attitude",
+          "In psychology, an attitude \"is a summary evaluation of an object of thought."
+        ],
+        [
+          "Intention",
+          "An intention is a mental state in which a person commits themselves to a course of action."
+        ]
+      ],
+      "example": "There is the use of force in persuasion, which does not have any scientific theories, except for its use to make demands. The use of force is then a precedent to the failure of less direct means of persuasion.",
+      "wiki": "Persuasion",
+      "why": "Builds on Group Dynamics and leads into Psychological Assessment."
+    },
+    {
+      "id": "psychology:psychological-assessment",
+      "title": "Psychological Assessment",
+      "pillar": "Clinical & Applied Psychology",
+      "difficulty": 3,
+      "sequenceOrder": 35,
+      "summary": "Psychological testing refers to the administration of psychological tests. Psychological tests are administered or scored by trained evaluators.",
+      "intro": "A person's responses are evaluated according to carefully prescribed guidelines. Scores are thought to reflect individual or group differences in the theoretical construct the test purports to measure. The science behind psychological testing is psychometrics.",
+      "principles": [
+        "Psychological tests: According to Anastasi and Urbina, psychological tests involve observations made on a \"carefully chosen sample [emphasis authors] of an individual's behavior.\" A psychological test is often designed to measure…",
+        "Principles: The development of a psychological test requires careful research.",
+        "Sample of behavior: The term sample of behavior refers to an individual's performance on tasks that have usually been prescribed beforehand."
+      ],
+      "terms": [
+        [
+          "Psychology",
+          "Psychology is the scientific study of the mind and behavior."
+        ],
+        [
+          "Construct",
+          "In psychology, a construct, also called a hypothetical construct or psychological construct, is a sophisticated cognitive framework that individuals and cultures use to interpret, understand, and predict social reality."
+        ],
+        [
+          "Psychometrics",
+          "Psychometrics is a field of study within psychology concerned with the theory and technique of measurement."
+        ]
+      ],
+      "example": "Psychological tests have been designed to measure abilities, both specific (e.g., clerical skill like the Minnesota Clerical Test) and general abilities (e.g., traditional IQ tests such as the Stanford-Binet or the Wechsler Adult Intelligence Scale).",
+      "wiki": "Psychological_testing",
+      "why": "Builds on Attitudes & Persuasion and leads into Anxiety Disorders."
+    },
+    {
+      "id": "psychology:anxiety-disorders",
+      "title": "Anxiety Disorders",
+      "pillar": "Clinical & Applied Psychology",
+      "difficulty": 3,
+      "sequenceOrder": 36,
+      "summary": "Anxiety disorders are a group of mental disorders characterized by significant and uncontrollable feelings of anxiety and fear such that a person's social, occupational, and personal functions are significantly impaired.",
+      "intro": "Anxiety may cause physical and cognitive symptoms, such as a sense of impending doom, restlessness, irritability, easy fatigue, difficulty concentrating, increased heart rate, chest pain, abdominal pain, and a variety of other symptoms that vary based on the individual. In casual discourse, the words anxiety and fear are often used interchangeably. In clinical usage, they have distinct meanings; anxiety is clinically defined as an unpleasant emotional state for which the cause is either not readily identified or perceived to be uncontrollable or unavoidable, whereas fear is clinically defined as an emotional and physiological response to a recognized external threat.",
+      "principles": [
+        "Generalized anxiety disorder: Generalized anxiety disorder (GAD) is a common disorder characterized by long-lasting anxiety that is not focused on any one object or situation.",
+        "Specific phobias: The largest category of anxiety disorders is that of specific phobias, which includes all cases in which fear and anxiety are triggered by a specific stimulus or situation.",
+        "Panic disorder: With panic disorder, a person has brief attacks of intense terror and apprehension, often marked by trembling, shaking, confusion, dizziness, or difficulty breathing."
+      ],
+      "terms": [
+        [
+          "Anxiety",
+          "Anxiety is an emotion characterized by an unpleasant state of inner turmoil and includes feelings of dread over anticipated events."
+        ],
+        [
+          "Mental disorder",
+          "A mental disorder, also referred to as a mental illness, a mental health condition, or a psychiatric disability, is a behavioral or mental pattern that causes significant distress or impairment of personal functioning."
+        ],
+        [
+          "Fear",
+          "Fear is an emotional state which is aroused by threatening situations."
+        ],
+        [
+          "Cause",
+          "Cause, also called etiology or aetiology, is the reason or origination of something."
+        ]
+      ],
+      "example": "The article provides knowledge on a positive trend in children who experience abuse and have low self-esteem to later on develop disorders such as generalized anxiety disorder and panic disorder.",
+      "wiki": "Anxiety_disorder",
+      "why": "Builds on Psychological Assessment and leads into Mood Disorders."
+    },
+    {
+      "id": "psychology:mood-disorders",
+      "title": "Mood Disorders",
+      "pillar": "Clinical & Applied Psychology",
+      "difficulty": 4,
+      "sequenceOrder": 37,
+      "summary": "A mood disorder, also known as an affective disorder, is any of a group of conditions of mental and behavioral disorder where the main underlying characteristic is a disturbance in the person's mood.",
+      "intro": "The classification is in the Diagnostic and Statistical Manual of Mental Disorders (DSM) and International Classification of Diseases (ICD).",
+      "principles": [
+        "Depressive disorders: Major depressive disorder, commonly called major depression, unipolar depression, or clinical depression, wherein a person has one or more major depressive episodes.",
+        "Bipolar disorders: Bipolar disorder, an unstable emotional condition characterized by cycles of abnormal, persistent high mood and low mood, which was formerly known as \"manic depression\".",
+        "Substance-induced: A mood disorder can be classified as substance-induced if its etiology can be traced to the direct physiologic effects of a psychoactive drug or other chemical substance."
+      ],
+      "terms": [
+        [
+          "Mood",
+          "In psychology, a mood is an affective state."
+        ],
+        [
+          "Disease",
+          "A disease is a particular abnormal condition that adversely affects the structure or function of all or part of an organism and is not immediately due to any external injury."
+        ],
+        [
+          "Diagnostic and Statistical Manual of Mental Disorders",
+          "The Diagnostic and Statistical Manual of Mental Disorders is a publication by the American Psychiatric Association for the classification of mental disorders using a common language and standard criteria."
+        ],
+        [
+          "Mental disorder",
+          "A mental disorder, also referred to as a mental illness, a mental health condition, or a psychiatric disability, is a behavioral or mental pattern that causes significant distress or impairment of personal functioning."
+        ]
+      ],
+      "example": "\"Mood disorder due to a general medical condition\" is used to describe manic or depressive episodes which occur secondary to a medical condition.",
+      "wiki": "Mood_disorder",
+      "why": "Builds on Anxiety Disorders and leads into Personality Disorders."
+    },
+    {
+      "id": "psychology:personality-disorders",
+      "title": "Personality Disorders",
+      "pillar": "Clinical & Applied Psychology",
+      "difficulty": 4,
+      "sequenceOrder": 38,
+      "summary": "A personality disorder (PD) is a mental disorder characterized typically by an enduring and pervasive maladaptive pattern of behavior, emotions, cognition, and inner experience, deviating from social norms.",
+      "intro": "As a common feature, this manifests in significant impairment in interpersonal relationships and various aspects of functioning of the self, such as self-concept, in conjunction with pathological personality traits. These patterns develop early, are inflexible, and are associated with significant distress or disability.",
+      "principles": [
+        "Classification: There are two main approaches – the dimensional and the categorical – to the classification of personality disorders.",
+        "DSM-5: In the fifth edition of the Diagnostic and Statistical Manual of Mental Disorders, a categorical classification was retained for personality disorders.",
+        "AMPD: Introduced in section III of the DSM-5, the Alternative DSM-5 Model for Personality Disorders is a dimensional–categorical hybrid, yielding diagnoses based on combinations of impairment in personality functioning."
+      ],
+      "terms": [
+        [
+          "Mental disorder",
+          "A mental disorder, also referred to as a mental illness, a mental health condition, or a psychiatric disability, is a behavioral or mental pattern that causes significant distress or impairment of personal functioning."
+        ],
+        [
+          "Pica",
+          "Pica is the psychologically compulsive craving or consumption of objects that are not normally intended to be consumed."
+        ],
+        [
+          "Maladaptation",
+          "In evolution, a maladaptation is a trait that is (or has become) more harmful than helpful, in contrast with an adaptation, which is more helpful than harmful."
+        ],
+        [
+          "Emotion",
+          "Emotions are physical and mental states brought on by neurophysiological and neuropsychological changes, variously associated with subjective experiences such as thoughts, feelings, behavioral responses."
+        ]
+      ],
+      "example": "Such diagnoses could be applied to the types of personality disorders that were not included as distinct categories, such as the aforementioned ones.",
+      "wiki": "Personality_disorder",
+      "why": "Builds on Mood Disorders and leads into Psychotherapy Approaches."
+    },
+    {
+      "id": "psychology:psychotherapy-approaches",
+      "title": "Psychotherapy Approaches",
+      "pillar": "Clinical & Applied Psychology",
+      "difficulty": 4,
+      "sequenceOrder": 39,
+      "summary": "Psychotherapy (also psychological therapy, talk therapy, or talking therapy) is the use of psychological methods, particularly when based on regular personal interaction, to help a person change behavior, increase happiness, and overcome problems.",
+      "intro": "Psychotherapy aims to improve an individual's well-being and mental health, to resolve or mitigate troublesome behaviors, beliefs, compulsions, thoughts, or emotions, and to improve relationships and social skills. Numerous types of psychotherapy have been designed either for individual adults, families, or children and adolescents. Some types of psychotherapy are considered evidence-based for treating diagnosed mental disorders; other types have been criticized as pseudoscience.",
+      "principles": [
+        "The term psychotherapy is derived from Ancient Greek psyche (ψυχή meaning \"breath; spirit; soul\") and therapeia (θεραπεία \"healing; medical treatment\").",
+        "Delivery: Psychotherapy may be delivered in person (one on one, or with couples, with families, or, in groups) or via telephone counseling or online counseling.",
+        "Adherence: Patient adherence to a course of psychotherapy—continuing to attend sessions or complete tasks—is a major issue."
+      ],
+      "terms": [
+        [
+          "Behavior",
+          "Behavior refers to the range of actions of organisms, individuals, systems or artificial entities in some environment."
+        ],
+        [
+          "Happiness",
+          "Happiness is a complex and multifaceted mental state that encompasses a range of positive feelings, from contentment to intense joy."
+        ],
+        [
+          "Well-being",
+          "Well-being is what is intrinsically good for a person."
+        ],
+        [
+          "Emotion",
+          "Emotions are physical and mental states brought on by neurophysiological and neuropsychological changes, variously associated with subjective experiences such as thoughts, feelings, behavioral responses."
+        ]
+      ],
+      "example": "Historically, psychotherapy has sometimes meant \"interpretative\" (i.e., Freudian) methods, namely psychoanalysis, in contrast with other methods to treat psychiatric disorders such as behavior modification.",
+      "wiki": "Psychotherapy",
+      "why": "Builds on Personality Disorders and leads into Health Psychology."
+    },
+    {
+      "id": "psychology:health-psychology",
+      "title": "Health Psychology",
+      "pillar": "Clinical & Applied Psychology",
+      "difficulty": 3,
+      "sequenceOrder": 40,
+      "summary": "Health psychology is the study of psychological and behavioral processes in health, illness, and healthcare. The discipline is concerned with understanding how psychological, behavioral, and cultural factors contribute to physical health and illness.",
+      "intro": "Psychological factors can affect health directly. For example, chronically occurring environmental stressors affecting the hypothalamic–pituitary–adrenal axis, cumulatively, can harm health. Behavioral factors can also affect a person's health. For example, certain behaviors can, over time, harm (smoking or consuming alcohol) or enhance (engaging in exercise) health. Health psychologists take a biopsychosocial approach.",
+      "principles": [
+        "Advances in psychological, medical, and physiological research led George Engel to conceptualize health and illness as the biopsychosocial model.",
+        "Clinical health psychology: Clinical health psychology is the application of scientific knowledge, derived from the field of health psychology, to clinical questions that may arise across the spectrum of health care.",
+        "Public health psychology: Public health psychology (PHP) is population-oriented."
+      ],
+      "terms": [
+        [
+          "Psychology",
+          "Psychology is the scientific study of the mind and behavior."
+        ],
+        [
+          "Behavior",
+          "Behavior refers to the range of actions of organisms, individuals, systems or artificial entities in some environment."
+        ],
+        [
+          "Stressor",
+          "A stressor is a chemical or biological agent, environmental condition, external stimulus or an event seen as causing stress to an organism."
+        ],
+        [
+          "Hypothalamic–pituitary–adrenal axis",
+          "The hypothalamic–pituitary–adrenal axis (HPA axis) is a neuroendocrine axis that controls the secretion of corticosteroid stress hormones."
+        ]
+      ],
+      "example": "Clinical health psychology (ClHP) is the application of scientific knowledge, derived from the field of health psychology, to clinical questions that may arise across the spectrum of health care.",
+      "wiki": "Health_psychology",
+      "why": "Builds on Psychotherapy Approaches to complete the Clinical & Applied Psychology path."
+    }
+  ],
+  "extraEdges": [
+    [
+      "psychology:memory-systems",
+      "psychology:forgetting-and-consolidation",
+      "prerequisite_of"
+    ],
+    [
+      "psychology:problem-solving-and-decision-making",
+      "psychology:group-dynamics",
+      "prerequisite_of"
+    ],
+    [
+      "psychology:nervous-system",
+      "psychology:sensation-vs-perception",
+      "prerequisite_of"
+    ],
+    [
+      "psychology:brain-structures",
+      "psychology:neuroplasticity",
+      "prerequisite_of"
+    ],
+    [
+      "psychology:sensation-vs-perception",
+      "psychology:auditory-perception",
+      "prerequisite_of"
+    ],
+    [
+      "psychology:scientific-method",
+      "psychology:experimental-design",
+      "prerequisite_of"
+    ],
+    [
+      "psychology:neurons-and-neurotransmission",
+      "psychology:nervous-system",
+      "related_to"
+    ],
+    [
+      "psychology:neurons-and-neurotransmission",
+      "psychology:memory-systems",
+      "prerequisite_of"
+    ],
+    [
+      "psychology:attention",
+      "psychology:working-memory",
+      "related_to"
+    ],
+    [
+      "psychology:brain-structures",
+      "psychology:auditory-perception",
+      "related_to"
+    ],
+    [
+      "psychology:problem-solving-and-decision-making",
+      "psychology:cognitive-biases",
+      "prerequisite_of"
+    ],
+    [
+      "psychology:neuroplasticity",
+      "psychology:social-development",
+      "prerequisite_of"
+    ]
+  ]
+}

@@ -1,0 +1,278 @@
+{
+  "stream": "technology",
+  "mode": "explore",
+  "title": "Technology · Explore",
+  "description": "A web connecting computing to psychology, design, economics, science and the future of work.",
+  "entry": "technology:knowledge-graphs",
+  "pillars": [
+    "Cross-Disciplinary Bridges",
+    "Systems in Practice",
+    "Emerging Frontiers"
+  ],
+  "topics": [
+    {
+      "id": "technology:knowledge-graphs",
+      "title": "Knowledge Graphs",
+      "wiki": "Knowledge_graph",
+      "pillar": "Cross-Disciplinary Bridges",
+      "difficulty": 4,
+      "media": {
+        "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Knowledge_graph.png?width=960",
+        "caption": "A visual knowledge graph",
+        "alt": "Diagram of a knowledge graph"
+      }
+    },
+    {
+      "id": "technology:technology-and-society",
+      "title": "Technology & Society",
+      "wiki": "Technology_and_society",
+      "pillar": "Cross-Disciplinary Bridges",
+      "difficulty": 3
+    },
+    {
+      "id": "technology:ethics-of-ai",
+      "title": "Ethics of AI",
+      "wiki": "AI_ethics",
+      "pillar": "Emerging Frontiers",
+      "difficulty": 4
+    },
+    {
+      "id": "technology:human-centered-design",
+      "title": "Human-Centered Design",
+      "wiki": "Human-centered_design",
+      "pillar": "Cross-Disciplinary Bridges",
+      "difficulty": 3
+    },
+    {
+      "id": "technology:open-source",
+      "title": "Open Source",
+      "wiki": "Open-source_software",
+      "pillar": "Systems in Practice",
+      "difficulty": 3
+    },
+    {
+      "id": "technology:standards-and-protocols",
+      "title": "Standards & Protocols",
+      "wiki": "Technical_standard",
+      "pillar": "Systems in Practice",
+      "difficulty": 3
+    },
+    {
+      "id": "technology:computational-thinking",
+      "title": "Computational Thinking",
+      "wiki": "Computational_thinking",
+      "pillar": "Cross-Disciplinary Bridges",
+      "difficulty": 2
+    },
+    {
+      "id": "technology:data-science",
+      "title": "Data Science",
+      "wiki": "Data_science",
+      "pillar": "Systems in Practice",
+      "difficulty": 3,
+      "media": {
+        "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Data_science.png?width=960",
+        "caption": "The data science workflow",
+        "alt": "Diagram of data science process"
+      }
+    },
+    {
+      "id": "technology:visualization",
+      "title": "Information Visualization",
+      "wiki": "Information_visualization",
+      "pillar": "Systems in Practice",
+      "difficulty": 3,
+      "media": {
+        "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Scatter_plot.png?width=960",
+        "caption": "A scatter plot of data points",
+        "alt": "Example scatter plot"
+      }
+    },
+    {
+      "id": "technology:human-data-interaction",
+      "title": "Human-Data Interaction",
+      "wiki": "Human_information_interaction",
+      "pillar": "Cross-Disciplinary Bridges",
+      "difficulty": 4
+    },
+    {
+      "id": "technology:productivity-systems",
+      "title": "Personal Productivity Systems",
+      "wiki": "Productivity",
+      "pillar": "Systems in Practice",
+      "difficulty": 2
+    },
+    {
+      "id": "technology:digital-gardens",
+      "title": "Digital Gardens",
+      "wiki": "Personal_knowledge_management",
+      "pillar": "Systems in Practice",
+      "difficulty": 2
+    },
+    {
+      "id": "technology:search-engines",
+      "title": "Search Engines",
+      "wiki": "Web_search_engine",
+      "pillar": "Systems in Practice",
+      "difficulty": 3
+    },
+    {
+      "id": "technology:recommender-systems",
+      "title": "Recommender Systems",
+      "wiki": "Recommender_system",
+      "pillar": "Systems in Practice",
+      "difficulty": 4,
+      "media": {
+        "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Recommender_system.jpg?width=960",
+        "caption": "A personalized recommendation interface",
+        "alt": "Illustration of recommendations"
+      }
+    },
+    {
+      "id": "technology:platform-economics",
+      "title": "Platform Economics",
+      "wiki": "Platform_(computing)",
+      "pillar": "Cross-Disciplinary Bridges",
+      "difficulty": 4
+    },
+    {
+      "id": "technology:software-architecture",
+      "title": "Software Architecture",
+      "wiki": "Software_architecture",
+      "pillar": "Systems in Practice",
+      "difficulty": 4
+    },
+    {
+      "id": "technology:devops",
+      "title": "DevOps",
+      "wiki": "DevOps",
+      "pillar": "Systems in Practice",
+      "difficulty": 3
+    },
+    {
+      "id": "technology:cloud-computing",
+      "title": "Cloud Computing",
+      "wiki": "Cloud_computing",
+      "pillar": "Systems in Practice",
+      "difficulty": 3,
+      "media": {
+        "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Cloud_computing.svg?width=960",
+        "caption": "Cloud service layers",
+        "alt": "Diagram of cloud computing layers"
+      }
+    },
+    {
+      "id": "technology:edge-computing",
+      "title": "Edge Computing",
+      "wiki": "Edge_computing",
+      "pillar": "Emerging Frontiers",
+      "difficulty": 4
+    },
+    {
+      "id": "technology:cybersecurity",
+      "title": "Cybersecurity",
+      "wiki": "Computer_security",
+      "pillar": "Systems in Practice",
+      "difficulty": 4,
+      "media": {
+        "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Cybersecurity.jpg?width=960",
+        "caption": "Digital security concept",
+        "alt": "Illustration of cybersecurity"
+      }
+    },
+    {
+      "id": "technology:privacy-engineering",
+      "title": "Privacy Engineering",
+      "wiki": "Privacy_engineering",
+      "pillar": "Systems in Practice",
+      "difficulty": 4
+    },
+    {
+      "id": "technology:blockchain",
+      "title": "Blockchain",
+      "wiki": "Blockchain",
+      "pillar": "Emerging Frontiers",
+      "difficulty": 4
+    },
+    {
+      "id": "technology:robotics",
+      "title": "Robotics",
+      "wiki": "Robotics",
+      "pillar": "Emerging Frontiers",
+      "difficulty": 4,
+      "media": {
+        "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Robot.jpg?width=960",
+        "caption": "An industrial robot arm",
+        "alt": "Photograph of a robot"
+      }
+    },
+    {
+      "id": "technology:human-robot-interaction",
+      "title": "Human-Robot Interaction",
+      "wiki": "Human–robot_interaction",
+      "pillar": "Emerging Frontiers",
+      "difficulty": 4
+    },
+    {
+      "id": "technology:generative-ai",
+      "title": "Generative AI",
+      "wiki": "Generative_AI",
+      "pillar": "Emerging Frontiers",
+      "difficulty": 4,
+      "media": {
+        "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Generative_AI.jpg?width=960",
+        "caption": "Generated visual patterns",
+        "alt": "Example of generative output"
+      }
+    },
+    {
+      "id": "technology:explainable-ai",
+      "title": "Explainable AI",
+      "wiki": "Explainable_AI",
+      "pillar": "Emerging Frontiers",
+      "difficulty": 4
+    },
+    {
+      "id": "technology:ai-alignment",
+      "title": "AI Alignment",
+      "wiki": "AI_alignment",
+      "pillar": "Emerging Frontiers",
+      "difficulty": 5
+    },
+    {
+      "id": "technology:quantum-computing",
+      "title": "Quantum Computing",
+      "wiki": "Quantum_computing",
+      "pillar": "Emerging Frontiers",
+      "difficulty": 5
+    },
+    {
+      "id": "technology:biocomputing",
+      "title": "Biocomputing",
+      "wiki": "DNA_computing",
+      "pillar": "Emerging Frontiers",
+      "difficulty": 5
+    },
+    {
+      "id": "technology:future-of-work",
+      "title": "Future of Work",
+      "wiki": "Technological_unemployment",
+      "pillar": "Cross-Disciplinary Bridges",
+      "difficulty": 3
+    },
+    {
+      "id": "technology:digital-divide",
+      "title": "Digital Divide",
+      "wiki": "Digital_divide",
+      "pillar": "Cross-Disciplinary Bridges",
+      "difficulty": 3
+    },
+    {
+      "id": "technology:systems-thinking",
+      "title": "Systems Thinking",
+      "wiki": "Systems_thinking",
+      "pillar": "Cross-Disciplinary Bridges",
+      "difficulty": 4
+    }
+  ]
+}

@@ -1,0 +1,348 @@
+{
+  "stream": "science",
+  "mode": "deep-dive",
+  "title": "Science · Deep Dive",
+  "description": "From measurement and motion through molecules, cells and planets to the origin of the universe.",
+  "entry": "science:scientific-method",
+  "pillars": [
+    "Scientific Method & Measurement",
+    "Classical Mechanics & Thermodynamics",
+    "Electromagnetism, Relativity & Quantum Foundations",
+    "Atomic Structure, Bonding & Chemical Reactions",
+    "Cellular Biology, Genetics & Evolution",
+    "Earth Systems, Ecology & Climate",
+    "Astrophysics & Cosmology"
+  ],
+  "topics": [
+    {
+      "id": "science:scientific-method",
+      "title": "Scientific Method",
+      "wiki": "Scientific_method",
+      "pillar": "Scientific Method & Measurement",
+      "difficulty": 1,
+      "media": {
+        "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Scientific_method.svg?width=960",
+        "caption": "The iterative scientific method",
+        "alt": "Diagram of the scientific method"
+      }
+    },
+    {
+      "id": "science:measurement-and-units",
+      "title": "Measurement & Units",
+      "wiki": "Measurement",
+      "pillar": "Scientific Method & Measurement",
+      "difficulty": 1
+    },
+    {
+      "id": "science:observation-and-experimentation",
+      "title": "Observation & Experimentation",
+      "wiki": "Experiment",
+      "pillar": "Scientific Method & Measurement",
+      "difficulty": 2
+    },
+    {
+      "id": "science:error-and-uncertainty",
+      "title": "Error & Uncertainty",
+      "wiki": "Uncertainty",
+      "pillar": "Scientific Method & Measurement",
+      "difficulty": 3
+    },
+    {
+      "id": "science:modeling-and-simulation",
+      "title": "Modeling & Simulation",
+      "wiki": "Computer_simulation",
+      "pillar": "Scientific Method & Measurement",
+      "difficulty": 4
+    },
+    {
+      "id": "science:motion-and-forces",
+      "title": "Motion & Forces",
+      "wiki": "Classical_mechanics",
+      "pillar": "Classical Mechanics & Thermodynamics",
+      "difficulty": 1
+    },
+    {
+      "id": "science:newtons-laws",
+      "title": "Newton’s Laws of Motion",
+      "wiki": "Newton's_laws_of_motion",
+      "pillar": "Classical Mechanics & Thermodynamics",
+      "difficulty": 2,
+      "media": {
+        "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Newtons_laws.jpg?width=960",
+        "caption": "Newton’s laws illustrated",
+        "alt": "Diagram of Newtons laws"
+      }
+    },
+    {
+      "id": "science:energy-and-work",
+      "title": "Energy & Work",
+      "wiki": "Energy",
+      "pillar": "Classical Mechanics & Thermodynamics",
+      "difficulty": 2
+    },
+    {
+      "id": "science:momentum-and-conservation",
+      "title": "Momentum & Conservation",
+      "wiki": "Momentum",
+      "pillar": "Classical Mechanics & Thermodynamics",
+      "difficulty": 3
+    },
+    {
+      "id": "science:thermodynamics",
+      "title": "Thermodynamics",
+      "wiki": "Thermodynamics",
+      "pillar": "Classical Mechanics & Thermodynamics",
+      "difficulty": 3
+    },
+    {
+      "id": "science:entropy-and-the-second-law",
+      "title": "Entropy & the Second Law",
+      "wiki": "Entropy",
+      "pillar": "Classical Mechanics & Thermodynamics",
+      "difficulty": 4
+    },
+    {
+      "id": "science:electric-charge-and-fields",
+      "title": "Electric Charge & Fields",
+      "wiki": "Electrostatics",
+      "pillar": "Electromagnetism, Relativity & Quantum Foundations",
+      "difficulty": 2
+    },
+    {
+      "id": "science:magnetism-and-electromagnetism",
+      "title": "Magnetism & Electromagnetism",
+      "wiki": "Electromagnetism",
+      "pillar": "Electromagnetism, Relativity & Quantum Foundations",
+      "difficulty": 3,
+      "media": {
+        "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Electromagnetic_waves.png?width=960",
+        "caption": "The electromagnetic spectrum",
+        "alt": "Diagram of electromagnetic waves"
+      }
+    },
+    {
+      "id": "science:electromagnetic-waves",
+      "title": "Electromagnetic Waves",
+      "wiki": "Electromagnetic_wave",
+      "pillar": "Electromagnetism, Relativity & Quantum Foundations",
+      "difficulty": 3
+    },
+    {
+      "id": "science:special-relativity",
+      "title": "Special Relativity",
+      "wiki": "Special_relativity",
+      "pillar": "Electromagnetism, Relativity & Quantum Foundations",
+      "difficulty": 4
+    },
+    {
+      "id": "science:general-relativity",
+      "title": "General Relativity",
+      "wiki": "General_relativity",
+      "pillar": "Electromagnetism, Relativity & Quantum Foundations",
+      "difficulty": 5
+    },
+    {
+      "id": "science:quantum-foundations",
+      "title": "Quantum Foundations",
+      "wiki": "Quantum_mechanics",
+      "pillar": "Electromagnetism, Relativity & Quantum Foundations",
+      "difficulty": 5
+    },
+    {
+      "id": "science:atomic-structure",
+      "title": "Atomic Structure",
+      "wiki": "Atom",
+      "pillar": "Atomic Structure, Bonding & Chemical Reactions",
+      "difficulty": 2,
+      "media": {
+        "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Atom_diagram.png?width=960",
+        "caption": "A simplified atomic model",
+        "alt": "Diagram of atomic structure"
+      }
+    },
+    {
+      "id": "science:periodic-table",
+      "title": "Periodic Table",
+      "wiki": "Periodic_table",
+      "pillar": "Atomic Structure, Bonding & Chemical Reactions",
+      "difficulty": 2
+    },
+    {
+      "id": "science:chemical-bonding",
+      "title": "Chemical Bonding",
+      "wiki": "Chemical_bond",
+      "pillar": "Atomic Structure, Bonding & Chemical Reactions",
+      "difficulty": 3
+    },
+    {
+      "id": "science:molecular-geometry",
+      "title": "Molecular Geometry",
+      "wiki": "Molecular_geometry",
+      "pillar": "Atomic Structure, Bonding & Chemical Reactions",
+      "difficulty": 3
+    },
+    {
+      "id": "science:chemical-reactions",
+      "title": "Chemical Reactions",
+      "wiki": "Chemical_reaction",
+      "pillar": "Atomic Structure, Bonding & Chemical Reactions",
+      "difficulty": 3
+    },
+    {
+      "id": "science:stoichiometry",
+      "title": "Stoichiometry",
+      "wiki": "Stoichiometry",
+      "pillar": "Atomic Structure, Bonding & Chemical Reactions",
+      "difficulty": 3
+    },
+    {
+      "id": "science:cell-structure",
+      "title": "Cell Structure",
+      "wiki": "Cell_(biology)",
+      "pillar": "Cellular Biology, Genetics & Evolution",
+      "difficulty": 2,
+      "media": {
+        "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Animal_cell.svg?width=960",
+        "caption": "Organelles in an animal cell",
+        "alt": "Diagram of an animal cell"
+      }
+    },
+    {
+      "id": "science:membranes-and-transport",
+      "title": "Membranes & Transport",
+      "wiki": "Cell_membrane",
+      "pillar": "Cellular Biology, Genetics & Evolution",
+      "difficulty": 3
+    },
+    {
+      "id": "science:cellular-metabolism",
+      "title": "Cellular Metabolism",
+      "wiki": "Metabolism",
+      "pillar": "Cellular Biology, Genetics & Evolution",
+      "difficulty": 4
+    },
+    {
+      "id": "science:dna-double-helix",
+      "title": "DNA & the Double Helix",
+      "wiki": "DNA",
+      "pillar": "Cellular Biology, Genetics & Evolution",
+      "difficulty": 3,
+      "media": {
+        "url": "https://commons.wikimedia.org/wiki/Special:FilePath/DNA_double_helix.png?width=960",
+        "caption": "The DNA double helix",
+        "alt": "Illustration of DNA double helix"
+      }
+    },
+    {
+      "id": "science:genes-and-protein-synthesis",
+      "title": "Genes & Protein Synthesis",
+      "wiki": "Gene_expression",
+      "pillar": "Cellular Biology, Genetics & Evolution",
+      "difficulty": 4
+    },
+    {
+      "id": "science:mendelian-genetics",
+      "title": "Mendelian Genetics",
+      "wiki": "Heredity",
+      "pillar": "Cellular Biology, Genetics & Evolution",
+      "difficulty": 2
+    },
+    {
+      "id": "science:natural-selection",
+      "title": "Natural Selection",
+      "wiki": "Natural_selection",
+      "pillar": "Cellular Biology, Genetics & Evolution",
+      "difficulty": 3
+    },
+    {
+      "id": "science:earth-structure",
+      "title": "Earth Structure",
+      "wiki": "Structure_of_Earth",
+      "pillar": "Earth Systems, Ecology & Climate",
+      "difficulty": 2
+    },
+    {
+      "id": "science:plate-tectonics",
+      "title": "Plate Tectonics",
+      "wiki": "Plate_tectonics",
+      "pillar": "Earth Systems, Ecology & Climate",
+      "difficulty": 3,
+      "media": {
+        "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Plate_tectonics_map.jpg?width=960",
+        "caption": "Map of tectonic plates",
+        "alt": "Map showing tectonic plate boundaries"
+      }
+    },
+    {
+      "id": "science:water-cycle",
+      "title": "Water Cycle",
+      "wiki": "Water_cycle",
+      "pillar": "Earth Systems, Ecology & Climate",
+      "difficulty": 2
+    },
+    {
+      "id": "science:ecosystems",
+      "title": "Ecosystems",
+      "wiki": "Ecosystem",
+      "pillar": "Earth Systems, Ecology & Climate",
+      "difficulty": 3
+    },
+    {
+      "id": "science:biodiversity",
+      "title": "Biodiversity",
+      "wiki": "Biodiversity",
+      "pillar": "Earth Systems, Ecology & Climate",
+      "difficulty": 3
+    },
+    {
+      "id": "science:climate-system",
+      "title": "Climate System",
+      "wiki": "Climate_change",
+      "pillar": "Earth Systems, Ecology & Climate",
+      "difficulty": 4,
+      "media": {
+        "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Climate_graph.png?width=960",
+        "caption": "A graph of global temperature change",
+        "alt": "Chart of climate data"
+      }
+    },
+    {
+      "id": "science:solar-system",
+      "title": "Solar System",
+      "wiki": "Solar_System",
+      "pillar": "Astrophysics & Cosmology",
+      "difficulty": 2,
+      "media": {
+        "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Solar_system.jpg?width=960",
+        "caption": "The planets of the solar system",
+        "alt": "Illustration of the solar system"
+      }
+    },
+    {
+      "id": "science:stellar-evolution",
+      "title": "Stellar Evolution",
+      "wiki": "Stellar_evolution",
+      "pillar": "Astrophysics & Cosmology",
+      "difficulty": 4
+    },
+    {
+      "id": "science:galaxies",
+      "title": "Galaxies",
+      "wiki": "Galaxy",
+      "pillar": "Astrophysics & Cosmology",
+      "difficulty": 4,
+      "media": {
+        "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Milky_Way.jpg?width=960",
+        "caption": "The band of the Milky Way",
+        "alt": "Photograph of the Milky Way"
+      }
+    },
+    {
+      "id": "science:big-bang-cosmology",
+      "title": "Big Bang Cosmology",
+      "wiki": "Big_Bang",
+      "pillar": "Astrophysics & Cosmology",
+      "difficulty": 5
+    }
+  ]
+}

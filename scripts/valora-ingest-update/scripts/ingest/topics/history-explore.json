@@ -1,0 +1,273 @@
+{
+  "stream": "history",
+  "mode": "explore",
+  "title": "History · Explore",
+  "description": "A web of history connected to economics, geopolitics, science, medicine, memory and culture.",
+  "entry": "history:geopolitics",
+  "pillars": [
+    "Cross-Disciplinary Bridges",
+    "Thematic Lenses",
+    "Global Encounters"
+  ],
+  "topics": [
+    {
+      "id": "history:geopolitics",
+      "title": "Geopolitics",
+      "wiki": "Geopolitics",
+      "pillar": "Cross-Disciplinary Bridges",
+      "difficulty": 4,
+      "media": {
+        "url": "https://commons.wikimedia.org/wiki/Special:FilePath/World_map.jpg?width=960",
+        "caption": "A map of global regions",
+        "alt": "World map used in geopolitical analysis"
+      }
+    },
+    {
+      "id": "history:behavioral-economics",
+      "title": "Behavioral Economics in History",
+      "wiki": "Behavioral_economics",
+      "pillar": "Cross-Disciplinary Bridges",
+      "difficulty": 3
+    },
+    {
+      "id": "history:history-of-science",
+      "title": "History of Science",
+      "wiki": "History_of_science",
+      "pillar": "Cross-Disciplinary Bridges",
+      "difficulty": 4
+    },
+    {
+      "id": "history:environmental-history",
+      "title": "Environmental History",
+      "wiki": "Environmental_history",
+      "pillar": "Thematic Lenses",
+      "difficulty": 4,
+      "media": {
+        "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Deforestation.jpg?width=960",
+        "caption": "A cleared forest landscape",
+        "alt": "Photograph of deforestation"
+      }
+    },
+    {
+      "id": "history:urbanization",
+      "title": "Urbanization",
+      "wiki": "Urbanization",
+      "pillar": "Thematic Lenses",
+      "difficulty": 3,
+      "media": {
+        "url": "https://commons.wikimedia.org/wiki/Special:FilePath/City_skyline.jpg?width=960",
+        "caption": "A dense urban skyline",
+        "alt": "Photograph of a modern city"
+      }
+    },
+    {
+      "id": "history:migration",
+      "title": "Migration",
+      "wiki": "Human_migration",
+      "pillar": "Global Encounters",
+      "difficulty": 3
+    },
+    {
+      "id": "history:epidemics",
+      "title": "Epidemics & Society",
+      "wiki": "Epidemic",
+      "pillar": "Thematic Lenses",
+      "difficulty": 4,
+      "media": {
+        "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Plague_doctor.jpg?width=960",
+        "caption": "A historical plague doctor costume",
+        "alt": "Illustration of a plague doctor"
+      }
+    },
+    {
+      "id": "history:religion-and-power",
+      "title": "Religion & Power",
+      "wiki": "Religion_and_politics",
+      "pillar": "Thematic Lenses",
+      "difficulty": 4
+    },
+    {
+      "id": "history:art-and-patronage",
+      "title": "Art & Patronage",
+      "wiki": "Art_patronage",
+      "pillar": "Thematic Lenses",
+      "difficulty": 3
+    },
+    {
+      "id": "history:technology-and-war",
+      "title": "Technology & War",
+      "wiki": "Military_technology",
+      "pillar": "Cross-Disciplinary Bridges",
+      "difficulty": 4
+    },
+    {
+      "id": "history:printing-revolution",
+      "title": "Printing Revolution",
+      "wiki": "Printing_press",
+      "pillar": "Cross-Disciplinary Bridges",
+      "difficulty": 3,
+      "media": {
+        "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Gutenberg_Bible.jpg?width=960",
+        "caption": "A page from the Gutenberg Bible",
+        "alt": "Page of an early printed book"
+      }
+    },
+    {
+      "id": "history:colonialism",
+      "title": "Colonialism",
+      "wiki": "Colonialism",
+      "pillar": "Global Encounters",
+      "difficulty": 4
+    },
+    {
+      "id": "history:slavery",
+      "title": "Slavery in History",
+      "wiki": "Slavery",
+      "pillar": "Thematic Lenses",
+      "difficulty": 4
+    },
+    {
+      "id": "history:capitalism",
+      "title": "Capitalism",
+      "wiki": "Capitalism",
+      "pillar": "Thematic Lenses",
+      "difficulty": 4
+    },
+    {
+      "id": "history:labor-movements",
+      "title": "Labor Movements",
+      "wiki": "Labour_movement",
+      "pillar": "Thematic Lenses",
+      "difficulty": 3
+    },
+    {
+      "id": "history:feminist-history",
+      "title": "Feminist History",
+      "wiki": "Feminist_history",
+      "pillar": "Thematic Lenses",
+      "difficulty": 4
+    },
+    {
+      "id": "history:oral-history",
+      "title": "Oral History",
+      "wiki": "Oral_history",
+      "pillar": "Thematic Lenses",
+      "difficulty": 3
+    },
+    {
+      "id": "history:public-history",
+      "title": "Public History",
+      "wiki": "Public_history",
+      "pillar": "Thematic Lenses",
+      "difficulty": 3
+    },
+    {
+      "id": "history:digital-humanities",
+      "title": "Digital Humanities",
+      "wiki": "Digital_humanities",
+      "pillar": "Cross-Disciplinary Bridges",
+      "difficulty": 4,
+      "media": {
+        "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Digital_humanities.jpg?width=960",
+        "caption": "Digital analysis of historical texts",
+        "alt": "Visualization of text data"
+      }
+    },
+    {
+      "id": "history:archives-and-power",
+      "title": "Archives & Power",
+      "wiki": "Archive",
+      "pillar": "Thematic Lenses",
+      "difficulty": 4
+    },
+    {
+      "id": "history:memory-politics",
+      "title": "Memory Politics",
+      "wiki": "Memory_politics",
+      "pillar": "Global Encounters",
+      "difficulty": 4
+    },
+    {
+      "id": "history:nationalism",
+      "title": "Nationalism",
+      "wiki": "Nationalism",
+      "pillar": "Global Encounters",
+      "difficulty": 4
+    },
+    {
+      "id": "history:diplomacy",
+      "title": "Diplomacy",
+      "wiki": "Diplomacy",
+      "pillar": "Global Encounters",
+      "difficulty": 3
+    },
+    {
+      "id": "history:intelligence-history",
+      "title": "Intelligence History",
+      "wiki": "Intelligence",
+      "pillar": "Cross-Disciplinary Bridges",
+      "difficulty": 4
+    },
+    {
+      "id": "history:energy-history",
+      "title": "Energy History",
+      "wiki": "Energy_policy",
+      "pillar": "Thematic Lenses",
+      "difficulty": 4
+    },
+    {
+      "id": "history:food-history",
+      "title": "Food History",
+      "wiki": "Food_history",
+      "pillar": "Thematic Lenses",
+      "difficulty": 3,
+      "media": {
+        "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Spice_trade.jpg?width=960",
+        "caption": "Spices as trade goods",
+        "alt": "Photograph of spices"
+      }
+    },
+    {
+      "id": "history:medicine-history",
+      "title": "History of Medicine",
+      "wiki": "History_of_medicine",
+      "pillar": "Cross-Disciplinary Bridges",
+      "difficulty": 4
+    },
+    {
+      "id": "history:education-history",
+      "title": "History of Education",
+      "wiki": "History_of_education",
+      "pillar": "Thematic Lenses",
+      "difficulty": 3
+    },
+    {
+      "id": "history:globalization-and-culture",
+      "title": "Globalization & Culture",
+      "wiki": "Cultural_globalization",
+      "pillar": "Global Encounters",
+      "difficulty": 4
+    },
+    {
+      "id": "history:ancient-economy",
+      "title": "Ancient Economies",
+      "wiki": "Ancient_economic_history",
+      "pillar": "Cross-Disciplinary Bridges",
+      "difficulty": 4
+    },
+    {
+      "id": "history:historical-demography",
+      "title": "Historical Demography",
+      "wiki": "Historical_demography",
+      "pillar": "Thematic Lenses",
+      "difficulty": 4
+    },
+    {
+      "id": "history:law-and-society",
+      "title": "Law & Society",
+      "wiki": "Law_and_society",
+      "pillar": "Thematic Lenses",
+      "difficulty": 4
+    }
+  ]
+}

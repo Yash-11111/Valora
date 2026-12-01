@@ -1,0 +1,1550 @@
+{
+  "stream": "technology",
+  "mode": "deep-dive",
+  "title": "Technology · Deep Dive",
+  "description": "A path from binary logic and architecture through software systems to machine learning foundations.",
+  "entryNodeId": "technology:boolean-algebra",
+  "pillars": [
+    "Digital Logic & Computer Architecture",
+    "Programming Paradigms & Data Structures",
+    "Algorithms & Computational Complexity",
+    "Operating Systems, Databases & Distributed Systems",
+    "Computer Networks & Cryptography",
+    "Human-Computer Interaction & Software Engineering",
+    "Artificial Intelligence & Machine Learning Foundations"
+  ],
+  "nodes": [
+    {
+      "id": "technology:boolean-algebra",
+      "title": "Boolean Algebra",
+      "pillar": "Digital Logic & Computer Architecture",
+      "difficulty": 1,
+      "sequenceOrder": 1,
+      "summary": "In mathematics and mathematical logic, Boolean algebra is a branch of algebra. It differs from elementary algebra in two ways. First, the values of the variables are the truth values true and false, usually denoted by 1 and 0, whereas in elementary algebra the values of the variables are numbers.",
+      "intro": "Second, Boolean algebra uses logical operators such as conjunction (and) denoted as ∧, disjunction (or) denoted as ∨, and negation (not) denoted as ¬. Elementary algebra, on the other hand, uses arithmetic operators such as addition, multiplication, subtraction, and division. Boolean algebra is therefore a formal way of describing logical operations in the same way that elementary algebra describes numerical operations. Boolean algebra was introduced by George Boole in his first book The Mathematical Analysis of Logic (1847), and set forth more fully in his An Investigation of the Laws of Thought (1854).",
+      "principles": [
+        "Values: Whereas expressions denote mainly numbers in elementary algebra, in Boolean algebra, they denote the truth values false and true.",
+        "Basic operations: While elementary algebra has four operations, the Boolean algebra has only three basic operations: conjunction, disjunction, and negation.",
+        "Secondary operations: Operations composed from the basic operations include, among others, the following: These definitions give rise to the following truth tables giving the values of these operations for all four possible inputs."
+      ],
+      "terms": [
+        [
+          "Mathematical logic",
+          "Mathematical logic is the study of logic within mathematics."
+        ],
+        [
+          "Logic",
+          "Logic is the study of correct reasoning."
+        ],
+        [
+          "Algebra",
+          "Algebra is a branch of mathematics that deals with abstract systems, known as algebraic structures, and the manipulation of expressions within those systems."
+        ],
+        [
+          "Element of a set",
+          "In mathematics, an element (or member) of a set is any one of the distinct objects that belong to that set."
+        ]
+      ],
+      "example": "One motivating application of propositional calculus is the analysis of propositions and deductive arguments in natural language.",
+      "wiki": "Boolean_algebra",
+      "why": "The starting point of the Digital Logic & Computer Architecture path; leads into Logic Gates."
+    },
+    {
+      "id": "technology:logic-gates",
+      "title": "Logic Gates",
+      "pillar": "Digital Logic & Computer Architecture",
+      "difficulty": 1,
+      "sequenceOrder": 2,
+      "summary": "A logic gate is a device that performs a Boolean function, a logical operation performed on one or more binary inputs that produces a single binary output.",
+      "intro": "Depending on the context, the term may refer to an ideal logic gate, one that has, for instance, zero rise time and unlimited fan-out, or it may refer to a non-ideal physical device. The primary way of building logic gates uses diodes or transistors acting as electronic switches. Today, most logic gates are made from MOSFETs (metal–oxide–semiconductor field-effect transistors). They can also be constructed using vacuum tubes, electromagnetic relays with relay logic, fluidic logic, pneumatic logic, optics, molecules, acoustics, or even mechanical or thermal elements.",
+      "principles": [
+        "Symbols: There are two sets of symbols for elementary logic gates in common use, both defined in ANSI/IEEE Std 91-1984 and its supplement ANSI/IEEE Std 91a-1991.",
+        "De Morgan equivalent symbols: By use of De Morgan's laws, an AND function is identical to an OR function with negated inputs and outputs.",
+        "Universal logic gates: Charles Sanders Peirce showed that NOR gates alone can be used to reproduce the functions of all the other logic gates, but his work on it was unpublished until 1933."
+      ],
+      "terms": [
+        [
+          "Logic",
+          "Logic is the study of correct reasoning."
+        ],
+        [
+          "Boolean function",
+          "In mathematics, a Boolean function is a function whose arguments and result assume values from a two-element set (usually {true, false}, {0,1} or {−1,1})."
+        ],
+        [
+          "Logical connective",
+          "In logic, a logical connective is an operator that combines or modifies one or more logical variables or formulas, similarly to how arithmetic connectives like + and − combine or negate arithmetic expressions."
+        ],
+        [
+          "Rise time",
+          "In electronics, when describing a voltage or current step function, rise time is the time taken by a signal to change from a specified low value to a specified high value."
+        ]
+      ],
+      "example": "Today custom ICs and the field-programmable gate array are typically designed with Hardware Description Languages (HDL) such as Verilog or VHDL.",
+      "wiki": "Logic_gate",
+      "media": {
+        "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Logic_gate.svg?width=960",
+        "caption": "Common logic gate symbols",
+        "alt": "Diagram of logic gate symbols"
+      },
+      "why": "Builds on Boolean Algebra and leads into Combinational & Sequential Circuits."
+    },
+    {
+      "id": "technology:combinational-sequential-circuits",
+      "title": "Combinational & Sequential Circuits",
+      "pillar": "Digital Logic & Computer Architecture",
+      "difficulty": 2,
+      "sequenceOrder": 3,
+      "summary": "In theoretical computer science, a circuit is a model of computation in which input values proceed through a sequence of gates, each of which computes a function.",
+      "intro": "Circuits of this kind provide a generalization of Boolean circuits and a mathematical model for digital logic circuits. Circuits are defined by the gates they contain and the values the gates can produce. For example, the values in a Boolean circuit are Boolean values, and the circuit includes conjunction, disjunction, and negation gates. The values in an integer circuit are sets of integers and the gates compute set union, set intersection, and set complement, as well as the arithmetic operations addition and multiplication.",
+      "principles": [
+        "Formal definition: A circuit is a triplet, where M is a set of values, L is a set of gate labels, each of which is a function from Mi to M for some non-negative integer i.",
+        "Evaluation: The exact value V(g) of a gate g with in-degree i and label l is defined recursively for all gates g.",
+        "Circuits as functions: The labels of the leaves can also be variables which take values in M. If there are n leaves, then the circuit can be seen as a function from Mn to M. It is then usual to consider a family of circuitsn∈ℕ."
+      ],
+      "terms": [
+        [
+          "Theoretical computer science",
+          "Theoretical computer science is a subfield of computer science and mathematics that focuses on the abstract and mathematical foundations of computation."
+        ],
+        [
+          "NC",
+          "In computational complexity theory, the class NC is the set of decision problems decidable in polylogarithmic time on a parallel computer with a polynomial number of processors."
+        ],
+        [
+          "Model of computation",
+          "In computer science, and more specifically in computability theory and computational complexity theory, a model of computation is a model that describes how an output of a mathematical function is computed given an input."
+        ],
+        [
+          "AC",
+          "In circuit complexity, AC is a complexity class hierarchy."
+        ]
+      ],
+      "example": "Families of circuits can thus be seen as functions from M∗ to M. The notions of size, depth and width can be naturally extended to families of functions, becoming functions from ℕ to ℕ; for example, size(n) is the size of the nth circuit of the family.",
+      "wiki": "Circuit_(computer_science)",
+      "why": "Builds on Logic Gates and leads into Computer Architecture."
+    },
+    {
+      "id": "technology:computer-architecture",
+      "title": "Computer Architecture",
+      "pillar": "Digital Logic & Computer Architecture",
+      "difficulty": 3,
+      "sequenceOrder": 4,
+      "summary": "In computer science and computer engineering, a computer architecture is the conceptual design and operational structure of a computer system that define how component parts are organized and interact to execute programs efficiently.",
+      "intro": "It is often a general description that ignores precise implementation details. It covers the instruction set architecture, CPU microarchitecture, memory, and input/output systems. Computer architecture also considers tradeoffs between performance, cost, power, reliability, and security.",
+      "principles": [
+        "Subcategories: The discipline of computer architecture has three main subcategories: Instruction set architecture: defines the machine code that a processor reads and acts upon as well as the word size, memory address modes.",
+        "Computer Architecture is concerned with balancing the performance, efficiency, cost, and reliability of a computer system.",
+        "Instruction set architecture: An instruction set architecture is the interface between the computer's software and hardware and also can be viewed as the programmer's view of the machine."
+      ],
+      "terms": [
+        [
+          "C",
+          "C is a general-purpose programming language created in 1972 by Dennis Ritchie."
+        ],
+        [
+          "Computer engineering",
+          "Computer engineering (CE, CoE, CpE, or CompE) is a branch of engineering specialized in developing computer hardware and software."
+        ],
+        [
+          "Implementation",
+          "Implementation is the realization of an application, execution of a plan, idea, model, design, specification, standard, algorithm, policy, or the administration or management of a process or objective."
+        ],
+        [
+          "Instruction set architecture",
+          "An instruction set architecture (ISA) is an abstract model that defines the programmable interface of the CPU of a computer, defining how software interacts with hardware."
+        ]
+      ],
+      "example": "Once an instruction set and microarchitecture have been designed, a practical machine must be developed. This design process is called the implementation. Implementation is usually not considered architectural design, but rather hardware design engineering.",
+      "wiki": "Computer_architecture",
+      "media": {
+        "url": "https://commons.wikimedia.org/wiki/Special:FilePath/CPU.jpg?width=960",
+        "caption": "A central processing unit",
+        "alt": "Photograph of a CPU"
+      },
+      "why": "Builds on Combinational & Sequential Circuits and leads into Memory Hierarchy."
+    },
+    {
+      "id": "technology:memory-hierarchy",
+      "title": "Memory Hierarchy",
+      "pillar": "Digital Logic & Computer Architecture",
+      "difficulty": 3,
+      "sequenceOrder": 5,
+      "summary": "In computer architecture, the memory hierarchy separates computer storage into a hierarchy based on response time. Since response time, complexity, and capacity are related, the levels may also be distinguished by their performance and controlling technologies.",
+      "intro": "Memory hierarchy affects performance in computer architectural design, algorithm predictions, and lower level programming constructs involving locality of reference. Designing for high performance requires considering the restrictions of the memory hierarchy, i.e. the size and capabilities of each component. Each of the various components can be viewed as part of a hierarchy of memories (m1, m2,..., mn) in which each member mi is typically smaller and faster than the next highest member mi+1 of the hierarchy. To limit waiting by higher levels, a lower level will respond by filling a buffer and then signaling for activating the transfer. There are four major storage levels.",
+      "principles": [
+        "Adding complexity slows the memory hierarchy.",
+        "Programming: Most modern CPUs are so fast that, for most program workloads, the bottleneck is the locality of reference of memory accesses and the efficiency of the caching and memory transfer between different levels of the hierarchy.",
+        "Memory tiering: Memory tiering is the practice of dividing the main memory into several levels by their performance characteristics, and moving memory content between them."
+      ],
+      "terms": [
+        [
+          "C",
+          "C is a general-purpose programming language created in 1972 by Dennis Ritchie."
+        ],
+        [
+          "Computer architecture",
+          "In computer science and computer engineering, a computer architecture is the conceptual design and operational structure of a computer system that define how component parts are organized and interact to execute programs efficiently."
+        ],
+        [
+          "Computer data storage",
+          "Computer data storage or digital data storage is the retention of digital data via technology consisting of computer components and recording media."
+        ],
+        [
+          "Response time",
+          "In technology, response time is the time a system or functional unit takes to react to a given input."
+        ]
+      ],
+      "example": "The number of levels in the memory hierarchy and the performance at each level has increased over time. The type of memory or storage components also change historically. Some CPUs include additional levels of cache between L3 and memory.",
+      "wiki": "Memory_hierarchy",
+      "why": "Builds on Computer Architecture and leads into Instruction Set Architecture."
+    },
+    {
+      "id": "technology:instruction-set-architecture",
+      "title": "Instruction Set Architecture",
+      "pillar": "Digital Logic & Computer Architecture",
+      "difficulty": 4,
+      "sequenceOrder": 6,
+      "summary": "An instruction set architecture (ISA) is an abstract model that defines the programmable interface of the CPU of a computer, defining how software interacts with hardware.",
+      "intro": "A device (i.e. CPU) that interprets instructions described by an ISA is an implementation of that ISA. Generally, the same ISA is used for a family of related CPU devices. In general, an ISA defines the instructions, data types, registers, and the programming interface for managing main memory such as addressing modes, virtual memory, and memory consistency mechanisms. The ISA also includes the input/output model of the programmable interface. An ISA specifies the behavior implied by machine code running on an implementation of that ISA in a fashion that does not depend on the characteristics of that implementation, providing binary compatibility between implementations.",
+      "principles": [
+        "An instruction set architecture is distinguished from a microarchitecture, which is the set of processor design techniques used, in a particular processor, to implement the instruction set.",
+        "Classification of ISAs: An ISA may be classified in a number of different ways.",
+        "Instructions: Machine language is built up from discrete statements or instructions."
+      ],
+      "terms": [
+        [
+          "Conceptual model",
+          "Conceptual model is any model that is the direct output of a conceptualization or generalization process."
+        ],
+        [
+          "Interface",
+          "In computing, an interface is a shared boundary across which two or more separate components of a computer system exchange information."
+        ],
+        [
+          "Central processing unit",
+          "A central processing unit (CPU), also known as a central processor, main processor, or simply processor, is the primary processor in a computer."
+        ],
+        [
+          "Computer",
+          "Computer is an IEEE Computer Society practitioner-oriented magazine issued to all members of the society."
+        ]
+      ],
+      "example": "A given instruction set can be implemented in a variety of ways. All ways of implementing a particular instruction set provide the same programming model, and all implementations of that instruction set are able to run the same executables.",
+      "wiki": "Instruction_set_architecture",
+      "why": "Builds on Memory Hierarchy and leads into Programming Paradigms."
+    },
+    {
+      "id": "technology:programming-paradigms",
+      "title": "Programming Paradigms",
+      "pillar": "Programming Paradigms & Data Structures",
+      "difficulty": 2,
+      "sequenceOrder": 7,
+      "summary": "A programming paradigm is a relatively high-level way to conceptualize and structure the implementation of a computer program. A programming language can be classified as supporting one or many paradigms.",
+      "intro": "Paradigms are separated along and described by different dimensions of programming. Some paradigms are about implications of the execution model, such as allowing side effects, or whether the sequence of operations is defined by the execution model. Other paradigms are about the way code is organized, such as grouping into units that include both state and behavior. Yet others are about syntax and grammar.",
+      "principles": [
+        "Programming paradigms come from computer science research into existing practices of software development.",
+        "Criticism: Some programming language researchers criticise the notion of paradigms as a classification of programming languages, e.g. Harper, and Krishnamurthi.",
+        "Machine code: Machine code is the lowest-level of computer programming as it is machine instructions that define behavior at the lowest level of abstract possible for a computer."
+      ],
+      "terms": [
+        [
+          "R",
+          "R is a programming language for statistical computing and data visualization."
+        ],
+        [
+          "C",
+          "C is a general-purpose programming language created in 1972 by Dennis Ritchie."
+        ],
+        [
+          "Computer program",
+          "A computer program is a sequence or set of instructions in a programming language for a computer to execute."
+        ],
+        [
+          "Programming language",
+          "A programming language is a formal language designed to express computations, typically supporting the specification of software both for humans and for computers."
+        ]
+      ],
+      "example": "For example, a program written in C++, Object Pascal, or PHP can be purely procedural, purely object-oriented, or can contain aspects of both paradigms, or others.",
+      "wiki": "Programming_paradigm",
+      "why": "Builds on Instruction Set Architecture and leads into Variables & Types."
+    },
+    {
+      "id": "technology:variables-and-types",
+      "title": "Variables & Types",
+      "pillar": "Programming Paradigms & Data Structures",
+      "difficulty": 1,
+      "sequenceOrder": 8,
+      "summary": "In computer science and computer programming, a data type (or simply type) is a collection or grouping of data values, usually specified by a set of possible values, a set of allowed operations on these values, and/or a representation of these values as machine types.",
+      "intro": "A data type specification in a program constrains the possible values that an expression, such as a variable or a function call, might take. On literal data, it tells the compiler or interpreter how the programmer intends to use the data. Most programming languages support basic data types of integer numbers (of varying sizes), floating-point numbers (which approximate real numbers), characters and Booleans.",
+      "principles": [
+        "Concept: A data type may be specified for many reasons: similarity, convenience, or to focus the attention.",
+        "Parnas, Shore & Weiss identified five definitions of a \"type\" that were used—sometimes implicitly—in the literature: Syntactic A type is a purely syntactic label associated with a variable when it is declared.",
+        "Classification: Data types may be categorized according to several factors: Primitive data types or built-in data types are types that are built-in to a language implementation."
+      ],
+      "terms": [
+        [
+          "C",
+          "C is a general-purpose programming language created in 1972 by Dennis Ritchie."
+        ],
+        [
+          "Computer programming",
+          "Computer programming is the composition of sequences of instructions, called programs, that computers can follow to perform tasks."
+        ],
+        [
+          "Type",
+          "In model theory and related areas of mathematics, a type is an object that describes how a element or finite collection of elements in a mathematical structure might behave."
+        ],
+        [
+          "Value",
+          "In computer science and software programming, a value is the representation of some entity that can be manipulated by a program."
+        ]
+      ],
+      "example": "For example, a programmer might create a new data type named \"complex number\" that would include real and imaginary parts, or a color data type represented by three bytes denoting the amounts each of red, green, and blue, and a string representing the color's name.",
+      "wiki": "Data_type",
+      "why": "Builds on Programming Paradigms and leads into Control Flow & Functions."
+    },
+    {
+      "id": "technology:control-flow-and-functions",
+      "title": "Control Flow & Functions",
+      "pillar": "Programming Paradigms & Data Structures",
+      "difficulty": 2,
+      "sequenceOrder": 9,
+      "summary": "In software, control flow (or flow of control) describes how execution progresses from one command to the next.",
+      "intro": "Depending on context, other terms are used instead of command. For example, in machine code, the typical term is instruction and in an imperative language, the typical term is statement. Although an imperative language encodes control flow explicitly, languages of other programming paradigms are less focused on control flow. A declarative language specifies desired results without prescribing an order of operations. A functional language uses both language constructs and functions to control flow even though they are usually not called control flow statements.",
+      "principles": [
+        "Structure: Control flow is closely related to code structure.",
+        "Sequences: Sequential execution is the most basic structure.",
+        "Labels: A label identifies a position in source code."
+      ],
+      "terms": [
+        [
+          "C",
+          "C is a general-purpose programming language created in 1972 by Dennis Ritchie."
+        ],
+        [
+          "D",
+          "D, also known as dlang, is a multi-paradigm system programming language created by Walter Bright at Digital Mars and released in 2001."
+        ],
+        [
+          "Execution",
+          "In computing, execution is a process by which a computer program is read by a computer and the computer performs the actions encoded in the program."
+        ],
+        [
+          "Command",
+          "In computing, a command is a high-level instruction received via an external interface that directs the behavior of a computer program."
+        ]
+      ],
+      "example": "For example, in the following C code (which uses curly braces to delimit a block), control jumps from line 1 to 4 if done is false.",
+      "wiki": "Control_flow",
+      "why": "Builds on Variables & Types and leads into Arrays & Lists."
+    },
+    {
+      "id": "technology:arrays-and-lists",
+      "title": "Arrays & Lists",
+      "pillar": "Programming Paradigms & Data Structures",
+      "difficulty": 2,
+      "sequenceOrder": 10,
+      "summary": "In computer science, an array is a data structure consisting of a collection of elements (values or variables), of the same memory size, each identified by at least one array index or key, the collection of which may be a tuple, known as an index tuple.",
+      "intro": "In general, an array is a mutable and linear collection of elements with the same data type. An array is stored such that the position (memory address) of each element can be computed from its index tuple by a mathematical formula. The simplest type of data structure is a linear array, also called a one-dimensional array. For example, an array of ten 32-bit (4-byte) integer variables, with indices 0 through 9, may be stored as ten words at memory addresses 2000, 2004, 2008,..., 2036, (in hexadecimal: 0x7D0, 0x7D4, 0x7D8,..., 0x7F4) so that the element with index i has the address 2000 + (i × 4).",
+      "principles": [
+        "When data objects are stored in an array, individual objects are selected by an index that is usually a non-negative scalar integer.",
+        "One-dimensional arrays: A one-dimensional array (or single dimension array) is a type of linear array.",
+        "Multidimensional arrays: For a multidimensional array, the element with indices i,j would have address B + c · i + d · j, where the coefficients c and d are the row and column address increments, respectively."
+      ],
+      "terms": [
+        [
+          "C",
+          "C is a general-purpose programming language created in 1972 by Dennis Ritchie."
+        ],
+        [
+          "Array",
+          "In computer science, array is a data type that represents a collection of elements, each selected by one or more indices that can be computed at run time during program execution."
+        ],
+        [
+          "Data structure",
+          "In computer science, a data structure is a way to organize and store data that is usually chosen for efficient access to data."
+        ],
+        [
+          "Collection",
+          "In computer programming, a collection is an abstract data type that is a grouping of items that can be used in a polymorphic way."
+        ]
+      ],
+      "example": "Arrays are used to implement mathematical vectors and matrices, as well as other kinds of rectangular tables. Many databases, small and large, consist of (or include) one-dimensional arrays whose elements are records.",
+      "wiki": "Array_(data_structure)",
+      "why": "Builds on Control Flow & Functions and leads into Trees & Graphs."
+    },
+    {
+      "id": "technology:trees-and-graphs",
+      "title": "Trees & Graphs",
+      "pillar": "Programming Paradigms & Data Structures",
+      "difficulty": 3,
+      "sequenceOrder": 11,
+      "summary": "In computer science, a tree is a widely used abstract data type that represents a hierarchical tree structure with a set of connected nodes.",
+      "intro": "Each node in the tree can be connected to many children (depending on the type of tree), but must be connected to exactly one parent, except for the root node, which has no parent (i.e., the root node as the top-most node in the tree hierarchy). These constraints mean there are no cycles or \"loops\" (no node can be its own ancestor), and also that each child can be treated like the root node of its own subtree, making recursion a useful technique for tree traversal.",
+      "principles": [
+        "Common operations: Enumerating all the items Enumerating a section of a tree Searching for an item Adding a new item at a certain position on the tree Deleting an item Pruning: Removing a whole section of a tree Grafting: Adding a whole…",
+        "Traversal and search methods: Stepping through the items of a tree, by means of the connections between parents and children, is called walking the tree, and the action is a walk of the tree.",
+        "Representations: There are many different ways to represent trees."
+      ],
+      "terms": [
+        [
+          "Tree",
+          "In descriptive set theory, a tree on a set X is a collection of finite sequences of elements of X such that every prefix of a sequence in the collection also belongs to the collection."
+        ],
+        [
+          "Abstract data type",
+          "In computer science, an abstract data type is a mathematical model for data types, defined by its behavior from the point of view of a user of the data, specifically in terms of possible values, possible operations on data of this type."
+        ],
+        [
+          "Hierarchy",
+          "A hierarchy (from Ancient Greek ἱεραρχία 'rule of a high priest', from ἱεράρχης 'president of sacred rites') is an arrangement of items that are represented as being \"above\", \"below\", or \"at the same level as\" one another."
+        ],
+        [
+          "Tree structure",
+          "A tree structure, tree diagram, or tree model is a way of representing the hierarchical nature of a structure in a graphical form."
+        ]
+      ],
+      "example": "Trees are commonly used to represent or manipulate hierarchical data in applications such as: File systems for: Directory structure used to organize subdirectories and files (symbolic links create non-tree graphs, as do multiple hard links to the same file or directory) The…",
+      "wiki": "Tree_(abstract_data_type)",
+      "media": {
+        "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Binary_tree.svg?width=960",
+        "caption": "A binary tree structure",
+        "alt": "Diagram of a binary tree"
+      },
+      "why": "Builds on Arrays & Lists and leads into Hash Tables."
+    },
+    {
+      "id": "technology:hash-tables",
+      "title": "Hash Tables",
+      "pillar": "Programming Paradigms & Data Structures",
+      "difficulty": 3,
+      "sequenceOrder": 12,
+      "summary": "In computer science, a hash table is a data structure that implements an associative array, also called a dictionary or simply map; an associative array is an abstract data type that maps keys to values.",
+      "intro": "A hash table uses a hash function to compute an index, also called a hash code, into an array of buckets or slots, from which the desired value can be found. During lookup, the key is hashed and the resulting hash indicates where the corresponding value is stored. A map implemented by a hash table is called a hash map. Most hash table designs employ an imperfect hash function. Hash collisions, where the hash function generates the same index for more than one key, therefore typically must be accommodated in some way.",
+      "principles": [
+        "An associative array stores a set of (key, value) pairs and allows insertion, deletion, and lookup (search), with the constraint of unique keys.",
+        "Load factor: The efficiency of a hash table depends on the load factor, defined as the ratio of the number of stored elements to the number of available slots, with lower load factors generally yielding faster operations.",
+        "Hash function: The conventional implementations of hash functions are based on the integer universe assumption that all elements of the table stem from the universe U={0,...,u−1}."
+      ],
+      "terms": [
+        [
+          "Lookup table",
+          "In computer science, a lookup table is an array that replaces runtime computation of a mathematical function with a simpler array indexing operation, in a process termed as direct addressing."
+        ],
+        [
+          "Digital data",
+          "Digital data or digital information, in information theory and information systems, is data or information represented as a string of discrete symbols, each of which can take on one of only a finite number of values from some alphabet."
+        ],
+        [
+          "Data structure",
+          "In computer science, a data structure is a way to organize and store data that is usually chosen for efficient access to data."
+        ],
+        [
+          "Associative array",
+          "In computer science, an associative array, key-value store, map, symbol table, or dictionary is an abstract data type that stores a collection of key/value pairs, such that each possible key appears at most once in the collection."
+        ]
+      ],
+      "example": "Many programming languages provide hash table functionality, either as built-in associative arrays or as standard library modules.",
+      "wiki": "Hash_table",
+      "why": "Builds on Trees & Graphs and leads into Algorithm Analysis."
+    },
+    {
+      "id": "technology:algorithm-analysis",
+      "title": "Algorithm Analysis",
+      "pillar": "Algorithms & Computational Complexity",
+      "difficulty": 3,
+      "sequenceOrder": 13,
+      "summary": "In computer science, the analysis of algorithms is the process of finding the computational complexity of algorithms—the amount of time, storage, or other resources needed to execute them.",
+      "intro": "Usually, this involves determining a function that relates the size of an algorithm's input to the number of steps it takes (its time complexity) or the number of storage locations it uses (its space complexity). An algorithm is said to be efficient when this function's values are small, or grow slowly compared to a growth in the size of the input. Different inputs of the same size may cause the algorithm to have different behavior, so best, worst and average case descriptions might all be of practical interest. When not otherwise specified, the function describing the performance of an algorithm is usually an upper bound, determined from the worst case inputs to the algorithm.",
+      "principles": [
+        "Cost models: Time efficiency estimates depend on what we define to be a step.",
+        "Run-time analysis: Run-time analysis is a theoretical classification that estimates and anticipates the increase in running time of an algorithm as its input size increases.",
+        "Shortcomings of empirical metrics: Since algorithms are platform-independent, there are additional significant drawbacks to using an empirical approach to gauge the comparative performance of a given set of algorithms."
+      ],
+      "terms": [
+        [
+          "Algorithm",
+          "In mathematics and computer science, an algorithm is a finite sequence of mathematically rigorous instructions, typically used to solve a class of specific problems or to perform a computation."
+        ],
+        [
+          "Computational complexity",
+          "In computer science, the computational complexity or simply complexity of an algorithm is the amount of resources required to run it."
+        ],
+        [
+          "System resource",
+          "A computer system resource is any hardware or software aspect of limited availability that is accessible to a computer system."
+        ],
+        [
+          "Function",
+          "In mathematics, a function from a set X to a set Y assigns to each element of X exactly one element of Y. The set X is called the domain of the function and the set Y is called the codomain of the function."
+        ]
+      ],
+      "example": "Big O notation is a convenient way to express the worst-case scenario for a given algorithm, although it can also be used to express the average-case — for example, the worst-case scenario for quicksort is O(n2), but the average-case run-time is O(n log n).",
+      "wiki": "Analysis_of_algorithms",
+      "why": "Builds on Hash Tables and leads into Sorting & Searching."
+    },
+    {
+      "id": "technology:sorting-and-searching",
+      "title": "Sorting & Searching",
+      "pillar": "Algorithms & Computational Complexity",
+      "difficulty": 2,
+      "sequenceOrder": 14,
+      "summary": "In computer science, a sorting algorithm is an algorithm that puts elements of a list into an order. The most frequently used orders are numerical order and lexicographical order, and either ascending order or descending order.",
+      "intro": "Efficient sorting is important for optimizing the efficiency of other algorithms (such as search and merge algorithms) that require input data to be in sorted lists. Sorting is also often useful for canonicalizing data and for producing human-readable output. Formally, the output of any sorting algorithm must satisfy two conditions: The output is in monotonic order (each element is no smaller/larger than the previous element, according to the required order). The output is a permutation (a reordering, yet retaining all of the original elements) of the input.",
+      "principles": [
+        "Classification: Sorting algorithms can be classified by: Computational complexity Best, worst and average case behavior in terms of the size of the list.",
+        "Stability: Stable sorting algorithms sort equal elements in the same order that they appear in the input.",
+        "Comparison of algorithms: This analysis assumes that the length of each key is constant and that all comparisons, swaps and other operations can proceed in constant time."
+      ],
+      "terms": [
+        [
+          "Sort",
+          "sort is a generic function in the C++ Standard Library for doing comparison sorting."
+        ],
+        [
+          "Sorting",
+          "Sorting refers to ordering data in an increasing or decreasing manner according to some linear relationship among the data items. ordering: arranging items in a sequence ordered by some criterion."
+        ],
+        [
+          "Algorithm",
+          "In mathematics and computer science, an algorithm is a finite sequence of mathematically rigorous instructions, typically used to solve a class of specific problems or to perform a computation."
+        ],
+        [
+          "List",
+          "In computer science, a list or sequence is a collection of items that are finite in number and in a particular order."
+        ]
+      ],
+      "example": "When the size of the array to be sorted approaches or exceeds the available primary memory, so that (much slower) disk or swap space must be employed, the memory usage pattern of a sorting algorithm becomes important, and an algorithm that might have been fairly efficient when…",
+      "wiki": "Sorting_algorithm",
+      "media": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/8/8e/Merge_sort_animation.gif?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+        "caption": "Algorithm that arranges lists in order",
+        "alt": "Illustration for Sorting & Searching"
+      },
+      "why": "Builds on Algorithm Analysis and leads into Graph Algorithms."
+    },
+    {
+      "id": "technology:graph-algorithms",
+      "title": "Graph Algorithms",
+      "pillar": "Algorithms & Computational Complexity",
+      "difficulty": 4,
+      "sequenceOrder": 15,
+      "summary": "An algorithm is a fundamental set of rules or defined procedures that are typically designed and used to be a simpler way to solve a specific problem or a broad set of problems.",
+      "intro": "Simply speaking, algorithms define different processes, sets of rules and regulations, or methodologies that are to be followed through in calculations, data processing, data mining, pattern recognition, automated reasoning or other problem-solving operations. With the increasing automation of services, more and more decisions are being made by algorithms. Some general examples are risk assessments, anticipatory policing, and pattern recognition technology. The following is a list of well-known algorithms.",
+      "principles": [
+        "General combinatorial algorithms: Brent's algorithm: finds a cycle in function value iterations using only two iterators Floyd's cycle-finding algorithm: finds a cycle in function value iterations Gale–Shapley algorithm: solves the stable…",
+        "Graph algorithms: Blossom algorithm: algorithm for constructing maximum-cardinality matching on graphs.",
+        "Graph drawing: Coin graph drawing algorithms for finite connected planar graphs."
+      ],
+      "terms": [
+        [
+          "Algorithm",
+          "In mathematics and computer science, an algorithm is a finite sequence of mathematically rigorous instructions, typically used to solve a class of specific problems or to perform a computation."
+        ],
+        [
+          "Set",
+          "In mathematics, a set is a collection of different things; the things are called elements or members of the set and are typically mathematical objects: numbers, symbols, points in space, lines, other geometric shapes, variables, functions."
+        ],
+        [
+          "Pi",
+          "The number π (; spelled out as pi) is a mathematical constant, approximately equal to 3.14159, that is the ratio of a circle's circumference to its diameter."
+        ],
+        [
+          "Data mining",
+          "Data mining is the process of extracting and finding patterns in massive data sets involving methods at the intersection of machine learning, statistics, and database systems."
+        ]
+      ],
+      "example": "Doomsday algorithm: day of the week various Easter algorithms are used to calculate the day of Easter Zeller's congruence is an algorithm to calculate the day of the week for any Julian or Gregorian calendar date",
+      "wiki": "List_of_algorithms",
+      "why": "Builds on Sorting & Searching and leads into Dynamic Programming."
+    },
+    {
+      "id": "technology:dynamic-programming",
+      "title": "Dynamic Programming",
+      "pillar": "Algorithms & Computational Complexity",
+      "difficulty": 4,
+      "sequenceOrder": 16,
+      "summary": "Dynamic programming (DP) is both a mathematical optimization method and an algorithmic paradigm. The method was developed by Richard Bellman in the 1950s and has found applications in numerous fields, such as aerospace engineering and economics.",
+      "intro": "In both contexts, it refers to simplifying a complex problem by breaking it down into simpler subproblems in a recursive manner. While some decision problems cannot be taken apart this way, decisions that span several points in time do often break apart recursively. Likewise, in computer science, if a problem can be solved optimally by breaking it into subproblems and then recursively finding the optimal solutions to the subproblems, then it is said to have optimal substructure. If subproblems can be nested recursively inside larger problems, so that dynamic programming methods are applicable, then there is a relation between the value of the larger problem and the values of the subproblems.",
+      "principles": [
+        "Mathematical optimization: In terms of mathematical optimization, dynamic programming usually refers to simplifying a decision by breaking it down into a sequence of decision steps over time.",
+        "Control theory: The latter obeys the fundamental equation of dynamic programming: −Jt∗=min𝐮{f(𝐱,𝐮,t)+Jx∗𝖳𝐠(𝐱,𝐮,t)} which is a partial differential equation known as the Hamilton–Jacobi–Bellman equation.",
+        "Computer science: There are two key attributes that a problem must have in order for dynamic programming to be applicable: optimal substructure and overlapping subproblems."
+      ],
+      "terms": [
+        [
+          "D",
+          "D, also known as dlang, is a multi-paradigm system programming language created by Walter Bright at Digital Mars and released in 2001."
+        ],
+        [
+          "Mathematical optimization",
+          "Mathematical optimization or mathematical programming is the selection of a best element, with regard to some criteria, from some set of available alternatives."
+        ],
+        [
+          "Algorithm",
+          "In mathematics and computer science, an algorithm is a finite sequence of mathematically rigorous instructions, typically used to solve a class of specific problems or to perform a computation."
+        ],
+        [
+          "Algorithmic paradigm",
+          "An algorithmic paradigm or algorithm design paradigm is a generic model or framework which underlies the design of a class of algorithms."
+        ]
+      ],
+      "example": "In economics, the objective is generally to maximize (rather than minimize) some dynamic social welfare function. In Ramsey's problem, this function relates amounts of consumption to levels of utility.",
+      "wiki": "Dynamic_programming",
+      "why": "Builds on Graph Algorithms and leads into Greedy Algorithms."
+    },
+    {
+      "id": "technology:greedy-algorithms",
+      "title": "Greedy Algorithms",
+      "pillar": "Algorithms & Computational Complexity",
+      "difficulty": 3,
+      "sequenceOrder": 17,
+      "summary": "A greedy algorithm is an algorithm which, at each step, makes the choice that is locally optimal, and subsequently does not reconsider past choices.",
+      "intro": "Greedy algorithms are often used to solve combinatorial optimization problems. If an optimization problem only depends on the partial solution of solving it for one subproblem, we can solve this problem by \"greedily\" considering only the locally optimal subproblem. In this sense, a greedy algorithm is a special case of a dynamic programming algorithm. Uriel Feige notes that: [Greedy algorithms] may be viewed as the ultimate form of dynamic programming, in which only one partial solution is maintained. The problem needs to have much more structure for this approach to work.",
+      "principles": [
+        "Characterizations: Since there is no formal definition of what a greedy algorithm is, a complete characterization of when a problem admits a greedy algorithm as a solution is not known.",
+        "Correctness: One technique used to prove the optimality of greedy algorithms is an exchange argument.",
+        "Greedy algorithms on graphs: Graph theory is a rich source of greedy algorithms."
+      ],
+      "terms": [
+        [
+          "Algorithm",
+          "In mathematics and computer science, an algorithm is a finite sequence of mathematically rigorous instructions, typically used to solve a class of specific problems or to perform a computation."
+        ],
+        [
+          "Combinatorial optimization",
+          "Combinatorial optimization is a subfield of mathematical optimization that consists of finding an optimal object from a finite set of objects, where the set of feasible solutions is discrete or can be reduced to a discrete set."
+        ],
+        [
+          "Dynamic programming",
+          "Dynamic programming (DP) is both a mathematical optimization method and an algorithmic paradigm."
+        ],
+        [
+          "Uriel Feige",
+          "Uriel Feige (Hebrew: אוריאל פייגה) is an Israeli computer scientist who was a doctoral student of Adi Shamir."
+        ]
+      ],
+      "example": "In the fractional knapsack problem, one is given a list of items with weights and values. The goal is to choose fractional amounts of each item such that the total value is maximised, and the weight is below a fixed constraint.",
+      "wiki": "Greedy_algorithm",
+      "why": "Builds on Dynamic Programming and leads into Complexity Classes."
+    },
+    {
+      "id": "technology:complexity-classes",
+      "title": "Complexity Classes",
+      "pillar": "Algorithms & Computational Complexity",
+      "difficulty": 5,
+      "sequenceOrder": 18,
+      "summary": "In computer science, the computational complexity or simply complexity of an algorithm is the amount of resources required to run it. Particular focus is given to computation time (generally measured by the number of needed elementary operations) and memory storage requirements.",
+      "intro": "The complexity of a problem is the complexity of the best algorithms that allow solving the problem. The study of the complexity of explicitly given algorithms is called analysis of algorithms, while the study of the complexity of problems is called computational complexity theory. Both areas are highly related, as the complexity of an algorithm is always an upper bound on the complexity of the problem solved by this algorithm. Moreover, for designing efficient algorithms, it is often fundamental to compare the complexity of a specific algorithm to the complexity of the problem to be solved.",
+      "principles": [
+        "Time: The resource that is most commonly considered is time.",
+        "Bit complexity: Formally, the bit complexity refers to the number of operations on bits that are needed for running an algorithm.",
+        "Space: Another important resource is the size of computer memory that is needed for running algorithms."
+      ],
+      "terms": [
+        [
+          "Algorithm",
+          "In mathematics and computer science, an algorithm is a finite sequence of mathematically rigorous instructions, typically used to solve a class of specific problems or to perform a computation."
+        ],
+        [
+          "Analysis of algorithms",
+          "In computer science, the analysis of algorithms is the process of finding the computational complexity of algorithms—the amount of time, storage, or other resources needed to execute them."
+        ],
+        [
+          "Upper and lower bounds",
+          "In mathematics, particularly in order theory, an upper bound or majorant of a subset S of some preordered set is an element of K that is greater than or equal to every element of S. Dually."
+        ],
+        [
+          "NP",
+          "In computational complexity theory, NP (nondeterministic polynomial time) is a complexity class used to classify decision problems."
+        ]
+      ],
+      "example": "Evaluating the complexity of an algorithm is an important part of algorithm design, as this gives useful information on the performance that may be expected.",
+      "wiki": "Computational_complexity",
+      "why": "Builds on Greedy Algorithms and leads into Operating Systems."
+    },
+    {
+      "id": "technology:operating-systems",
+      "title": "Operating Systems",
+      "pillar": "Operating Systems, Databases & Distributed Systems",
+      "difficulty": 3,
+      "sequenceOrder": 19,
+      "summary": "An operating system (OS) is system software that manages computer hardware and software resources and provides common services for computer programs.",
+      "intro": "Time-sharing operating systems schedule tasks for efficient use of the system and may also include accounting software for cost allocation of processor time, mass storage, peripherals, and other resources. For hardware functions such as input and output and memory allocation, the operating system acts as an intermediary between programs and the computer hardware, although the application code is usually executed directly by the hardware and frequently makes system calls to an OS function or is interrupted by it. Operating systems are found on many devices that contain a computer from cellular phones and video game consoles to web servers and supercomputers.",
+      "principles": [
+        "Definition and purpose: An operating system is difficult to define, but has been called \"the layer of software that manages a computer's resources for its users and their applications\".",
+        "Multicomputer operating systems: With multiprocessors multiple CPUs share memory.",
+        "Distributed systems: A distributed system is a group of distinct, networked computers—each of which might have their own operating system and file system."
+      ],
+      "terms": [
+        [
+          "System software",
+          "System software is software that provides a platform for other software."
+        ],
+        [
+          "C",
+          "C is a general-purpose programming language created in 1972 by Dennis Ritchie."
+        ],
+        [
+          "Computer program",
+          "A computer program is a sequence or set of instructions in a programming language for a computer to execute."
+        ],
+        [
+          "Random-access memory",
+          "Random-access memory (RAM; ) is a form of electronic computer memory that can be read and changed in any order, typically used to store working data and machine code."
+        ]
+      ],
+      "example": "Operating systems provide an interface that abstracts the details of hardware access (such as physical memory) to make things easier for programmers.",
+      "wiki": "Operating_system",
+      "media": {
+        "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Operating_system.jpg?width=960",
+        "caption": "An operating system desktop",
+        "alt": "Screenshot of an operating system"
+      },
+      "why": "Builds on Complexity Classes and leads into Processes & Threads."
+    },
+    {
+      "id": "technology:processes-and-threads",
+      "title": "Processes & Threads",
+      "pillar": "Operating Systems, Databases & Distributed Systems",
+      "difficulty": 3,
+      "sequenceOrder": 20,
+      "summary": "In computing, a process is the instance of a computer program that is being executed by one or many threads.",
+      "intro": "Depending on the OS, a process may be made up of multiple threads of execution that execute instructions concurrently. While a computer program is a passive collection of instructions typically stored in a file on disk, a process is the execution of those instructions after being loaded from the disk into memory. Several processes may be associated with the same program; for example, opening up several instances of the same program often results in more than one process being executed. Multitasking is a method to allow multiple processes to share processors (CPUs) and other system resources. Each CPU (core) executes a single process at a time.",
+      "principles": [
+        "Representation: In general, a computer system process consists of (or is said to own) the following resources: An image of the executable machine code associated with a program.",
+        "Multitasking and process management: A multitasking operating system may just switch between processes to give the appearance of many processes executing simultaneously.",
+        "Process states: An operating system kernel that allows multitasking needs processes to have certain states."
+      ],
+      "terms": [
+        [
+          "Instance",
+          "In computer science, an instance is an occurrence of a software element that is based on a type definition."
+        ],
+        [
+          "Computer program",
+          "A computer program is a sequence or set of instructions in a programming language for a computer to execute."
+        ],
+        [
+          "Thread",
+          "In computer science, a thread of execution is the smallest sequence of programmed instructions that can be managed independently by a scheduler, which is typically a part of the operating system."
+        ],
+        [
+          "Virtual machine",
+          "In computing, a virtual machine (VM) is the virtualization or emulation of a computer system."
+        ]
+      ],
+      "example": "Operating system descriptors of resources that are allocated to the process, such as file descriptors (Unix terminology) or handles (Windows), and data sources and sinks.",
+      "wiki": "Process_(computing)",
+      "why": "Builds on Operating Systems and leads into Scheduling & Concurrency."
+    },
+    {
+      "id": "technology:scheduling-and-concurrency",
+      "title": "Scheduling & Concurrency",
+      "pillar": "Operating Systems, Databases & Distributed Systems",
+      "difficulty": 4,
+      "sequenceOrder": 21,
+      "summary": "In computing, scheduling is the action of assigning resources to perform tasks. The resources may be processors, network links or expansion cards.",
+      "intro": "The tasks may be threads, processes or data flows. The scheduling activity is carried out by a mechanism called a scheduler. Schedulers are often designed so as to keep all computer resources busy (as in load balancing), allow multiple users to share system resources effectively, or to achieve a target quality-of-service. Scheduling is fundamental to computation itself, and an intrinsic part of the execution model of a computer system; the concept of scheduling makes it possible to have computer multitasking with a single central processing unit (CPU).",
+      "principles": [
+        "Goals: A scheduler may aim at one or more goals, for example: maximizing throughput; minimizing wait time; minimizing latency or response time; maximizing fairness.",
+        "Types of operating system schedulers: The scheduler is an operating system module that selects the next jobs to be admitted into the system and the next process to run.",
+        "Process scheduler: The process scheduler is a part of the operating system that decides which process runs at a certain point in time."
+      ],
+      "terms": [
+        [
+          "Schedule",
+          "A schedule is a time management tool consisting of a list of times at which events are to occur, or an order in which they are to occur."
+        ],
+        [
+          "Scheduling",
+          "Scheduling is the process of arranging, controlling and optimizing work and workloads in a production process or manufacturing process."
+        ],
+        [
+          "Task",
+          "In computing, a task is a unit of execution or a unit of work."
+        ],
+        [
+          "Process",
+          "In computing, a process is the instance of a computer program that is being executed by one or many threads."
+        ]
+      ],
+      "example": "The algorithm used may be as simple as round-robin in which each process is given equal time (for instance, 1 ms, usually between 1 ms and 100 ms) in a cycling list.",
+      "wiki": "Scheduling_(computing)",
+      "why": "Builds on Processes & Threads and leads into File Systems."
+    },
+    {
+      "id": "technology:file-systems",
+      "title": "File Systems",
+      "pillar": "Operating Systems, Databases & Distributed Systems",
+      "difficulty": 3,
+      "sequenceOrder": 22,
+      "summary": "In computing, a file system or filesystem (FS or fs) governs file organization and access. A local file system is a capability of an operating system that services the applications running on the same computer.",
+      "intro": "A distributed file system is a protocol that provides file access between networked computers. A file system provides a data storage service that allows applications to share mass storage. Without a file system, applications could access the storage in incompatible ways that lead to resource contention, data corruption, and data loss. There are many file system designs and implementations – with various structures and features and various resulting characteristics such as speed, flexibility, security, size, and more. File systems have been developed for many types of storage devices, including hard disk drives (HDDs), solid-state drives (SSDs), magnetic tapes and optical discs.",
+      "principles": [
+        "Architecture: A local file system's architecture can be described as layers of abstraction even though a particular file system design may not actually separate the concepts.",
+        "File names: A file name, or filename, identifies a file to consuming applications and in some cases users.",
+        "Directories: File systems typically support organizing files into directories, also called folders, which segregate files into groups."
+      ],
+      "terms": [
+        [
+          "Operating system",
+          "An operating system (OS) is system software that manages computer hardware and software resources and provides common services for computer programs."
+        ],
+        [
+          "Service",
+          "In the contexts of software architecture, service is a set of software functionality that different clients can reuse, together with the policies that should control its usage. service-orientation and service-oriented architecture."
+        ],
+        [
+          "Distributed File System",
+          "Distributed File System is a set of client and server services that allow an organization using Microsoft Windows servers to organize many distributed SMB file shares into a distributed file system."
+        ],
+        [
+          "Clustered file system",
+          "A clustered file system (CFS) is a file system which is shared by being simultaneously mounted on multiple servers."
+        ]
+      ],
+      "example": "An operating system (OS) typically supports one or more file systems. Sometimes an OS and its file system are so tightly interwoven that it is difficult to describe them independently. An OS typically provides file system access to the user.",
+      "wiki": "File_system",
+      "why": "Builds on Scheduling & Concurrency and leads into Relational Databases."
+    },
+    {
+      "id": "technology:relational-databases",
+      "title": "Relational Databases",
+      "pillar": "Operating Systems, Databases & Distributed Systems",
+      "difficulty": 3,
+      "sequenceOrder": 23,
+      "summary": "A relational database (RDB) is a database based on the relational model of data, as proposed by E. F. Codd in 1970. A Relational Database Management System (RDBMS) is a type of database management system that stores data in a structured format using rows and columns.",
+      "intro": "Many relational database systems are equipped with the option of using SQL (Structured Query Language) for querying and updating the database.",
+      "principles": [
+        "Relational model: A relational model organizes data into one or more tables (or \"relations\") of columns and rows, with a unique key identifying each row.",
+        "Keys: Each row in a table has its own unique key.",
+        "Relationships: Relationships are a logical connection between different tables (entities), established on the basis of interaction among these tables."
+      ],
+      "terms": [
+        [
+          "Relation",
+          "In database theory, a relation, as originally defined by E. F. Codd, is a set of tuples (d1,d2,...,dn), where each element dj is a member of Dj, a data domain."
+        ],
+        [
+          "Database",
+          "In computing, a database is an organized collection of data or a type of data store based on the use of a database management system, the software that interacts with end users, applications."
+        ],
+        [
+          "Relational model",
+          "The relational model is an approach to managing data using a structure and language consistent with first-order predicate logic, first described in 1969 by English computer scientist Edgar F. Codd."
+        ],
+        [
+          "Edgar F. Codd",
+          "Edgar Frank \"Ted\" Codd was a British computer scientist who, while working for IBM, invented the relational model for database management, the theoretical basis for relational databases and relational database management systems."
+        ]
+      ],
+      "example": "The primary keys within a database are used to define the relationships among the tables.",
+      "wiki": "Relational_database",
+      "media": {
+        "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Database_schema.png?width=960",
+        "caption": "Tables in a relational schema",
+        "alt": "Diagram of database tables"
+      },
+      "why": "Builds on File Systems and leads into Database Indexes."
+    },
+    {
+      "id": "technology:database-indexes",
+      "title": "Database Indexes",
+      "pillar": "Operating Systems, Databases & Distributed Systems",
+      "difficulty": 4,
+      "sequenceOrder": 24,
+      "summary": "A database index is a data structure that improves the speed of data retrieval operations on a database table at the cost of additional writes and storage space to maintain the index data structure.",
+      "intro": "Indexes are used to quickly locate data without having to search every row in a database table every time said table is accessed. Indexes can be created using one or more columns of a database table, providing the basis for both rapid random lookups and efficient access of ordered records. An index is a copy of selected columns of data, from a table, that is designed to enable very efficient search. An index normally includes a \"key\" or direct link to the original row of data from which it was copied, to allow the complete row to be retrieved efficiently.",
+      "principles": [
+        "Support for fast lookup: Most database software includes indexing technology that enables sub-linear time lookup to improve performance, as linear search is inefficient for large databases.",
+        "Policing the database constraints: Indexes are used to police database constraints, such as UNIQUE, EXCLUSION, PRIMARY KEY and FOREIGN KEY.",
+        "Non-clustered: The data is present in arbitrary order, but the logical ordering is specified by the index."
+      ],
+      "terms": [
+        [
+          "Database",
+          "In computing, a database is an organized collection of data or a type of data store based on the use of a database management system, the software that interacts with end users, applications."
+        ],
+        [
+          "Data structure",
+          "In computer science, a data structure is a way to organize and store data that is usually chosen for efficient access to data."
+        ],
+        [
+          "Table",
+          "In a database, a table is a collection of related data organized in table format (consisting of columns and rows)."
+        ],
+        [
+          "Column",
+          "In a relational database, a column is a set of data values of a particular type, one value for each row of a table."
+        ]
+      ],
+      "example": "Indexes are useful for many applications but come with some limitations. Consider the following SQL statement: SELECT first_name FROM people WHERE last_name = 'Smith';.",
+      "wiki": "Database_index",
+      "why": "Builds on Relational Databases and leads into Distributed Systems."
+    },
+    {
+      "id": "technology:distributed-systems",
+      "title": "Distributed Systems",
+      "pillar": "Operating Systems, Databases & Distributed Systems",
+      "difficulty": 5,
+      "sequenceOrder": 25,
+      "summary": "Distributed computing is a field of computer science that studies distributed systems, defined as computer systems whose inter-communicating components are located on different networked computers.",
+      "intro": "The components of a distributed system communicate and coordinate their actions by passing messages to one another in order to achieve a common goal. Three challenges of distributed systems are: maintaining concurrency of components, overcoming the lack of a global clock, and managing the independent failure of components. When a component of one system fails, the entire system does not fail. Examples of distributed systems vary from SOA-based systems to microservices to massively multiplayer online games to peer-to-peer applications.",
+      "principles": [
+        "The word distributed in terms such as \"distributed system\", \"distributed programming\", and \"distributed algorithm\" originally referred to computer networks where individual computers were physically distributed within some geographical…",
+        "Patterns: Here are common architectural patterns used for distributed computing: Saga interaction pattern Microservices Event driven architecture Client–server architecture Service-oriented architecture Publish–subscribe pattern…",
+        "Events vs. Messages: In distributed systems, events represent a fact or state change and are typically broadcast asynchronously to multiple consumers, promoting loose coupling and scalability."
+      ],
+      "terms": [
+        [
+          "NC",
+          "In computational complexity theory, the class NC is the set of decision problems decidable in polylogarithmic time on a parallel computer with a polynomial number of processors."
+        ],
+        [
+          "Computer",
+          "A computer is a machine that can be programmed to automatically carry out sequences of arithmetic or logical operations (computation)."
+        ],
+        [
+          "Message",
+          "A message is a unit of communication that conveys information from a sender to a receiver."
+        ],
+        [
+          "Concurrent computing",
+          "Concurrent computing is a form of computing in which several computations are executed concurrently—during overlapping time periods, instead of sequentially—with one completing before the next starts."
+        ]
+      ],
+      "example": "Reasons for using distributed systems and distributed computing may include: The very nature of an application may require the use of a communication network that connects several computers: for example, data produced in one physical location and required in another location.",
+      "wiki": "Distributed_computing",
+      "why": "Builds on Database Indexes and leads into Network Fundamentals."
+    },
+    {
+      "id": "technology:network-fundamentals",
+      "title": "Network Fundamentals",
+      "pillar": "Computer Networks & Cryptography",
+      "difficulty": 2,
+      "sequenceOrder": 26,
+      "summary": "In computer science, computer engineering, and telecommunications, a network is a group of communicating computers and peripherals called hosts, which communicate data to other hosts via communication protocols, as facilitated by networking hardware.",
+      "intro": "Within a computer network, hosts are identified by network addresses, which allow networking hardware to locate and identify hosts. Hosts may also have hostnames, memorable labels for the host nodes, which can be mapped to a network address using a hosts file or a name server such as Domain Name Service. The physical medium that supports information exchange includes wired media like copper cables, optical fibers, and wireless radio-frequency media. The arrangement of hosts and hardware within a network architecture is called the network topology.",
+      "principles": [
+        "Early origins: In 1940, George Stibitz of Bell Labs connected a teletype at Dartmouth to a Bell Labs computer running his Complex Number Calculator to demonstrate the use of computers at long distance.",
+        "ARPANET: In 1962 and 1963, J. C. R. Licklider sent a series of memos to office colleagues discussing the concept of the \"Intergalactic Computer Network\", a computer network intended to allow general communications among computer users.",
+        "The internet (1974 – present): In 1974, Vint Cerf and Bob Kahn published their seminal 1974 paper on internetworking, A Protocol for Packet Network Intercommunication."
+      ],
+      "terms": [
+        [
+          "Computer engineering",
+          "Computer engineering (CE, CoE, CpE, or CompE) is a branch of engineering specialized in developing computer hardware and software."
+        ],
+        [
+          "Telecommunications",
+          "Telecommunication, often used in its plural form or abbreviated as telecom, is the transmission of information over a distance using electrical or electronic means, typically through cables, radio waves, or other communication technologies."
+        ],
+        [
+          "Network",
+          "Network, networking and networked may refer to:"
+        ],
+        [
+          "Peripheral",
+          "A peripheral device, or simply peripheral, is an auxiliary hardware device that a computer uses to transfer information externally."
+        ]
+      ],
+      "example": "In 1960, the commercial airline reservation system semi-automatic business research environment (SABRE) went online with two connected mainframes.",
+      "wiki": "Computer_network",
+      "why": "Builds on Distributed Systems and leads into TCP/IP Model."
+    },
+    {
+      "id": "technology:tcp-ip-model",
+      "title": "TCP/IP Model",
+      "pillar": "Computer Networks & Cryptography",
+      "difficulty": 3,
+      "sequenceOrder": 27,
+      "summary": "The internet protocol suite, commonly known as TCP/IP, is a framework for organizing the communication protocols used in the internet and similar computer networks according to functional criteria.",
+      "intro": "The foundational protocols in the suite are the Transmission Control Protocol (TCP), the User Datagram Protocol (UDP), and the Internet Protocol (IP). Early versions of this networking model were known as the Department of Defense (DoD) Internet Architecture Model because the research and development were funded by the Defense Advanced Research Projects Agency (DARPA) of the United States Department of Defense. The internet protocol suite provides end-to-end data communication specifying how data should be packetized, addressed, transmitted, routed, and received.",
+      "principles": [
+        "Early research: The internet protocol suite has its roots in research and development into computer networks sponsored by the Defense Advanced Research Projects Agency in the late 1960s.",
+        "Adoption: In March 1982, the US Department of Defense declared TCP/IP as the standard for all military computer networking.",
+        "Formal specification and standards: The technical standards underlying the internet protocol suite and its constituent protocols have been delegated to the Internet Engineering Task Force."
+      ],
+      "terms": [
+        [
+          "Internet",
+          "The internet (or Internet) is the global system of interconnected computer networks that uses the internet protocol suite (TCP/IP) to communicate between networks and devices."
+        ],
+        [
+          "Internet Protocol",
+          "The Internet Protocol (IP) is the network layer communications protocol in the internet protocol suite for relaying datagrams across network boundaries."
+        ],
+        [
+          "Communication protocol",
+          "A communication protocol is a system of rules that allows two or more entities of a communications system to transmit information."
+        ],
+        [
+          "Computer network",
+          "In computer science, computer engineering, and telecommunications, a network is a group of communicating computers and peripherals called hosts, which communicate data to other hosts via communication protocols."
+        ]
+      ],
+      "example": "In 1975, a two-network IP communications test was performed between Stanford and University College London. In November 1977, a three-network IP test was conducted between sites in the US, the UK, and Norway.",
+      "wiki": "Internet_protocol_suite",
+      "media": {
+        "url": "https://commons.wikimedia.org/wiki/Special:FilePath/TCP_IP_model.png?width=960",
+        "caption": "Layers of the TCP/IP model",
+        "alt": "Diagram of TCP/IP layers"
+      },
+      "why": "Builds on Network Fundamentals and leads into Routing & Switching."
+    },
+    {
+      "id": "technology:routing-and-switching",
+      "title": "Routing & Switching",
+      "pillar": "Computer Networks & Cryptography",
+      "difficulty": 4,
+      "sequenceOrder": 28,
+      "summary": "Routing is the process of selecting a path for traffic in a network or between or across multiple networks. Broadly, routing is performed in many types of networks, including circuit-switched networks, such as the public switched telephone network (PSTN), and computer networks, such as the Internet.",
+      "intro": "In packet switching networks, routing is the higher-level decision-making that directs network packets from their source toward their destination through intermediate network nodes by specific packet forwarding mechanisms. Packet forwarding is the transit of network packets from one network interface to another. Intermediate nodes are typically network hardware devices such as routers, gateways, firewalls, or switches. General-purpose computers also forward packets and perform routing, although they have no specially optimized hardware for the task. The routing process usually directs forwarding on the basis of routing tables.",
+      "principles": [
+        "Delivery schemes: Routing schemes differ in how they deliver messages: Unicast delivers a message to a single specific node using a one-to-one association between a sender and destination: each destination address uniquely identifies a…",
+        "Topology distribution: With static routing, small networks may use manually configured routing tables.",
+        "Distance vector algorithms: Distance vector algorithms use the Bellman–Ford algorithm."
+      ],
+      "terms": [
+        [
+          "Circuit switching",
+          "Circuit switching is a method of implementing a telecommunications network in which two network nodes establish a dedicated communications channel through the network before the nodes may communicate."
+        ],
+        [
+          "Public switched telephone network",
+          "The public switched telephone network (PSTN) is the aggregate of the world's telephone networks that are operated by national, regional, or local telephony operators."
+        ],
+        [
+          "Computer network",
+          "In computer science, computer engineering, and telecommunications, a network is a group of communicating computers and peripherals called hosts, which communicate data to other hosts via communication protocols."
+        ],
+        [
+          "Internet",
+          "The internet (or Internet) is the global system of interconnected computer networks that uses the internet protocol suite (TCP/IP) to communicate between networks and devices."
+        ]
+      ],
+      "example": "In computer networking, the metric is computed by a routing algorithm and can cover information such as bandwidth, network delay, hop count, path cost, load, maximum transmission unit, reliability, and communication cost.",
+      "wiki": "Routing",
+      "why": "Builds on TCP/IP Model and leads into Cryptography Basics."
+    },
+    {
+      "id": "technology:cryptography-basics",
+      "title": "Cryptography Basics",
+      "pillar": "Computer Networks & Cryptography",
+      "difficulty": 3,
+      "sequenceOrder": 29,
+      "summary": "Cryptography, or cryptology, is the practice and study of techniques for secure communication in the presence of adversarial behavior. More generally, cryptography is about constructing and analyzing protocols that prevent third parties or the public from reading private messages.",
+      "intro": "Modern cryptography exists at the intersection of the disciplines of mathematics, computer science, information security, electrical engineering, digital signal processing, physics, and others. Core concepts related to information security (data confidentiality, data integrity, authentication and non-repudiation) are also central to cryptography. Practical applications of cryptography include electronic commerce, chip-based payment cards, digital currencies, computer passwords, email encryption, secure messaging and military communications.",
+      "principles": [
+        "Classic cryptography: The main classical cipher types are transposition ciphers, which rearrange the order of letters in a message, and substitution ciphers.",
+        "Early computer-era cryptography: Cryptanalysis of the new mechanical ciphering devices proved to be both difficult and laborious.",
+        "Modern cryptography: Claude Shannon's two papers, his 1948 paper on information theory, and especially his 1949 paper on cryptography, laid the foundations of modern cryptography and provided a mathematical basis for future cryptography."
+      ],
+      "terms": [
+        [
+          "Crypt",
+          "crypt is a POSIX C library function."
+        ],
+        [
+          "P",
+          "In computational complexity theory, P, also known as PTIME or DTIME(nO(1)), is a fundamental complexity class."
+        ],
+        [
+          "Cryptology",
+          "Cryptology is an album by jazz saxophonist David S. Ware, recorded in 1994 and released by Homestead Records."
+        ],
+        [
+          "ICE",
+          "In cryptography, ICE (Information Concealment Engine) is a symmetric-key block cipher published by Matthew Kwan in 1997."
+        ]
+      ],
+      "example": "Cryptography is widely used on the internet to help protect user-data and prevent eavesdropping. To ensure secrecy during transmission, many systems use private key cryptography to protect transmitted information.",
+      "wiki": "Cryptography",
+      "why": "Builds on Routing & Switching and leads into Symmetric & Asymmetric Encryption."
+    },
+    {
+      "id": "technology:symmetric-and-asymmetric-encryption",
+      "title": "Symmetric & Asymmetric Encryption",
+      "pillar": "Computer Networks & Cryptography",
+      "difficulty": 4,
+      "sequenceOrder": 30,
+      "summary": "Public-key cryptography, or asymmetric cryptography, is the field of cryptographic systems that use pairs of related keys. Each key pair consists of a public key and a corresponding private key.",
+      "intro": "Key pairs are generated with algorithms based on mathematical problems termed one-way functions. Security of public-key cryptography depends on keeping the private key secret; the public key can be openly distributed without compromising security. There are many kinds of public-key cryptosystems, with different security goals, including digital signature, Diffie–Hellman key exchange, public-key key encapsulation, and public-key encryption. Public key algorithms are fundamental security primitives in modern cryptosystems, including applications and protocols that offer assurance of the confidentiality and authenticity of electronic communications and data storage.",
+      "principles": [
+        "Before the mid-1970s, all cipher systems used symmetric key algorithms, in which the same cryptographic key is used with the underlying algorithm by both the sender and the recipient, who must both keep the key secret.",
+        "Hybrid cryptosystems: Because asymmetric key algorithms are nearly always much more computationally intensive than symmetric ones.",
+        "Weaknesses: As with all security-related systems, there are various potential weaknesses in public-key cryptography."
+      ],
+      "terms": [
+        [
+          "Key",
+          "A key in cryptography is a piece of information, usually a string of numbers or letters that are stored in a file, which, when processed through a cryptographic algorithm, can encode or decode cryptographic data."
+        ],
+        [
+          "Cryptography",
+          "Cryptography, or cryptology, is the practice and study of techniques for secure communication in the presence of adversarial behavior."
+        ],
+        [
+          "Symmetric-key algorithm",
+          "Symmetric-key algorithms are algorithms for cryptography that use the same cryptographic keys for both the encryption of plaintext and the decryption of ciphertext."
+        ],
+        [
+          "Algorithm",
+          "In mathematics and computer science, an algorithm is a finite sequence of mathematically rigorous instructions, typically used to solve a class of specific problems or to perform a computation."
+        ]
+      ],
+      "example": "Examples of well-regarded asymmetric key techniques for varied purposes include: Diffie–Hellman key exchange protocol DSS (Digital Signature Standard), which incorporates the Digital Signature Algorithm ElGamal Elliptic-curve cryptography Elliptic Curve Digital Signature…",
+      "wiki": "Public-key_cryptography",
+      "media": {
+        "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Encryption.jpg?width=960",
+        "caption": "Encrypted data representation",
+        "alt": "Illustration of encryption"
+      },
+      "why": "Builds on Cryptography Basics and leads into Security Protocols."
+    },
+    {
+      "id": "technology:security-protocols",
+      "title": "Security Protocols",
+      "pillar": "Computer Networks & Cryptography",
+      "difficulty": 4,
+      "sequenceOrder": 31,
+      "summary": "Transport Layer Security (TLS) is a cryptographic protocol designed to provide encrypted, securer communications over computer networks, such as the Internet.",
+      "intro": "The protocol is used in most online communication applications, such as email, instant messaging, and voice over IP, but its use in securing HTTPS remains the most publicly visible. TLS is now considered built-in in most modern operating system releases, and has been since TLS 1.3. The TLS protocol aims primarily to provide security, including privacy (confidentiality), integrity, and authenticity through the use of cryptography, such as the use of certificates, between two or more communicating computer applications. It runs in the presentation layer and is itself composed of two layers: the TLS record and the TLS handshake protocols.",
+      "principles": [
+        "Applications using the client-server model make use of the TLS cryptographic protocol to communicate across a network in a way designed to prevent eavesdropping and tampering.",
+        "Datagram Transport Layer Security: Datagram Transport Layer Security, abbreviated DTLS, is a related communications protocol providing security to datagram-based applications by allowing them to communicate in a way designed to prevent…",
+        "Post-quantum key exchange: To protect against \"harvest now, decrypt later\" attacks by future quantum computers, hybrid post-quantum key agreement schemes have been deployed for TLS 1.3."
+      ],
+      "terms": [
+        [
+          "Transport layer",
+          "In computer networking, the transport layer is an abstraction layer in a network protocol stack that provides communication services between applications."
+        ],
+        [
+          "Port",
+          "In computer networking, a port is a communication endpoint."
+        ],
+        [
+          "C",
+          "C is a general-purpose programming language created in 1972 by Dennis Ritchie."
+        ],
+        [
+          "Cryptographic protocol",
+          "A cryptographic protocol is an abstract or concrete protocol that performs a security-related function and applies cryptographic methods, often as sequences of cryptographic primitives."
+        ]
+      ],
+      "example": "In applications design, TLS is usually implemented on top of Transport Layer protocols, encrypting all of the protocol-related data of protocols such as HTTP, FTP, SMTP, NNTP and XMPP.",
+      "wiki": "Transport_Layer_Security",
+      "why": "Builds on Symmetric & Asymmetric Encryption and leads into Human-Computer Interaction."
+    },
+    {
+      "id": "technology:human-computer-interaction",
+      "title": "Human-Computer Interaction",
+      "pillar": "Human-Computer Interaction & Software Engineering",
+      "difficulty": 3,
+      "sequenceOrder": 32,
+      "summary": "User experience (UX) is how a user interacts with and experiences a product, system, or service. It includes a person's perceptions of utility, ease of use, and efficiency.",
+      "intro": "Improving user experience is important to most companies, designers, and creators when creating and refining products because negative user experience can diminish the use of the product and, therefore, any desired positive impacts. Conversely, designing toward profitability as a main objective often conflicts with ethical user experience objectives and even causes harm. User experience is subjective. However, the attributes that make up the user experience are objective.",
+      "principles": [
+        "According to Nielsen Norman Group, 'user experience' includes all the aspects of the interaction between the end-user with the company, its services, and its products.",
+        "Influences on user experience: Many factors can influence a user's experience with a system.",
+        "Single experiences influence the overall user experience: the experience of a key click affects the experience of typing a text message, the experience of typing a message affects the experience of text messaging."
+      ],
+      "terms": [
+        [
+          "Product",
+          "In marketing and economics, a product is any object, service, or system offered to a market to satisfy a customer’s need or want."
+        ],
+        [
+          "Service",
+          "Business services are a recognisable subset of economic services, and share their characteristics."
+        ],
+        [
+          "Utility",
+          "In economics, utility is a measure of a certain person's satisfaction from a certain state of the world."
+        ],
+        [
+          "Usability",
+          "Usability or user-friendliness is the capacity of a system to provide a condition for its users to perform the tasks safely, effectively, and efficiently while enjoying the experience."
+        ]
+      ],
+      "example": "This leads to design choices that prioritize growth over ethics, for example, features that encourage excessive screen time, collect unnecessary personal data (also known as privacy zuckering), or make it difficult for users to unsubscribe from services (also known as forced continuity).",
+      "wiki": "User_experience",
+      "why": "Builds on Security Protocols and leads into Usability & Accessibility."
+    },
+    {
+      "id": "technology:usability-and-accessibility",
+      "title": "Usability & Accessibility",
+      "pillar": "Human-Computer Interaction & Software Engineering",
+      "difficulty": 3,
+      "sequenceOrder": 33,
+      "summary": "Accessibility is the design of products, devices, services, vehicles, or environments to be usable by disabled people.",
+      "intro": "Accessibility can be viewed as the \"ability to access\" and benefit from some system or entity. The concept focuses on enabling access for people with disabilities, or enabling access through the use of assistive technology; however, research and development in accessibility brings benefits to everyone. Therefore, an accessible society should eliminate digital divide or knowledge divide. Accessibility is not to be confused with usability, which is the extent to which a product (such as a device, service, or environment) can be used by specified users to achieve specified goals with effectiveness, efficiency, and satisfaction in a specified context of use.",
+      "principles": [
+        "Legislation: The disability rights movement advocates equal access to social, political, and economic life which includes not only physical access but access to the same tools, services, organizations and facilities as non-disabled people.",
+        "National legislation: Various countries have legislation requiring physical accessibility which are: In the US, under the Americans with Disabilities Act of 1990, new public and private business construction generally must be accessible.",
+        "Assistive technology is the creation of a new device that assists a person in completing a task that would otherwise be impossible."
+      ],
+      "terms": [
+        [
+          "Disability",
+          "Disability is the experience of any condition that makes it more difficult for a person to do certain activities or have equitable access within a given society."
+        ],
+        [
+          "Assistive technology",
+          "Assistive technology (AT) is a term for assistive, adaptive, and rehabilitative devices for people with disabilities and the elderly."
+        ],
+        [
+          "Screen reader",
+          "A screen reader is a form of assistive technology (AT) that renders text and image content as speech or braille output."
+        ],
+        [
+          "Digital divide",
+          "Digital divide is inequitable access to and use of digital technology, encompassing four interrelated dimensions: motivational, material, skills, and usage access."
+        ]
+      ],
+      "example": "Accessible facilities therefore extend to areas such as Braille signage, elevators, audio signals at pedestrian crossings, walkway contours, website accessibility and accessible publishing.",
+      "wiki": "Accessibility",
+      "why": "Builds on Human-Computer Interaction and leads into Software Development Lifecycle."
+    },
+    {
+      "id": "technology:software-development-lifecycle",
+      "title": "Software Development Lifecycle",
+      "pillar": "Human-Computer Interaction & Software Engineering",
+      "difficulty": 2,
+      "sequenceOrder": 34,
+      "summary": "A software development process prescribes a process for developing software. It typically divides an overall effort into smaller steps or sub-processes that are intended to ensure high-quality results.",
+      "intro": "The process may describe specific deliverables – artifacts to be created and completed. Although not strictly limited to it, software development process often refers to the high-level process that governs the development of a software system from its beginning to its end of life – known as a methodology, model or framework. The system development life cycle (SDLC) describes the typical phases that a development effort goes through from the beginning to the end of life for a system – including a software system. A methodology prescribes how engineers go about their work in order to move the system through its life cycle.",
+      "principles": [
+        "Methodology: The SDLC drives the definition of a methodology in that a methodology must address the phases of the SDLC.",
+        "Comparison: The waterfall model describes the SDLC phases such that each builds on the result of the previous one.",
+        "Process meta-models: Some process models are abstract descriptions for evaluating, comparing, and improving the specific process adopted by an organization."
+      ],
+      "terms": [
+        [
+          "Software development",
+          "Software development is the process of designing, creating, testing, and maintaining software applications to meet specific user needs or business objectives."
+        ],
+        [
+          "Deliverable",
+          "A deliverable is a tangible or intangible good or service produced as a result of a project that is intended to be delivered to a customer (either internal or external)."
+        ],
+        [
+          "Software system",
+          "A software system is a system of intercommunicating components based on software forming part of a computer system (a combination of hardware and software)."
+        ],
+        [
+          "Systems development life cycle",
+          "The systems development life cycle (SDLC) describes the typical phases and progression between phases during the development of a computer-based system."
+        ]
+      ],
+      "example": "The following are notable methodologies somewhat ordered by popularity. Agile Agile software development refers to a group of frameworks based on iterative development, where requirements and solutions evolve via collaboration between self-organizing cross-functional teams.",
+      "wiki": "Software_development_process",
+      "why": "Builds on Usability & Accessibility and leads into Testing & Quality."
+    },
+    {
+      "id": "technology:testing-and-quality",
+      "title": "Testing & Quality",
+      "pillar": "Human-Computer Interaction & Software Engineering",
+      "difficulty": 3,
+      "sequenceOrder": 35,
+      "summary": "Software testing is the act of checking whether software meets its intended objectives and satisfies expectations. Software testing can provide objective, independent information about the quality of software and the risk of its failure to a user or sponsor or any other stakeholder.",
+      "intro": "Software testing can determine the correctness of software for specific scenarios but cannot determine correctness for all scenarios. It cannot find all bugs. Based on the criteria for measuring correctness from an oracle, software testing employs principles and mechanisms that might recognize a problem. Examples of oracles include specifications, contracts, comparable products, past versions of the same product, inferences about intended or expected purpose, user or customer expectations, relevant standards, and applicable laws. Software testing can be functional or non-functional in nature.",
+      "principles": [
+        "Economics: A study conducted by NIST in 2002 reported that software bugs cost the U.S. economy $59.5 billion annually.",
+        "Finding bugs: Software testing typically includes handling software bugs – a defect in the code that causes an undesirable result.",
+        "Ensuring requirements are satisfied: Software testing may involve a Requirements gap – omission from the design for a requirement."
+      ],
+      "terms": [
+        [
+          "C",
+          "C is a general-purpose programming language created in 1972 by Dennis Ritchie."
+        ],
+        [
+          "Quality",
+          "In business, engineering, and manufacturing, quality has a pragmatic interpretation as the conformity of something; it is defined as being suitable for the intended purpose while satisfying customer expectations."
+        ],
+        [
+          "Risk",
+          "Risk is the possibility of something bad happening, comprising a level of uncertainty about the effects and implications of an activity, particularly negative and undesirable consequences."
+        ],
+        [
+          "User",
+          "A user is a person who uses a computer or network service."
+        ]
+      ],
+      "example": "In white-box testing, an internal perspective of the system (the source code), as well as programming skills are used to design test cases.",
+      "wiki": "Software_testing",
+      "why": "Builds on Software Development Lifecycle and leads into Version Control & Collaboration."
+    },
+    {
+      "id": "technology:version-control-and-collaboration",
+      "title": "Version Control & Collaboration",
+      "pillar": "Human-Computer Interaction & Software Engineering",
+      "difficulty": 2,
+      "sequenceOrder": 36,
+      "summary": "Version control (also known as revision control, source control, and source code management) is the software engineering practice of controlling, organizing, and tracking different versions in history of computer files – primarily source code text files, but generally any type of file.",
+      "intro": "Version control is a component of software configuration management. A version control system is a software tool that automates version control. Alternatively, version control is embedded as a feature of some systems such as word processors, spreadsheets, collaborative web docs, and content management systems, such as Wikipedia's page history. Version control includes options to view old versions and to revert a file to a previous version.",
+      "principles": [
+        "As teams develop software, it is common to deploy multiple versions of the same software, and for different developers to work on one or more different versions simultaneously.",
+        "Structure: Revision control manages changes to a set of data over time.",
+        "Graph structure: In terms of graph theory, revisions are generally thought of as a line of development with branches off of this, forming a directed tree, visualized as one or more parallel lines of development branching off a trunk."
+      ],
+      "terms": [
+        [
+          "Source control",
+          "Source control may refer to: Version control in computing Source control, techniques to reduce spread of respiratory diseases such as COVID-19 A treatment for sepsis involving physical intervention at the source of an infection Source…"
+        ],
+        [
+          "Source code",
+          "In computing, source code, or simply code or source, is human readable plain text that eventually results in controlling the behavior of a computer."
+        ],
+        [
+          "Diff",
+          "diff is a shell command that compares the content of files and reports differences."
+        ],
+        [
+          "Computer file",
+          "A computer file is a named collection of data treated as a unit by the system that manages it."
+        ]
+      ],
+      "example": "It may also be necessary to develop two versions of the software concurrently: for instance, where one version has bugs fixed, but no new features (branch), while the other version is where new features are worked on (trunk).",
+      "wiki": "Version_control",
+      "media": {
+        "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Git_branching.svg?width=960",
+        "caption": "Branches in a version history",
+        "alt": "Diagram of branching workflow"
+      },
+      "why": "Builds on Testing & Quality and leads into Machine Learning Basics."
+    },
+    {
+      "id": "technology:machine-learning-basics",
+      "title": "Machine Learning Basics",
+      "pillar": "Artificial Intelligence & Machine Learning Foundations",
+      "difficulty": 3,
+      "sequenceOrder": 37,
+      "summary": "Machine learning (ML) is a process in the field of artificial intelligence where a computer system uses statistical algorithms, often neural networks, to encode underlying patterns from data and becomes able to generalize to unseen data, thus able to perform tasks without explicit programming or…",
+      "intro": "Statistics and mathematical optimisation methods compose the foundations of machine learning. Data mining is a related field of study, focusing on exploratory data analysis (EDA) through unsupervised learning. From a theoretical viewpoint, probably approximately correct learning provides a mathematical and statistical framework for describing machine learning. Most traditional machine learning and deep learning algorithms can be described as empirical risk minimisation under this framework. Advances in the field of deep learning have allowed neural networks, a class of statistical algorithms, to surpass many previous machine learning approaches in performance.",
+      "principles": [
+        "Artificial intelligence: As a scientific endeavour, machine learning grew out of the quest for artificial intelligence (AI).",
+        "Data mining: Machine learning and data mining often employ the same methods and overlap significantly, but while machine learning focuses on prediction based on known properties learned from the training data.",
+        "Generalization: Characterizing the generalisation of various learning algorithms is an active topic of current research, especially for deep learning algorithms."
+      ],
+      "terms": [
+        [
+          "The i Paper",
+          "The i Paper, known as i until December 2024, is a British national newspaper published in London by DMG Media and distributed across the United Kingdom."
+        ],
+        [
+          "Artificial intelligence",
+          "Artificial intelligence is the capability of computational systems to perform tasks typically associated with human intelligence, such as learning, reasoning, problem-solving, perception, and decision-making."
+        ],
+        [
+          "Compute",
+          "In artificial intelligence and cloud computing, compute is the amount of computing power or computational resources required to train large language models."
+        ],
+        [
+          "Statistica",
+          "Statistica is an advanced analytics software package originally developed by StatSoft and currently maintained by TIBCO Software Inc."
+        ]
+      ],
+      "example": "There are many applications of machine learning, including in: In 2006, the media-services provider Netflix held the first \"Netflix Prize\" competition to find a program to better predict user preferences and improve the accuracy of its existing Cinematch movie recommendation…",
+      "wiki": "Machine_learning",
+      "why": "Builds on Version Control & Collaboration and leads into Supervised Learning."
+    },
+    {
+      "id": "technology:supervised-learning",
+      "title": "Supervised Learning",
+      "pillar": "Artificial Intelligence & Machine Learning Foundations",
+      "difficulty": 4,
+      "sequenceOrder": 38,
+      "summary": "In machine learning, supervised learning (SL) is a type of machine learning paradigm where an algorithm learns to map input data to a specific output based on example input-output pairs.",
+      "intro": "This process involves training a statistical model using labeled data, meaning each piece of input data is provided with the correct output. The term \"supervised\" refers to the role of a teacher or supervisor who provides this training data, guiding the algorithm towards correct predictions. For instance, if you want a model to identify cats in images, supervised learning would involve feeding it many images of cats (inputs) that are explicitly labeled \"cat\" (outputs). The goal of supervised learning is for the trained model to accurately predict the output for new, unseen data.",
+      "principles": [
+        "Steps to follow: To solve a given problem of supervised learning, the following steps must be performed: Determine the type of training samples.",
+        "Algorithm choice: A wide range of supervised learning algorithms are available, each with its strengths and weaknesses.",
+        "Bias–variance tradeoff: A first issue is the tradeoff between bias and variance."
+      ],
+      "terms": [
+        [
+          "Machine Learning",
+          "Machine Learning is a peer-reviewed scientific journal, published since 1986."
+        ],
+        [
+          "Labeled data",
+          "Labeled data is a group of samples that have been tagged with one or more labels."
+        ],
+        [
+          "Generalization",
+          "Generalization is the concept that humans, other animals, and artificial neural networks use past learning in present situations of learning if the conditions in the situations are regarded as similar."
+        ],
+        [
+          "Generalization error",
+          "For supervised learning applications in machine learning and statistical learning theory, generalization error is a measure of how accurately an algorithm is able to predict outcomes for previously unseen data."
+        ]
+      ],
+      "example": "Bioinformatics Cheminformatics Quantitative structure–activity relationship Database marketing Handwriting recognition Information retrieval Learning to rank Information extraction Object recognition in computer vision Optical character recognition Spam detection Pattern…",
+      "wiki": "Supervised_learning",
+      "why": "Builds on Machine Learning Basics and leads into Neural Networks."
+    },
+    {
+      "id": "technology:neural-networks",
+      "title": "Neural Networks",
+      "pillar": "Artificial Intelligence & Machine Learning Foundations",
+      "difficulty": 5,
+      "sequenceOrder": 39,
+      "summary": "In machine learning, a neural network (NN) or artificial neural network (ANN) is a computational model inspired by the structure and functions of biological neural networks.",
+      "intro": "A neural network consists of connected units or nodes called artificial neurons, which loosely model the neurons in the brain. These are connected by edges, which model the synapses in the brain. Each artificial neuron receives signals from connected neurons, then processes them and sends a signal to other connected neurons. The \"signal\" is a real number, and the output of each neuron is computed by some non-linear function of the totality of its inputs, called the activation function. The strength of the signal at each connection is determined by a weight, which adjusts as part of the training process. Groups of neurons are aggregated into layers.",
+      "principles": [
+        "Mathematical foundations: Deep neural networks are based on statistics developed over 200 years ago.",
+        "Perceptrons: Computers are based on John von Neumann's model.",
+        "Artificial neural networks were identified as a promising direction for artificial intelligence research in the 1955 proposal for the Dartmouth Summer Research Project on Artificial Intelligence."
+      ],
+      "terms": [
+        [
+          "Machine Learning",
+          "Machine Learning is a peer-reviewed scientific journal, published since 1986."
+        ],
+        [
+          "Nervous system",
+          "In biology, the nervous system is the highly complex part of an animal that coordinates its actions and sensory information by transmitting signals to and from different parts of its body."
+        ],
+        [
+          "Neural network",
+          "A neural network is an interconnected population of neurons: Neural network, a network of real neurons in the brain Neural network."
+        ],
+        [
+          "Artificial neuron",
+          "An artificial neuron is a mathematical function conceived as a model of a biological neuron in a neural network."
+        ]
+      ],
+      "example": "Neural networks support a broad range of applications in image processing, speech recognition, natural language processing, finance, and medicine. Because of their ability to model and reproduce nonlinear processes, neural networks have found applications in many disciplines.",
+      "wiki": "Neural_network_(machine_learning)",
+      "media": {
+        "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Neural_network.svg?width=960",
+        "caption": "A layered neural network",
+        "alt": "Diagram of a neural network"
+      },
+      "why": "Builds on Supervised Learning and leads into Model Evaluation."
+    },
+    {
+      "id": "technology:model-evaluation",
+      "title": "Model Evaluation",
+      "pillar": "Artificial Intelligence & Machine Learning Foundations",
+      "difficulty": 4,
+      "sequenceOrder": 40,
+      "summary": "Model selection is the task of selecting a model from among various candidates on the basis of performance criterion to choose the best one.",
+      "intro": "In the context of machine learning and more generally statistical analysis, this may be the selection of a statistical model from a set of candidate models, given data. In the simplest cases, a pre-existing set of data is considered. However, the task can also involve the design of experiments such that the data collected is well-suited to the problem of model selection. Given candidate models of similar predictive or explanatory power, the simplest model is most likely to be the best choice (Occam's razor). Konishi & Kitagawa (2008, p. 75) state, \"The majority of the problems in statistical inference can be considered to be problems related to statistical modeling\". Relatedly, Cox (2006, p.",
+      "principles": [
+        "In its most basic forms, model selection is one of the fundamental tasks of scientific inquiry.",
+        "Two directions of model selection: There are two main objectives in inference and learning from data.",
+        "Data transformation (statistics) Exploratory data analysis Model specification Scientific method"
+      ],
+      "terms": [
+        [
+          "Mode",
+          "In statistics, the mode is the value that appears most often in a set of data values."
+        ],
+        [
+          "Machine learning",
+          "Machine learning is a process in the field of artificial intelligence where a computer system uses statistical algorithms, often neural networks, to encode underlying patterns from data and becomes able to generalize to unseen data."
+        ],
+        [
+          "Statistic",
+          "A statistic is any quantity computed from values in a sample which is considered for a statistical purpose."
+        ],
+        [
+          "Statistical inference",
+          "Statistical inference is the process of using data analysis to infer properties of an underlying probability distribution."
+        ]
+      ],
+      "example": "For example, when Galileo performed his inclined plane experiments, he demonstrated that the motion of the balls fitted the parabola predicted by his model.",
+      "wiki": "Model_selection",
+      "why": "Builds on Neural Networks to complete the Artificial Intelligence & Machine Learning Foundations path."
+    }
+  ],
+  "extraEdges": [
+    [
+      "technology:operating-systems",
+      "technology:file-systems",
+      "prerequisite_of"
+    ],
+    [
+      "technology:algorithm-analysis",
+      "technology:complexity-classes",
+      "related_to"
+    ],
+    [
+      "technology:machine-learning-basics",
+      "technology:neural-networks",
+      "prerequisite_of"
+    ],
+    [
+      "technology:machine-learning-basics",
+      "technology:model-evaluation",
+      "prerequisite_of"
+    ],
+    [
+      "technology:computer-architecture",
+      "technology:instruction-set-architecture",
+      "related_to"
+    ],
+    [
+      "technology:network-fundamentals",
+      "technology:routing-and-switching",
+      "prerequisite_of"
+    ],
+    [
+      "technology:arrays-and-lists",
+      "technology:hash-tables",
+      "prerequisite_of"
+    ],
+    [
+      "technology:network-fundamentals",
+      "technology:security-protocols",
+      "prerequisite_of"
+    ],
+    [
+      "technology:instruction-set-architecture",
+      "technology:variables-and-types",
+      "related_to"
+    ],
+    [
+      "technology:variables-and-types",
+      "technology:arrays-and-lists",
+      "prerequisite_of"
+    ],
+    [
+      "technology:programming-paradigms",
+      "technology:control-flow-and-functions",
+      "prerequisite_of"
+    ],
+    [
+      "technology:processes-and-threads",
+      "technology:distributed-systems",
+      "prerequisite_of"
+    ],
+    [
+      "technology:cryptography-basics",
+      "technology:security-protocols",
+      "prerequisite_of"
+    ],
+    [
+      "technology:processes-and-threads",
+      "technology:tcp-ip-model",
+      "prerequisite_of"
+    ],
+    [
+      "technology:programming-paradigms",
+      "technology:distributed-systems",
+      "related_to"
+    ],
+    [
+      "technology:hash-tables",
+      "technology:database-indexes",
+      "related_to"
+    ]
+  ]
+}

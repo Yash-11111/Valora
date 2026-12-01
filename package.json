@@ -9,7 +9,8 @@
     "lint": "eslint",
     "typecheck": "tsc --noEmit",
     "test": "vitest run",
-    "validate:seeds": "tsx scripts/validate-seeds.ts"
+    "validate:seeds": "tsx scripts/validate-seeds.ts",
+    "ingest": "tsx scripts/ingest/ingest.ts"
   },
   "dependencies": {
     "@types/d3-force": "^3.0.10",
